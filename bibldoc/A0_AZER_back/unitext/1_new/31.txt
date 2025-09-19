@@ -1,0 +1,131 @@
+\id OBA oba.azr Obadiah Azerbaijani final June 2003
+\ide Custom (TurkAzLat SILDoulos or Arial TkAzLat)
+\mt1 Avdiya
+\mt2 Pey;#7937#;;#22786#;mb;#22786#;rin Kitab;#12545#;
+\imt Giri;#24321#;
+\ip \bk ;#43776#;Avdiya;#47872#;\bk* Kitab;#12545#; miladdan ;#22786#;vv;#22786#;l 586-c;#12545#; ild;#22786#; Babillil;#22786#;rin Yerus;#22786#;limi z;#22786#;bt etdikl;#22786#;rind;#22786#;n sonra yaz;#12545#;l;#12545#;b. Y;#22786#;hudan;#12545#;n q;#22786#;dim d;#64512#;;#24321#;m;#22786#;ni Esav;#12545#;n n;#22786#;slind;#22786#;n olan Edomlular Yerus;#22786#;limin s;#64512#;qutuna sevinib ;#24321#;;#22786#;h;#22786#;rin talanmas;#12545#;nda i;#24321#;;#7937#;al;#59136#;;#12545#;lara k;#62976#;m;#22786#;k etdil;#22786#;r. Avdiya pey;#7937#;;#22786#;mb;#22786#;r Edomun da;#7937#;;#12545#;lmas;#12545#; v;#22786#; m;#22786#;;#7937#;lubiyy;#22786#;ti bar;#22786#;d;#22786#; pey;#7937#;;#22786#;mb;#22786#;rlik etmi;#24321#;di.
+\iot Kitab;#12545#;n m;#22786#;zmunu:
+\io2 Edomun c;#22786#;zaland;#12545#;r;#12545#;lmas;#12545#; 1:1-14
+\io2 R;#22786#;bbin g;#64512#;n;#64512#; 1:15-21
+\ine
+\c 1
+\p
+\v 1
+\x - \xo 1:1-14 \xt Ye;#24321#;. 34:5-17; 63:1-6; Yer. 49:7-22; Yez. 25:12-14; 35:1-15; Amos 1:11-12; Mal. 1:2-5 \x*
+Bu, Avdiyaya z;#64512#;hur olan g;#62976#;r;#64512#;nt;#64512#;d;#64512#;r.
+\s Edom ;#64512#;z;#22786#;rind;#22786#; Allah;#12545#;n m;#22786#;hk;#22786#;m;#22786#;si
+\q Xudav;#22786#;nd R;#22786#;bb Edom bar;#22786#;sind;#22786#; bel;#22786#; deyir:
+\q Biz R;#22786#;bd;#22786#;n x;#22786#;b;#22786#;r e;#24321#;itdik,
+\q Mill;#22786#;tl;#22786#;r aras;#12545#;na
+\q ;#43776#;Qalx;#12545#;n, Edoma qar;#24321#;;#12545#; d;#62976#;y;#64512#;;#24321#;;#22786#;k!;#47872#; dey;#22786#;n qasid g;#62976#;nd;#22786#;rildi.
+\q
+\v 2 ;#43776#;Budur, M;#22786#;n s;#22786#;ni mill;#22786#;tl;#22786#;r aras;#12545#;nda ki;#59136#;ik ed;#22786#;c;#22786#;y;#22786#;m,
+\q Ham;#12545#; s;#22786#;n;#22786#; xor baxacaq.
+\q
+\v 3 Ey s;#22786#;n qaya
+\f + \fr 1:3 \ft S;#62976#;z oyunu: \fk qaya \ft ;#4896#; ibrani dilind;#22786#; \tl sela \tl* kimi s;#22786#;sl;#22786#;nir. Sela Edomun paytaxt;#12545#;n;#12545#;n ad;#12545#; idi.\f*
+;#59136#;atlar;#12545#;nda m;#22786#;sk;#22786#;n salan,
+\q Evini y;#64512#;ks;#22786#;kl;#22786#;rd;#22786#; quran!
+\q ;#56320#;r;#22786#;yinin q;#64512#;ruru s;#22786#;ni aldatd;#12545#;,
+\q ;#50944#;;#64512#;nki s;#22786#;n q;#22786#;lbind;#22786#; ;#7200#;M;#22786#;ni kim yer;#22786#; y;#12545#;xa bil;#22786#;r?;#7456#; dedin;#47872#;.
+\q
+\v 4 R;#22786#;bb b;#22786#;yan edir:
+\q ;#43776#;S;#22786#;n qartal kimi yuxar;#12545#; u;#59136#;ub
+\q Yuvan;#12545#; ulduzlar aras;#12545#;nda qursan da,
+\q M;#22786#;n s;#22786#;ni oradan yer;#22786#; salaca;#7937#;am.
+\b
+\q
+\v 5 ;#22786#;g;#22786#;r gec;#22786#; yan;#12545#;na o;#7937#;rular, quldurlar g;#22786#;ls;#22786#;ydi,
+\q Ancaq ;#62976#;z ist;#22786#;dikl;#22786#;ri q;#22786#;d;#22786#;r o;#7937#;urlamazd;#12545#;larm;#12545#;?
+\q Ba;#7937#;;#12545#;na ;#64512#;z;#64512#;m y;#12545#;;#7937#;anlar g;#22786#;ls;#22786#;ydi,
+\q Bir ne;#59136#;;#22786#; salx;#12545#;m;#12545#; ba;#24321#;aq qoymazd;#12545#;larm;#12545#;?
+\q Amma g;#62976#;r s;#22786#;ni n;#22786#; c;#64512#;r m;#64512#;sib;#22786#;tl;#22786#;r g;#62976#;zl;#22786#;yir!
+\q
+\v 6 Esav;#12545#;n h;#22786#;r ;#24321#;eyi talan edil;#22786#;c;#22786#;k,
+\q Gizli x;#22786#;zin;#22786#;l;#22786#;ri a;#24321#;kara ;#59136#;;#12545#;xar;#12545#;lacaq.
+\q
+\v 7 S;#22786#;ninl;#22786#; ;#22786#;hd ba;#7937#;layanlar;#12545#;n ham;#12545#;s;#12545#;
+\q S;#22786#;ni ;#62976#;lk;#22786#;nd;#22786#;n qovacaq,
+\q M;#64512#;tt;#22786#;fiql;#22786#;rin s;#22786#;ni aldad;#12545#;b m;#22786#;;#7937#;lub ed;#22786#;c;#22786#;k.
+\q S;#22786#;ninl;#22786#; ;#59136#;;#62976#;r;#22786#;k yey;#22786#;nl;#22786#;r s;#22786#;n;#22786#; t;#22786#;l;#22786#; quracaq,
+\q ;#7200#;Onun a;#7937#;l;#12545#; haradad;#12545#;r?;#7456#; dey;#22786#;c;#22786#;k;#47872#;.
+\q
+\v 8 R;#22786#;bb b;#22786#;yan edir:
+\q ;#43776#;O g;#64512#;n Edomun hikm;#22786#;tli adamlar;#12545#;n;#12545#;,
+\q Esav da;#7937#;;#12545#;ndak;#12545#; m;#64512#;drikl;#22786#;ri m;#22786#;hv ed;#22786#;c;#22786#;y;#22786#;m.
+\q
+\v 9 Ey Teman,
+\f + \fr 1:9 \fk Teman \ft ;#4896#; Edomun ;#24321#;;#22786#;h;#22786#;rl;#22786#;rind;#22786#;n biri.\f*
+igid adamlar;#12545#;n el;#22786#; qorxuya d;#64512#;;#24321#;;#22786#;c;#22786#;k ki,
+\q Esav da;#7937#;lar;#12545#;n;#12545#;n h;#22786#;r sakini q;#12545#;r;#7937#;;#12545#;nda ;#62976#;ld;#64512#;r;#64512#;l;#22786#;c;#22786#;k.
+\b
+\q
+\v 10 Qarda;#24321#;;#12545#;n Yaquba etdiyin zorak;#12545#;l;#12545#;;#7937#;a g;#62976#;r;#22786#;
+\q S;#22786#;n x;#22786#;cal;#22786#;t i;#59136#;ind;#22786#; qalacaqsan,
+\q ;#22786#;b;#22786#;di m;#22786#;hv olacaqsan.
+\f + \fr 1:10 \ft Yaqubla Esav do;#7937#;ma qarda;#24321#; idi. Yaqub ;#12289#;sraillil;#22786#;rin ;#22786#;cdad;#12545#; idi. Esav Edomlular;#12545#;n ;#22786#;cdad;#12545#; idi.\f*
+\q
+\v 11 Yadellil;#22786#;r onun s;#22786#;rv;#22786#;tini aparanda
+\q S;#22786#;n uzaqda durub tama;#24321#;a etdin.
+\q ;#22786#;cn;#22786#;bil;#22786#;r onun ;#24321#;;#22786#;h;#22786#;r darvazalar;#12545#;ndan girib
+\q Yerus;#22786#;lim ;#64512#;;#59136#;;#64512#;n p;#64512#;;#24321#;k atanda
+\q S;#22786#;n d;#22786#; onlardan biri kimi davrand;#12545#;n.
+\q
+\v 12 S;#22786#;n g;#22786#;r;#22786#;k Y;#22786#;hudal;#12545#; soyda;#24321#;lar;#12545#;n;#12545#;n
+\q B;#22786#;db;#22786#;xtlik g;#64512#;n;#64512#;nd;#22786#;n z;#62976#;vq almayayd;#12545#;n,
+\q H;#22786#;lak olduqlar;#12545#; g;#64512#;n sevinm;#22786#;y;#22786#;ydin,
+\q O ;#22786#;zabl;#12545#; g;#64512#;nd;#22786#; ri;#24321#;x;#22786#;nd etm;#22786#;y;#22786#;ydin,
+\q
+\v 13 Xalq;#12545#;m;#12545#;n f;#22786#;lak;#22786#;tli g;#64512#;n;#64512#;nd;#22786#;
+\q Onlar;#12545#;n ;#24321#;;#22786#;h;#22786#;r darvazalar;#12545#;ndan girm;#22786#;y;#22786#;ydin,
+\q Ba;#24321#;lar;#12545#;na b;#22786#;la g;#22786#;l;#22786#;n g;#64512#;n
+\q Onlar;#12545#;n f;#22786#;lak;#22786#;tini sevincl;#22786#; seyr etm;#22786#;y;#22786#;ydin,
+\q Ba;#24321#;lar;#12545#;na b;#22786#;la g;#22786#;l;#22786#;n g;#64512#;n
+\q Onlar;#12545#;n mal;#12545#;na ;#22786#;l uzatmayayd;#12545#;n!
+\q
+\v 14 S;#22786#;n g;#22786#;r;#22786#;k qa;#59136#;an Y;#22786#;huda ;#62976#;vladlar;#12545#;n;#12545#; ;#62976#;ld;#64512#;rm;#22786#;k ;#64512#;;#59136#;;#64512#;n
+\q Yol ayr;#12545#;c;#12545#;nda dayanmayayd;#12545#;n,
+\q O ;#22786#;zabl;#12545#; g;#64512#;n qurtulanlar;#12545#;
+\q D;#64512#;;#24321#;m;#22786#;n;#22786#; t;#22786#;slim etm;#22786#;y;#22786#;ydin!
+\s R;#22786#;bbin g;#64512#;n;#64512#; yax;#12545#;nla;#24321#;;#12545#;r
+\q
+\v 15 Ax;#12545#; b;#64512#;t;#64512#;n mill;#22786#;tl;#22786#;r ;#64512#;;#59136#;;#64512#;n R;#22786#;bbin g;#64512#;n;#64512#; yax;#12545#;nla;#24321#;;#12545#;r,
+\q Ey Edom, s;#22786#;n n;#22786#; c;#64512#;r etdins;#22786#;, s;#22786#;n;#22786#; d;#22786#; bel;#22786#; edil;#22786#;c;#22786#;k,
+\q ;#22786#;m;#22786#;ll;#22786#;rinin ;#22786#;v;#22786#;zi ;#62976#;z ba;#24321#;;#12545#;na g;#22786#;l;#22786#;c;#22786#;k!
+\q
+\v 16 ;#50944#;;#64512#;nki siz M;#22786#;nim m;#64512#;q;#22786#;dd;#22786#;s da;#7937#;;#12545#;mda i;#59136#;diyiniz kimi
+\q B;#64512#;t;#64512#;n xalqlar durmadan i;#59136#;;#22786#;c;#22786#;k,
+\q ;#12289#;;#59136#;ib yox olacaq,
+\q Sanki ;#22786#;vv;#22786#;ld;#22786#;n yox idi.
+\s ;#12289#;srailin z;#22786#;f;#22786#;ri
+\q
+\v 17 Lakin qurtulu;#24321#; tapanlar
+\q Sion da;#7937#;;#12545#;na toplanacaq,
+\q O da;#7937#; m;#64512#;q;#22786#;dd;#22786#;s olacaq.
+\q Yaqub n;#22786#;sli m;#64512#;lk;#64512#;n;#22786#; sahib olacaq!
+\q
+\v 18 Yaqub n;#22786#;sli od,
+\q Yusif n;#22786#;sli alov,
+\q Esav n;#22786#;sli is;#22786#; k;#64512#;l;#22786#;;#24321#; olacaq,
+\q Yaqub v;#22786#; Yusif n;#22786#;sli
+\q Esav n;#22786#;slini yand;#12545#;r;#12545#;b m;#22786#;hv ed;#22786#;c;#22786#;k.
+\q Esav n;#22786#;slind;#22786#;n qurtulan olmayacaq.
+\q ;#50944#;;#64512#;nki R;#22786#;bb bel;#22786#; s;#62976#;yl;#22786#;di.
+\b
+\q
+\v 19 Negev sakinl;#22786#;ri Esav da;#7937#;;#12545#;n;#12545#;,
+\q Yamacl;#12545#;-d;#64512#;z;#22786#;nlikli b;#62976#;lg;#22786#;d;#22786#; ya;#24321#;ayanlar Fili;#24321#;tlil;#22786#;rin b;#62976#;lg;#22786#;sini,
+\q Y;#22786#;hudal;#12545#;lar Efrayiml;#22786#; Samariya torpaqlar;#12545#;n;#12545#;,
+\q Binyaminlil;#22786#;r is;#22786#; Gilead;#12545#; z;#22786#;bt ed;#22786#;c;#22786#;k.
+\q
+\v 20 Xalahda olan ;#12289#;srail s;#64512#;rg;#64512#;nl;#22786#;ri
+\q K;#22786#;n;#6432#;an;#12545#;n Sarfata q;#22786#;d;#22786#;r uzanan torpaqlar;#12545#;n;#12545#;,
+\q Sefaradda olan Yerus;#22786#;lim s;#64512#;rg;#64512#;nl;#22786#;ri,
+\q Negev ;#24321#;;#22786#;h;#22786#;rl;#22786#;rini z;#22786#;bt ed;#22786#;c;#22786#;k.
+\q
+\v 21 Xalq;#12545#; qurtaranlar Sion da;#7937#;;#12545#;na ;#59136#;;#12545#;x;#12545#;b
+\q Esav da;#7937#;;#12545#;na h;#62976#;km ed;#22786#;c;#22786#;k:
+\q R;#22786#;bb s;#22786#;lt;#22786#;n;#22786#;t s;#64512#;r;#22786#;c;#22786#;k;#47872#;.
+
+\restore 04-Jul-2003@11:00, Backup Description=01-Jul-2003@12:27, Peter Kirk - 
+

@@ -1,0 +1,433 @@
+ROM 01:01 &Yacute;SA M©¡sihin qulu, h©¡variliy©¡ d©¡'v©¡t olunub, Allah&yacute;n M&uuml;jd©¡sini t©¡bli©£ etm©¡y©¡ t©¡'yin olunmu©­ m©¡n Paveld©¡n salam!
+ROM 01:02 Allah&yacute;n &Ouml;z pey©£©¡mb©¡rl©¡ri vasit©¡sil©¡ ©¡vv©¡lc©¡d©¡n M&uuml;q©¡dd©¡s Yaz&yacute;larda v©¡'d etdiyi o M&uuml;jd©¡,
+ROM 01:03 &Ouml;z O©£lu R©¡bbimiz &Yacute;sa M©¡sih haqq&yacute;ndad&yacute;r. O, cism©¡n Davudun n©¡slind©¡ndir;
+ROM 01:04 Q&uuml;dsiyy©¡t Ruhuna g&ouml;r©¡, &ouml;l&uuml;l©¡rd©¡n diril©¡r©¡k, Allah&yacute;n O©£lu oldu©£u q&uuml;dr©¡tl©¡ s&uuml;but edildi.
+ROM 01:05 Biz Onun vasit©¡sil©¡ Allah&yacute;n l&uuml;tf&uuml;n©¡ v©¡ h©¡variliy©¡ nail olduq ki, Onun ad&yacute; namin©¡ b&uuml;t&uuml;n xalqlardan olan insanlar&yacute; imana ita©¡t etdir©¡k.
+ROM 01:06 Siz d©¡, &Yacute;sa M©¡sih t©¡r©¡find©¡n d©¡'v©¡t olunmu©­ insanlar&yacute;n s&yacute;ras&yacute;ndas&yacute;n&yacute;z.
+ROM 01:07 M&uuml;q©¡dd©¡sliy©¡ d©¡'v©¡t olunmu©­, Allah t©¡r©¡find©¡n sevil©¡n, Romada ya©­ayan sizl©¡rin ham&yacute;s&yacute;na, Atam&yacute;z Allah v©¡ R©¡bb &Yacute;sa M©¡sihd©¡n l&uuml;tf v©¡ s&uuml;lh olsun.
+ROM 01:08 ¨¡vv©¡l©¡n, ham&yacute;n&yacute;z &uuml;&ccedil;&uuml;n &Yacute;sa M©¡sih vasit©¡si il©¡ Allah&yacute;ma ©­&uuml;kr edir©¡m ki, iman&yacute;n&yacute;z b&uuml;t&uuml;n d&uuml;nyada e'lan olunur.
+ROM 01:09 Onun O©£lunun M&uuml;jd©¡sini t©¡bli©£ ed©¡r©¡k, ruh©¡n xidm©¡t etdiyim Allah ©­ahidimdir ki, m©¡n daim sizi zikr edir©¡m.
+ROM 01:10 V©¡ dualar&yacute;mda h©¡mi©­©¡ xahi©­ edir©¡m ki, Allah&yacute;n irad©¡si il©¡ n©¡hay©¡t sizin yan&yacute;n&yacute;za g©¡lm©¡y©¡ m&uuml;v©¡ff©¡q olum.
+ROM 01:11 &Ccedil;&uuml;nki m©¡'n©¡n q&uuml;vv©¡tli olman&yacute;za g&ouml;r©¡ siz©¡ ruhani bir ©¡n'am b©¡x©­ etm©¡k &uuml;&ccedil;&uuml;n sizi g&ouml;rm©¡yi &ccedil;ox arzulay&yacute;ram,
+ROM 01:12 Daha do©£rusu, m©¡n aran&yacute;zda ik©¡n, sizd©¡ v©¡ m©¡nd©¡ olan m&uuml;©­t©¡r©¡k iman vasit©¡sil©¡ t©¡©­viq olunaq.
+ROM 01:13 Ey qarda©­lar! Bix©¡b©¡r olman&yacute;z&yacute; ist©¡mir©¡m ki, m©¡nim dig©¡r xalqlar&yacute;n aras&yacute;nda oldu©£u kimi, sizin aran&yacute;zda da bir s©¡m©¡r©¡m olsun dey©¡, d©¡f©¡l©¡rl©¡ yan&yacute;n&yacute;za g©¡lm©¡k niyy©¡tind©¡ oldum, lakin indiy©¡d©¡k mane©¡l©¡r©¡ rast g©¡ldim.
+ROM 01:14 M©¡n yunanlara v©¡ yunan olmayanlara, m&uuml;drikl©¡r©¡ v©¡ cahill©¡r©¡ borcluyam.
+ROM 01:15 Bel©¡likl©¡, m©¡n Romada ya©­ayan sizl©¡r©¡ d©¡ var g&uuml;c&uuml;ml©¡ M&uuml;jd©¡ni t©¡bli©£ etm©¡y©¡ haz&yacute;ram.
+ROM 01:16 &Ccedil;&uuml;nki m©¡n M&uuml;jd©¡d©¡n utanm&yacute;ram. O, iman ed©¡n h©¡r k©¡sin, ilk ©¡vv©¡l y©¡hudinin, sonra is©¡ yunan&yacute;n xilas&yacute; &uuml;&ccedil;&uuml;n Allah&yacute;n q&uuml;dr©¡tidir.
+ROM 01:17 &Ccedil;&uuml;nki M&uuml;jd©¡d©¡ Allah&yacute;n ©¡dal©¡ti imandan imana k©¡©­f olunur; nec©¡ ki, yaz&yacute;lm&yacute;©­d&yacute;r: &laquo;Saleh adam imanla ya©­ayacaqd&yacute;r.&raquo;
+ROM 01:18 H©¡qiq©¡ti haqs&yacute;zl&yacute;©£a ©¡sir ed©¡n insanlar&yacute;n h©¡r c&uuml;r allahs&yacute;zl&yacute;q v©¡ haqs&yacute;zl&yacute;©£&yacute;na qar©­&yacute; Allah&yacute;n q©¡z©¡bi g&ouml;yd©¡n k©¡©­f olunur.
+ROM 01:19 &Ccedil;&uuml;nki Allah haqq&yacute;nda m©¡'lum olan ©­eyl©¡r onlara zahirdir; ax&yacute; Allah h©¡r ©­eyi onlara izhar etmi©­dir.
+ROM 01:20 D&uuml;nya yaranandan b©¡ri Onun g&ouml;zl©¡ g&ouml;r&uuml;lm©¡z x&uuml;susiyy©¡tl©¡ri, y©¡'ni ©¡b©¡di q&uuml;dr©¡ti v©¡ ilahiliyi Onun yaratd&yacute;qlar&yacute; il©¡ anla©­&yacute;laraq, a&ccedil;&yacute;qca g&ouml;r&uuml;n&uuml;r. Buna g&ouml;r©¡ d©¡ &uuml;z&uuml;rs&uuml;zd&uuml;rl©¡r.
+ROM 01:21 &Ccedil;&uuml;nki Allahdan x©¡b©¡rdar olduqlar&yacute; halda, Ona Allah kimi izz©¡t verm©¡dil©¡r v©¡ Ona ©­&uuml;k&uuml;r etm©¡dil©¡r. Lakin d&uuml;©­&uuml;nc©¡l©¡rind©¡ batil oldular; v©¡ onlar&yacute;n anlay&yacute;©­s&yacute;z &uuml;r©¡kl©¡rin©¡ qaranl&yacute;q &ccedil;&ouml;kd&uuml;.
+ROM 01:22 &Ouml;zl©¡rini m&uuml;drik adland&yacute;rd&yacute;lar, lakin a©£&yacute;ls&yacute;z oldular,
+ROM 01:23 V©¡ fani olmayan Allah&yacute;n izz©¡tini, fani olan insana, qu©­lara, d&ouml;rdayaql&yacute;lara v©¡ yerd©¡ s&uuml;r&uuml;n©¡nl©¡r©¡ b©¡nz©¡y©¡n b&uuml;tl©¡rl©¡ ©¡v©¡z etdil©¡r.
+ROM 01:24 Buna g&ouml;r©¡, Allah, onlar&yacute; &uuml;r©¡kl©¡rinin ©­©¡hv©¡tl©¡ri i&ccedil;ind©¡ nat©¡mizliy©¡ t©¡slim etdi ki, bir-birl©¡rinin b©¡d©¡nl©¡rini ©­©¡r©¡fsiz etsinl©¡r.
+ROM 01:25 Onlar Allah&yacute;n h©¡qiq©¡tini yalanla d©¡yi©­dirdil©¡r v©¡ Xaliq ©¡v©¡zin©¡ m©¡xluqa p©¡r©¡sti©­ v©¡ ibad©¡t etdil©¡r. O Allah ki, ©¡b©¡di olaraq m&uuml;bar©¡kdir. Amin.
+ROM 01:26 Bu s©¡b©¡bd©¡n, Allah onlar&yacute; r©¡zil ehtiraslar&yacute;na t©¡slim etdi. Onlar&yacute;n qad&yacute;nlar&yacute; t©¡bii ©¡laq©¡ni qeyri-t©¡bii ©¡laq©¡ il©¡ ©¡v©¡z etdil©¡r;
+ROM 01:27 Eyni c&uuml;r, ki©­il©¡r d©¡ qad&yacute;nla t©¡bii ©¡laq©¡d©¡n ©¡l &ccedil;©¡k©¡r©¡k, ©­©¡hv©¡tl©¡ bir-biril©¡rin©¡ q&yacute;z&yacute;©­d&yacute;lar; ki©­il©¡r ki©­il©¡rl©¡ r&uuml;svay&ccedil;&yacute;l&yacute;q ed©¡r©¡k &ouml;z b©¡d©¡nl©¡rind©¡ az©£&yacute;nl&yacute;qlar&yacute;na layiq olan ©¡v©¡zi ald&yacute;lar.
+ROM 01:28 V©¡ Allah&yacute; &ouml;z ©­&uuml;urlar&yacute;nda saxlama©£&yacute; uy©£un g&ouml;rm©¡dikl©¡rind©¡n, Allah onlar&yacute; ©¡d©¡bsizlik etm©¡k &uuml;&ccedil;&uuml;n yanl&yacute;©­ fikr©¡ t©¡slim etdi.
+ROM 01:29 Onlar h©¡r c&uuml;r haqs&yacute;zl&yacute;q, cinsi ©¡xlaqs&yacute;zl&yacute;q, pislik, tamah, kinl©¡ doldular; h©¡s©¡d, qatillik, ©¡dav©¡t, hiyl©¡, b©¡dxasiyy©¡tlikl©¡ da©­d&yacute;lar.
+ROM 01:30 Onlar ac&yacute;dil, b&ouml;htan&ccedil;&yacute;, Allaha nifr©¡t ed©¡n, k&uuml;stah, &ouml;y&uuml;n©¡n, t©¡k©¡bb&uuml;rl&uuml;, pisliy©¡ f©¡ras©¡tli, ata-anaya ita©¡tsiz,
+ROM 01:31 D©¡rrak©¡siz, xain, ©­©¡fq©¡tsiz, bar&yacute;©­maz, m©¡rh©¡m©¡tsizdirl©¡r.
+ROM 01:32 Bu kimi i©­l©¡rl©¡ m©¡©­©£ul olanlar &ouml;l&uuml;m©¡ layiqdirl©¡r dey©¡, Allah&yacute;n ©¡dal©¡tli h&ouml;km&uuml;n&uuml; bildikl©¡rin©¡ baxmayaraq yaln&yacute;z bunlar&yacute; etm©¡kl©¡ kifay©¡tl©¡nmirl©¡r, h©¡l©¡ ed©¡nl©¡ri d©¡ alq&yacute;©­lay&yacute;rlar.
+ROM 02:01 BEL¨¡L&Yacute;KL¨¡, s©¡n ey ba©­qas&yacute;n&yacute; m&uuml;hakim©¡ ed©¡n adam, kim olursan ol, s©¡n d©¡ &uuml;z&uuml;rs&uuml;zs©¡n. &Ccedil;&uuml;nki ba©­qas&yacute;n&yacute; m&uuml;hakim©¡ etdikd©¡, &ouml;z&uuml;n&uuml; d©¡ m©¡hkum edirs©¡n; zira ba©­qas&yacute;n&yacute; m&uuml;hakim©¡ ed©¡r©¡k, &ouml;z&uuml;n d©¡ eyni c&uuml;r h©¡r©¡k©¡t edirs©¡n.
+ROM 02:02 Biz is©¡ bilirik ki, bel©¡ i©­l©¡rl©¡ m©¡©­©£ul olanlara qar©­&yacute; Allah&yacute;n h&ouml;km&uuml; haqqa ©¡saslan&yacute;r.
+ROM 02:03 Ey bel©¡ i©­l©¡rl©¡ m©¡©­©£ul olanlar&yacute; m&uuml;hakim©¡ edib, &ouml;z&uuml; d©¡ eyni i©­l©¡r©¡ ©¡m©¡l ed©¡n insan! M©¡g©¡r el©¡ z©¡nn edirs©¡n ki, s©¡n Allah&yacute;n m©¡hk©¡m©¡sind©¡n xilas olacaqsan?
+ROM 02:04 Yaxud Onun xeyirxahl&yacute;©£&yacute;n&yacute;n s©¡ni t&ouml;vb©¡y©¡ y&ouml;n©¡ltdiyini anlamad&yacute;©£&yacute;n halda, Allah&yacute;n xeyirxahl&yacute;©£&yacute;n&yacute;n, m&uuml;layimliyinin v©¡ s©¡birliliyinin bollu©£una laqeydlikmi g&ouml;st©¡rirs©¡n?
+ROM 02:05 Lakin Allah&yacute;n q©¡z©¡bi v©¡ adil h&ouml;km&uuml;n&uuml;n izhar&yacute; g&uuml;n&uuml;nd©¡, s©¡nin s©¡rtliyin©¡ v©¡ t&ouml;vb©¡etm©¡z &uuml;r©¡yin©¡ g&ouml;r©¡, &ouml;z&uuml;n &uuml;&ccedil;&uuml;n q©¡z©¡b toplay&yacute;rsan.
+ROM 02:06 O Allah ki, h©¡r k©¡s©¡ &ouml;z ©¡m©¡ll©¡rin©¡ g&ouml;r©¡ ©¡v©¡zini ver©¡c©¡kdir:
+ROM 02:07 S©¡batla yax©­&yacute;l&yacute;q ed©¡r©¡k izz©¡t, h&ouml;rm©¡t v©¡ &ouml;lm©¡zliyi axtaranlara ©¡b©¡di h©¡yat;
+ROM 02:08 Amma xudbinlik edib, h©¡qiq©¡t©¡ ba©­ ©¡ym©¡y©¡n, lakin haqs&yacute;zl&yacute;©£a ba©­ ©¡y©¡nl©¡r©¡ hidd©¡t v©¡ q©¡z©¡b;
+ROM 02:09 ¨¡vv©¡lc©¡ y©¡hudiy©¡, sonra da yunana &#8211; pislik ed©¡n h©¡r adama s&yacute;x&yacute;nt&yacute; v©¡ k©¡d©¡r;
+ROM 02:10 ¨¡ksin©¡, yax©­&yacute;l&yacute;q ed©¡n h©¡r adama, ©¡vv©¡lc©¡ y©¡hudiy©¡, sonra da yunana izz©¡t, h&ouml;rm©¡t v©¡ s&uuml;lh.
+ROM 02:11 &Ccedil;&uuml;nki Allah &ouml;n&uuml;nd©¡ ayr&yacute;-se&ccedil;kilik yoxdur.
+ROM 02:12 M&uuml;q©¡dd©¡s Qanunu bilm©¡d©¡n g&uuml;nah i©­l©¡d©¡nl©¡rin ham&yacute;s&yacute; o Qanun olmadan da h©¡lak olacaqlar. Qanunu bil©¡r©¡k g&uuml;nah i©­l©¡d©¡nl©¡rin d©¡ ham&yacute;s&yacute; Qanunla m&uuml;hakim©¡ olunacaqlar.
+ROM 02:13 &Ccedil;&uuml;nki Qanunu dinl©¡y©¡nl©¡r Allah&yacute;n qar©­&yacute;s&yacute;nda saleh deyill©¡r. F©¡q©¡t Qanuna ©¡m©¡l ed©¡nl©¡r saleh say&yacute;lacaqlar.
+ROM 02:14 &Ccedil;&uuml;nki Qanuna malik olmayan qeyri-y©¡hudil©¡r t©¡bi©¡t©¡n Qanuna ©¡m©¡l etdikd©¡, Qanuna malik olmad&yacute;qlar&yacute; halda &ouml;z qanunlar&yacute;n&yacute; &ouml;zl©¡ri qoymu©­ olurlar.
+ROM 02:15 Onlar bununla g&ouml;st©¡rirl©¡r ki, Qanunun t©¡l©¡bl©¡ri onlar&yacute;n &uuml;r©¡kl©¡rind©¡ yaz&yacute;lm&yacute;©­d&yacute;r. Vicdanlar&yacute; buna ©­ahiddir v©¡ d&uuml;©­&uuml;nc©¡l©¡ri onlar&yacute; gah ittiham, gah da m&uuml;dafi©¡ edir.
+ROM 02:16 M©¡nim t©¡bli©£ etdiyim M&uuml;jd©¡y©¡ ©¡sas©¡n, Allah &Yacute;sa M©¡sih vasit©¡sil©¡ insanlar&yacute;n gizli i©­l©¡rini m&uuml;hakim©¡ ed©¡c©¡yi g&uuml;nd©¡ bel©¡ olacaqd&yacute;r.
+ROM 02:17 Budur, s©¡n &ouml;z&uuml;n&uuml; y©¡hudi adland&yacute;r&yacute;r, M&uuml;q©¡dd©¡s Qanuna g&uuml;v©¡nir v©¡ Allahla &ouml;y&uuml;n&uuml;rs©¡n,
+ROM 02:18 Qanundan t©¡'lim alaraq, Onun irad©¡sini bilir v©¡ ©¡n &uuml;st&uuml;n d©¡y©¡rl©¡ri ay&yacute;rd edirs©¡n,
+ROM 02:19 V©¡ ©¡mins©¡n ki, s©¡n Qanunda elmin v©¡ h©¡qiq©¡tin ©¡sas&yacute;n&yacute; taparaq, korlar&yacute;n b©¡l©¡d&ccedil;isi, qaranl&yacute;qda olanlar&yacute;n i©­&yacute;©£&yacute;,
+ROM 02:20 A©£&yacute;ls&yacute;zlar&yacute;n m&uuml;r©¡bbisi v©¡ k&ouml;rp©¡l©¡rin m&uuml;©¡llimis©¡n;
+ROM 02:21 B©¡s n©¡ &uuml;&ccedil;&uuml;n s©¡n ba©­qalar&yacute;n&yacute; &ouml;yr©¡d©¡r©¡k, &ouml;z&uuml;n&uuml; &ouml;yr©¡tmirs©¡n?
+ROM 02:22 O©£urlamama©£&yacute; v©¡'z edib, o©£urlay&yacute;rsanm&yacute;? &laquo;Zina etm©¡&raquo;, &#8211; dey©¡r©¡k, zina edirs©¡nmi? B&uuml;tl©¡r©¡ nifr©¡t edib, m©¡'b©¡dl©¡ri soyursanm&yacute;?
+ROM 02:23 M&uuml;q©¡dd©¡s Qanunla &ouml;y&uuml;n&uuml;b, Qanunu pozaraq, Allah&yacute; ©­©¡r©¡fsiz edirs©¡nmi?
+ROM 02:24 &Ccedil;&uuml;nki yaz&yacute;ld&yacute;©£&yacute; kimi, sizin &uuml;z&uuml;n&uuml;zd©¡n dig©¡r xalqlar aras&yacute;nda Allah&yacute;n ad&yacute;na k&uuml;fr edilir.
+ROM 02:25 ¨­&uuml;bh©¡siz, s&uuml;nn©¡t yaln&yacute;z o zaman fayda ver©¡r ki, s©¡n Qanuna ©¡m©¡l ed©¡s©¡n; lakin ©¡g©¡r s©¡n Qanunu pozursansa, s&uuml;nn©¡tin s&uuml;nn©¡tsizlik olur.
+ROM 02:26 Bel©¡likl©¡, ©¡g©¡r s&uuml;nn©¡tsiz olanlar Qanunun t©¡l©¡bl©¡rin©¡ riay©¡t edirl©¡rs©¡, m©¡g©¡r onlar&yacute;n s&uuml;nn©¡tsizliyi s&uuml;nn©¡tlilik say&yacute;lmayacaqm&yacute;?
+ROM 02:27 M©¡g©¡r, t©¡bi©¡t©¡n s&uuml;nn©¡tsiz olub, Qanuna riay©¡t ed©¡n adam, yaz&yacute;l&yacute; nizama v©¡ s&uuml;nn©¡tliliy©¡ sahib oldu©£un halda Qanunu pozan s©¡ni m&uuml;hakim©¡ etm©¡y©¡c©¡kmi?
+ROM 02:28 &Ccedil;&uuml;nki zahir©¡n y©¡hudi olan y©¡hudi deyildir, n©¡ d©¡ zahir©¡n, cism©¡n s&uuml;nn©¡tli olan s&uuml;nn©¡tli deyildir;
+ROM 02:29 Lakin daxild©¡n y©¡hudi olan y©¡hudidir v©¡ h©¡rf©¡n deyil, ruh©¡n, &uuml;r©¡kd©¡ olan s&uuml;nn©¡tlilik ©¡sl s&uuml;nn©¡tlilikdir; v©¡ o adam&yacute;n m©¡dhi d©¡ insanlardan deyil, Allahdand&yacute;r.
+ROM 03:01 BEL¨¡L&Yacute;KL¨¡, y©¡hudi olma©£&yacute;n &uuml;st&uuml;nl&uuml;y&uuml; n©¡d©¡n ibar©¡tdir, yaxud s&uuml;nn©¡tin faydas&yacute; n©¡dir?
+ROM 03:02 Onlar h©¡r t©¡r©¡fli b&ouml;y&uuml;k &uuml;st&uuml;nl&uuml;y©¡ malikdirl©¡r. H©¡r ©­eyd©¡n ©¡vv©¡l, Allah&yacute;n s&ouml;zl©¡ri onlara h©¡val©¡ edilmi©­dir.
+ROM 03:03 ¨¡g©¡r onlardan b©¡'zisi iman etm©¡dis©¡, n©¡ olacaq? M©¡g©¡r onlar&yacute;n imans&yacute;zl&yacute;©£&yacute; Allah&yacute;n s©¡daq©¡tini l©¡©£v ed©¡ bil©¡rmi?
+ROM 03:04 ¨¡sla! Lakin h©¡r bir insan yalan&ccedil;&yacute; olsa da, Allah &Ouml;z s&ouml;z&uuml;n©¡ sadiq qalacaq. Nec©¡ ki, yaz&yacute;lm&yacute;©­d&yacute;r: &laquo;S©¡n &Ouml;z k©¡lamlar&yacute;nda haql&yacute; olacaq v©¡ &Ouml;z m©¡hk©¡m©¡nd©¡ q©¡l©¡b©¡ &ccedil;alacaqsan.&raquo;
+ROM 03:05 Amma ©¡g©¡r bizim haqs&yacute;zl&yacute;©£&yacute;m&yacute;z Allah&yacute;n ©¡dal©¡tini k©¡©­f etm©¡y©¡ yard&yacute;m edirs©¡, buna n©¡ dey©¡ bil©¡rik? M©¡g©¡r q©¡z©¡bl©¡ c©¡za ver©¡n Allah haqs&yacute;zd&yacute;rm&yacute;? (Bunlar&yacute; insanlar&yacute;n d&uuml;©­&uuml;nd&uuml;y&uuml; kimi s&ouml;yl©¡yir©¡m.)
+ROM 03:06 ¨¡sla! &Ccedil;&uuml;nki bel©¡ halda Allah d&uuml;nyan&yacute; nec©¡ m&uuml;hakim©¡ ed©¡ bil©¡r?
+ROM 03:07 &Ccedil;&uuml;nki ©¡g©¡r Allah&yacute;n h©¡qiq©¡ti m©¡nim yalan&yacute;mla Onun izz©¡tinin artmas&yacute;na yard&yacute;m edirs©¡, b©¡s n©¡ &uuml;&ccedil;&uuml;n m©¡n h©¡l©¡ bir g&uuml;nahkar kimi m&uuml;hakim©¡ olunmal&yacute;yam?
+ROM 03:08 V©¡ n©¡ &uuml;&ccedil;&uuml;n, b©¡'zil©¡rinin biz©¡ iftira at&yacute;b, bu c&uuml;r &ouml;yr©¡tdiyimizi iddia etdikl©¡ri kimi, pislik etm©¡y©¡k ki, yax©­&yacute;l&yacute;q olsun? Bel©¡ dan&yacute;©­anlar&yacute;n m©¡hkumiyy©¡ti haql&yacute;d&yacute;r.
+ROM 03:09 B©¡s n©¡ dey©¡k? &Uuml;st&uuml;nl&uuml;y&uuml;m&uuml;z varm&yacute;? He&ccedil; yoxdur! &Ccedil;&uuml;nki m©¡n art&yacute;q s&uuml;but etdim ki, h©¡m biz y©¡hudil©¡r, h©¡m d©¡ yunanlar, &uuml;mumiyy©¡tl©¡ ham&yacute; g&uuml;nah&yacute;n buyru©£undad&yacute;r,
+ROM 03:10 Nec©¡ ki, yaz&yacute;lm&yacute;©­d&yacute;r: &laquo;Bir n©¡f©¡r d©¡ olsa, saleh yoxdur.
+ROM 03:11 Anlayan he&ccedil; kim yoxdur; he&ccedil; kim Allah&yacute; axtarm&yacute;r.
+ROM 03:12 Ham&yacute; &ouml;z yolunu azm&yacute;©­, ham&yacute; yaramaz olmu©­dur. Yax©­&yacute;l&yacute;q ed©¡n yox, bir adam bel©¡ yoxdur.&raquo;
+ROM 03:13 &laquo;Onlar&yacute;n bo©£az&yacute; a&ccedil;&yacute;q q©¡birdir; dill©¡ri il©¡ aldad&yacute;rlar; onlar&yacute;n dodaqlar&yacute; alt&yacute;nda ilan z©¡h©¡ri vard&yacute;r.&raquo;
+ROM 03:14 &laquo;Onlar&yacute;n a©£z&yacute; l©¡'n©¡t v©¡ ac&yacute; s&ouml;zl©¡ doludur.&raquo;
+ROM 03:15 &laquo;Onlar&yacute;n ayaqlar&yacute; qan t&ouml;km©¡k &uuml;&ccedil;&uuml;n itidir;
+ROM 03:16 Q&yacute;r©£&yacute;n v©¡ s©¡fal©¡t onlar&yacute;n yollar&yacute;ndad&yacute;r;
+ROM 03:17 Onlar s&uuml;lh yolunu tan&yacute;m&yacute;rlar.&raquo;
+ROM 03:18 &laquo;Onlar&yacute;n g&ouml;zl©¡ri &ouml;n&uuml;nd©¡ Allah qorxusu yoxdur.&raquo;
+ROM 03:19 Lakin biz bilirik ki, M&uuml;q©¡dd©¡s Qanunda s&ouml;yl©¡n©¡n h©¡r ©­ey Qanunun hakimiyy©¡ti alt&yacute;nda olanlara s&ouml;yl©¡nir ki, h©¡r a©£&yacute;z qapans&yacute;n v©¡ b&uuml;t&uuml;n d&uuml;nya Allaha hesabat versin.
+ROM 03:20 &Ccedil;&uuml;nki Qanunun t©¡l©¡bl©¡rini icra etm©¡kl©¡, he&ccedil; bir insan Allah qar©­&yacute;s&yacute;nda b©¡ra©¡t qazanmayacaqd&yacute;r; &ccedil;&uuml;nki g&uuml;nah Qanunla d©¡rk olunur.
+ROM 03:21 Lakin indi, Qanundan as&yacute;l&yacute; olmayaraq, Allah&yacute;n qazand&yacute;rd&yacute;©£&yacute; b©¡ra©¡t izhar edilmi©­dir ki, buna Qanun v©¡ pey©£©¡mb©¡rl©¡r ©­©¡had©¡t verirl©¡r.
+ROM 03:22 Allah bu b©¡ra©¡ti, &Yacute;sa M©¡sih©¡ olan iman vasit©¡sil©¡, iman g©¡ti-r©¡nl©¡rin ham&yacute;s&yacute;na qazand&yacute;rm&yacute;©­d&yacute;r; &ccedil;&uuml;nki insanlar aras&yacute;nda he&ccedil; f©¡rq yoxdur.
+ROM 03:23 Ham&yacute; g&uuml;nah i©­l©¡tmi©­ v©¡ Allah&yacute;n izz©¡tind©¡n m©¡hrum qalm&yacute;©­d&yacute;r.
+ROM 03:24 Onlar Onun l&uuml;tf&uuml; il©¡, &Yacute;sa M©¡sihin verdiyi nicatla b©¡ra©¡ti m&uuml;ft©¡ ald&yacute;lar.
+ROM 03:25 Allah, M©¡sihi &Ouml;z qan&yacute;na iman vasit©¡sil©¡ g&uuml;nah ©¡fv etdir©¡n qurban t©¡qdim etdi. Bu is©¡, Allah&yacute;n ©¡dal©¡tini g&ouml;st©¡rm©¡k &uuml;&ccedil;&uuml;n idi. &Ccedil;&uuml;nki Allah s©¡birli olaraq, ©¡vv©¡lc©¡ i©­l©¡dil©¡n g&uuml;nahlara diqq©¡t yetirm©¡mi©­di ki,
+ROM 03:26 &Yacute;ndiki zamanda &Ouml;z ©¡dal©¡tini izhar etsin ki, &Ouml;z&uuml; adil olsun v©¡ &Yacute;saya iman ed©¡n©¡ b©¡ra©¡t versin.
+ROM 03:27 &Yacute;ndi bizim &ouml;y&uuml;nm©¡y©¡ n©¡ s©¡b©¡bimiz vard&yacute;r? S©¡b©¡b yoxdur! Hans&yacute; ehkama ©¡sas©¡n? Qanunu icra etm©¡k ehkam&yacute;nam&yacute;? Xeyr! Yaln&yacute;z v©¡ yaln&yacute;z iman ehkam&yacute;na.
+ROM 03:28 &Ccedil;&uuml;nki bizim q©¡na©¡timizc©¡, insan Qanunu icra etm©¡kl©¡ deyil, imanla b©¡ra©¡t qazan&yacute;r.
+ROM 03:29 M©¡g©¡r Allah yaln&yacute;z y©¡hudil©¡rinmi Allah&yacute;d&yacute;r? Dig©¡r xalqlar&yacute;n da Allah&yacute; deyilmi? ¨¡lb©¡tt©¡, h©¡m d©¡ dig©¡r xalqlar&yacute;n Allah&yacute;d&yacute;r,
+ROM 03:30 &Ccedil;&uuml;nki Allah birdir. O, s&uuml;nn©¡tlil©¡ri d©¡ imanla, s&uuml;nn©¡tsizl©¡ri d©¡ iman vasit©¡si il©¡ saleh sayacaqd&yacute;r.
+ROM 03:31 Bel©¡likl©¡, m©¡g©¡r biz Qanunu iman il©¡ l©¡©£v edirikmi? ¨¡sla! ¨¡ksin©¡, Qanunu t©¡sdiq edirik.
+ROM 04:01 B¨¡S cismani ata-babam&yacute;z olan &Yacute;brahim haqda n©¡ dey©¡k? O, n©¡ ©¡ld©¡ etdi?
+ROM 04:02 ¨¡g©¡r &Yacute;brahim &ouml;z ©¡m©¡ll©¡ri il©¡ saleh say&yacute;ld&yacute;sa, onun &ouml;y&uuml;nm©¡y©¡ haqq&yacute; vard&yacute;r; lakin Allah qar©­&yacute;s&yacute;nda yox.
+ROM 04:03 &Ccedil;&uuml;nki M&uuml;q©¡dd©¡s Yaz&yacute; n©¡ deyir? &laquo;&Yacute;brahim Allaha iman etdi, bu da onun hesab&yacute;na salehlik kimi qeyd edildi.&raquo;
+ROM 04:04 ¨¡m©¡l ed©¡n©¡ ©¡v©¡z l&uuml;tf deyil, borc say&yacute;l&yacute;r.
+ROM 04:05 ¨¡m©¡l etm©¡yib, lakin allahs&yacute;za b©¡ra©¡t Ver©¡n©¡ iman ed©¡nin iman&yacute; is©¡ hesab&yacute;na salehlik kimi qeyd edilir.
+ROM 04:06 Bel©¡likl©¡, Allah&yacute;n, ©¡m©¡ll©¡rin©¡ baxmayaraq hesab&yacute;na salehlik qeyd etdiyi adam&yacute; Davud da b©¡xtiyar adland&yacute;r&yacute;r:
+ROM 04:07 &laquo;T©¡qsirl©¡ri ba©£&yacute;©­lanm&yacute;©­ v©¡ g&uuml;nahlar&yacute; ©¡fv edilmi©­ adamlar n©¡ b©¡xtiyard&yacute;rlar!
+ROM 04:08 N©¡ b©¡xtiyard&yacute;r o insan ki, R©¡bb ona g&uuml;nah saymayacaqd&yacute;r.&raquo;
+ROM 04:09 Bu b©¡xtiyarl&yacute;q yaln&yacute;z s&uuml;nn©¡tlil©¡r©¡mi, yoxsa s&uuml;nn©¡tsizl©¡r©¡ d©¡ aiddir? Biz deyirik ki, &Yacute;brahimin iman&yacute;, onun hesab&yacute;na salehlik kimi qeyd edildi.
+ROM 04:10 B©¡s nec©¡ qeyd edildi? S&uuml;nn©¡t olandan sonram&yacute;, yoxsa s&uuml;nn©¡t olmadan ©¡vv©¡lmi? S&uuml;nn©¡t olandan sonra deyil, s&uuml;nn©¡t olmadan ©¡vv©¡l!
+ROM 04:11 V©¡ s&uuml;nn©¡tsiz ik©¡n malik oldu©£u imanla saleh say&yacute;ld&yacute;©£&yacute;n&yacute;n d©¡lili olaraq s&uuml;nn©¡tlilik ©¡lam©¡tini ald&yacute;. Bel©¡likl©¡, s&uuml;nn©¡tsiz olduqlar&yacute; halda b&uuml;t&uuml;n iman ed©¡nl©¡rin atas&yacute; oldu v©¡ onlar&yacute;n hesab&yacute;na da salehlik qeyd edildi.
+ROM 04:12 Atam&yacute;z &Yacute;brahim, yaln&yacute;z s&uuml;nn©¡tli olmaqla qalmayan, lakin s&uuml;nn©¡tsiz ik©¡n malik oldu©£u iman&yacute;n izi il©¡ yeriy©¡n s&uuml;nn©¡tlil©¡rin d©¡ atas&yacute; oldu.
+ROM 04:13 &Ccedil;&uuml;nki d&uuml;nyan&yacute;n varisi olmaq v©¡'di &Yacute;brahim©¡ v©¡ yaxud onun n©¡slin©¡ M&uuml;q©¡dd©¡s Qanun vasit©¡si il©¡ deyil, imanla saleh say&yacute;lmaq vasit©¡si il©¡ verildi.
+ROM 04:14 &Ccedil;&uuml;nki ©¡g©¡r Qanuna ©¡saslananlar varisdirl©¡rs©¡, iman bo©­, v©¡'d is©¡ t©¡'sirsiz olar.
+ROM 04:15 Qanun Allah&yacute;n q©¡z©¡bini hasil ed©¡r; &ccedil;&uuml;nki qanun olmayan yerd©¡ cinay©¡t d©¡ olmaz.
+ROM 04:16 Bundan dolay&yacute;, Allah&yacute;n v©¡'di imandan as&yacute;l&yacute;d&yacute;r ki, Onun l&uuml;tf&uuml;n©¡ istinad etsin v©¡ &Yacute;brahimin b&uuml;t&uuml;n n©¡slin©¡, yaln&yacute;z Qanuna deyil, &Yacute;brahimin iman&yacute;na da ©¡saslananlara t©¡tbiq edilsin. O &Yacute;brahim ki,
+ROM 04:17 &laquo;S©¡ni bir &ccedil;ox xalqlar&yacute;n atas&yacute; etdim&raquo;, &#8211; dey©¡ yaz&yacute;lm&yacute;©­ oldu©£u kimi, iman etdiyi Allah&yacute;n, &ouml;l&uuml;l©¡r©¡ h©¡yat ver©¡n v©¡ olmayan ©­eyl©¡ri varl&yacute;©£a &ccedil;a©£&yacute;ran Allah&yacute;n qar©­&yacute;s&yacute;nda ham&yacute;m&yacute;z&yacute;n atas&yacute;d&yacute;r.
+ROM 04:18 &laquo;S©¡nin n©¡slinin say&yacute;-hesab&yacute; olmayacaqd&yacute;r&raquo;, &#8211; deyilmi©­di. Bu h©¡r n©¡ q©¡d©¡r &uuml;midsiz idis©¡ d©¡, &Yacute;brahim bir &ccedil;ox xalqlar&yacute;n atas&yacute; olaca©£&yacute;na &uuml;midl©¡ iman etdi.
+ROM 04:19 &Yacute;manda z©¡ifl©¡m©¡di v©¡ &ouml;z&uuml;n&uuml;n t©¡xmin©¡n y&uuml;z ya©­l&yacute; b©¡d©¡ninin &ouml;lm&uuml;©­ kimi oldu©£una v©¡ arvad&yacute; Saran&yacute;n b©¡tninin q&yacute;s&yacute;rl&yacute;©£&yacute;na ©¡h©¡miyy©¡t verm©¡di.
+ROM 04:20 V©¡ Allah&yacute;n v©¡'din©¡ imans&yacute;zl&yacute;qla t©¡r©¡dd&uuml;d etm©¡di, lakin Allaha izz©¡t ver©¡r©¡k, &ouml;z iman&yacute;nda m&ouml;hk©¡m oldu.
+ROM 04:21 V©¡ tamamil©¡ ©¡min idi ki, Allah &Ouml;z v©¡'d etdiyini yerin©¡ yetirm©¡y©¡ d©¡ qadirdir.
+ROM 04:22 Buna g&ouml;r©¡ d©¡, iman&yacute; onun hesab&yacute;na salehlik kimi qeyd edildi.
+ROM 04:23 Lakin onun hesab&yacute;na qeyd edildiyi yaln&yacute;z onun &uuml;&ccedil;&uuml;n deyil,
+ROM 04:24 Bizim &uuml;&ccedil;&uuml;n d©¡ yaz&yacute;lm&yacute;©­d&yacute;r. R©¡bbimiz &Yacute;san&yacute; &ouml;l&uuml;l©¡rd©¡n Dirild©¡n©¡ iman ed©¡n bizl©¡rin hesab&yacute;na da qeyd edil©¡c©¡kdir.
+ROM 04:25 &Yacute;sa bizim t©¡qsirl©¡rimiz &uuml;&ccedil;&uuml;n t©¡slim olundu v©¡ bizim saleh say&yacute;lma©£&yacute;m&yacute;z &uuml;&ccedil;&uuml;n dirildildi.
+ROM 05:01 BEL¨¡L&Yacute;KL¨¡, imanla saleh say&yacute;ld&yacute;©£&yacute;m&yacute;z &uuml;&ccedil;&uuml;n, R©¡bbimiz &Yacute;sa M©¡sih vasit©¡si il©¡ Allah qar©­&yacute;s&yacute;nda bizim s&uuml;lh&uuml;m&uuml;z var;
+ROM 05:02 El©¡ Onun vasit©¡si il©¡ d©¡ i&ccedil;ind©¡ sabit oldu©£umuz bu l&uuml;tf©¡ a&ccedil;&yacute;lan yolu imanla ©¡ld©¡ etdik. V©¡ Allah&yacute;n izz©¡tin©¡ nail olmaq &uuml;midi il©¡ &ouml;y&uuml;n&uuml;r&uuml;k.
+ROM 05:03 V©¡ yaln&yacute;z bununla deyil, lakin s&yacute;x&yacute;nt&yacute;dan d&ouml;z&uuml;ml&uuml;l&uuml;k,
+ROM 05:04 D&ouml;z&uuml;ml&uuml;l&uuml;kd©¡n t©¡cr&uuml;b©¡ v©¡ t©¡cr&uuml;b©¡d©¡n &uuml;mid hasil oldu©£unu bil©¡r©¡k, s&yacute;x&yacute;nt&yacute;larla da &ouml;y&uuml;n&uuml;r&uuml;k.
+ROM 05:05 V©¡ &uuml;mid utand&yacute;rmaz; &ccedil;&uuml;nki biz©¡ verilmi©­ olan M&uuml;q©¡dd©¡s Ruh vasit©¡sil©¡ Allah&yacute;n m©¡h©¡bb©¡ti &uuml;r©¡kl©¡rimizd©¡ dolub da©­&yacute;r.
+ROM 05:06 &Ccedil;&uuml;nki biz h©¡l©¡ g&uuml;cs&uuml;z ik©¡n, M©¡sih m&uuml;©¡yy©¡n zamanda allahs&yacute;zlar u©£runda &ouml;ld&uuml;.
+ROM 05:07 &Ccedil;&uuml;nki &ccedil;©¡tin g&uuml;man etm©¡k olar ki, kims©¡ saleh u©£runda &ouml;ls&uuml;n; yax©­&yacute; bir adam u©£runda b©¡lk©¡ d©¡ biri &ouml;lm©¡y©¡ c©¡sar©¡t ed©¡r.
+ROM 05:08 Lakin Allah biz©¡ olan &Ouml;z m©¡h©¡bb©¡tini bununla s&uuml;but edir ki, biz h©¡l©¡ g&uuml;nahkar ik©¡n M©¡sih bizim u©£rumuzda &ouml;ld&uuml;.
+ROM 05:09 Bel©¡likl©¡, Onun qan&yacute; il©¡ indi saleh say&yacute;ld&yacute;©£&yacute;m&yacute;za g&ouml;r©¡, Onun vasit©¡si il©¡ Allah&yacute;n q©¡z©¡bind©¡n xilas olaca©£&yacute;m&yacute;z daha &ccedil;ox q©¡tidir.
+ROM 05:10 &Ccedil;&uuml;nki ©¡g©¡r biz Allah&yacute;n d&uuml;©­m©¡nl©¡ri ik©¡n Onun O©£lunun &ouml;l&uuml;m&uuml; vasit©¡si il©¡ Allahla bar&yacute;©­d&yacute;qsa, bar&yacute;©­m&yacute;©­ olaraq Onun h©¡yat&yacute; il©¡ xilas olaca©£&yacute;m&yacute;z daha &ccedil;ox q©¡tidir.
+ROM 05:11 V©¡ yaln&yacute;z bununla deyil, ancaq Onun vasit©¡sil©¡ indi bar&yacute;©­&yacute;©£a nail oldu©£umuz R©¡bbimiz &Yacute;sa M©¡sih vasit©¡sil©¡ Allahla da &ouml;y&uuml;n&uuml;r&uuml;k.
+ROM 05:12 Buna g&ouml;r©¡, nec©¡ ki, g&uuml;nah t©¡k bir adam vasit©¡sil©¡ v©¡ &ouml;l&uuml;m g&uuml;nah vasit©¡sil©¡ d&uuml;nyaya girdi, el©¡c©¡ d©¡ &ouml;l&uuml;m b&uuml;t&uuml;n insanlara ke&ccedil;di; &ccedil;&uuml;nki ham&yacute; g&uuml;nah i©­l©¡tmi©­dir.
+ROM 05:13 Qanundan ©¡vv©¡l d©¡ d&uuml;nyada g&uuml;nah var idi. Amma qanun yox ik©¡n, g&uuml;nah&yacute;n hesab&yacute; tutulmaz.
+ROM 05:14 Lakin Ad©¡md©¡n Musaya q©¡d©¡r &ouml;l&uuml;m g©¡l©¡c©¡k Adam&yacute;n sur©¡ti olan Ad©¡min t©¡qsirin©¡ b©¡nz©¡r bir g&uuml;nah i©­l©¡tm©¡mi©­ olanlar &uuml;z©¡rind©¡ d©¡ h&ouml;km s&uuml;rd&uuml;.
+ROM 05:15 Lakin Allah&yacute;n ©¡n'am&yacute; Ad©¡min t©¡qsiri kimi deyildir. &Ccedil;&uuml;nki bir n©¡f©¡rin t©¡qsiri &uuml;z&uuml;nd©¡n &ccedil;oxlu insan &ouml;ld&uuml;s©¡, ne&ccedil;©¡ insan &uuml;&ccedil;&uuml;n Allah&yacute;n l&uuml;tf&uuml; v©¡ t©¡k bir Adam&yacute;n, y©¡'ni &Yacute;sa M©¡sihin l&uuml;tf&uuml; il©¡ veril©¡n ©¡'nam da daha &ccedil;ox t©¡'sirli oldu.
+ROM 05:16 V©¡ Allah&yacute;n ©¡n'am&yacute; o t©¡k n©¡f©¡rin g&uuml;nah&yacute;n&yacute;n n©¡tic©¡si kimi deyildir. &Ccedil;&uuml;nki bir t©¡qsir d©¡n sonra g©¡l©¡n h&ouml;km m©¡hkumiyy©¡t g©¡tirdi; &ccedil;ox t©¡qsirl©¡rd©¡n sonra g©¡l©¡n ©¡n'am is©¡ salehlik g©¡tirdi.
+ROM 05:17 &Ccedil;&uuml;nki ©¡g©¡r t©¡k bir n©¡f©¡rin t©¡qsiri il©¡ &ouml;l&uuml;m o t©¡k n©¡f©¡rin vasit©¡si il©¡ h&ouml;km s&uuml;rd&uuml;s©¡, Allah&yacute;n bol l&uuml;tf&uuml;n&uuml; v©¡ salehlik ©¡n'am&yacute;n&yacute; alanlar&yacute;n, bir t©¡k Adam, y©¡'ni &Yacute;sa M©¡sih vasit©¡si il©¡ h©¡yatda h&ouml;km s&uuml;r©¡c©¡kl©¡ri daha &ccedil;ox q©¡tidir.
+ROM 05:18 Dem©¡li, bir n©¡f©¡rin t©¡qsiri &uuml;z&uuml;nd©¡n b&uuml;t&uuml;n insanlar nec©¡ m©¡hkumiyy©¡t©¡ u©£rad&yacute;larsa, el©¡c©¡ d©¡, t©¡k bir N©¡f©¡rin salehliyi say©¡sind©¡ b&uuml;t&uuml;n insanlara ya©­amaq &uuml;&ccedil;&uuml;n b©¡ra©¡t verildi.
+ROM 05:19 &Ccedil;&uuml;nki bir adam&yacute;n ita©¡tsizliyi &uuml;z&uuml;nd©¡n bir &ccedil;oxlar&yacute; nec©¡ g&uuml;nahkar say&yacute;ld&yacute;sa, el©¡c©¡ d©¡ bir N©¡f©¡rin ita©¡ti say©¡sind©¡ bir &ccedil;oxlar&yacute; saleh say&yacute;lacaqd&yacute;r.
+ROM 05:20 Qanun is©¡ sonradan meydana g©¡ldi ki, t©¡qsir &ccedil;oxals&yacute;n. G&uuml;nah &ccedil;oxalan yerd©¡ is©¡, Allah&yacute;n l&uuml;tf&uuml; daha da bolla©­d&yacute; ki,
+ROM 05:21 G&uuml;nah &ouml;l&uuml;ml©¡ h&ouml;km s&uuml;rd&uuml;y&uuml; kimi, Allah&yacute;n l&uuml;tf&uuml; d©¡ R©¡bbimiz &Yacute;sa M©¡sih vasit©¡si il©¡ ©¡b©¡di h©¡yat verm©¡k &uuml;&ccedil;&uuml;n salehlikl©¡ h&ouml;km s&uuml;rs&uuml;n.
+ROM 06:01 B¨¡S n©¡ dey©¡k? Allah&yacute;n l&uuml;tf&uuml; &ccedil;oxals&yacute;n dey©¡, g&uuml;nah i©­l©¡tm©¡y©¡ davam ed©¡kmi?
+ROM 06:02 ¨¡sla! Biz ki, g&uuml;nah e'tibar&yacute; il©¡ &ouml;ld&uuml;k, art&yacute;q g&uuml;nah i&ccedil;ind©¡ nec©¡ ya©­ayar&yacute;q?
+ROM 06:03 M©¡g©¡r bilmirsiniz ki, biz ham&yacute;m&yacute;z M©¡sih &Yacute;saya v©¡ftiz olaraq, Onun &ouml;l&uuml;m&uuml;n©¡ v©¡ftiz olduq?
+ROM 06:04 Dem©¡li, biz Onunla b©¡rab©¡r v©¡ftiz vasit©¡sil©¡ &ouml;l&uuml;m©¡ g&ouml;m&uuml;ld&uuml;k ki, Atan&yacute;n izz©¡ti il©¡ M©¡sih &ouml;l&uuml;l©¡rd©¡n dirildiyi kimi, biz d©¡ eyni c&uuml;r yeni h©¡yat yolunda yeriy©¡k.
+ROM 06:05 &Ccedil;&uuml;nki ©¡g©¡r Onun &ouml;l&uuml;m&uuml;n©¡ b©¡nz©¡r bir &ouml;l&uuml;md©¡ Onunla birl©¡©­diks©¡, Onun dirilm©¡sin©¡ b©¡nz©¡r bir dirilm©¡d©¡ d©¡ Onunla birl©¡©­©¡c©¡yik.
+ROM 06:06 Bunu bilirik ki, art&yacute;q g&uuml;naha qul olmayaq dey©¡, g&uuml;nahl&yacute; b©¡d©¡ni m©¡hv etm©¡k &uuml;&ccedil;&uuml;n k&ouml;hn©¡ m©¡nliyimiz Onunla birlikd©¡ &ccedil;arm&yacute;xa &ccedil;©¡kilmi©­dir.
+ROM 06:07 &Ccedil;&uuml;nki &ouml;lm&uuml;©­ adam g&uuml;nahdan azad olunmu©­dur.
+ROM 06:08 Lakin ©¡g©¡r biz M©¡sih il©¡ &ouml;ld&uuml;ks©¡, Onunla ya©­ayaca©£&yacute;m&yacute;za da iman edirik.
+ROM 06:09 &Ccedil;&uuml;nki bilirik ki, M©¡sih &ouml;l&uuml;l©¡rd©¡n dirilmi©­ oldu©£undan art&yacute;q &ouml;lm©¡y©¡c©¡k, &ouml;l&uuml;m art&yacute;q Onun &uuml;z©¡rind©¡ h&ouml;km s&uuml;rm©¡y©¡c©¡kdir.
+ROM 06:10 Onun &ouml;l&uuml;m&uuml; g&uuml;naha m&uuml;qabil ilk v©¡ son d©¡f©¡ oldu; amma s&uuml;rd&uuml;y&uuml; h©¡yat&yacute; Allah &uuml;&ccedil;&uuml;n s&uuml;r&uuml;r.
+ROM 06:11 Siz d©¡ el©¡c©¡ &ouml;z&uuml;n&uuml;z&uuml; g&uuml;nah e'tibar&yacute; il©¡ &ouml;l&uuml;, lakin /R©¡bbimiz/ M©¡sih &Yacute;sada Allah e'tibar&yacute; il©¡ diri say&yacute;n.
+ROM 06:12 Bel©¡likl©¡, qoy fani olan b©¡d©¡ninizd©¡ g&uuml;nah el©¡ h&ouml;km s&uuml;rm©¡sin ki, sizi b©¡d©¡ninizin ehtiraslar&yacute;na tabe etdirsin.
+ROM 06:13 V©¡ &uuml;zvl©¡rinizi haqs&yacute;zl&yacute;q al©¡tl©¡ri kimi g&uuml;naha t©¡slim etm©¡yin; amma &ouml;l&uuml;l©¡rd©¡n diril©¡nl©¡r kimi, &ouml;z&uuml;n&uuml;z&uuml; Allaha v©¡ &uuml;zvl©¡rinizi salehlik al©¡tl©¡ri kimi yen©¡ Allaha t©¡slim edin.
+ROM 06:14 G&uuml;nah &uuml;z©¡rinizd©¡ h&ouml;km s&uuml;rm©¡m©¡lidir, &ccedil;&uuml;nki siz Qanunun hakimiyy©¡ti alt&yacute;nda deyil, Allah&yacute;n l&uuml;tf&uuml; alt&yacute;ndas&yacute;n&yacute;z.
+ROM 06:15 B©¡s n©¡ olsun? Qanunun hakimiyy©¡ti alt&yacute;nda deyil, Allah&yacute;n l&uuml;tf&uuml; alt&yacute;nda oldu©£umuz &uuml;&ccedil;&uuml;n g&uuml;nah i©­l©¡d©¡kmi? ¨¡sla!
+ROM 06:16 M©¡g©¡r siz bilmirsiniz ki, ita©¡tli qullar kimi &ouml;z&uuml;n&uuml;z&uuml; kim©¡ t©¡slim ed©¡rsinizs©¡, onun qullar&yacute;s&yacute;n&yacute;z; kim©¡ ita©¡t ed©¡rsinizs©¡, ya &ouml;l&uuml;ml©¡ n©¡tic©¡l©¡n©¡n g&uuml;nah&yacute;n, yaxud salehlikl©¡ n©¡tic©¡l©¡n©¡n ita©¡tin qullar&yacute;s&yacute;n&yacute;z?
+ROM 06:17 Lakin Allaha ©­&uuml;k&uuml;r olsun ki, ©¡vv©¡ll©¡r g&uuml;nah&yacute;n qullar&yacute; oldu©£unuz halda, &ouml;z&uuml;n&uuml;z&uuml; t©¡slim etdiyiniz t©¡'limin qaydalar&yacute;na &uuml;r©¡kd©¡n ita©¡t etdiniz.
+ROM 06:18 V©¡ g&uuml;nahdan azad olunduqda, siz salehliyin qulu oldunuz.
+ROM 06:19 Cismani t©¡bi©¡tinizin z©¡ifliyi &uuml;z&uuml;nd©¡n insanlar&yacute;n d&uuml;©­&uuml;nd&uuml;y&uuml; kimi s&ouml;yl©¡yir©¡m. ¨¡vv©¡ll©¡r &uuml;zvl©¡rinizi pisliy©¡ v©¡ qanunu pozmaq &uuml;&ccedil;&uuml;n qanunsuzlu©£a qul kimi t©¡slim etdiyiniz kimi, el©¡c©¡ d©¡ indi &uuml;zvl©¡rinizi salehliy©¡ qul kimi m&uuml;q©¡dd©¡s olmaq &uuml;&ccedil;&uuml;n t©¡slim edin.
+ROM 06:20 &Ccedil;&uuml;nki siz g&uuml;nah&yacute;n qullar&yacute; oldu©£unuz zaman, salehlik t©¡l©¡bl©¡rind©¡n azad idiniz.
+ROM 06:21 &Yacute;ndi utand&yacute;©£&yacute;n&yacute;z ©­eyl©¡rd©¡n o zaman n©¡ faydan&yacute;z var idi? Onlar&yacute;n sonu &ouml;l&uuml;md&uuml;r.
+ROM 06:22 &Yacute;ndi is©¡, g&uuml;nahdan azad edilib Allaha qul oldu©£unuza g&ouml;r©¡, b©¡hr©¡niz m&uuml;q©¡dd©¡slik, ax&yacute;r&yacute;n&yacute;z ©¡b©¡di h©¡yatd&yacute;r.
+ROM 06:23 &Ccedil;&uuml;nki g&uuml;nah&yacute;n ©¡v©¡zi &ouml;l&uuml;m, Allah&yacute;n ©¡n'am&yacute; is©¡ R©¡bbimiz M©¡sih &Yacute;sada ©¡b©¡di h©¡yatd&yacute;r.
+ROM 07:01 M¨¡G¨¡R, ey qarda©­lar, siz bilmirsiniz ki, &#8211; bunu M&uuml;q©¡dd©¡s Qanunu bil©¡nl©¡r©¡ s&ouml;yl©¡yir©¡m &#8211; Qanun yaln&yacute;z adam sa©£ ik©¡n onun &uuml;z©¡rind©¡ hakimiyy©¡t©¡ malikdir?
+ROM 07:02 M©¡s©¡l©¡n, ©¡rli qad&yacute;n qanun il©¡ sa©£ olan ©¡rin©¡ ba©£l&yacute;d&yacute;r; ©¡ri &ouml;ld&uuml;y&uuml; zaman is©¡, qad&yacute;n izdivac qanunundan azad olunur.
+ROM 07:03 Buna g&ouml;r©¡, ©¡g©¡r qad&yacute;n ©¡ri sa©£ ik©¡n ba©­qas&yacute;na ©¡r©¡ gedirs©¡, o, zinakar qad&yacute;n adland&yacute;r&yacute;l&yacute;r; lakin ©¡g©¡r ©¡ri &ouml;l©¡rs©¡, qad&yacute;n qanundan azad olur v©¡ ba©­qas&yacute;na ©¡r©¡ getdiyi vaxt zina etmi©­ olmur.
+ROM 07:04 El©¡c©¡ d©¡ siz, qarda©­lar&yacute;m, bir ba©­qas&yacute;na, y©¡'ni &ouml;l&uuml;md©¡n dirilmi©­ olan M©¡sih©¡ m©¡xsus olmaq &uuml;&ccedil;&uuml;n, M©¡sihin b©¡d©¡ni vasit©¡sil©¡ M&uuml;q©¡dd©¡s Qanun e'tibar&yacute; il©¡ &ouml;ld&uuml;n&uuml;z. Bu da Allah&yacute;n xidm©¡tind©¡ s©¡m©¡r©¡li olmam&yacute;z &uuml;&ccedil;&uuml;nd&uuml;r.
+ROM 07:05 &Ccedil;&uuml;nki biz cismani t©¡bi©¡t©¡ ©¡sas©¡n ya©­ayark©¡n, Qanun vasit©¡si il©¡ z&uuml;hur ed©¡n g&uuml;nah ehtiraslar&yacute;, &ouml;l&uuml;ml©¡ n©¡tic©¡l©¡n©¡n s©¡m©¡r©¡ g©¡tirm©¡k &uuml;&ccedil;&uuml;n &uuml;zvl©¡rimizd©¡ f©¡al idil©¡r.
+ROM 07:06 Amma indi, ©¡vv©¡lc©¡ ©¡siri oldu©£umuz Qanun e'tibar&yacute; il©¡ &ouml;l©¡r©¡k, Qanundan azad olduq ki, yaz&yacute;l&yacute; nizama ©¡saslanan k&ouml;hn©¡ yolla deyil, Ruhun yeni h©¡yat&yacute; il©¡ Allaha qulluq ed©¡k.
+ROM 07:07 B©¡s n©¡ dey©¡k? M©¡g©¡r Qanun g&uuml;nahl&yacute;d&yacute;rm&yacute;? ¨¡sla! Lakin Qanun vasit©¡ olmasayd&yacute;, g&uuml;nah&yacute; d©¡rk etm©¡zdim; &ccedil;&uuml;nki ©¡g©¡r Qanun: &laquo;Tamahkarl&yacute;q etm©¡&raquo;, &#8211; dem©¡s©¡ydi, m©¡n tamah&yacute;n n©¡ oldu©£unu anlamazd&yacute;m.
+ROM 07:08 Lakin g&uuml;nah f&uuml;rs©¡t taparaq, o ©¡mr vasit©¡sil©¡ m©¡nd©¡ c&uuml;rb©¡c&uuml;r tamah&yacute; hasil etdi. &Ccedil;&uuml;nki Qanun olmasa, g&uuml;nah &ouml;l&uuml;d&uuml;r.
+ROM 07:09 Bir vaxtlar Qanun ©­&uuml;urumda olmad&yacute;qda, m©¡n diri idim; lakin o ©¡mrin ©­&uuml;uruna &ccedil;atd&yacute;qda, g&uuml;nah dirildi,
+ROM 07:10 M©¡n is©¡ &ouml;ld&uuml;m; v©¡ bel©¡likl©¡ m©¡n©¡ h©¡yat verm©¡li olan ©¡mr, m©¡nim &ouml;l&uuml;m&uuml;m©¡ s©¡b©¡b oldu.
+ROM 07:11 &Ccedil;&uuml;nki g&uuml;nah o ©¡mr vasit©¡si il©¡ f&uuml;rs©¡t taparaq, m©¡ni yoldan &ccedil;&yacute;xar&yacute;b o ©¡mr il©¡ m©¡hv etdi.
+ROM 07:12 Buna g&ouml;r©¡, Qanun m&uuml;q©¡dd©¡sdir v©¡ ©¡mr m&uuml;q©¡dd©¡s, ©¡dal©¡tli v©¡ yax©­&yacute;d&yacute;r.
+ROM 07:13 Bel©¡likl©¡, m©¡g©¡r yax©­&yacute; olan ©­ey m©¡n©¡ &ouml;l&uuml;mm&uuml; g©¡tirdi? ¨¡sla! G&uuml;nah is©¡ g&uuml;nah olaraq tan&yacute;ns&yacute;n dey©¡, yax©­&yacute; ©­ey vasit©¡sil©¡ m©¡nd©¡ &ouml;l&uuml;m hasil edirdi ki, g&uuml;nah ©¡mr vasit©¡si il©¡ son d©¡r©¡c©¡d©¡ g&uuml;nahkar olsun.
+ROM 07:14 &Ccedil;&uuml;nki biz bilirik ki, Qanun ruhanidir, m©¡n is©¡ cismaniy©¡m, g&uuml;naha k&ouml;l©¡ kimi sat&yacute;lm&yacute;©­am.
+ROM 07:15 &Ccedil;&uuml;nki n©¡ etdiyimi anlam&yacute;ram; ist©¡diyim ©­eyi etmir©¡m, ancaq nifr©¡t etdiyim i©­i g&ouml;r&uuml;r©¡m.
+ROM 07:16 ¨¡g©¡r ist©¡m©¡diyim i©­i g&ouml;r&uuml;r©¡ms©¡, t©¡sdiq edir©¡m ki, Qanun yax©­&yacute;d&yacute;r.
+ROM 07:17 V©¡ buna g&ouml;r©¡, art&yacute;q m©¡n deyil, m©¡nd©¡ olan g&uuml;nah bel©¡ h©¡r©¡k©¡t edir.
+ROM 07:18 &Ccedil;&uuml;nki bilir©¡m ki, m©¡nd©¡, y©¡'ni cismani t©¡bi©¡timd©¡ yax©­&yacute; ©­ey ya©­am&yacute;r; yax©­&yacute; ©­ey etm©¡k ist©¡yi m©¡nd©¡ var, amma t©¡tbiq etm©¡y©¡ g&uuml;c&uuml;m &ccedil;atm&yacute;r.
+ROM 07:19 &Yacute;st©¡diyim yax©­&yacute; ©­eyi etmir©¡m, lakin ist©¡m©¡diyim pis i©­i g&ouml;r&uuml;r©¡m.
+ROM 07:20 Lakin ©¡g©¡r ist©¡m©¡diyim ©­eyi edir©¡ms©¡, art&yacute;q m©¡n yox, m©¡nd©¡ olan g&uuml;nah bel©¡ h©¡r©¡k©¡t edir.
+ROM 07:21 Bel©¡likl©¡, m©¡n bu n©¡tic©¡ni tap&yacute;ram: yax©­&yacute;l&yacute;q etm©¡k ist©¡rk©¡n, m©¡nd©¡ pislik haz&yacute;r olur.
+ROM 07:22 &Ccedil;&uuml;nki Allah&yacute;n Qanunundan daxili varl&yacute;©£&yacute;ma g&ouml;r©¡ z&ouml;vq al&yacute;ram.
+ROM 07:23 Lakin m©¡n &uuml;zvl©¡rimd©¡ ba©­qa bir qanun da g&ouml;r&uuml;r©¡m ki, o, a©£l&yacute;m&yacute;n t©¡svib etdiyi qanun il©¡ m&uuml;bariz©¡ edir v©¡ &uuml;zvl©¡rimd©¡ olan g&uuml;nah qanununa m©¡ni ©¡sir edir.
+ROM 07:24 N©¡ zavall&yacute; adamam! &Ouml;l&uuml;m©¡ aparan bu b©¡d©¡nd©¡n m©¡ni kim xilas ed©¡c©¡k?
+ROM 07:25 R©¡bbimiz &Yacute;sa M©¡sih vasit©¡si il©¡ Allaha ©­&uuml;k&uuml;r edir©¡m! Bel©¡likl©¡, m©¡n &ouml;z a©£l&yacute;mla Allah&yacute;n Qanununa, cismani t©¡bi©¡timl©¡ is©¡ g&uuml;nah qanununa qulluq edir©¡m.
+ROM 08:01 DEM¨¡L&Yacute;, indi M©¡sih &Yacute;saya aid olanlar &uuml;&ccedil;&uuml;n he&ccedil; bir m©¡hkumiyy©¡t yoxdur.
+ROM 08:02 &Ccedil;&uuml;nki h©¡yat ver©¡n Ruhun qanunu M©¡sih &Yacute;sa say©¡sind©¡ m©¡ni g&uuml;nah v©¡ &ouml;l&uuml;m qanunundan azad etdi.
+ROM 08:03 &Ccedil;&uuml;nki cismani t©¡bi©¡timiz &uuml;z&uuml;nd©¡n z©¡if olan M&uuml;q©¡dd©¡s Qanunun bacarmad&yacute;©£&yacute; ©­eyi Allah bacard&yacute;: &Ouml;z O©£lunu g&uuml;nahl&yacute; b©¡©­©¡r b©¡nz©¡yi©­ind©¡ g&uuml;nah &uuml;&ccedil;&uuml;n qurban g&ouml;nd©¡r©¡r©¡k, cismani t©¡bi©¡td©¡ olan g&uuml;nah&yacute; m©¡hkum etdi ki,
+ROM 08:04 Qanunun ©¡dal©¡tli t©¡l©¡bl©¡ri cismani t©¡bi©¡t©¡ g&ouml;r©¡ deyil, Ruha g&ouml;r©¡ h©¡r©¡k©¡t ed©¡n bizl©¡rd©¡ icra edilsin.
+ROM 08:05 &Ccedil;&uuml;nki cismani t©¡bi©¡t©¡ uyanlar cismani ©­eyl©¡ri d&uuml;©­&uuml;n&uuml;rl©¡r, Ruha uyanlar is©¡ ruhani ©­eyl©¡ri d&uuml;©­&uuml;n&uuml;rl©¡r.
+ROM 08:06 Cismani t©¡bi©¡t©¡ uyan d&uuml;©­&uuml;nc©¡ &#8211; &ouml;l&uuml;m, Ruha uyan d&uuml;©­&uuml;nc©¡ is©¡ &#8211; h©¡yat v©¡ s&uuml;lhd&uuml;r.
+ROM 08:07 &Ccedil;&uuml;nki cismani t©¡bi©¡t©¡ uyan d&uuml;©­&uuml;nc©¡ Allaha qar©­&yacute; d&uuml;©­m©¡n&ccedil;ilikdir; Allah&yacute;n Qanununa tabe olmaz v©¡ ola da bilm©¡z.
+ROM 08:08 Buna g&ouml;r©¡ d©¡, cismani t©¡bi©¡t©¡ ©¡sas©¡n ya©­ayanlar Allah&yacute; raz&yacute; sala bilm©¡zl©¡r.
+ROM 08:09 Lakin ©¡g©¡r Allah&yacute;n Ruhu sizd©¡ ya©­ay&yacute;rsa, siz cismani t©¡bi©¡t©¡ deyil, Ruha ©¡sas©¡n ya©­ay&yacute;rs&yacute;n&yacute;z. Amma kimd©¡ M©¡sihin Ruhu yox is©¡, o adam M©¡sih©¡ aid deyildir.
+ROM 08:10 V©¡ ©¡g©¡r M©¡sih sizd©¡dirs©¡, b©¡d©¡niniz g&uuml;nahdan dolay&yacute; &ouml;l&uuml;d&uuml;r, ruhunuz is©¡ salehlikd©¡n dolay&yacute; diridir.
+ROM 08:11 ¨¡g©¡r &Yacute;san&yacute; &ouml;l&uuml;l©¡rd©¡n Dirild©¡nin Ruhu sizd©¡ ya©­ay&yacute;rsa, o zaman M©¡sihi &ouml;l&uuml;l©¡rd©¡n Dirild©¡n, sizin d©¡ fani b©¡d©¡nl©¡riniz©¡ sizd©¡ ya©­ayan &Ouml;z ruhu il©¡ h©¡yat ver©¡c©¡kdir.
+ROM 08:12 Bel©¡likl©¡, ey qarda©­lar, biz borcluyuq, f©¡q©¡t cismani t©¡bi©¡t©¡ g&ouml;r©¡ ya©­amaq &uuml;&ccedil;&uuml;n, cismani t©¡bi©¡t©¡ borclu deyilik.
+ROM 08:13 &Ccedil;&uuml;nki ©¡g©¡r cismani t©¡bi©¡t©¡ g&ouml;r©¡ ya©­ay&yacute;rs&yacute;n&yacute;zsa, &ouml;l©¡c©¡ksiniz; lakin ©¡g©¡r b©¡d©¡nin m©¡nfi ©¡m©¡ll©¡rini Ruh vasit©¡sil©¡ m©¡hv ed©¡rsinizs©¡, ya©­ayacaqs&yacute;n&yacute;z.
+ROM 08:14 Allah&yacute;n Ruhu il©¡ idar©¡ olunanlar&yacute;n ham&yacute;s&yacute; Allah&yacute;n o©£ullar&yacute;d&yacute;r.
+ROM 08:15 &Ccedil;&uuml;nki siz yen©¡ d©¡ qorxu i&ccedil;ind©¡ ya©­amaq &uuml;&ccedil;&uuml;n k&ouml;l©¡lik ruhunu almad&yacute;n&yacute;z, o©£ulluq ruhunu ald&yacute;n&yacute;z. Bu ruhla, &laquo;Abba, Ata!&raquo;, &#8211; dey©¡ s©¡sl©¡nirik
+ROM 08:16 El©¡ h©¡min Ruh bizd©¡ki ruha ©­©¡had©¡t edir ki, biz Allah&yacute;n &ouml;vladlar&yacute;y&yacute;q.
+ROM 08:17 V©¡ ©¡g©¡r &ouml;vlad&yacute;y&yacute;qsa, dem©¡li, eyni zamanda varisl©¡rik, Allah&yacute;n varisl©¡riyik; v©¡ ©¡g©¡r M©¡sihl©¡ b©¡rab©¡r izz©¡t qazanmaq &uuml;&ccedil;&uuml;n Onunla iztirab &ccedil;©¡kiriks©¡, M©¡sihin h©¡mvarisl©¡riyik.
+ROM 08:18 Bel©¡ d&uuml;©­&uuml;n&uuml;r©¡m ki, indiki m&uuml;v©¡qq©¡ti iztirablar biz©¡ izhar edil©¡c©¡k izz©¡tl©¡ he&ccedil; m&uuml;qayis©¡y©¡ d©¡ym©¡z.
+ROM 08:19 &Ccedil;&uuml;nki xilq©¡t Allah&yacute;n o©£ullar&yacute;n&yacute;n z&uuml;hurunu b&ouml;y&uuml;k h©¡sr©¡tl©¡ g&ouml;zl©¡yir.
+ROM 08:20 Ona g&ouml;r©¡ ki, xilq©¡t &ouml;z irad©¡si il©¡ deyil, tabe Etdir©¡nin irad©¡si il©¡ vurnuxmaya tabe etdirildi,
+ROM 08:21 Bu &uuml;midl©¡ ki, xilq©¡t &ouml;z&uuml; d©¡ &ccedil;&uuml;r&uuml;kl&uuml;y©¡ olan k&ouml;l©¡liyind©¡n azad olunub Allah&yacute;n &ouml;vladlar&yacute;n&yacute;n izz©¡tli azadl&yacute;©£&yacute;na qovu©­acaqd&yacute;r.
+ROM 08:22 &Ccedil;&uuml;nki bilirik ki, b&uuml;t&uuml;n xilq©¡t indiy©¡ kimi birlikd©¡ f©¡ryad edib do©£um a©£r&yacute;s&yacute; &ccedil;©¡kir.
+ROM 08:23 V©¡ yaln&yacute;z xilq©¡t deyil, Ruhun ilk m©¡hsuluna malik olan bizl©¡r bel©¡, &ouml;vladl&yacute;©£a al&yacute;nma©£&yacute;, y©¡'ni b©¡d©¡nimizin xilas&yacute;n&yacute; g&ouml;zl©¡y©¡r©¡k i&ccedil;imizd©¡n f©¡ryad edirik.
+ROM 08:24 &Ccedil;&uuml;nki biz bu &uuml;midl©¡ xilas olduq. Lakin g&ouml;r&uuml;l©¡n &uuml;mid, &uuml;mid deyildir; ax&yacute; kim g&ouml;rd&uuml;y&uuml; ©­ey©¡ &uuml;mid ed©¡r?
+ROM 08:25 Lakin ©¡g©¡r g&ouml;rm©¡diyimiz ©­ey©¡ &uuml;mid ed©¡riks©¡, onu s©¡birl©¡ g&ouml;zl©¡y©¡rik.
+ROM 08:26 V©¡ el©¡c©¡ d©¡ Ruh z©¡ifliyimizd©¡ biz©¡ yard&yacute;m ed©¡r; &ccedil;&uuml;nki biz laz&yacute;m oldu©£u kimi dua etm©¡yi bacarm&yacute;r&yacute;q, Ruh &Ouml;z&uuml; is©¡ ifad©¡ olunmaz ahlarla /bizim &uuml;&ccedil;&uuml;n/ v©¡sat©¡t edir.
+ROM 08:27 &Uuml;r©¡kl©¡ri t©¡dqiq ed©¡n Allah is©¡ Ruhun n©¡ d&uuml;©­&uuml;nd&uuml;y&uuml;n&uuml; bilir, &ccedil;&uuml;nki O, Allah&yacute;n irad©¡si il©¡ m&uuml;q©¡dd©¡sl©¡r &uuml;&ccedil;&uuml;n v©¡sat©¡t edir.
+ROM 08:28 Bilirik ki, Allah, Onu sev©¡nl©¡rl©¡, Onun murad&yacute;na g&ouml;r©¡ d©¡'v©¡t olunanlarla b©¡rab©¡r h©¡r v©¡ziyy©¡td©¡ yax©­&yacute;l&yacute;q &uuml;&ccedil;&uuml;n f©¡ald&yacute;r.
+ROM 08:29 &Ccedil;&uuml;nki O, kiml©¡ri ©¡vv©¡lc©¡d©¡n tan&yacute;m&yacute;©­d&yacute;sa, onlara da &Ouml;z O©£lunun sur©¡tin©¡ uymalar&yacute;n&yacute; qabaqcadan m&uuml;©¡yy©¡n etmi©­dir ki, O, &ccedil;oxlu qarda©­ aras&yacute;nda ilk do©£ulan olsun.
+ROM 08:30 V©¡ Allah kiml©¡ri qabaqcadan m&uuml;©¡yy©¡n etmi©­dis©¡, onlar&yacute; da d©¡'v©¡t etdi; d©¡'v©¡t etdiyi kims©¡l©¡ri saleh sayd&yacute;; saleh sayd&yacute;©£&yacute; kims©¡l©¡ri d©¡ izz©¡tl©¡ndirdi.
+ROM 08:31 El©¡ is©¡ bunlar bar©¡d©¡ n©¡ dey©¡k? ¨¡g©¡r Allah biziml©¡dirs©¡, kim biz©¡ qar©­&yacute; ola bil©¡r?
+ROM 08:32 M©¡g©¡r &Ouml;z O©£lunu ©¡sirg©¡m©¡yib ham&yacute;m&yacute;z &uuml;&ccedil;&uuml;n t©¡slim ed©¡n, Onunla b©¡rab©¡r b&uuml;t&uuml;n ©­eyl©¡ri biz©¡ ehsan etm©¡y©¡c©¡kdirmi?
+ROM 08:33 Allah&yacute;n se&ccedil;dikl©¡rini kim ittiham ed©¡c©¡kdir? Onlar&yacute; saleh sayan Allahd&yacute;r.
+ROM 08:34 M©¡hkum ed©¡n kimdir? &Ouml;lm&uuml;©­, daha do©£rusu dirilmi©­ olan M©¡sih &Yacute;sa, h©¡m Allah&yacute;n sa©£&yacute;nda oturdu, h©¡m d©¡ bizim &uuml;&ccedil;&uuml;n v©¡sat©¡t edir.
+ROM 08:35 Bizi M©¡sihin m©¡h©¡bb©¡tind©¡n kim m©¡hrum ed©¡c©¡k? Q©¡m-q&uuml;ss©¡mi, s&yacute;x&yacute;nt&yacute;m&yacute;, t©¡'qibl©¡rmi, acl&yacute;qm&yacute;, &uuml;ryanl&yacute;qm&yacute;, t©¡hl&uuml;k©¡mi, q&yacute;l&yacute;ncm&yacute;? Nec©¡ ki, yaz&yacute;lm&yacute;©­d&yacute;r:
+ROM 08:36 &laquo;B&uuml;t&uuml;n g&uuml;n S©¡nin u©£runda &ouml;ld&uuml;r&uuml;l&uuml;r&uuml;k; qurbanl&yacute;q qoyun say&yacute;l&yacute;r&yacute;q.&raquo;
+ROM 08:37 Amma bizi Sev©¡nin q&uuml;dr©¡ti il©¡ b&uuml;t&uuml;n bunlara tamamil©¡ qalib g©¡lirik.
+ROM 08:38 &Ccedil;&uuml;nki m©¡n ©¡min©¡m ki, n©¡ &ouml;l&uuml;m, n©¡ h©¡yat, n©¡ m©¡l©¡kl©¡r, n©¡ r©¡yas©¡tl©¡r, n©¡ q&uuml;dr©¡tl©¡r, n©¡ indiki, n©¡ g©¡l©¡c©¡k ©­eyl©¡r,
+ROM 08:39 N©¡ h&uuml;nd&uuml;rl&uuml;k, n©¡ d©¡rinlik, n©¡ d©¡ ba©­qa m©¡xluq bizi R©¡bbimiz M©¡sih &Yacute;sada olan Allah&yacute;n m©¡h©¡bb©¡tind©¡n m©¡hrum etm©¡y©¡ qadir olmayacaqd&yacute;r.
+ROM 09:01 M¨¡S&Yacute;H¨¡ aid birisi kimi h©¡qiq©¡ti s&ouml;yl©¡yir©¡m, yalan dan&yacute;©­m&yacute;ram; vicdan&yacute;m da M&uuml;q©¡dd©¡s Ruh v©¡sit©¡sil©¡ s&ouml;yl©¡dikl©¡rimi t©¡sdiq edir:
+ROM 09:02 B&ouml;y&uuml;k k©¡d©¡rim v©¡ &uuml;r©¡yimd©¡ daimi iztirab&yacute;m var.
+ROM 09:03 &Ccedil;&uuml;nki qarda©­lar&yacute;m, y©¡'ni cismani soyda©­lar&yacute;m olan israillil©¡r u©£runda m©¡n &ouml;z&uuml;m M©¡sihd©¡n uzaqla©­&yacute;b, l©¡'n©¡t olunmaq ist©¡rdim.
+ROM 09:04 O©£ulluq v©¡ izz©¡t, ©¡hdl©¡r, M&uuml;q©¡dd©¡s Qanunun verilm©¡si, ibad©¡t &uuml;sulu v©¡ v©¡'dl©¡r onlar&yacute;nd&yacute;r;
+ROM 09:05 Ulu babalar da onlar&yacute;nd&yacute;r v©¡ M©¡sih d©¡ cism©¡n onlardand&yacute;r. O M©¡sih ki, h©¡r ©­ey &uuml;z©¡rind©¡ ©¡b©¡di olaraq m&uuml;bar©¡k Allahd&yacute;r. Amin.
+ROM 09:06 Lakin bu o dem©¡k deyil ki, Allah&yacute;n k©¡lam&yacute; bo©­a &ccedil;&yacute;xd&yacute;. &Ccedil;&uuml;nki &Yacute;sraild©¡n olanlar&yacute;n ham&yacute;s&yacute; israilli deyildir;
+ROM 09:07 &Ccedil;&uuml;nki &Yacute;brahimin n©¡slind©¡n olanlar&yacute;n ham&yacute;s&yacute; &Yacute;brahimin &ouml;vladlar&yacute; deyildir; lakin &laquo;S©¡nin n©¡slin &Yacute;shaq vasit©¡sil©¡ davam ed©¡c©¡k&raquo;, &#8211; deyilmi©­dir.
+ROM 09:08 Bu o dem©¡kdir ki, Allah&yacute;n ©¡sl &ouml;vladlar&yacute; cismani &ouml;vladlar deyill©¡r; &Yacute;brahimin n©¡sli say&yacute;lacaq olanlar Allah&yacute;n v©¡'din©¡ g&ouml;r©¡ do©£ulan &ouml;vladlard&yacute;r.
+ROM 09:09 &Ccedil;&uuml;nki v©¡'d bel©¡ verildi: &laquo;G©¡l©¡n il bu m&ouml;vs&uuml;md©¡ g©¡l©¡c©¡y©¡m v©¡ Saran&yacute;n o©£lu olacaqd&yacute;r.&raquo;
+ROM 09:10 V©¡ yaln&yacute;z bu deyil. Rivqa da bir adamdan, y©¡'ni ulu babam&yacute;z &Yacute;shaqdan hamil©¡ qalm&yacute;©­d&yacute;;
+ROM 09:11 Amma iki o©£lu h©¡l©¡ anadan olmam&yacute;©­ v©¡ yax©­&yacute;l&yacute;q yaxud pislik etm©¡mi©­ ik©¡n Allah&yacute;n se&ccedil;m©¡ bar©¡d©¡ki m©¡qs©¡di ©¡m©¡ll©¡rd©¡n deyil, &Ouml;z d©¡'v©¡tind©¡n as&yacute;l&yacute; olsun dey©¡,
+ROM 09:12 Rivqaya deyildi: &laquo;B&ouml;y&uuml;y&uuml; ki&ccedil;iyin©¡ qul olacaq.&raquo;
+ROM 09:13 Nec©¡ ki, yaz&yacute;lm&yacute;©­d&yacute;r: &laquo;Yaqubu sevdim, Esava is©¡ nifr©¡t etdim.&raquo;
+ROM 09:14 &Yacute;ndi n©¡ dey©¡k? M©¡g©¡r Allah&yacute;n yan&yacute;nda haqs&yacute;zl&yacute;qm&yacute; var? ¨¡sla!
+ROM 09:15 &Ccedil;&uuml;nki O, Musaya deyir: &laquo;Kim©¡ m©¡rh©¡m©¡t edir©¡ms©¡, ed©¡c©¡y©¡m; kim©¡ r©¡hm edir©¡ms©¡, ed©¡c©¡y©¡m.&raquo;
+ROM 09:16 Bel©¡likl©¡, h©¡r ©­ey, arzu ed©¡n, yaxud s©¡'y g&ouml;st©¡r©¡n insandan deyil, ancaq m©¡rh©¡m©¡t ed©¡n Allahdan as&yacute;l&yacute;d&yacute;r.
+ROM 09:17 &Ccedil;&uuml;nki M&uuml;q©¡dd©¡s Yaz&yacute;da Allah fir'ona deyir: &laquo;M©¡n s©¡ni ona g&ouml;r©¡ y&uuml;ks©¡ltdim ki, q&uuml;dr©¡timi s©¡nin vasit©¡nl©¡ g&ouml;st©¡rim v©¡ M©¡nim ad&yacute;m b&uuml;t&uuml;n yer &uuml;z&uuml;nd©¡ e'lan edilsin.&raquo;
+ROM 09:18 Dem©¡li, Allah kim©¡ ist©¡yirs©¡ m©¡rh©¡m©¡t edir v©¡ kimi ist©¡yirs©¡ inadkar olmas&yacute;na icaz©¡ verir.
+ROM 09:19 &Yacute;ndi s©¡n m©¡n©¡ dey©¡ bil©¡rs©¡n ki: &laquo;B©¡s Allah daha n©¡ &uuml;&ccedil;&uuml;n m©¡z©¡mm©¡t edir? Ax&yacute; Onun irad©¡sin©¡ qar©­&yacute; kim &ccedil;&yacute;xar?&raquo;
+ROM 09:20 B©¡s s©¡n, ey insan, kims©¡n ki, Allah il©¡ m&uuml;bahis©¡y©¡ giri©­irs©¡n? M©¡g©¡r m©¡'mulat, onu istehsal ed©¡n©¡ dey©¡rmi ki: &laquo;M©¡ni n©¡ &uuml;&ccedil;&uuml;n bu c&uuml;r yaratd&yacute;n?&raquo;
+ROM 09:21 M©¡g©¡r dulus&ccedil;unun gil &uuml;z©¡rind©¡ haqq&yacute; yoxdurmu ki, eyni x©¡lit©¡d©¡n bir qab&yacute; ©­©¡r©¡fli, dig©¡rini is©¡ ©­©¡r©¡fsiz istifad©¡ etm©¡k &uuml;&ccedil;&uuml;n istehsal etsin?
+ROM 09:22 ¨¡g©¡r Allah, q©¡z©¡bini g&ouml;st©¡rm©¡k v©¡ q&uuml;dr©¡tini bildirm©¡k ist©¡y©¡r©¡k, h©¡lak &uuml;&ccedil;&uuml;n haz&yacute;rlanm&yacute;©­, q©¡z©¡bin©¡ u©£rayacaq qablara &ccedil;ox s©¡birl©¡ t©¡h©¡mm&uuml;l etdis©¡,
+ROM 09:23 V©¡ ©¡vv©¡lc©¡d©¡n izz©¡t &uuml;&ccedil;&uuml;n haz&yacute;rlad&yacute;©£&yacute;, m©¡rh©¡m©¡t tapan qablara izz©¡tinin z©¡nginliyini bildirm©¡k &uuml;&ccedil;&uuml;n bel©¡ etdis©¡, n©¡ olar?
+ROM 09:24 Yaln&yacute;z y©¡hudil©¡rd©¡n deyil, dig©¡r xalqlardan da d©¡'v©¡t etdiyi o qablar bizik.
+ROM 09:25 Nec©¡ ki, Ho©­eyan&yacute;n kitab&yacute;nda deyilir: &laquo;Xalq&yacute;m olmayan&yacute; xalq&yacute;m, sevimlim olmayan&yacute; sevimlim adland&yacute;raca©£am;
+ROM 09:26 V©¡ vaqe olacaq ki, onlara: &quot;Xalq&yacute;m deyilsiniz&quot; deyildiyi yerd©¡ onlar ya©­ayan Allah&yacute;n o©£ullar&yacute; adland&yacute;r&yacute;lacaqlar.&raquo;
+ROM 09:27 V©¡ Ye©­aya, &Yacute;srail haqq&yacute;nda nida edir: &laquo;&Yacute;srail o©£ullar&yacute;n&yacute;n say&yacute; d©¡niz qumu q©¡d©¡r olsa da, yaln&yacute;z c&uuml;zi qismi xilas olacaqd&yacute;r;
+ROM 09:28 &Ccedil;&uuml;nki R©¡bb i©­ini ©¡dal©¡tl©¡ tam v©¡ tez icra ed©¡c©¡kdir; yer &uuml;z&uuml;nd©¡ q&yacute;sa zamanda bit©¡n bir i©­ g&ouml;r©¡c©¡kdir.&raquo;
+ROM 09:29 V©¡ nec©¡ ki, Ye©­aya qabaqcadan s&ouml;yl©¡mi©­dir: ¨¡g©¡r S©¡mavi Q&uuml;vv©¡l©¡rin R©¡bbi biz©¡ bir n©¡sil buraxmasayd&yacute;, Sodom kimi olub, Homorraya b©¡nz©¡y©¡rdik.&raquo;
+ROM 09:30 B©¡s n©¡ dey©¡k? Salehlik axtarmayan qeyri-y©¡hudil©¡r salehliy©¡, imandan as&yacute;l&yacute; salehliy©¡ qovu©­dular.
+ROM 09:31 Lakin salehlik ver©¡c©¡k bir qanun axtaran &Yacute;srail, bu qanuna &ccedil;atmad&yacute;.
+ROM 09:32 N©¡ &uuml;&ccedil;&uuml;n? &Ccedil;&uuml;nki salehliyi imanla deyil, sanki /qanuna/ ©¡m©¡l etm©¡kl©¡ olurmu©­ kimi axtar&yacute;rd&yacute;lar; zira b&uuml;dr©¡m©¡ da©­&yacute;na rast g©¡l©¡r©¡k b&uuml;dr©¡dil©¡r.
+ROM 09:33 Nec©¡ ki, yaz&yacute;lm&yacute;©­d&yacute;r: &laquo;Budur, Sionda bir mane©¡ v©¡ b&uuml;dr©¡m©¡ da©­&yacute; qoyaram; v©¡ Ona iman ed©¡n kims©¡ utand&yacute;r&yacute;lmayacaqd&yacute;r.&raquo;
+ROM 10:01 EY qarda©­lar! &Uuml;r©¡yimd©¡ki arzu v©¡ &Yacute;srail &uuml;&ccedil;&uuml;n Allaha duam, onlar&yacute;n xilas&yacute; &uuml;&ccedil;&uuml;nd&uuml;r.
+ROM 10:02 &Ccedil;&uuml;nki onlara ©­©¡had©¡t edir©¡m ki, Allah &uuml;&ccedil;&uuml;n s©¡'yl©¡ri vard&yacute;r, lakin elm©¡ ©¡saslanmam&yacute;©­d&yacute;r.
+ROM 10:03 &Ccedil;&uuml;nki Allah&yacute;n ist©¡diyi salehliyi anlamayaraq v©¡ &ouml;z salehlikl©¡rini b©¡rq©¡rar etm©¡y©¡ &ccedil;al&yacute;©­araq, onlar Allah&yacute;n ist©¡diyi salehliy©¡ tabe olmad&yacute;lar.
+ROM 10:04 Ona g&ouml;r©¡ ki, h©¡r iman ed©¡nin saleh say&yacute;lmas&yacute; &uuml;&ccedil;&uuml;n M©¡sih M&uuml;q©¡dd©¡s Qanunun sonudur.
+ROM 10:05 Musa Qanundan as&yacute;l&yacute; olan salehlik haqda bel©¡ yaz&yacute;r: &laquo;Qanunda yaz&yacute;lanlar&yacute; t©¡tbiq ed©¡n adam bunlarla ya©­ayacaqd&yacute;r.&raquo;
+ROM 10:06 Amma imandan as&yacute;l&yacute; olan salehlik bar©¡d©¡ bel©¡ deyir: &laquo;&Ouml;z &uuml;r©¡yind©¡: &quot;G&ouml;y©¡ &#8211; y©¡'ni M©¡sihi endirm©¡y©¡ &#8211; kim qalxacaq?&quot;,
+ROM 10:07 Yaxud: &quot;Dibsiz d©¡rinlikl©¡r©¡ &#8211; y©¡'ni M©¡sihi &ouml;l&uuml;l©¡rd©¡n diriltm©¡y©¡ &#8211; kim en©¡c©¡k?&quot; &#8211; dem©¡.&raquo;
+ROM 10:08 B©¡s n©¡ deyilir? &laquo;K©¡lam &#8211; y©¡'ni v©¡'z etdiyimiz iman k©¡lam&yacute; &#8211; s©¡n©¡ yax&yacute;nd&yacute;r, s©¡nin a©£z&yacute;nda v©¡ s©¡nin &uuml;r©¡yind©¡dir.&raquo;
+ROM 10:09 &Ccedil;&uuml;nki ©¡g©¡r s©¡n a©£z&yacute;nla &laquo;&Yacute;sa R©¡bbdir&raquo;, &#8211; dey©¡ iqrar ets©¡n v©¡ Allah&yacute;n Onu &ouml;l&uuml;l©¡rd©¡n diriltdiyin©¡ &uuml;r©¡yinl©¡ inansan xilas olacaqsan;
+ROM 10:10 Ona k&ouml;r©¡ ki, insan &uuml;r©¡kd©¡n iman ed©¡r©¡k b©¡ra©¡t qazan&yacute;r, iman&yacute;n&yacute; a©£z&yacute; il©¡ iqrar ed©¡r©¡k d©¡ xilas olunur.
+ROM 10:11 &Ccedil;&uuml;nki M&uuml;q©¡dd©¡s Yaz&yacute; deyir: &laquo;Ona iman ed©¡n he&ccedil; kims©¡ utand&yacute;r&yacute;lmayacaqd&yacute;r.&raquo;
+ROM 10:12 Burada y©¡hudi il©¡ yunan aras&yacute;nda f©¡rq yoxdur. &Ccedil;&uuml;nki ham&yacute;s&yacute;n&yacute;n R©¡bbi birdir, Onu &ccedil;a©£&yacute;ranlar&yacute;n ham&yacute;s&yacute;na qar©­&yacute; ©¡lia&ccedil;&yacute;qd&yacute;r.
+ROM 10:13 &Ccedil;&uuml;nki: &laquo;H©¡r kim R©¡bbin ad&yacute;n&yacute; zikr ets©¡, xilas olacaqd&yacute;r.&raquo;
+ROM 10:14 B©¡s iman etm©¡dikl©¡ri o Kims©¡ni nec©¡ &ccedil;a©£&yacute;racaqlar? E©­itm©¡dikl©¡ri Kims©¡y©¡ nec©¡ iman ed©¡c©¡kl©¡r? V©¡'z ed©¡n yoxdursa, nec©¡ e©­id©¡c©¡kl©¡r?
+ROM 10:15 V©¡ ©¡g©¡r g&ouml;nd©¡rilm©¡zl©¡rs©¡, nec©¡ v©¡'z ed©¡c©¡kl©¡r? Nec©¡ ki, yaz&yacute;lm&yacute;©­d&yacute;r: &laquo;/S&uuml;lh m&uuml;jd©¡l©¡y©¡nl©¡rin,/ yax©­&yacute; ©­eyl©¡r m&uuml;jd©¡l©¡y©¡nl©¡rin ayaqlar&yacute; n©¡ g&ouml;z©¡ldir!&raquo;
+ROM 10:16 Amma M&uuml;jd©¡y©¡ ham&yacute; qulaq asmad&yacute;. Ax&yacute; Ye©­aya deyir: &laquo;Ya R©¡bb! Bizim x©¡b©¡rimiz©¡ kim iman etdi?&raquo;
+ROM 10:17 Bel©¡likl©¡, iman e©­itm©¡kd©¡n, e©­itm©¡k is©¡ Allah&yacute;n k©¡lam&yacute;n&yacute; yaymaqla olur.
+ROM 10:18 Lakin soru©­uram: M©¡g©¡r onlar e©­itm©¡dil©¡rmi? ¨¡ksin©¡, &laquo;m&uuml;jd©¡&ccedil;il©¡rin s©¡si b&uuml;t&uuml;n yer &uuml;z&uuml;n©¡, s&ouml;zl©¡ri d&uuml;nyan&yacute;n uclar&yacute;na q©¡d©¡r &ccedil;atd&yacute;.&raquo;
+ROM 10:19 Bir d©¡ soru©­uram: M©¡g©¡r &Yacute;srail bilmirdimi? Musa ©¡vv©¡lc©¡d©¡n deyir: &laquo;M©¡n sizin qeyr©¡tinizi xalq olmayanla oyadaca©£am, sizi anlay&yacute;©­s&yacute;z bir xalqla hirsl©¡ndir©¡c©¡y©¡m.&raquo;
+ROM 10:20 Ye©­aya is©¡ c©¡sar©¡tl©¡ deyir: &laquo;M©¡ni axtarmayanlar M©¡ni tapd&yacute;lar v©¡ M©¡ni soru©­mayanlara M©¡n zahir oldum.&raquo;
+ROM 10:21 &Yacute;srail bar©¡d©¡ is©¡ deyir: &laquo;M©¡n b&uuml;t&uuml;n g&uuml;n ©¡ll©¡rimi ita©¡tsizlik ed©¡n asi bir xalqa uzatd&yacute;m.&raquo;
+ROM 11:01 BEL¨¡L&Yacute;KL¨¡, soru©­uram: M©¡g©¡r Allah &Ouml;z xalq&yacute;n&yacute; r©¡dd etdimi? ¨¡sla! &Ccedil;&uuml;nki m©¡n d©¡ &Yacute;brahimin n©¡slind©¡n, Benyamin q©¡bil©¡sind©¡n olan bir israilliy©¡m.
+ROM 11:02 Allah ©¡vv©¡lc©¡d©¡n tan&yacute;d&yacute;©£&yacute; &Ouml;z xalq&yacute;n&yacute; r©¡dd etm©¡di. M©¡g©¡r siz M&uuml;q©¡dd©¡s Yaz&yacute;n&yacute;n &Yacute;lyas haqq&yacute;nda n©¡ dediyini bilmirsinizmi? &Yacute;lyas &Yacute;sraild©¡n Allaha ©­ikay©¡t ed©¡r©¡k deyir:
+ROM 11:03 &laquo;Ya R©¡bb! S©¡nin pey©£©¡mb©¡rl©¡rini &ouml;ld&uuml;rd&uuml;l©¡r, S©¡nin qurbangahlar&yacute;n&yacute; yerl©¡ yeksan etdil©¡r; yaln&yacute;z m©¡n qalm&yacute;©­am, m©¡nim d©¡ can&yacute;m&yacute; axtar&yacute;rlar.&raquo;
+ROM 11:04 Ancaq Allah ona n©¡ cavab verir? &laquo;M©¡n, Baal qar©­&yacute;s&yacute;nda diz &ccedil;&ouml;km©¡mi©­ yeddi min adam&yacute; &Ouml;z&uuml;m &uuml;&ccedil;&uuml;n ay&yacute;rd&yacute;m.&raquo;
+ROM 11:05 Bel©¡likl©¡, indiki vaxtda da, Allah&yacute;n l&uuml;tf&uuml; il©¡ se&ccedil;il©¡n bir qal&yacute;q vard&yacute;r.
+ROM 11:06 Lakin ©¡g©¡r l&uuml;tf il©¡dirs©¡, art&yacute;q ©¡m©¡ll©¡rd©¡n as&yacute;l&yacute; deyildir; yoxsa l&uuml;tf art&yacute;q l&uuml;tf olmaz. /V©¡ ©¡g©¡r ©¡m©¡ll©¡rd©¡n as&yacute;l&yacute; is©¡, bu art&yacute;q l&uuml;tf deyildir; yoxsa ©¡m©¡l art&yacute;q ©¡m©¡l olmaz./
+ROM 11:07 B©¡s n©¡ dey©¡k? &Yacute;srail axtard&yacute;©£&yacute;na nail olmad&yacute;; se&ccedil;ilmi©­l©¡r is©¡ nail oldular, dig©¡rl©¡ri d©¡ inadkarl&yacute;q etdil©¡r.
+ROM 11:08 Nec©¡ ki, yaz&yacute;lm&yacute;©­d&yacute;r: &laquo;Allah onlara yuxulu ruh, ta bu g&uuml;n©¡d©¡k g&ouml;rm©¡y©¡n g&ouml;zl©¡r, e©­itm©¡y©¡n qulaqlar verdi.&raquo;
+ROM 11:09 V©¡ Davud deyir: &laquo;Qoy onlar&yacute;n s&uuml;fr©¡si &ouml;zl©¡ri &uuml;&ccedil;&uuml;n k©¡m©¡nd, t©¡l©¡, mane©¡ v©¡ c©¡za olsun;
+ROM 11:10 Qoy onlar&yacute;n g&ouml;zl©¡ri g&ouml;rm©¡m©¡k &uuml;zr©¡ qarals&yacute;n v©¡ bell©¡ri ©¡b©¡di olaraq b&uuml;k&uuml;l&uuml; qals&yacute;n.&raquo;
+ROM 11:11 Bel©¡likl©¡, soru©­uram: M©¡g©¡r onlar y&yacute;x&yacute;l&yacute;b h©¡lak olmaq &uuml;&ccedil;&uuml;n b&uuml;dr©¡dil©¡rmi? ¨¡sla! Amma onlar&yacute;n t©¡qsiri onlarda q&yacute;sqancl&yacute;q oyand&yacute;rmaq &uuml;&ccedil;&uuml;n dig©¡r xalqlar&yacute;n xilas olmas&yacute;na s©¡b©¡b oldu.
+ROM 11:12 V©¡ ©¡g©¡r onlar&yacute;n t©¡qsiri d&uuml;nyan&yacute;n z©¡nginl©¡©­m©¡si, onlar&yacute;n q&uuml;suru dig©¡r xalqlar&yacute;n z©¡nginl©¡©­m©¡si &uuml;&ccedil;&uuml;n oldusa, onlar&yacute;n kamill©¡©­m©¡si n©¡ q©¡d©¡r art&yacute;q z©¡nginlik g©¡tir©¡c©¡k!
+ROM 11:13 Lakin siz©¡, dig©¡r xalqlardan olanlara s&ouml;yl©¡yir©¡m: M©¡n qeyri-y©¡hudil©¡r©¡ h©¡vari olaraq g&ouml;nd©¡rildiyim©¡ g&ouml;r©¡, &ouml;z xidm©¡timi izz©¡tli say&yacute;ram.
+ROM 11:14 Bel©¡likl©¡, b©¡lk©¡ soyda©­lar&yacute;mda qibt©¡ hissi oyand&yacute;r&yacute;b, onlardan b©¡'zisini xilas ed©¡r©¡m.
+ROM 11:15 &Ccedil;&uuml;nki onlar&yacute;n r©¡dd olunmas&yacute;n&yacute;n n©¡tic©¡si d&uuml;nyan&yacute;n bar&yacute;©­mas&yacute; oldusa, q©¡bul olunmalar&yacute; &ouml;l&uuml;l©¡rin h©¡yata d&ouml;nm©¡si deyils©¡ n©¡dir?
+ROM 11:16 ¨¡g©¡r x©¡mirin ilk par&ccedil;as&yacute; m&uuml;q©¡dd©¡sdirs©¡, b&uuml;t&uuml;n x©¡mir d©¡ m&uuml;q©¡dd©¡sdir; v©¡ ©¡g©¡r k&ouml;k m&uuml;q©¡dd©¡sdirs©¡, budaqlar da m&uuml;q©¡dd©¡sdir.
+ROM 11:17 Amma ©¡g©¡r budaqlardan b©¡'zisi qopar&yacute;ld&yacute;qdan sonra, s©¡n, yaban&yacute; zeytun a©£ac&yacute;, onlar&yacute;n yerin©¡ peyv©¡nd olunub, zeytun a©£ac&yacute;n&yacute;n k&ouml;k&uuml;n©¡ v©¡ ©­ir©¡sin©¡ ©­©¡rik oldunsa,
+ROM 11:18 Budaqlar qar©­&yacute;s&yacute;nda &ouml;y&uuml;nm©¡; &ouml;y&uuml;n&uuml;rs©¡ns©¡, yad&yacute;na sal ki, s©¡n k&ouml;k&uuml; deyil, k&ouml;k s©¡ni da©­&yacute;y&yacute;r.
+ROM 11:19 O zaman dey©¡c©¡ks©¡n ki, &laquo;Budaqlar, m©¡n onlar&yacute;n yerin©¡ peyv©¡nd olam dey©¡ qopar&yacute;ld&yacute;lar.&raquo;
+ROM 11:20 Do©£rudur. Onlar imans&yacute;zl&yacute;qdan qopar&yacute;ld&yacute;lar, s©¡n is©¡ iman&yacute;na g&ouml;r©¡ yerind©¡ durursan. T©¡k©¡bb&uuml;rl©¡nm©¡, amma qorx!
+ROM 11:21 &Ccedil;&uuml;nki ©¡g©¡r Allah&yacute;n t©¡bii budaqlara r©¡hmi g©¡lm©¡dis©¡, s©¡n©¡ d©¡ r©¡hmi g©¡lm©¡y©¡c©¡k.
+ROM 11:22 Bel©¡likl©¡, Allah&yacute;n xeyirxahl&yacute;©£&yacute;na v©¡ s©¡rtliyin©¡ bax: y&yacute;x&yacute;lanlara qar©­&yacute; s©¡rtlik, s©¡n©¡ is©¡, ©¡g©¡r Allah&yacute;n xeyirxahl&yacute;©£&yacute;na layiq qalarsansa, xeyirxahl&yacute;q. ¨¡ks t©¡qdird©¡, s©¡n d©¡ k©¡sil©¡c©¡ks©¡n!
+ROM 11:23 V©¡ ©¡g©¡r imans&yacute;zl&yacute;qda qalmasalar, onlar da peyv©¡nd olunacaqlar, &ccedil;&uuml;nki Allah&yacute;n onlar&yacute; yen©¡ d©¡ peyv©¡nd etm©¡k q&uuml;dr©¡ti vard&yacute;r.
+ROM 11:24 ¨¡g©¡r s©¡n t©¡bi©¡t©¡n yaban&yacute; olan zeytun a©£ac&yacute;ndan k©¡silib, t©¡bi©¡tin©¡ zidd olaraq, yax©­&yacute; zeytun a©£ac&yacute;na peyv©¡nd edildins©¡, ©¡sl budaqlar &ouml;z zeytun a©£ac&yacute;na n©¡ q©¡d©¡r tez peyv©¡nd olunacaqd&yacute;r!
+ROM 11:25 &Ccedil;&uuml;nki, ey qarda©­lar, alimlik iddian&yacute;z&yacute;n qar©­&yacute;s&yacute;n&yacute; alacaq bu sirrd©¡n sizi bix©¡b©¡r qoymaq ist©¡mir©¡m: Dig©¡r xalqlardan xilas olanlar&yacute;n say&yacute; tamamlan&yacute;ncayad©¡k, &Yacute;srail yaln&yacute;z bir m&uuml;dd©¡t inadkar qalacaqd&yacute;r.
+ROM 11:26 V©¡ n©¡tic©¡d©¡ b&uuml;t&uuml;n &Yacute;srail xilas olacaqd&yacute;r, nec©¡ ki, yaz&yacute;lm&yacute;©­d&yacute;r: &laquo;Siondan Xilaskar g©¡l©¡c©¡k v©¡ allahs&yacute;zl&yacute;©£&yacute; Yaqubun soyundan uzaqla©­d&yacute;racaqd&yacute;r.
+ROM 11:27 V©¡ onlar&yacute;n g&uuml;nahlar&yacute;n&yacute; g&ouml;t&uuml;r©¡c©¡yim zaman, onlarla k©¡s©¡c©¡yim ©¡hdi-peyman budur.&raquo;
+ROM 11:28 M&uuml;jd©¡ bar©¡d©¡ onlar sizin &uuml;&ccedil;&uuml;n d&uuml;©­m©¡ndirl©¡r; se&ccedil;ilm©¡k bar©¡d©¡ is©¡, ©¡cdadlar&yacute;na g&ouml;r©¡ Allah&yacute;n sevimlil©¡ridirl©¡r.
+ROM 11:29 &Ccedil;&uuml;nki Allah&yacute;n ©¡n'amlar&yacute; v©¡ d©¡'v©¡ti geri al&yacute;nmazd&yacute;r.
+ROM 11:30 Nec©¡ siz bir zamanlar Allaha ita©¡tsiz olub, indi onlar&yacute;n ita©¡tsizliyi &uuml;z&uuml;nd©¡n m©¡rh©¡m©¡t©¡ nail oldunuzsa,
+ROM 11:31 El©¡c©¡ d©¡ onlar, sizin tapd&yacute;©£&yacute;n&yacute;z m©¡rh©¡m©¡td©¡n &ouml;tr&uuml; indi ita©¡tsiz oldular ki, &ouml;zl©¡ri d©¡ m©¡rh©¡m©¡t©¡ nail olsunlar.
+ROM 11:32 &Ccedil;&uuml;nki Allah ham&yacute;ya m©¡rh©¡m©¡t etm©¡k &uuml;&ccedil;&uuml;n ham&yacute;n&yacute; ita©¡tsizliy©¡ ©¡sir etdi.
+ROM 11:33 Ey Allah&yacute;n z©¡nginlik v©¡ hikm©¡t v©¡ elminin d©¡rinliyi! Onun h&ouml;kml©¡ri n©¡ d©¡r©¡c©¡d©¡ a©£las&yacute;©£maz v©¡ Onun yollar&yacute; n©¡ d©¡r©¡c©¡d©¡ k©¡©­fedilm©¡zdir!
+ROM 11:34 Ax&yacute; R©¡bbin a©£l&yacute;n&yacute; kim d©¡rk etmi©­dir? V©¡ m©¡g©¡r kims©¡ Ona m©¡sl©¡h©¡t&ccedil;i olmu©­mu?
+ROM 11:35 Yaxud kim Ona ©¡vv©¡lc©¡ bir ©­ey verdi ki, O da ©¡v©¡zini versin?
+ROM 11:36 &Ccedil;&uuml;nki h©¡r ©­ey Ondan, Onun vasit©¡sil©¡ v©¡ Onun &uuml;&ccedil;&uuml;n davam edir. Ona ©¡b©¡di izz©¡t olsun! Amin.
+ROM 12:01 BEL¨¡L&Yacute;KL¨¡, ey qarda©­lar, Allah&yacute;n m©¡rh©¡m©¡ti namin©¡ siz©¡ yalvar&yacute;ram ki, b©¡d©¡nl©¡rinizi diri, m&uuml;q©¡dd©¡s, Allaha m©¡qbul qurban kimi t©¡qdim edin; m©¡'n©¡vi ibad©¡tiniz budur.
+ROM 12:02 V©¡ bu z©¡man©¡y©¡ uy©£unla©­may&yacute;n, ancaq Allah&yacute;n yax©­&yacute;, m©¡qbul v©¡ kamil irad©¡sinin n©¡ oldu©£unu d©¡rk etm©¡k &uuml;&ccedil;&uuml;n a©£l&yacute;n&yacute;z&yacute;n yenil©¡©­m©¡si il©¡ k&ouml;k&uuml;nd©¡n d©¡yi©­in.
+ROM 12:03 M©¡n©¡ b©¡x©­ edil©¡n ilahi l&uuml;tf il©¡ sizin h©¡r biriniz©¡ deyir©¡m: &ouml;z&uuml;n&uuml;z©¡ l&uuml;zumundan &ccedil;ox ©¡h©¡miyy©¡t verm©¡yin; lakin Allah&yacute;n h©¡r k©¡s©¡ verdiyi iman&yacute;n h©¡cmin©¡ g&ouml;r©¡, t©¡mkinlilikl©¡ d&uuml;©­&uuml;n&uuml;n.
+ROM 12:04 &Ccedil;&uuml;nki nec©¡ ki, bizim bir b©¡d©¡nimizd©¡ &ccedil;oxlu &uuml;zv var, lakin b&uuml;t&uuml;n &uuml;zvl©¡rin i©­i eyni deyildir,
+ROM 12:05 El©¡c©¡ d©¡ biz &ccedil;ox olub M©¡sihd©¡ t©¡k bir b©¡d©¡n t©¡©­kil edirik, ayr&yacute;-ayr&yacute;l&yacute;qda is©¡ bir-birimiz©¡ ba©£l&yacute; &uuml;zvl©¡rik.
+ROM 12:06 Biz©¡ b©¡x©­ edil©¡n ilahi l&uuml;tf©¡ g&ouml;r©¡ m&uuml;xt©¡lif ruhani ©¡n'amlar&yacute;m&yacute;z oldu©£una g&ouml;r©¡, bunlardan istifad©¡ ed©¡k: pey©£©¡mb©¡rliks©¡ iman nisb©¡tin©¡ g&ouml;r©¡ pey©£©¡mb©¡rlik etm©¡liyik.
+ROM 12:07 Xidm©¡t is©¡, xidm©¡t etm©¡kl©¡; m&uuml;©¡llim is©¡, t©¡'lim il©¡;
+ROM 12:08 N©¡sih©¡t&ccedil;i is©¡, n©¡sih©¡t verm©¡kl©¡; ehsan ver©¡ns©¡, com©¡rdlikl©¡; r©¡islik ed©¡ns©¡, s©¡'yl©¡; m©¡rh©¡m©¡t g&ouml;st©¡r©¡ns©¡, n©¡©­'©¡ il©¡ etsin.
+ROM 12:09 Qoy m©¡h©¡bb©¡t riyas&yacute;z olsun; pislikd©¡n ikrah edin, yax©­&yacute;l&yacute;©£a sar&yacute;l&yacute;n.
+ROM 12:10 Qarda©­l&yacute;q sevgisi il©¡ bir-birinizi ©­©¡fq©¡tl©¡ sevin; bir-birinizi h&ouml;rm©¡td©¡ qabaqlay&yacute;n.
+ROM 12:11 S©¡'yd©¡ z©¡ifl©¡m©¡yin; ruh©¡n h©¡rar©¡tli olun; R©¡bb©¡ xidm©¡t edin.
+ROM 12:12 &Uuml;midl©¡ sevinin; s&yacute;x&yacute;nt&yacute;ya d&ouml;z&uuml;ml&uuml;, duada m©¡tan©¡tli olun.
+ROM 12:13 M&uuml;q©¡dd©¡sl©¡rin ehtiyaclar&yacute;n&yacute; r©¡f etm©¡kd©¡ i©­tirak edin; qonaqp©¡rv©¡r olma©£a can at&yacute;n.
+ROM 12:14 Sizi t©¡'qib ed©¡nl©¡r©¡ xeyir-dua edin; l©¡'n©¡t deyil, xeyir-dua edin.
+ROM 12:15 Sevin©¡nl©¡rl©¡ sevinin, a©£layanlarla a©£lay&yacute;n.
+ROM 12:16 &Ouml;z aran&yacute;zda h©¡mfikir olun; t©¡k©¡bb&uuml;rl&uuml; olmay&yacute;n, amma m&uuml;til©¡rl©¡ dostluq edin, alimlik iddias&yacute;nda olmay&yacute;n.
+ROM 12:17 He&ccedil; kim©¡ pislik ©¡v©¡zin©¡ pislik etm©¡yin, lakin b&uuml;t&uuml;n insanlar&yacute;n qar©­&yacute;s&yacute;nda yax©­&yacute; olan ©­eyl©¡r©¡ diqq©¡t yetirin.
+ROM 12:18 M&uuml;mk&uuml;ns©¡, ©¡linizd©¡n g©¡ldiyi q©¡d©¡r b&uuml;t&uuml;n adamlarla s&uuml;lhd©¡ olun.
+ROM 12:19 Ey sevimlil©¡r, qisas almay&yacute;n, ancaq Allah&yacute;n q©¡z©¡bin©¡ yol verin. &Ccedil;&uuml;nki yaz&yacute;lm&yacute;©­d&yacute;r: &laquo;R©¡bb deyir: Qisas M©¡nimdir, ©¡v©¡zini M©¡n ver©¡c©¡y©¡m.&raquo;
+ROM 12:20 Dem©¡li, &laquo;¨¡g©¡r d&uuml;©­m©¡nin acd&yacute;rsa, onu yedizdir; ©¡g©¡r susuzdursa, onu i&ccedil;irt. &Ccedil;&uuml;nki s©¡n bunu etm©¡kl©¡, onun ba©­&yacute;na yanan k&ouml;m&uuml;r y&yacute;©£&yacute;rsan.&raquo;
+ROM 12:21 Pisliy©¡ m©¡©£lub olma, pisliy©¡ yax©­&yacute;l&yacute;q il©¡ qalib g©¡l.
+ROM 13:01 H¨¡R adam &ouml;z &uuml;z©¡rind©¡ olan hakiml©¡r©¡ tabe olsun; &ccedil;&uuml;nki Allah t©¡r©¡find©¡n olmayan hakim yoxdur, m&ouml;vcud olan hakiml©¡r d©¡ Allah t©¡r©¡find©¡n t©¡'yin olunmu©­dur.
+ROM 13:02 Buna g&ouml;r©¡, hakim©¡ m&uuml;qavim©¡t g&ouml;st©¡r©¡n Allah&yacute;n qurdu©£una qar©­&yacute; durur; v©¡ qar©­&yacute; duranlar &ouml;z-&ouml;zl©¡rini m©¡hkumiyy©¡t©¡ d&uuml;&ccedil;ar edirl©¡r.
+ROM 13:03 &Ccedil;&uuml;nki hakiml©¡r yax©­&yacute; i©­l©¡r &uuml;&ccedil;&uuml;n deyil, pis ©¡m©¡ll©¡r &uuml;&ccedil;&uuml;n qorxuludurlar. Hakimd©¡n qorxmamaq ist©¡yirs©¡nmi? Yax©­&yacute; i©­ g&ouml;r v©¡ o, s©¡ni t©¡'rifl©¡y©¡r.
+ROM 13:04 &Ccedil;&uuml;nki hakim s©¡nin yax©­&yacute;l&yacute;©£&yacute;n &uuml;&ccedil;&uuml;n Allaha xidm©¡t edir. Amma ©¡g©¡r b©¡d ©¡m©¡l edirs©¡ns©¡, qorx! &Ccedil;&uuml;nki o, bo©­ yer©¡ q&yacute;l&yacute;nc da©­&yacute;m&yacute;r; o, Allaha xidm©¡t edir, b©¡d ©¡m©¡l i©­l©¡d©¡n©¡ Allah&yacute;n q©¡z©¡bini icra ed©¡n qisas&ccedil;&yacute;d&yacute;r.
+ROM 13:05 Bu s©¡b©¡bd©¡n, yaln&yacute;z q©¡z©¡b©¡ g&ouml;r©¡ deyil, vicdan bax&yacute;m&yacute;ndan da hakiml©¡r©¡ tabe olmaq laz&yacute;md&yacute;r.
+ROM 13:06 Vergini d©¡ siz buna g&ouml;r©¡ &ouml;d©¡yirsiniz; &ccedil;&uuml;nki hakiml©¡r Allaha xidm©¡t edirl©¡r v©¡ daim m©¡hz bu i©­l©¡ m©¡©­©£uldurlar.
+ROM 13:07 Bel©¡likl©¡, h©¡r adama haqq&yacute;n&yacute; verin: vergi is©¡ vergini; g&ouml;mr&uuml;k is©¡ g&ouml;mr&uuml;y&uuml;; ehtiram is©¡ ehtiram&yacute;; h&ouml;rm©¡t is©¡ h&ouml;rm©¡ti.
+ROM 13:08 Qar©­&yacute;l&yacute;ql&yacute; m©¡h©¡bb©¡td©¡n ba©­qa, he&ccedil; kim©¡ borclu qalmay&yacute;n; &ccedil;&uuml;nki dig©¡rini sev©¡n, M&uuml;q©¡dd©¡s Qanunu icra etmi©­ olur.
+ROM 13:09 Ax&yacute;: &laquo;Zina etm©¡&raquo;, &laquo;Qatillik etm©¡&raquo;, &laquo;O©£urluq etm©¡&raquo;, /&laquo;Yalan ©­ahidlik etm©¡&raquo;,/ &laquo;Tamahkarl&yacute;q etm©¡&raquo; kimi ©¡mrl©¡r v©¡ bundan ba©­qa n©¡ ©¡mr varsa, bu s&ouml;z il©¡ x&uuml;las©¡ edilir: &laquo;Qon©­unu &ouml;z&uuml;n kimi sev.&raquo;
+ROM 13:10 M©¡h©¡bb©¡t qon©­uya z©¡r©¡r g©¡tirm©¡z; bel©¡likl©¡, m©¡h©¡bb©¡t Qanunun icras&yacute;d&yacute;r.
+ROM 13:11 &Yacute;ndiki zaman&yacute; d©¡rk ed©¡r©¡k, bel©¡ h©¡r©¡k©¡t edin. Yuxudan ay&yacute;lma©£&yacute;m&yacute;z&yacute;n saat&yacute; art&yacute;q g©¡ldi. &Ccedil;&uuml;nki indi qurtulu©­umuz, iman etdiyimiz vaxtda oldu©£undan daha yax&yacute;nd&yacute;r.
+ROM 13:12 Gec©¡ ke&ccedil;di, g&uuml;n is©¡ yax&yacute;nla©­d&yacute;; bel©¡likl©¡, qaranl&yacute;q i©­l©¡rini &uuml;z©¡rimizd©¡n ataq v©¡ nur silahlar&yacute;n&yacute; geyin©¡k.
+ROM 13:13 G&uuml;n i©­&yacute;©£&yacute;nda oldu©£u kimi ©¡d©¡bl©¡ h©¡r©¡k©¡t ed©¡k; ey©­-i©­r©¡t v©¡ s©¡rxo©­luq, cinsi ©¡xlaqs&yacute;zl&yacute;q v©¡ s©¡fah©¡t, didi©­m©¡ v©¡ h©¡s©¡d©¡ qap&yacute;lmayaq.
+ROM 13:14 ¨¡ksin©¡, R©¡bb &Yacute;sa M©¡sihl©¡ silahlan&yacute;n v©¡ cismani t©¡bi©¡tinizin ehtiraslar&yacute;n&yacute; raz&yacute; salma©£&yacute; d&uuml;©­&uuml;nm©¡yin.
+ROM 14:01 &Yacute;MANI z©¡if olan&yacute; q©¡bul edin; lakin onun fikirl©¡ri bar©¡d©¡ m&uuml;bahis©¡ etm©¡k &uuml;&ccedil;&uuml;n yox.
+ROM 14:02 &Ccedil;&uuml;nki biri inan&yacute;r ki, h©¡r ©­eyi yem©¡k olar, amma iman&yacute; z©¡if adam yaln&yacute;z t©¡r©¡v©¡z yeyir.
+ROM 14:03 H©¡r ©­eyi yey©¡n, yem©¡y©¡n©¡ xor baxmas&yacute;n; v©¡ h©¡r ©­eyi yem©¡y©¡n, yey©¡ni m&uuml;hakim©¡ etm©¡sin. &Ccedil;&uuml;nki onu Allah q©¡bul etmi©­dir.
+ROM 14:04 S©¡n kims©¡n ki, ba©­qas&yacute;n&yacute;n qulunu m&uuml;hakim©¡ edirs©¡n? O qul &ouml;z a©£as&yacute; qar©­&yacute;s&yacute;nda haql&yacute; v©¡ ya haqs&yacute;z &ccedil;&yacute;xar. V©¡ haql&yacute; &ccedil;&yacute;xacaqd&yacute;r, &ccedil;&uuml;nki Allah onu haql&yacute; &ccedil;&yacute;xarma©£a qadirdir.
+ROM 14:05 Birisi bir g&uuml;n&uuml; ba©­qa bir g&uuml;nd©¡n &uuml;st&uuml;n say&yacute;r, ba©­qas&yacute; is©¡ h©¡r g&uuml;n&uuml; eyni say&yacute;r. H©¡r k©¡s &ouml;z fikrind©¡n tamamil©¡ ©¡min olsun.
+ROM 14:06 Bir g&uuml;n©¡ qiym©¡t ver©¡n, R©¡bb &uuml;&ccedil;&uuml;n qiym©¡t verir. /O g&uuml;n©¡ qiym©¡t verm©¡y©¡n, R©¡bb &uuml;&ccedil;&uuml;n qiym©¡t vermir./ H©¡r ©­eyi yey©¡n, R©¡bb &uuml;&ccedil;&uuml;n yeyir; &ccedil;&uuml;nki Allaha ©­&uuml;k&uuml;r edir. B©¡'zi ©­eyl©¡ri yem©¡y©¡n d©¡ R©¡bb &uuml;&ccedil;&uuml;n yemir v©¡ Allaha ©­&uuml;k&uuml;r edir.
+ROM 14:07 &Ccedil;&uuml;nki bizl©¡rd©¡n he&ccedil; kim &ouml;z&uuml; &uuml;&ccedil;&uuml;n ya©­am&yacute;r v©¡ he&ccedil; kim &ouml;z&uuml; &uuml;&ccedil;&uuml;n &ouml;lm&uuml;r.
+ROM 14:08 Ya©­ay&yacute;r&yacute;qsa, R©¡bb &uuml;&ccedil;&uuml;n ya©­ay&yacute;r&yacute;q; &ouml;l&uuml;r&uuml;ks©¡, R©¡bb &uuml;&ccedil;&uuml;n &ouml;l&uuml;r&uuml;k. Buna g&ouml;r©¡, ya©­ay&yacute;r&yacute;qsa da, &ouml;l&uuml;r&uuml;ks©¡ d©¡, h©¡mi©­©¡ R©¡bbinik.
+ROM 14:09 &Ccedil;&uuml;nki M©¡sih bunun &uuml;&ccedil;&uuml;n &ouml;ld&uuml; /v©¡ dirildi/ v©¡ t©¡krar ya©­ad&yacute; ki, h©¡m &ouml;l&uuml;l©¡rin, h©¡m d©¡ diril©¡rin R©¡bbi olsun.
+ROM 14:10 B©¡s s©¡n n©¡ &uuml;&ccedil;&uuml;n qarda©­&yacute;n&yacute; m&uuml;hakim©¡ edirs©¡n? Yaxud s©¡n n©¡ &uuml;&ccedil;&uuml;n qarda©­&yacute;na xor bax&yacute;rsan? Biz ham&yacute;m&yacute;z M©¡sihin h&ouml;km k&uuml;rs&uuml;s&uuml; qar©­&yacute;s&yacute;na &ccedil;&yacute;xaca©£&yacute;q.
+ROM 14:11 &Ccedil;&uuml;nki yaz&yacute;lm&yacute;©­d&yacute;r: &laquo;R©¡bb deyir: H©¡yat&yacute;m haqq&yacute; &uuml;&ccedil;&uuml;n, h©¡r diz &ouml;n&uuml;md©¡ &ccedil;&ouml;k©¡c©¡k, h©¡r dil Allah oldu©£umu iqrar ed©¡c©¡kdir.&raquo;
+ROM 14:12 Dem©¡li, h©¡r birimiz &ouml;z&uuml; &uuml;&ccedil;&uuml;n Allaha hesabat ver©¡c©¡kdir.
+ROM 14:13 Bunun &uuml;&ccedil;&uuml;n bir-birimiz©¡ art&yacute;q h&ouml;km etm©¡y©¡k, lakin ©¡n yax©­&yacute;s&yacute;, qarda©­&yacute;n&yacute;za b&uuml;dr©¡m©¡k yaxud yolunu azmaq &uuml;&ccedil;&uuml;n s©¡b©¡b verm©¡m©¡k bar©¡d©¡ h&ouml;km edin.
+ROM 14:14 M©¡n, R©¡bb &Yacute;saya aid birisi kimi bilir©¡m v©¡ ©¡min©¡m ki, he&ccedil; bir ©­ey &ouml;zl&uuml;y&uuml;nd©¡ murdar deyildir; ancaq bir ©­eyi murdar sayan &uuml;&ccedil;&uuml;n o ©­ey murdard&yacute;r.
+ROM 14:15 V©¡ ©¡g©¡r s©¡nin qarda©­&yacute;n yediyin bir ©­eyd©¡n &ouml;tr&uuml; k©¡d©¡rl©¡nirs©¡, art&yacute;q s©¡n m©¡h©¡bb©¡t©¡ g&ouml;r©¡ h©¡r©¡k©¡t etmirs©¡n. U©£runda M©¡sihin &ouml;ld&uuml;y&uuml; kims©¡ni &ouml;z yey©¡c©¡yinl©¡ h©¡lak etm©¡!
+ROM 14:16 Qoy sizc©¡ yax©­&yacute; olan ©­ey pisl©¡nm©¡sin.
+ROM 14:17 &Ccedil;&uuml;nki Allah&yacute;n S©¡lt©¡n©¡ti yem©¡k v©¡ i&ccedil;m©¡k m©¡s©¡l©¡si deyil, ancaq salehlik, s&uuml;lh v©¡ M&uuml;q©¡dd©¡s Ruhda sevincdir.
+ROM 14:18 Kim bu yolla M©¡sih©¡ qulluq edirs©¡, o, Allaha m©¡qbuldur v©¡ insanlar t©¡r©¡find©¡n b©¡y©¡nilir.
+ROM 14:19 Bel©¡likl©¡, s&uuml;lh g©¡tir©¡n v©¡ bir-birimizi ruh©¡n inki©­af etdir©¡n ©­eyl©¡r©¡ can ataq.
+ROM 14:20 Yem©¡k xatirin©¡ Allah&yacute;n i©­ini pozma! H©¡r qida t©¡mizdir, lakin yedikl©¡ri il©¡ ba©­qas&yacute;n&yacute;n b&uuml;dr©¡m©¡sin©¡ s©¡b©¡b olan adam pislik etmi©­ olur.
+ROM 14:21 ¨¡t yem©¡m©¡k, ©­©¡rab i&ccedil;m©¡m©¡k v©¡ qarda©­&yacute;n&yacute;n b&uuml;dr©¡m©¡sin©¡, yoldan &ccedil;&yacute;xmas&yacute;na, z©¡if d&uuml;©­m©¡sin©¡ s©¡b©¡b olan i©­i g&ouml;rm©¡m©¡k yax©­&yacute;d&yacute;r.
+ROM 14:22 S©¡nd©¡ iman vard&yacute;rm&yacute;? Onu Allah&yacute;n qar©­&yacute;s&yacute;nda, &ouml;z&uuml;nd©¡ saxla. T©¡svib etdiyi i©­d©¡ &ouml;z&uuml;n&uuml; m©¡hkum etm©¡y©¡n adam n©¡ b©¡xtiyard&yacute;r!
+ROM 14:23 Amma bir yem©¡kd©¡n ©­&uuml;bh©¡ ed©¡n adam, o yem©¡yi yeyirs©¡, m©¡hkum olur. &Ccedil;&uuml;nki g&ouml;rd&uuml;y&uuml; i©­ imandan deyildir; v©¡ imandan olmayan h©¡r ©­ey g&uuml;nahd&yacute;r.
+ROM 14:24 E'lan etdiyim M&uuml;jd©¡y©¡ v©¡ &Yacute;sa M©¡sih bar©¡sind©¡ki t©¡bli©£©¡ g&ouml;r©¡, q©¡dim d&ouml;vrl©¡rd©¡n b©¡ri gizli tutulan, lakin indi a&ccedil;&yacute;lm&yacute;©­ v©¡ ©¡b©¡di Allah&yacute;n ©¡mrin©¡ uy©£un olaraq,
+ROM 14:25 Pey©£©¡mb©¡rl©¡rin Yaz&yacute;lar&yacute; vasit©¡sil©¡ b&uuml;t&uuml;n xalqlar&yacute;n iman g©¡tirib ita©¡t etm©¡l©¡ri &uuml;&ccedil;&uuml;n b©¡yan edilmi©­ sirrin z&uuml;huruna ©¡sas©¡n sizl©¡ri m&ouml;hk©¡ml©¡tm©¡y©¡ qadir
+ROM 14:26 V©¡ hikm©¡tli olan t©¡k Allaha &Yacute;sa M©¡sih vasit©¡sil©¡ ©¡b©¡di olaraq izz©¡t olsun! Amin.
+ROM 15:01 B&Yacute;Z q&uuml;vv©¡tlil©¡r q&uuml;vv©¡tsizl©¡rin z©¡iflikl©¡rin©¡ d&ouml;zm©¡li v©¡ &ouml;z qay©£&yacute;m&yacute;za qalmamal&yacute;y&yacute;q.
+ROM 15:02 H©¡r birimiz yax©­&yacute;l&yacute;q namin©¡ &ouml;z qon©­umuzun qay©£&yacute;s&yacute;na qalmal&yacute;y&yacute;q ki, o ruh©¡n inki©­af etsin.
+ROM 15:03 Ona g&ouml;r©¡ ki, M©¡sih d©¡ &Ouml;z qay©£&yacute;s&yacute;na qalmam&yacute;©­d&yacute;, amma nec©¡ ki, yaz&yacute;lm&yacute;©­d&yacute;r: &laquo;S©¡ni r&uuml;svay ed©¡nl©¡rin h©¡qar©¡ti M©¡nim &uuml;z©¡rim©¡ d&uuml;©­d&uuml;.&raquo;
+ROM 15:04 &Ccedil;&uuml;nki bundan ©¡vv©¡l yaz&yacute;lanlar&yacute;n ham&yacute;s&yacute; biz©¡ t©¡'lim olaraq yaz&yacute;ld&yacute; ki, t©¡h©¡mm&uuml;l v©¡ M&uuml;q©¡dd©¡s Yaz&yacute;lar&yacute;n t©¡s©¡llisi il©¡ &uuml;midimiz olsun.
+ROM 15:05 Qoy t©¡h©¡mm&uuml;l v©¡ t©¡s©¡lli ver©¡n Allah, M©¡sih &Yacute;saya ©¡sas©¡n siz©¡, &ouml;z aran&yacute;zda h©¡mfikir olma©£&yacute; ehsan etsin ki,
+ROM 15:06 Siz yekdillikl©¡, bir a©£&yacute;zdan R©¡bbimiz &Yacute;sa M©¡sihin Atas&yacute; olan Allaha izz©¡t ver©¡siniz.
+ROM 15:07 Buna g&ouml;r©¡, nec©¡ ki, M©¡sih sizi q©¡bul etdi, Allah&yacute;n izz©¡ti &uuml;&ccedil;&uuml;n siz d©¡ bir-birinizi el©¡c©¡ q©¡bul edin.
+ROM 15:08 Dem©¡k ist©¡yir©¡m ki, M©¡sih, Allah&yacute;n s©¡daq©¡tini g&ouml;st©¡rm©¡k &uuml;&ccedil;&uuml;n s&uuml;nn©¡tlil©¡rin xidm©¡tkar&yacute; oldu ki, ©¡cdad&yacute;m&yacute;za veril©¡n v©¡'dl©¡ri yerin©¡ yetirsin
+ROM 15:09 V©¡ dig©¡r xalqlar Allaha m©¡rh©¡m©¡tin©¡ g&ouml;r©¡ izz©¡t versinl©¡r. Nec©¡ ki, yaz&yacute;lm&yacute;©­d&yacute;r: &laquo;Bunun &uuml;&ccedil;&uuml;n S©¡n©¡ mill©¡tl©¡r aras&yacute;nda h©¡md ed©¡c©¡y©¡m v©¡ S©¡nin ad&yacute;na m©¡zmur oxuyaca©£am.&raquo;
+ROM 15:10 V©¡ t©¡krar deyilmi©­dir: &laquo;Ey mill©¡tl©¡r, Onun xalq&yacute; il©¡ ©­adlan&yacute;n.&raquo;
+ROM 15:11 V©¡ yen©¡ d©¡: &laquo;Ey b&uuml;t&uuml;n mill©¡tl©¡r, R©¡bbi m©¡dh edin v©¡ ey b&uuml;t&uuml;n xalqlar, Ona h©¡md edin!&raquo;
+ROM 15:12 Ye©­aya da deyir: &laquo;&Yacute;©­ay&yacute;n k&ouml;k&uuml;nd©¡n olan Biri g©¡l©¡c©¡k, dig©¡r xalqlara h&ouml;km etm©¡k &uuml;&ccedil;&uuml;n ucalacaq; xalqlar Ona &uuml;mid ba©£layacaqlar.&raquo;
+ROM 15:13 Qoy &uuml;mid ver©¡n Allah iman h©¡yat&yacute;n&yacute;zda sizi h©¡r c&uuml;r sevinc v©¡ s&uuml;lhl©¡ doldursun ki, siz M&uuml;q©¡dd©¡s Ruhun q&uuml;dr©¡ti vasit©¡sil©¡ &uuml;midl©¡ dolub da©­as&yacute;n&yacute;z.
+ROM 15:14 Ey qarda©­lar&yacute;m, m©¡n &ouml;z&uuml;m d©¡ haqq&yacute;n&yacute;zda ©¡min©¡m ki, siz d©¡ yax©­&yacute;l&yacute;qla dolu, h©¡r bilik il©¡ dol©£un v©¡ bir-biriniz©¡ n©¡sih©¡t verm©¡k q&uuml;dr©¡tind©¡siniz;
+ROM 15:15 Amma, /qarda©­lar,/ Allah&yacute;n m©¡n©¡ verdiyi l&uuml;tfd©¡n dolay&yacute;, siz©¡ bir q©¡d©¡r xat&yacute;rlatmaq ist©¡y©¡r©¡k b©¡'z©¡n bir az c©¡sar©¡tl©¡ yazm&yacute;©­am.
+ROM 15:16 Bu l&uuml;tf©¡ g&ouml;r©¡, dig©¡r xalqlara &Yacute;sa M©¡sihin xidm©¡tkar&yacute; oldum. Allah&yacute;n M&uuml;jd©¡sini bir kahin sif©¡til©¡ yay&yacute;ram ki, xalqlar M&uuml;q©¡dd©¡s Ruhla t©¡qdis edil©¡r©¡k, Allaha m©¡qbul qurban olsunlar.
+ROM 15:17 Bel©¡likl©¡, m©¡n, M©¡sih &Yacute;saya aid birisi kimi, Allaha xidm©¡timl©¡ f©¡xr ed©¡ bil©¡r©¡m.
+ROM 15:18 &Ccedil;&uuml;nki xalqlar&yacute;n ita©¡ti &uuml;&ccedil;&uuml;n M©¡sihin m©¡nim vasit©¡ml©¡, s&ouml;zl©¡ v©¡ ©¡m©¡ll©¡,
+ROM 15:19 ¨¡lam©¡tl©¡r v©¡ xariq©¡l©¡r q&uuml;vv©¡til©¡, Allah&yacute;n Ruhunun q&uuml;vv©¡til©¡ etdikl©¡rind©¡n ba©­qa bir ©­ey s&ouml;yl©¡m©¡y©¡ c©¡sar©¡t etm©¡r©¡m; bel©¡ ki, m©¡n Yerus©¡limd©¡n ba©­lay&yacute;b ta &Yacute;lliriyaya q©¡d©¡r M©¡sihin M&uuml;jd©¡sini b&uuml;t&uuml;nl&uuml;kl©¡ e'lan etdim.
+ROM 15:20 V©¡ bununla yana©­&yacute;, m©¡n, M©¡sihin ad&yacute; h©¡l©¡ b©¡lli olmayan yerl©¡rd©¡ M&uuml;jd©¡ni t©¡bli©£ etm©¡k &uuml;&ccedil;&uuml;n &ccedil;ox s©¡'y g&ouml;st©¡rdim ki, bir ba©­qas&yacute;n&yacute;n t©¡m©¡li &uuml;z©¡rind©¡ bina qurmay&yacute;m.
+ROM 15:21 Amma nec©¡ ki, yaz&yacute;lm&yacute;©­d&yacute;r: &laquo;Onun haqq&yacute;nda x©¡b©¡rl©¡ri olmayanlar g&ouml;r©¡c©¡k v©¡ e©­itm©¡mi©­ olanlar anlayacaqlar.&raquo;
+ROM 15:22 M©¡nim d©¡f©¡l©¡rl©¡ yan&yacute;n&yacute;za g©¡lm©¡yim©¡ mane&ccedil;ilik t&ouml;r©¡d©¡n d©¡ el©¡ bu idi.
+ROM 15:23 &Yacute;ndi is©¡, bu &ouml;lk©¡l©¡rd©¡ art&yacute;q f©¡aliyy©¡t sah©¡m olmad&yacute;©£&yacute;ndan v©¡ uzun ill©¡rd©¡n b©¡ri siz t©¡r©¡fl©¡r©¡ g©¡lm©¡yi arzu etdiyimd©¡n,
+ROM 15:24 N©¡ zaman &Yacute;spaniyaya yola d&uuml;©­©¡r©¡ms©¡, sizin yan&yacute;n&yacute;za g©¡l©¡r©¡m. &Ccedil;&uuml;nki &uuml;midvaram ki, ke&ccedil;©¡rk©¡n sizinl©¡ g&ouml;r&uuml;©­©¡c©¡y©¡m v©¡ az vaxt da olsa, dostlu©£unuzdan z&ouml;vq ald&yacute;qdan sonra, siz m©¡ni oraya yola salars&yacute;n&yacute;z.
+ROM 15:25 &Yacute;ndi is©¡, m©¡n m&uuml;q©¡dd©¡sl©¡r©¡ yard&yacute;m etm©¡k &uuml;&ccedil;&uuml;n Yerus©¡lim©¡ gedir©¡m;
+ROM 15:26 &Ccedil;&uuml;nki Makedoniya v©¡ Axaya c©¡miyy©¡tl©¡ri, Yerus©¡limd©¡ki m&uuml;q©¡dd©¡sl©¡rin aras&yacute;nda kas&yacute;b olanlara ian©¡ y&yacute;©£ma©£a raz&yacute; oldular.
+ROM 15:27 ¨¡lb©¡tt©¡ raz&yacute; oldular, h©¡m d©¡ onlara borcludurlar. &Ccedil;&uuml;nki madam ki, dig©¡r xalqlar onlar&yacute;n ruhani b©¡r©¡k©¡tl©¡rind©¡ i©­tirak etdil©¡r, onlara maddi b©¡r©¡k©¡tl©¡rl©¡ d©¡ xidm©¡t etm©¡lidirl©¡r.
+ROM 15:28 Bel©¡likl©¡, bu i©­i bitirib, bu s©¡'yin s©¡m©¡r©¡sini onlara &ccedil;atd&yacute;rd&yacute;qdan sonra, sizin yerl©¡rinizd©¡n ke&ccedil;ib, &Yacute;spaniyaya ged©¡c©¡y©¡m.
+ROM 15:29 V©¡ bilir©¡m ki, sizin yan&yacute;n&yacute;za g©¡ldikd©¡, M©¡sihin /M&uuml;jd©¡sinin/ bol ne'm©¡ti il©¡ g©¡l©¡c©¡y©¡m.
+ROM 15:30 Ey qarda©­lar! R©¡bbimiz &Yacute;sa M©¡sih v©¡ Ruhun m©¡h©¡bb©¡ti namin©¡ siz©¡ yalvar&yacute;ram, Allaha m©¡nim &uuml;&ccedil;&uuml;n dualar&yacute;n&yacute;zda m©¡niml©¡ b©¡rab©¡r s©¡'y g&ouml;st©¡rin ki,
+ROM 15:31 Y©¡hudeyada olan imans&yacute;zlardan xilas olum v©¡ Yerus©¡lim©¡ olan yard&yacute;m&yacute;m m&uuml;q©¡dd©¡sl©¡r©¡ m©¡qbul olsun,
+ROM 15:32 V©¡ bel©¡c©¡ Allah&yacute;n irad©¡si il©¡ m©¡n sevincl©¡ yan&yacute;n&yacute;za g©¡lib, dostlu©£unuzla k&ouml;nl&uuml;m&uuml; f©¡r©¡hl©¡ndirim;
+ROM 15:33 V©¡ qoy, s&uuml;lh ver©¡n Allah sizin ham&yacute;n&yacute;zla olsun. Amin.
+ROM 16:01 KENXREYADAKI c©¡miyy©¡tin yard&yacute;m&ccedil;&yacute;s&yacute; olan bac&yacute;m&yacute;z Fibini siz©¡ t©¡qdim edir©¡m.
+ROM 16:02 Onu R©¡bb namin©¡ m&uuml;q©¡dd©¡sl©¡r©¡ layiq olan v©¡chl©¡ q©¡bul edin v©¡ siz©¡ n©¡ ehtiyac&yacute; varsa, ona yard&yacute;m edin; &ccedil;&uuml;nki o da bir &ccedil;oxlar&yacute;na v©¡ ©­©¡xs©¡n m©¡n©¡ k&ouml;m©¡k&ccedil;i olmu©­dur.
+ROM 16:03 M©¡sih &Yacute;sa yolunda m©¡nim ©¡m©¡kda©­lar&yacute;m olan Priskila v©¡ Akilaya salam s&ouml;yl©¡yin.
+ROM 16:04 Onlar m©¡nim can&yacute;m u©£runda &ouml;zl©¡rini t©¡hl&uuml;k©¡y©¡ sald&yacute;lar; onlara, yaln&yacute;z m©¡n deyil, qeyri-y©¡hudil©¡rin b&uuml;t&uuml;n c©¡miyy©¡tl©¡ri d©¡ t©¡©­©¡kk&uuml;r edirl©¡r.
+ROM 16:05 Onlar&yacute;n evind©¡ki c©¡miyy©¡t©¡ d©¡ salam s&ouml;yl©¡yin. Ahayan&yacute;n M©¡sih &uuml;&ccedil;&uuml;n ilk m©¡hsulu olan sevimli qarda©­&yacute;m Epeneti salamlay&yacute;n.
+ROM 16:06 Bizim &uuml;&ccedil;&uuml;n &ccedil;ox ©¡ziyy©¡t &ccedil;©¡kmi©­ M©¡ry©¡m©¡ salam s&ouml;yl©¡yin.
+ROM 16:07 H©¡varil©¡r aras&yacute;nda ©­&ouml;hr©¡t qazanm&yacute;©­ v©¡ m©¡nd©¡n daha ©¡vv©¡l M©¡sih©¡ iman ed©¡n soyda©­lar&yacute;m v©¡ m©¡niml©¡ m©¡hbus olmu©­ Andronik©¡ v©¡ Yuniyaya salam s&ouml;yl©¡yin.
+ROM 16:08 R©¡bb©¡ aid olan sevimli qarda©­&yacute;m Ampliyata salam s&ouml;yl©¡yin.
+ROM 16:09 M©¡sih yolunda bizim ©¡m©¡kda©­&yacute;m&yacute;z olan Urban&yacute; v©¡ sevimli qarda©­&yacute;m Stahisi salamlay&yacute;n.
+ROM 16:10 M©¡sih©¡ s©¡daq©¡ti s&uuml;but edilmi©­ Apellis©¡ salam s&ouml;yl©¡yin. Aristovul ail©¡sind©¡n olanlara salam s&ouml;yl©¡yin.
+ROM 16:11 M©¡nim soyda©­&yacute;m Hirodiona salam s&ouml;yl©¡yin. Narkisin evind©¡n R©¡bb©¡ aid olanlara salam s&ouml;yl©¡yin.
+ROM 16:12 R©¡bb &uuml;&ccedil;&uuml;n z©¡hm©¡t &ccedil;©¡k©¡n Trifena v©¡ Trifosan&yacute; salamlay&yacute;n. R©¡bb &uuml;&ccedil;&uuml;n &ccedil;ox z©¡hm©¡t &ccedil;©¡kmi©­ sevimli Persisi salamlay&yacute;n.
+ROM 16:13 R©¡bbin se&ccedil;m©¡ bir qulu olan Rufusu v©¡ m©¡nim d©¡, onun da anas&yacute;n&yacute; salamlay&yacute;n.
+ROM 16:14 Asinkrit©¡, Fleqona, Hermasa, Patrovasa, Hermis©¡ v©¡ onlarla b©¡rab©¡r olan qarda©­lara salam s&ouml;yl©¡yin.
+ROM 16:15 Filoloqosa v©¡ Yulyaya, Neryusa v©¡ onun bac&yacute;s&yacute;na, Olimpasa v©¡ onlarla olan b&uuml;t&uuml;n m&uuml;q©¡dd©¡sl©¡r©¡ salam s&ouml;yl©¡yin.
+ROM 16:16 Bir-birinizi m&uuml;q©¡dd©¡s &ouml;p&uuml;©­l©¡ salamlay&yacute;n. Sizi M©¡sihin b&uuml;t&uuml;n c©¡miyy©¡tl©¡ri salamlay&yacute;rlar.
+ROM 16:17 Ey qarda©­lar&yacute;m, siz©¡ yalvar&yacute;ram ki, &ouml;yr©¡ndiyiniz t©¡'lim©¡ zidd olaraq ayr&yacute;l&yacute;qlar&yacute; v©¡ yoldan &ccedil;&yacute;xma©£&yacute; t©¡©­viq ed©¡nl©¡rd©¡n &ouml;z&uuml;n&uuml;z&uuml; qoruyun v©¡ onlardan ehtiyat edin;
+ROM 16:18 &Ccedil;&uuml;nki bel©¡ adamlar bizim R©¡bbimiz &Yacute;sa M©¡sih©¡ deyil, &ouml;z qar&yacute;nlar&yacute;na qulluq edirl©¡r; v©¡ sad©¡l&ouml;vh adamlar&yacute;n &uuml;r©¡kl©¡rini yaltaql&yacute;q v©¡ natiqlikl©¡ azd&yacute;r&yacute;rlar.
+ROM 16:19 Sizin ita©¡tiniz ham&yacute;ya b©¡llidir; bunun &uuml;&ccedil;&uuml;n m©¡n siz©¡ g&ouml;r©¡ sevinir©¡m. Amma sizin yax©­&yacute;l&yacute;q bar©¡d©¡ m&uuml;drik v©¡ pislik bar©¡d©¡ m©¡'sum olman&yacute;z&yacute; ist©¡yir©¡m.
+ROM 16:20 S&uuml;lh ver©¡n Allah is©¡ tezlikl©¡ ©­eytan&yacute; ayaqlar&yacute;n&yacute;z&yacute;n alt&yacute;nda ©¡z©¡c©¡kdir. R©¡bbimiz &Yacute;sa /M©¡sihin/ l&uuml;tf&uuml; sizinl©¡ olsun! /Amin./
+ROM 16:21 M©¡nim ©¡m©¡kda©­&yacute;m Timotey v©¡ soyda©­lar&yacute;mdan olan Luki, Yason v©¡ Sosipater siz©¡ salam g&ouml;nd©¡rirl©¡r.
+ROM 16:22 Bu m©¡ktubu yaz&yacute;ya ke&ccedil;ir©¡n m©¡n Terti d©¡, sizi R©¡bb©¡ aid birisi kimi salamlay&yacute;ram.
+ROM 16:23 M©¡nim v©¡ b&uuml;t&uuml;n c©¡miyy©¡tin mehmandar&yacute; olan Qay&yacute;n da siz©¡ salam&yacute; vard&yacute;r. ¨­©¡h©¡rin x©¡zin©¡dar&yacute; olan Erast v©¡ qarda©­&yacute;m&yacute;z Kvartus siz©¡ salam g&ouml;nd©¡rirl©¡r. /
+ROM 16:24 Bizim R©¡bbimiz &Yacute;sa M©¡sihin l&uuml;tf&uuml; sizin ham&yacute;n&yacute;zla olsun. Amin./

@@ -1,0 +1,5 @@
+1_utext2atext 0_new/FTXT_LINE.txt ../htmlfile/FTXT_LINE.txt
+1_utext2atext 0_new/HEAD_hb.txt ../htmlfile/HEAD_hb.txt
+1_utext2atext 0_new/SEARCH_FORM.txt ../htmlfile/SEARCH_FORM.txt
+1_utext2atext 0_new/TAIL_hb.txt ../htmlfile/TAIL_hb.txt
+1_utext2atext 0_new/helpmsg.txt ../htmlfile/helpmsg.txt

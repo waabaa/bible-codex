@@ -1,0 +1,497 @@
+\id DAN Daniel Azerbaijani 6 draft 10.02.2003
+\mt Daniel 
+\st Pey©£©¡mb©¡rin Kitaby
+\ict Giri©­
+\ip <<Daniel Pey©£©¡mb©¡rin Kitaby>> Y©¡hudi xalqynyn Babil v©¡ Fars imperatorluqlarynyn hakimiyy©¡ti altynda oldu©£u dovrd©¡n b©¡hs edir. 
+\ip Kitab iki ©¡sas hiss©¡y©¡ bolunur. Ylk hiss©¡d©¡ Daniel v©¡ onunla birg©¡ ©¡sir olan uc g©¡nc soyda©­ynyn hekay©¡ti n©¡ql edilir. Onlar Allaha e'tibar edib ita©¡tkar olmaqla du©­m©¡nl©¡rin©¡ qalib g©¡lirl©¡r. Ykinci hiss©¡d©¡ is©¡ Danielin goruntul©¡ri t©¡svir olunur. R©¡mzl©¡r ©­©¡klind©¡ Babild©¡n ba©­layaraq bir nec©¡ imperatorlu©£un u©£uru v©¡ suqutu, zulmkaryn m©¡hv olmasy v©¡ Allah xalqynyn q©¡l©¡b©¡si bar©¡d©¡ dany©­ylyr. 
+\ich Kitabyn m©¡zmunu:
+\io2 Daniel v©¡ onun dostlary 1:1-6:28
+\io2 Danielin goruntul©¡ri 7:1-12:13
+\io3 Dord heyvan 7:1-28
+\io3 Qoc v©¡ t©¡k©¡ 8:1-9:27
+\io3 S©¡mavi m©¡l©¡k 10:1-11:45
+\io3 Axyr zaman 12:1-13
+\ine
+\c 1
+\s Daniel v©¡ onun yolda©­lary Babil sarayynda
+\p
+\v 1 Y©¡huda pad©­ahy Yehoyaqimin pad©­ahly©£ynyn ucuncu ilind©¡ Babil pad©­ahy Navuxodonosor Yerus©¡lim©¡ hucum edib orany muhasir©¡y©¡ aldy.
+\v 2 Xudav©¡nd Y©¡huda pad©­ahy Yehoyaqimi v©¡ Allah m©¡'b©¡dinin ©¡©­yalaryndan bir hiss©¡sini ona t©¡slim etdi. Navuxodonosor onlary ¨­inar torpa©£yna, oz allahynyn m©¡'b©¡din©¡ apardy v©¡ ©¡©­yalary h©¡min m©¡'b©¡din x©¡zin©¡sin©¡ qoydu.
+\p
+\v 3 Pad©­ah h©¡r©¡ma©£alar r©¡isi A©­penaza ©¡mr etdi ki, pad©­ah n©¡slind©¡n v©¡ zad©¡ganlardan olan Ysraillil©¡rd©¡n
+\v 4 b©¡d©¡nl©¡rind©¡ qusur olmayan, yara©­yqly, h©¡r elmd©¡n x©¡b©¡rdar, bilikli, d©¡rrak©¡li, sarayda pad©­aha xidm©¡t etm©¡y©¡ layiq olan cavanlar sec©¡r©¡k onlara Xaldeylil©¡rin dilini v©¡ ©¡d©¡biyyatyny oyr©¡tsin.
+\v 5 Pad©­ah onlara ozunun yediyi yem©¡kl©¡rd©¡n v©¡ icdiyi ©­©¡rabdan gund©¡lik yem©¡k payy t©¡'yin etdi ki, uc il onlara t©¡rbiy©¡ versinl©¡r v©¡ sonra is©¡ pad©­ahyn xidm©¡tin©¡ g©¡tirsinl©¡r.
+\v 6 Onlaryn arasynda Y©¡huda n©¡slind©¡n olan Daniel, Xananya, Mi©­ael v©¡ Azarya var idi.
+\v 7 H©¡r©¡ma©£alar r©¡isi onlara yeni ad qoydu: Danieli Belte©­assar, Xananyany ¨­adrak, Mi©­aeli Me©­ak v©¡ Azaryany Aved-Neqo adlandyrdy.
+\p
+\v 8 Daniel q©¡rara aldy ki, pad©­ahyn yediyi yem©¡kl©¡rl©¡ v©¡ icdiyi ©­©¡rabla ozunu murdar etm©¡sin. Buna gor©¡ d©¡ ozunu murdar etm©¡m©¡k ucun h©¡r©¡ma©£alar r©¡isin©¡ muraci©¡t etdi.
+\v 9 Allah h©¡r©¡ma©£alar r©¡isinin gozund©¡ Daniel©¡ lutf v©¡ r©¡©£b©¡t qazandyrdy.
+\v 10 H©¡r©¡ma©£alar r©¡isi Daniel©¡ dedi: <<Sizin yeyib-icdiyinizi t©¡'yin ed©¡n a©£am pad©­ahdan qorxuram. N©¡ ucun o sizin simanyzy h©¡mya©­ydynyz olan cavanlaryn simasyndan sol©£un gorsun? Siz bununla pad©­ahyn yanynda h©¡yatymy t©¡hluk©¡ altyna qoyursunuz>>.
+\v 11 Daniel ozu, Xananya, Mi©­ael v©¡ Azaryanyn uz©¡rin©¡ h©¡r©¡ma©£alar r©¡isinin qoydu©£u m©¡'mura dedi:
+\v 12 <<G©¡l qullaryny on gun ©¡rzind©¡ yoxla. Qoy biz©¡ yem©¡k ucun goy©¡rti, icm©¡k ucun su versinl©¡r.
+\v 13 Sonra is©¡ s©¡nin huzurunda h©¡m bizim uzumuz©¡, h©¡m d©¡ pad©­ah yem©¡kl©¡rind©¡n yey©¡n cavanlaryn uzun©¡ baxsynlar. Bunu gor©¡nd©¡n sonra qullarynla nec©¡ ist©¡y©¡rs©¡n, el©¡ d©¡ r©¡ftar ed©¡rs©¡n>>.
+\v 14 M©¡'mur bu m©¡s©¡l©¡d©¡ cavanlaryn sozun©¡ qulaq asdy v©¡ onlary on gun yoxlady.
+\v 15 On gun sonra onlaryn simasy pad©­ah yem©¡kl©¡rind©¡n yey©¡n ba©­qa cavanlaryn simasyndan daha goz©¡l gorundu v©¡ onlar b©¡d©¡nc©¡ daha dol©£un idil©¡r.
+\v 16 Onda m©¡'mur cavanlaryn yem©¡yini v©¡ ic©¡c©¡kl©¡ri ©­©¡raby goturub onlara goy©¡rti verdi.
+\p
+\v 17 Allah bu dord g©¡nc©¡ h©¡r cur ©¡d©¡biyyaty v©¡ elmi oyr©¡nm©¡k ucun bilik v©¡ d©¡rrak©¡ verdi. Daniel is©¡ h©¡r cur goruntul©¡ri v©¡ yuxulary yozma©£y bacaryrdy.
+\v 18 Onlaryn g©¡tirilm©¡si ucun pad©­ahyn ©¡mr etdiyi gun catanda h©¡r©¡ma©£alar r©¡isi onlary Navuxodonosorun huzuruna g©¡tirdi.
+\v 19 Pad©­ah onlarla dany©­dy v©¡ hamynyn arasynda Daniel, Xananya, Mi©­ael v©¡ Azarya kimisi tapylmady. Onlar pad©­ahyn huzurunda xidm©¡t©¡ qoyuldular.
+\v 20 Pad©­ah onlardan h©¡r cur elm v©¡ bilik bar©¡d©¡ soru©­anda gordu ki, bunlar olk©¡sind©¡ki sehrbazlaryn v©¡ ruhca©£yranlaryn hamysyndan on qat ustundur.
+\v 21 Daniel pad©­ah Kirin hokmranly©£ynyn birinci ilin©¡ q©¡d©¡r orada qaldy.
+\c 2
+\s Navuxodonosorun yuxusu
+\p
+\v 1 Navuxodonosor pad©­ahly©£ynyn ikinci ilind©¡ bir yuxu gordu, buna gor©¡ ur©¡yi syxyldy v©¡ yuxusu qacdy.
+\v 2 Pad©­ah ©¡mr etdi ki, yuxusunu yozmaq ucun onun yanyna sehrbazlar, ruhca©£yranlar, cadug©¡rl©¡r v©¡ mun©¡cciml©¡r ca©£yrylsyn. Onlar g©¡lib pad©­ahyn huzurunda dayandylar.
+\v 3 Pad©­ah onlara dedi: <<Bir yuxu gormu©­©¡m v©¡ ur©¡yim syxylyr. Yst©¡yir©¡m ki, bu yuxunun yozumunu bilim>>.
+\v 4 Mun©¡cciml©¡r Arami dilind©¡ pad©­aha dedil©¡r|fn: <<Pad©­ah sa©£ olsun, yuxunu bu qullaryna dany©­, biz d©¡ onu yozaq>>.
+\f 2:4--7:28-©¡ q©¡d©¡r m©¡tn arami dilind©¡ yazylmy©­dyr. 
+\v 5 Pad©­ah mun©¡cciml©¡r©¡ cavab verdi: <<M©¡n bel©¡ q©¡rara g©¡lmi©­©¡m: ©¡g©¡r siz m©¡n©¡ h©¡m yuxunu, h©¡m d©¡ yozumunu soyl©¡m©¡s©¡niz, parca-parca edil©¡c©¡ksiniz v©¡ evl©¡riniz d©¡ viran edil©¡c©¡k.
+\v 6 ¨¡g©¡r yuxunu v©¡ yozumunu soyl©¡s©¡niz, m©¡nd©¡n h©¡diyy©¡l©¡r, mukafatlar v©¡ boyuk horm©¡t gor©¡c©¡ksiniz. Yndi is©¡ m©¡n©¡ yuxunu v©¡ yozumunu soyl©¡yin>>.
+\v 7 Onlar yen©¡ cavab verdil©¡r: <<Pad©­ah yuxunu bu qullaryna dany©­syn, biz d©¡ onu yozaq>>.
+\v 8 Pad©­ah cavab verdi: <<Y©¡qin bilir©¡m ki, siz vaxt qazanmaq ist©¡yirsiniz, cunki gorursunuz ki, m©¡nim q©¡rarym q©¡tidir.
+\v 9 ¨¡g©¡r yuxunu m©¡n©¡ soyl©¡m©¡s©¡niz, sizin ucun yalnyz bir c©¡za olacaq. Siz m©¡n©¡ yalan v©¡ uydurma sozl©¡r dem©¡k ucun sozl©¡©­misiniz ki, b©¡lk©¡ v©¡ziyy©¡t d©¡yi©­di. Yndi is©¡ m©¡n©¡ yuxunu soyl©¡yin, onda bil©¡r©¡m ki, siz onu yozma©£a qadirsiniz>>.
+\v 10 Mun©¡cciml©¡r pad©­aha cavab verdil©¡r: <<Yer uzund©¡ pad©­ahyn t©¡l©¡bini yerin©¡ yetir©¡ bil©¡n adam yoxdur. ¨¡n ©¡z©¡m©¡tli v©¡ qudr©¡tli pad©­ah da bir sehrbazdan, ruhca©£yrandan yaxud mun©¡ccimd©¡n bel©¡ bir ©­ey ist©¡m©¡mi©­dir.
+\v 11 Pad©­ahyn ist©¡diyi ©­ey el©¡ c©¡tindir ki, allahlardan ba©­qa hec k©¡s bunu pad©­aha a©­kar ed©¡ bilm©¡z; onlaryn da m©¡sk©¡ni insanlar arasynda deyil>>.
+\v 12 Pad©­ah bu soz©¡ ozund©¡n cyxyb b©¡rk q©¡z©¡bl©¡ndi v©¡ ©¡mr etdi ki, butun Babil mudrikl©¡rini m©¡hv etsinl©¡r.
+\v 13 Mudrikl©¡ri oldurm©¡k bar©¡d©¡ ©¡mr cyxanda Danieli v©¡ onun yolda©­laryny oldurm©¡k ucun axtardylar.
+\p
+\v 14 O zaman Daniel Babil mudrikl©¡rini oldurm©¡y©¡ ged©¡n pad©­ahyn ke©­ikcil©¡r r©¡isi Aryokla mudriklik v©¡ n©¡zak©¡tl©¡ dany©­dy.
+\v 15 O, pad©­ahyn h©¡rbi r©¡isi olan Aryokdan soru©­du: <<Niy©¡ pad©­ah bel©¡ s©¡rt f©¡rman verib?>> Onda Aryok ©¡hvalaty Daniel©¡ dany©­dy.
+\v 16 Daniel ic©¡ri girib pad©­ahdan xahi©­ etdi ki, yuxunun yozumunu pad©­aha bildirm©¡k ucun ona vaxt versin.
+\p
+\v 17 Daniel oz evin©¡ qayydyb ©¡hvalaty dostlary Xananya, Mi©­ael v©¡ Azaryaya dany©­dy,
+\v 18 ta ki bu sirr bar©¡d©¡ goyl©¡rin Allahyndan m©¡rh©¡m©¡t dil©¡sinl©¡r v©¡ Daniell©¡ onun yolda©­lary ba©­qa Babil mudrikl©¡ri il©¡ birg©¡ m©¡hv olmasynlar.
+\v 19 O zaman bu sirr Daniel©¡ gec©¡ g©¡l©¡n goruntud©¡ a©­kar oldu, buna gor©¡ d©¡ Daniel goyl©¡rin Allahyna ©­ukur etdi.
+\p
+\v 20 Daniel dedi: <<Allahyn ady ©¡b©¡di olaraq izz©¡tl©¡nsin! Cunki hikm©¡t v©¡ qudr©¡t Ona m©¡xsusdur.
+\v 21 Vaxty v©¡ dovru d©¡yi©­dir©¡n Odur. O, pad©­ahlary taxtdan salar v©¡ taxta qoyar, mudrikl©¡r©¡ hikm©¡t, aqill©¡r©¡ a©£yl ver©¡r.
+\v 22 D©¡rin v©¡ gizli sirl©¡ri O acar, qaranlyqda qalany O bil©¡r. Y©­yqla ©¡hat©¡ olunan Odur.
+\v 23 Ey atalarymyn Allahy, S©¡n©¡ ©­ukur v©¡ h©¡md olsun ki, m©¡n©¡ hikm©¡t v©¡ qudr©¡t verdin, S©¡nd©¡n dil©¡diyimiz ©­eyi m©¡n©¡ a©­kar etdin. Bel©¡c©¡ pad©­ahyn m©¡s©¡l©¡sini biz©¡ bildirdin>>.
+\s Danielin yuxunu yozmasy
+\p
+\v 24 Bundan sonra Daniel Babil mudrikl©¡rini oldurm©¡k ucun pad©­ahyn t©¡'yin etdiyi Aryokun yanyna g©¡lib ona dedi: <<Babil mudrikl©¡rini oldurm©¡. M©¡ni pad©­ahyn yanyna apar, yuxusunu yozum>>.
+\v 25 Onda Aryok Danieli tez pad©­ahyn yanyna g©¡tirib ona dedi: <<M©¡n surgun olunmu©­ Y©¡hudalylar arasyndan pad©­aha yuxunu yoza bil©¡n bir adam tapdym>>.
+\v 26 Pad©­ah Belte©­assar adlanan Danield©¡n soru©­du: <<Gorduyum yuxunu v©¡ yozumunu m©¡n©¡ soyl©¡y©¡ bil©¡rs©¡nmi?>>
+\v 27 Daniel pad©­ahyn onund©¡ cavab verdi: <<Pad©­ahyn soru©­du©£u sirri mudrikl©¡r, ruhca©£yranlar, sehrbazlar v©¡ ©¡lam©¡t baxycylary ona aca bilm©¡zl©¡r.
+\v 28 Ancaq goyl©¡rd©¡ sirl©¡ri acan bir Allah var v©¡ g©¡l©¡c©¡kd©¡ n©¡ olaca©£yny pad©­ah Navuxodonosora O bildirdi. Yatark©¡n gorduyun yuxu v©¡ goruntu bel©¡ idi:
+\p
+\v 29 Ey pad©­ah, s©¡n oz yata©£ynda du©­unurdun ki, bundan sonra n©¡ olacaq? Sirl©¡ri Acan da n©¡ olaca©£yny s©¡n©¡ gost©¡rdi.
+\v 30 M©¡n©¡ bu sirr ba©­qa adamlardan mudrik oldu©£um ucun acylmady, yalnyz yuxu pad©­aha bildirilsin v©¡ s©¡n d©¡ oz ur©¡yinin du©­unc©¡l©¡rini bil©¡s©¡n dey©¡ bu sirr m©¡n©¡ acyldy.
+\p
+\v 31 Ey pad©­ah, s©¡n yuxuda boyuk bir heyk©¡l gormus©¡n. N©¡h©¡ng v©¡ cox parlaq olan bu heyk©¡l s©¡nin onund©¡ dururdu, onun gorunu©­u qorxunc idi.
+\v 32 Bu heyk©¡lin ba©­y xalis qyzyldan, sin©¡si v©¡ qollary gumu©­d©¡n, qarny v©¡ budlary tuncdan idi.
+\v 33 Baldyrlary d©¡mird©¡n, ayaqlarynyn bir hiss©¡si d©¡mird©¡n, bir hiss©¡si is©¡ gild©¡n idi.
+\v 34 S©¡n baxdy©£yn zaman ©¡l d©¡ym©¡d©¡n bir da©­ yerind©¡n qoparyldy, heyk©¡lin d©¡mir v©¡ gil ayaqlaryndan vurub onlary parca-parca etdi.
+\v 35 O zaman d©¡mir, gil, tunc, gumu©­ v©¡ qyzyl birlikd©¡ parcalandylar v©¡ yay xyrmanlaryndaky saman kimi sovruldular. Kul©¡k onlary apardy v©¡ onlardan ©¡s©¡r-©¡lam©¡t qalmady. Heyk©¡li da©£ydan da©­ is©¡ boyuk bir da©£ oldu v©¡ butun dunyany tutdu.
+\p
+\v 36 Yuxu budur. Yndi is©¡ pad©­ahyn onund©¡ onu yozaq.
+\v 37 Ey pad©­ah, s©¡n ©­ah©¡n©­ahsan. Goyl©¡rin Allahy pad©­ahly©£y, quvv©¡ti, qudr©¡ti v©¡ izz©¡ti s©¡n©¡ vermi©­dir.
+\v 38 O h©¡r yerd©¡ ya©­ayan b©¡©­©¡r ovladlaryny, heyvanlary v©¡ qu©­lary ixtiyaryna verm©¡kl©¡ s©¡ni onlara hokmdar etmi©­dir. Qyzyldan olan ba©­ s©¡ns©¡n!
+\v 39 Sonra s©¡nd©¡n a©­a©£y s©¡viyy©¡d©¡ olan ba©­qa pad©­ahlyq yaranacaq. Ondan sonra is©¡ tuncdan olan, butun dunyaya hokmranlyq ed©¡n ucuncu bir pad©­ahlyq olacaq.
+\v 40 Dorduncu pad©­ahlyq is©¡ d©¡mir kimi mohk©¡m olacaq, cunki d©¡mir h©¡r ©­eyi qyryb da©£ytdy©£y kimi o da ba©­qalaryny h©¡r ©­eyi ©¡z©¡n d©¡mir t©¡k qyryb ©¡z©¡c©¡k.
+\v 41 Ayaqlaryn v©¡ barmaqlaryn bir hiss©¡sinin duluscu gilind©¡n, bir hiss©¡sinin is©¡ d©¡mird©¡n oldu©£unu gorm©¡yinin m©¡'nasy budur ki, o bolunmu©­ pad©­ahlyq olacaq. Onda bir q©¡d©¡r d©¡mir mohk©¡mliyi qalacaq, nec©¡ ki s©¡n d©¡miri duluscu gili il©¡ qary©­yq gormus©¡n.
+\v 42 Ayaq barmaqlarynyn bir hiss©¡si d©¡mird©¡n, bir hiss©¡si gild©¡n oldu©£u kimi bu pad©­ahly©£yn da bir hiss©¡si mohk©¡m, bir hiss©¡si kovr©¡k olacaq.
+\v 43 D©¡miri duluscu gili il©¡ qary©­yq gorduyunun m©¡'nasy budur ki, onlar muxt©¡lif insan n©¡sill©¡ri vasit©¡sil©¡ bir-birl©¡ri il©¡ qary©­acaqlar, ancaq d©¡mir gill©¡ birl©¡©­m©¡diyi kimi onlar da bir-birl©¡ri il©¡ birl©¡©­m©¡y©¡c©¡kl©¡r.
+\p
+\v 44 O pad©­ahlaryn dovrund©¡ goyl©¡rin Allahy hec vaxt da©£ylmayan bir pad©­ahlyq quracaq v©¡ bu pad©­ahlyq ba©­qa xalqyn ©¡lin©¡ kecm©¡y©¡c©¡k. O butun ©¡vv©¡lki pad©­ahlyqlary ©¡zib da©£ydacaq, ozu is©¡ ©¡b©¡di qalacaq.
+\v 45 S©¡n gordun ki, da©£dan bir da©­ ©¡l d©¡ym©¡d©¡n qoparyldy, d©¡miri, tuncu, gili, gumu©­u v©¡ qyzyly parca-parca etdi. Bel©¡c©¡ boyuk Allah bundan sonra n©¡ olaca©£yny pad©­aha bildirmi©­dir. Bu yuxu do©£rudur v©¡ onun yozumu da e'tibarlydyr>>.
+\p
+\v 46 O zaman pad©­ah Navuxodonosor uzust©¡ du©­ub Daniel©¡ s©¡cd©¡ etdi, onun ucun t©¡qdim g©¡tirm©¡yi v©¡ buxur yandyrma©£y ©¡mr etdi.
+\v 47 Pad©­ah Daniel©¡ dedi: <<Yndi ki s©¡n bu sirri aca bildin, h©¡qiq©¡t©¡n, sizin Allahynyz allahlaryn Allahy v©¡ pad©­ahlaryn A©£asydyr, sirl©¡ri acan da Odur>>.
+\v 48 Bundan sonra pad©­ah Danieli yuks©¡k v©¡zif©¡y©¡ qoydu v©¡ ona coxlu qiym©¡tli h©¡diyy©¡ verdi. Onu Babil vilay©¡tinin ba©­cysy v©¡ butun Babil mudrikl©¡rinin ba©­ r©¡isi t©¡'yin etdi.
+\v 49 Daniel pad©­ahdan xahi©­ etdi, o da ¨­adraky, Me©­aky v©¡ Aved-Neqonu Babil vilay©¡tin©¡ m©¡'mur qoydu. Daniel is©¡ pad©­ah sarayynda qaldy.
+\c 3
+\s Qyzyl but v©¡ odlu soba
+\p
+\v 1 Pad©­ah Navuxodonosor bir qyzyl heyk©¡l duz©¡ltdi; onun hundurluyu altmy©­ qulac, eni alty qulac idi. Onu Babil vilay©¡tind©¡ olan Dura colund©¡ qoydu.
+\v 2 Sonra pad©­ah Navuxodonosor cani©­inl©¡ri, ©¡mirl©¡ri, valil©¡ri, mu©­avirl©¡ri, x©¡zin©¡darlary, hakiml©¡ri, v©¡kill©¡ri, xulas©¡, butun vilay©¡tl©¡rin m©¡'murlaryny toplamaq ucun x©¡b©¡r gond©¡rdi ki, qoydu©£u heyk©¡lin h©¡sretm©¡ m©¡rasimin©¡ g©¡lsinl©¡r.
+\v 3 O zaman pad©­ah Navuxodonosorun qoydu©£u heyk©¡lin h©¡sretm©¡ m©¡rasimin©¡ cani©­inl©¡r, ©¡mirl©¡r, valil©¡r, mu©­avirl©¡r, x©¡zin©¡darlar, hakiml©¡r, v©¡kill©¡r, xulas©¡, butun vilay©¡tl©¡rin m©¡'murlary topla©­dylar.
+\v 4 Carcy ucadan elan etdi: <<Ey muxt©¡lif xalqlara, mill©¡tl©¡r©¡ v©¡ dill©¡r©¡ m©¡nsub adamlar, siz©¡ ©¡mr olunur ki,
+\v 5 buynuz, zurna, rubab, arfa, s©¡ntur, tuluq zurnasy v©¡ h©¡r cur musiqi al©¡tl©¡rinin s©¡sini e©­id©¡n vaxt yer©¡ ©¡yilib pad©­ah Navuxodonosorun qoydu©£u qyzyl heyk©¡l©¡ s©¡cd©¡ ed©¡siniz.
+\v 6 Kim yer©¡ ©¡yilib s©¡cd©¡ etm©¡s©¡, o saat odla qyzmy©­ sobanyn icin©¡ atylacaq>>.
+\v 7 Bel©¡likl©¡, butun xalqlara, mill©¡tl©¡r©¡ v©¡ dill©¡r©¡ m©¡nsub adamlar buynuz, zurna, rubab, arfa, s©¡ntur, tuluq zurnasy v©¡ h©¡r cur musiqi al©¡tl©¡rinin s©¡sini e©­id©¡n zaman yer©¡ ©¡yilib pad©­ah Navuxodonosorun qoydu©£u qyzyl heyk©¡l©¡ s©¡cd©¡ etdil©¡r.
+\p
+\v 8 El©¡ bu vaxt b©¡'zi mun©¡cciml©¡r Y©¡hudil©¡ri ittiham etdil©¡r.
+\v 9 Onlar pad©­ah Navuxodonosora dedil©¡r: <<Qoy pad©­ah h©¡mi©­©¡ sa©£ olsun,
+\v 10 s©¡n ©¡mr etmis©¡n ki, buynuz, zurna, rubab, arfa, s©¡ntur, tuluq zurnasy v©¡ h©¡r cur musiqi al©¡tl©¡rinin s©¡sini e©­id©¡n h©¡r k©¡s yer©¡ ©¡yilib qyzyl heyk©¡l©¡ s©¡cd©¡ etsin.
+\v 11 Kim yer©¡ ©¡yilib s©¡cd©¡ etm©¡s©¡, odla qyzmy©­ sobanyn icin©¡ atylacaq.
+\v 12 S©¡nin Babil vilay©¡tin©¡ m©¡'mur qoydu©£un ¨­adrak, Me©­ak v©¡ Aved-Neqo adly Y©¡hudil©¡r var. Ey pad©­ah, bu adamlar s©¡n©¡ ita©¡t etmir, s©¡nin allahlaryna xidm©¡t etmir v©¡ qoydu©£un qyzyl heyk©¡l©¡ s©¡cd©¡ etmirl©¡r>>.
+\p
+\v 13 O zaman Navuxodonosor qyz©£yn q©¡z©¡bl©¡ ©¡mr etdi ki, ¨­adraky, Me©­aky v©¡ Aved-Neqonu g©¡tirsinl©¡r. Bu adamlar pad©­ahyn huzuruna g©¡tirildi.
+\v 14 Navuxodonosor onlara dedi: <<Ey ¨­adrak, Me©­ak v©¡ Aved-Neqo, bu do©£rudur ki, siz m©¡nim allahlaryma qulluq etmirsiniz? M©¡nim qoydu©£um qyzyl heyk©¡l©¡ s©¡cd©¡ etmirsiniz?
+\v 15 Yax©­y olar ki, indi buynuz, zurna, rubab, arfa, s©¡ntur, tuluq zurnasy v©¡ h©¡r cur musiqi al©¡tl©¡rinin s©¡sini e©­id©¡n zaman yer©¡ ©¡yilib duz©¡ltdiyim heyk©¡l©¡ s©¡cd©¡ ed©¡siniz. ¨¡g©¡r s©¡cd©¡ etm©¡s©¡niz, o saat odla qyzmy©­ sobaya atylacaqsynyz. O zaman sizi hansy allah m©¡nim ©¡limd©¡n qurtara bil©¡r?>>
+\v 16 ¨­adrak, Me©­ak v©¡ Aved-Neqo pad©­aha cavab verdil©¡r: << Ey Navuxodonosor, bizim bu i©­ ucun s©¡nin onund©¡ ozumuzu mudafi©¡ etm©¡yimiz©¡ ehtiyac yoxdur.
+\v 17 Ey pad©­ah, ©¡g©¡r bel©¡ olsa, qulluq etdiyimiz Allahymyz bizi odla qyzmy©­ sobadan xilas etm©¡y©¡ qadirdir v©¡ s©¡nin d©¡ ©¡lind©¡n qurtaracaq.
+\v 18 S©¡n©¡ m©¡'lum olsun ki, ey pad©­ah, ©¡g©¡r bel©¡ olmasa da, biz s©¡nin allahlaryna qulluq ed©¡n deyilik v©¡ s©¡nin qoydu©£un qyzyl heyk©¡l©¡ d©¡ s©¡cd©¡ etm©¡y©¡c©¡yik>>.
+\p
+\v 19 O zaman Navuxodonosor b©¡rk q©¡z©¡bl©¡ndi v©¡ ¨­adraka, Me©­aka, Aved-Neqoya qar©­y simasy d©¡yi©­di. O ©¡mr etdi ki, sobany ad©¡t©¡n qyzdyrdyqlaryndan yeddi d©¡f©¡ artyq qyzdyrsynlar.
+\v 20 Ordusunun ©¡n guclu ©¡sg©¡rl©¡rin©¡ ©¡mr etdi ki, ¨­adrakyn, Me©­akyn v©¡ Aved-Neqonun ©¡l-qolunu ba©£layyb onlary odla qyzmy©­ sobaya atsynlar.
+\v 21 Onda ©¡yinl©¡rind©¡ cubb©¡, ©­alvar, calma v©¡ ba©­qa paltarlar olan bu adamlaryn ©¡l-qolunu ba©£ladylar v©¡ odla qyzmy©­ sobaya atdylar.
+\v 22 Pad©­ahyn ©¡mri q©¡ti idi. Soba h©¡ddind©¡n artyq qyzdyryldy©£y ucun alovun dill©¡ri ¨­adraky, Me©­aky v©¡ Aved-Neqonu oda atan adamlary oldurdu.
+\v 23 Bu uc n©¡f©¡r -- ¨­adrak, Me©­ak v©¡ Aved-Neqo is©¡ ©¡l-qollary ba©£lanmy©­ halda odla qyzmy©­ sobanyn icin©¡ yyxyldylar.
+\p
+\v 24 O zaman pad©­ah Navuxodonosor heyr©¡t©¡ g©¡lib tez aya©£a qalxdy v©¡ oz mu©­avirl©¡rin©¡ dedi: <<Biz uc n©¡f©¡r ©¡l-qolu ba©£lanmy©­ adamy oda atmadyqmy?>> Onlar cavabynda pad©­aha dedil©¡r: <<Do©£rudur, ey pad©­ah!>>
+\v 25 O dedi: <<Budur, m©¡n odun icind©¡ ©¡l-qolu ba©£lanmamy©­ dord n©¡f©¡rin g©¡zdiyini gorur©¡m v©¡ onlara hec n©¡ olmur. Onlardan dorduncusu allahlaryn o©£luna b©¡nz©¡yir>>.
+\v 26 O zaman Navuxodonosor odla qyzmy©­ sobanyn astanasyna yaxynla©­dy v©¡ s©¡sl©¡yib dedi: <<Ey uca Allahyn qullary ¨­adrak, Me©­ak v©¡ Aved-Neqo! Cyxyn v©¡ buraya g©¡lin>>. Onda ¨­adrak, Me©­ak v©¡ Aved-Neqo odun icind©¡n cyxdylar.
+\v 27 ¨¡trafa topla©­my©­ cani©­inl©¡r, ©¡mirl©¡r, valil©¡r v©¡ pad©­ahyn mu©­avirl©¡ri gordul©¡r ki, od bu adamlaryn b©¡d©¡nin©¡ hec bir z©¡r©¡r vurmayyb: n©¡ onlaryn saclary yanmy©­, n©¡ d©¡ paltarlary d©¡yi©­mi©­di, h©¡tta odun hisi d©¡ onlara hopmamy©­dy.
+\p
+\v 28 Onda Navuxodonosor dedi: <<¨­adrakyn, Me©­akyn v©¡ Aved-Neqonun Allahyna ©­ukur olsun ki, Oz m©¡l©¡yini gond©¡rib Ona arxalanan qullaryny xilas etdi. Onlar pad©­ahyn ©¡mrin©¡ qar©­y cyxyb ozl©¡rini qurban verm©¡k ist©¡dil©¡r ki, ozl©¡rinin Allahyndan ba©­qa bir allaha qulluq yaxud s©¡cd©¡ etm©¡sinl©¡r.
+\v 29 M©¡n f©¡rman verir©¡m ki, ¨­adrakyn, Me©­akyn v©¡ Aved-Neqonun Allahyna kufr ed©¡n h©¡r xalqa, mill©¡t©¡ v©¡ dil©¡ m©¡nsub olan adam parca-parca edil©¡c©¡k v©¡ onlaryn evl©¡ri zibilliy©¡ cevril©¡c©¡k, cunki bu cur xilas ed©¡n ba©­qa bir allah yoxdur>>.
+\v 30 O zaman pad©­ah Babil vilay©¡tind©¡ ¨­adrakyn, Me©­akyn v©¡ Aved-Neqonun v©¡zif©¡l©¡rini yuks©¡ltdi.
+\c 4
+\p
+\v 1 Pad©­ah Navuxodonosor butun dunyada ya©­ayan xalqlara, mill©¡tl©¡r©¡ v©¡ dill©¡r©¡ m©¡nsub adamlara muraci©¡t etdi: <<Sulhunuz bol olsun!
+\v 2 M©¡sl©¡h©¡t bildim ki, ©¡n uca Allahyn m©¡nim ucun etdiyi ©¡lam©¡tl©¡ri v©¡ mo'cuz©¡l©¡ri siz©¡ elan edim.
+\v 3 Onun ©¡lam©¡tl©¡ri nec©¡ d©¡ boyukdur, Onun mo'cuz©¡l©¡ri nec©¡ d©¡ qudr©¡tlidir! Onun pad©­ahly©£y ©¡b©¡di pad©­ahlyqdyr, Onun hokmranly©£y n©¡sild©¡n-n©¡sl©¡ qalacaq>>.
+\s Navuxodonosorun ikinci yuxusu
+\p
+\v 4 M©¡n Navuxodonosor oz evimd©¡ -- sarayymda rahat v©¡ naz-ne'm©¡t icind©¡ ya©­ayyrdym.
+\v 5 Ancaq bir gun m©¡ni qorxudan bir yuxu gordum. Yatark©¡n du©­unc©¡l©¡rim v©¡ gorduyum goruntul©¡r m©¡ni vahim©¡y©¡ saldy.
+\v 6 Ona gor©¡ d©¡ ©¡mr etdim ki, yuxunu yozmaq ucun butun Babil mudrikl©¡rini huzuruma ca©£yrsynlar.
+\v 7 Onda sehrbazlar, ruhca©£yranlar, mun©¡cciml©¡r v©¡ ©¡lam©¡t baxycylary g©¡ldil©¡r. M©¡n yuxumu dany©­dym, ancaq onlar yuxunu yoza bilm©¡dil©¡r.
+\v 8 N©¡hay©¡t, allahymyn ady il©¡ Belte©­assar adlanan v©¡ muq©¡dd©¡s allahlaryn ruhuna malik olan Daniel huzuruma g©¡ldi. M©¡n yuxumu ona dany©­araq dedim:
+\p
+\v 9 <<Ey sehrbazlaryn ©¡n boyuyu Belte©­assar! Bilir©¡m ki, s©¡nd©¡ muq©¡dd©¡s allahlaryn ruhu var v©¡ s©¡nin ucun h©¡r hansy bir sirri acmaq c©¡tin deyil. Yndi yuxuda gorduyum goruntul©¡ri v©¡ onlaryn yozumunu m©¡n©¡ soyl©¡.
+\v 10 Yatark©¡n bel©¡ yuxu gormu©­dum: dunyanyn ortasynda cox hundur bir a©£ac var idi.
+\v 11 A©£ac o q©¡d©¡r boyudu v©¡ mohk©¡ml©¡ndi ki, ba©­y goyl©¡r©¡ catdy. O, dunyanyn h©¡r t©¡r©¡find©¡n gorunurdu.
+\v 12 Onun goz©¡l yarpaqlary v©¡ coxlu meyv©¡l©¡ri var idi, ustund©¡ h©¡r k©¡s ucun qida var idi. A©£acyn altynda col heyvanlary kolg©¡ tapyr, budaqlarynda qu©­lar yuva salyr v©¡ butun canly m©¡xluqlar onunla qidalanyrdy.
+\p
+\v 13 Yatark©¡n yuxumda gordum ki, goyl©¡rd©¡n qoruyucu, muq©¡dd©¡s bir m©¡l©¡k endi.
+\v 14 O ucadan elan edib dedi: <Bu a©£acy k©¡sin, budaqlaryny qyryn, yarpaqlaryny yolun v©¡ meyv©¡sini s©¡p©¡l©¡yin. Qoy heyvanlar onun altyndan, qu©­lar is©¡ budaqlaryndan qacsynlar.
+\v 15 Ancaq kotuyu il©¡ kokl©¡rini d©¡mir v©¡ tuncla c©¡nb©¡rl©¡yib torpa©£yn icind©¡, col otlary arasynda saxlayyn. Qoy o, goyl©¡rin ©­ehi il©¡ islansyn v©¡ heyvanlarla birg©¡ yerin otu il©¡ qidalansyn.
+\v 16 Onun insan a©£ly ©¡lind©¡n alynsyn v©¡ ona heyvan a©£ly verilsin. Yeddi il kec©¡n©¡ q©¡d©¡r bel©¡ qalsyn.
+\v 17 Qoruyucu m©¡l©¡kl©¡r bel©¡ ©¡mr etmi©­ v©¡ muq©¡dd©¡s m©¡l©¡kl©¡r bel©¡ q©¡rara g©¡lmi©­l©¡r ki, indi ya©­ayanlar bunu bilsinl©¡r: insan pad©­ahlyqlary uz©¡rind©¡ Allah-Taala hokmranlyq edir, pad©­ahly©£y kim©¡ ist©¡yir, ona verir v©¡ insanlar arasynda ©¡n a©­a©£y olany onlara ba©­cy qoyur>>.
+\p
+\v 18 M©¡n pad©­ah Navuxodonosor bel©¡ bir yuxu gordum. Ey Belte©­assar, s©¡n bu yuxunu yoz, cunki pad©­ahly©£ymyn mudrik adamlaryndan hec biri bu yuxunu yoza bilmir. S©¡n is©¡ bunu ed©¡ bil©¡rs©¡n, cunki s©¡nd©¡ muq©¡dd©¡s allahlaryn ruhu var>>.
+\s Danielin yuxunu yozmasy
+\p
+\v 19 O zaman Belte©­assar adlanan Daniel bir mudd©¡t heyr©¡t icind©¡ qaldy v©¡ fikirl©¡ri onu vahim©¡y©¡ saldy. Pad©­ah bel©¡ dedi: <<Ey Belte©­assar, bu yuxu v©¡ onun yozumu s©¡ni vahim©¡y©¡ salmasyn>>. Belte©­assar cavab verdi: <<Ey a©£am, bu yuxu s©¡n©¡ nifr©¡t ed©¡nl©¡rin, onun yozumu s©¡nin du©­m©¡nl©¡rinin n©¡sibi olsun!
+\v 20 S©¡nin gorduyun boyuk v©¡ mohk©¡m olan, ba©­y goyl©¡r©¡ catan v©¡ dunyanyn h©¡r t©¡r©¡find©¡n gorun©¡n,
+\v 21 yarpaqlary goz©¡l, meyv©¡l©¡ri cox v©¡ h©¡r k©¡s ucun qidasy olan, altynda col heyvanlary kolg©¡ tapan v©¡ budaqlarynda qu©­lar yuva quran
+\v 22 a©£ac s©¡ns©¡n, ey pad©­ah. S©¡n boyuyub mohk©¡ml©¡ndin, ©¡z©¡m©¡tin artyb goyl©¡r©¡, hakimiyy©¡tin dunyanyn h©¡r t©¡r©¡fin©¡ catdy.
+\v 23 Pad©­ah gordu ki, qoruyucu, muq©¡dd©¡s bir m©¡l©¡k goyl©¡rd©¡n enib dedi: <Bu a©£acy k©¡sib xarab edin, ancaq kotuyu il©¡ kokl©¡rini d©¡mir v©¡ tuncla c©¡nb©¡rl©¡yib torpa©£yn icind©¡, col otlary arasynda saxlayyn. Qoy o, goyl©¡rin ©­ehi il©¡ islansyn v©¡ yeddi il kec©¡n©¡ q©¡d©¡r heyvanlarla birg©¡ qidalansyn>.
+\p
+\v 24 Ey pad©­ah, yuxunun yozumu v©¡ Allah-Taalanyn a©£am pad©­aha qar©­y hokmu bel©¡dir:
+\v 25 s©¡n insanlar arasyndan qovulacaqsan, col heyvanlary il©¡ ya©­ayacaqsan, s©¡n©¡ okuz kimi ot yedir©¡c©¡kl©¡r, goyl©¡rin ©­ehi il©¡ islanacaqsan. Yeddi il kec©¡c©¡k ki, Allah-Taalanyn insan pad©­ahly©£y uz©¡rind©¡ hokmranlyq etdiyini v©¡ onu kim©¡ ist©¡s©¡ verdiyini d©¡rk ed©¡s©¡n.
+\v 26 A©£acyn kotuyu il©¡ kokl©¡rinin qalmasy bar©¡d©¡ olan f©¡rmanyn m©¡'nasy budur ki, s©¡n goyl©¡rin hokmranlyq etdiyini d©¡rk ed©¡nd©¡n sonra pad©­ahly©£yn s©¡n©¡ qaytarylacaq.
+\v 27 Ey pad©­ah, buna gor©¡ d©¡ s©¡n m©¡nim m©¡sl©¡h©¡timi q©¡bul et: ©¡dal©¡tl©¡ r©¡ftar etm©¡kl©¡ gunahlaryndan, yoxsullara m©¡rh©¡m©¡t etm©¡kl©¡ t©¡qsirl©¡rind©¡n vaz kec. B©¡lk©¡ bununla s©¡nin ©¡min-amanly©£ynyn mudd©¡ti uzadylar>>.
+\s Yuxunun cin cyxmasy
+\p
+\v 28 Butun bunlar pad©­ah Navuxodonosorun ba©­yna g©¡ldi.
+\v 29 On iki ay kec©¡nd©¡n sonra Babild©¡ki sarayynyn damynda g©¡z©¡n pad©­ah dedi:
+\v 30 <<Bu, ©­an-©­ohr©¡tim ucun boyuk qudr©¡timl©¡ paytaxt kimi tikdiyim boyuk Babil deyilmi?>>
+\v 31 Soz pad©­ahyn a©£zyndan cyxmamy©­dy ki, goyl©¡rd©¡n s©¡s g©¡ldi: <<Ey pad©­ah Navuxodonosor, s©¡n©¡ deyilir ki, pad©­ahly©£yn ©¡lind©¡n alyndy.
+\v 32 S©¡n insanlar arasyndan qovulacaq, col heyvanlary il©¡ ya©­ayacaqsan, s©¡n©¡ okuz kimi ot yedir©¡c©¡kl©¡r. Yeddi il kec©¡c©¡k ki, Allah-Taalanyn insan pad©­ahly©£y uz©¡rind©¡ hokmranlyq etdiyini v©¡ onu kim©¡ ist©¡s©¡ verdiyini d©¡rk ed©¡s©¡n>>.
+\p
+\v 33 Deyil©¡n hadis©¡l©¡r o saat Navuxodonosorun ba©­yna g©¡ldi: o, insanlar arasyndan qovuldu, okuz kimi ot yem©¡y©¡ ba©­lady v©¡ goyl©¡rin ©­ehi il©¡ islandy. Onun tuku qartal tuku kimi, dyrna©£y qu©­ dyrna©£y kimi uzandy.
+\p
+\v 34 <<O gunl©¡rin sonunda m©¡n Navuxodonosor uzumu goyl©¡r©¡ tutdum v©¡ a©£lym ba©­yma qayytdy. Allah-Taalaya h©¡md etdim, ¨¡b©¡di Ya©­ayany m©¡dh edib izz©¡tl©¡ndirdim, cunki Onun hokmranly©£y ©¡b©¡didir v©¡ pad©­ahly©£y n©¡sild©¡n-n©¡sl©¡ qalyr.
+\v 35 Dunyada ya©­ayanlaryn hamysy hec bir ©­ey sayylyr. O h©¡m s©¡ma ordusunun, h©¡m d©¡ dunyada ya©­ayanlaryn arasynda Oz hokmunu yeridir. Onun ©¡lini saxlayacaq v©¡ Ona <N©¡ edirs©¡n?> dey©¡c©¡k bir k©¡s yoxdur.
+\p
+\v 36 O zaman a©£lym ba©­yma g©¡ldi. Pad©­ahly©£ymyn izz©¡ti ucun cah-c©¡lalym yen©¡ ozum©¡ qayytdy. Mu©­avirl©¡rim v©¡ ©¡'yanlarym m©¡ni axtaryb tapdylar. M©¡n yen©¡ oz taxtyma qayytdym v©¡ ©¡z©¡m©¡tim daha da artdy.
+\v 37 Yndi is©¡ m©¡n Navuxodonosor goyl©¡rin Pad©­ahyna h©¡md edir©¡m v©¡ Onu m©¡dh edib izz©¡tl©¡ndirir©¡m, cunki Onun butun i©­l©¡ri h©¡qiq©¡t, ©¡m©¡ll©¡ri ©¡dal©¡tlidir v©¡ qururla g©¡z©¡nl©¡ri alcaltma©£a qudr©¡ti var>>.
+\c 5
+\s Bel©­assaryn ziyaf©¡ti
+\p
+\v 1 Pad©­ah Bel©­assar min n©¡f©¡r ©¡'yany ucun boyuk bir ziyaf©¡t qurdu v©¡ onlarla ©­©¡rab icdi.
+\v 2 Bel©­assar ©­©¡rab ic©¡rk©¡n ©¡mr etdi ki, babasy Navuxodonosorun Yerus©¡limd©¡ki m©¡'b©¡dd©¡n cyxardy©£y qyzyl v©¡ gumu©­ qablary g©¡tirsinl©¡r v©¡ pad©­ah, ©¡'yanlary, arvadlary v©¡ cariy©¡l©¡ri onlarla ©­©¡rab icsinl©¡r.
+\v 3 Onda m©¡'b©¡dd©¡n -- Allahyn Yerus©¡limd©¡ olan evind©¡n cyxarylmy©­ qyzyl qablar g©¡tirildi. Pad©­ah, ©¡'yanlary, arvadlary v©¡ cariy©¡l©¡ri onlarla ©­©¡rab icm©¡y©¡ ba©­ladylar.
+\v 4 Onlar ©­©¡rab ic©¡r©¡k qyzyl, gumu©­, tunc, d©¡mir, a©£ac v©¡ da©­ allahlara h©¡md etdil©¡r.
+\p
+\v 5 El©¡ bu an bir insan ©¡linin barmaqlary gorundu v©¡ ©­amdanyn yanynda pad©­ah sarayynyn divarynyn suva©£y uz©¡rin©¡ n©¡s©¡ yazdy. Pad©­ah yazan ©¡li gordu.
+\v 6 Onda pad©­ahyn uzu soldu v©¡ du©­unc©¡l©¡ri onu vahim©¡y©¡ saldy. Belinin ©¡z©¡l©¡l©¡ri z©¡ifl©¡di v©¡ dizl©¡ri bir-birin©¡ d©¡ym©¡y©¡ ba©­lady.
+\v 7 Pad©­ah ucadan qy©­qyrdy ki, ovsunculary, mun©¡cciml©¡ri v©¡ falcylary g©¡tirsinl©¡r. G©¡l©¡n Babil mudrikl©¡rin©¡ pad©­ah bel©¡ dedi: <<Kim bu yazylany m©¡n©¡ oxuyub m©¡'nasyny izah ets©¡, ona qyrmyzy libas geyindiril©¡c©¡k, boynuna qyzyl z©¡ncir asylacaq v©¡ pad©­ahlyqda ucuncu adam olacaq>>.
+\v 8 Pad©­ahyn butun mudrikl©¡ri ic©¡ri girdil©¡r, ancaq yazylany n©¡ oxuya, n©¡ d©¡ m©¡'nasyny pad©­aha izah ed©¡ bildil©¡r.
+\v 9 Onda pad©­ah Bel©­assar daha da vahim©¡y©¡ du©­du v©¡ uzu soldu, ©¡'yanlary da heyr©¡t©¡ du©­dul©¡r.
+\p
+\v 10 M©¡l©¡k©¡ pad©­ahyn v©¡ ©¡'yanlarynyn sozl©¡rini e©­idib ziyaf©¡t ota©£yna g©¡ldi. M©¡l©¡k©¡ bel©¡ dedi: <<Qoy pad©­ah h©¡mi©­©¡ sa©£ olsun, fikirl©¡rin s©¡ni vahim©¡y©¡ salmasyn, uzun d©¡ solmasyn.
+\v 11 S©¡nin pad©­ahly©£ynda muq©¡dd©¡s allahlaryn ruhuna malik olan bir adam var. S©¡nin babanyn dovrund©¡ o nuraniliy©¡, d©¡rrak©¡y©¡ v©¡ allahlaryn mudrikliyi q©¡d©¡r mudrikliy©¡ malik olmasy il©¡ tanynyrdy. Baban pad©­ah Navuxodonosorun ozu onu sehrbazlaryn, ruhca©£yranlaryn, mun©¡cciml©¡rin v©¡ ©¡lam©¡t baxycylarynyn ba©­cysy qoymu©­du.
+\v 12 Cunki pad©­ahyn Belte©­assar adlandyrdy©£y bu adam -- Daniel iti a©£yla, biliy©¡, d©¡rrak©¡y©¡, yuxulary yozmaq, mu©¡mmalary acmaq v©¡ c©¡tinlikl©¡ri h©¡ll etm©¡k qabiliyy©¡tin©¡ malik olmasy il©¡ tanynmy©­dy. Yndi qoy Danieli ca©£yrsynlar, o s©¡n©¡ bunun m©¡'nasyny izah ed©¡c©¡k>>.
+\p
+\v 13 Onda Danieli pad©­ahyn huzuruna g©¡tirdil©¡r v©¡ pad©­ah ondan soru©­du: <<Pad©­ah babamyn Y©¡hudadan surgun ed©¡r©¡k g©¡tirdiyi Y©¡hudalylardan olan Daniel s©¡ns©¡nmi?
+\v 14 M©¡n s©¡nin bar©¡nd©¡ e©­itmi©­©¡m ki, s©¡nd©¡ allahlaryn ruhu var, nuranilik, d©¡rrak©¡ v©¡ boyuk mudriklik sahibis©¡n.
+\v 15 Budur, huzuruma mudrikl©¡r v©¡ ovsuncular g©¡tirildi ki, bu yazylany oxuyub m©¡'nasyny m©¡n©¡ acsynlar, ancaq onlar bunu m©¡n©¡ izah ed©¡ bilm©¡dil©¡r.
+\v 16 S©¡nin bar©¡nd©¡ is©¡ e©­itmi©­©¡m ki, yozum verib c©¡tinlikl©¡ri h©¡ll ed©¡ bilirs©¡n. ¨¡g©¡r indi bu yazylany oxuyub m©¡'nasyny izah ed©¡ bils©¡n, s©¡n©¡ qyrmyzy libas geyindiril©¡c©¡k, boynuna qyzyl z©¡ncir asylacaq v©¡ pad©­ahlyqda ucuncu adam olacaqsan>>.
+\p
+\v 17 Onda Daniel pad©­aha cavab verdi: <<Qoy h©¡diyy©¡l©¡rin ozun©¡ qalsyn, mukafatlaryny da ba©­qasyna ver. Yazylany is©¡ m©¡n pad©­aha oxuyub m©¡'nasyny izah ed©¡ bil©¡r©¡m.
+\v 18 Ey pad©­ah! ¨¡n uca Allah s©¡nin baban Navuxodonosora pad©­ahlyq, ©¡z©¡m©¡t, izz©¡t v©¡ cah-c©¡lal vermi©­di.
+\v 19 Allahyn ona verdiyi ©¡z©¡m©¡t©¡ gor©¡ butun xalqlara, mill©¡tl©¡r©¡ v©¡ dill©¡r©¡ m©¡nsub adamlar ondan qorxub ©¡sirdil©¡r. O ist©¡diyi adamy oldur©¡r, ist©¡diyi adamy sa©£ buraxardy, ist©¡diyi adamy yuks©¡ld©¡r, ist©¡diyi adamy alcaldardy.
+\v 20 Ancaq ur©¡yi qururlanyb inadkar olanda pad©­ahlyq taxtyndan salyndy v©¡ izz©¡ti ©¡lind©¡n alyndy.
+\v 21 O, insanlar arasyndan qovuldu, a©£ly heyvan a©£lyna cevrildi v©¡ v©¡h©­i e©­©­©¡kl©¡rl©¡ ya©­ama©£a ba©­lady. Ona okuz kimi ot yedirirdil©¡r, b©¡d©¡ni goyl©¡rin ©­ehi il©¡ islanyrdy. N©¡hay©¡t, d©¡rk etdi ki, h©¡r ©­eyd©¡n uca Allah insan pad©­ahlyqlary uz©¡rind©¡ hokmranlyq edir v©¡ kimi ist©¡yir onlara ba©­cy qoyur.
+\v 22 S©¡n -- onun ovlady Bel©­assar da butun bunlary bildiyin halda t©¡vazokarlyq etm©¡din,
+\v 23 ©¡ksin©¡, goyl©¡rin R©¡bbin©¡ qar©­y qururlandyn. Onun m©¡'b©¡dinin qablaryny s©¡nin huzuruna g©¡tirdil©¡r v©¡ s©¡n, ©¡'yanlaryn, arvadlaryn, cariy©¡l©¡rin onlarla ©­©¡rab icdiniz. S©¡n qyzyl-gumu©­, tunc, d©¡mir, a©£ac v©¡ da©­dan olub, gorm©¡y©¡n, e©­itm©¡y©¡n, anlamayan allahlara h©¡md etdin, ancaq n©¡f©¡sin ©¡lind©¡ olan v©¡ etdiyin h©¡r ©­ey©¡ goz qoyan Allahy izz©¡tl©¡ndirm©¡din.
+\v 24 Buna gor©¡ d©¡ Onun t©¡r©¡find©¡n bir ©¡l gond©¡rilib bu sozl©¡ri yazdy.
+\v 25 Yazylan sozl©¡r budur: Mene, Mene, Teqel v©¡ Parsin.|fn
+\f 5:25 Mene -- arami dilind©¡ <<hesablanmy©­>> yaxud <<mina>> (pul vahidi), Teqel -- <<c©¡kilmi©­>> yaxud <<©­ekel>> (pul vahidi), Parsin -- <<bolunmu©­>>, <<farslar>> yaxud <<yarym ©­ekel>>.
+\v 26 Sozl©¡rin m©¡'nasy is©¡ budur: Mene -- Allah s©¡nin pad©­ahlyq mudd©¡tini hesablady v©¡ ona son qoydu;
+\v 27 Teqel -- s©¡n t©¡r©¡zid©¡ c©¡kildin v©¡ yungul oldu©£un bilindi;
+\v 28 Peres -- s©¡nin pad©­ahly©£yn bolun©¡r©¡k Midiyalylara v©¡ Farslara verildi>>.
+\p
+\v 29 Onda Bel©­assaryn ©¡mri il©¡ Daniel©¡ qyrmyzy libas geyindirdil©¡r, boynuna qyzyl z©¡ncir asdylar v©¡ o, pad©­ahlyqda ucuncu adam elan olundu.
+\p
+\v 30 H©¡min gec©¡ Babil pad©­ahy Bel©­assar olduruldu.
+\v 31 Altmy©­ iki ya©­ly Midiyaly Dara hakimiyy©¡ti ©¡lin©¡ aldy.
+\c 6
+\s Daniel ©­irl©¡rl©¡ quyuda
+\p
+\v 1 Dara q©¡rara aldy ki, olk©¡y©¡ ba©­cylyq etm©¡k ucun pad©­ahly©£yn butun ©¡razisin©¡ yuz iyirmi cani©­in t©¡'yin etsin,
+\v 2 onlara is©¡ uc v©¡zir ba©­cylyq etsin; bu cani©­inl©¡r onlara hesabat versinl©¡r, pad©­aha da ziyan d©¡ym©¡sin. H©¡min uc v©¡zird©¡n biri Daniel idi.
+\v 3 Bu adam -- Daniel ba©­qa v©¡zirl©¡rd©¡n v©¡ cani©­inl©¡rd©¡n ustun idi, cunki o, iti a©£la malik idi. Buna gor©¡ d©¡ pad©­ah q©¡rara g©¡lmi©­di ki, onu butun olk©¡y©¡ ba©­cy qoysun.
+\p
+\v 4 Bel©¡ olanda v©¡zirl©¡r v©¡ cani©­inl©¡r Danieli olk©¡nin idar©¡ i©­l©¡rind©¡ ittiham etm©¡k ucun bir b©¡han©¡ axtarma©£a ba©­ladylar, ancaq hec bir b©¡han©¡ v©¡ t©¡qsir tapa bilm©¡dil©¡r, cunki Daniel e'tibarly idi v©¡ onda hec bir s©¡hv yaxud t©¡qsir tapylmady.
+\v 5 N©¡hay©¡t, bu adamlar dedil©¡r: <<¨¡g©¡r bu adamyn -- Danielin Allahynyn dinind©¡ onun ©¡leyhin©¡ bir ©­ey tapmasaq, ona qar©­y bir b©¡han©¡ tapa bilm©¡y©¡c©¡yik>>.
+\p
+\v 6 Onda bu v©¡zirl©¡r v©¡ cani©­inl©¡r pad©­ahyn yanyna g©¡ldil©¡r v©¡ ona bel©¡ dedil©¡r: <<Qoy pad©­ah Dara h©¡mi©­©¡ sa©£ olsun!
+\v 7 Olk©¡nin butun v©¡zirl©¡ri, ©¡mirl©¡ri, cani©­inl©¡ri, mu©­avirl©¡ri v©¡ valil©¡ri birlikd©¡ razyla©­dylar ki, bel©¡ bir pad©­ah f©¡rmany v©¡ qada©£an ©¡mri verilsin: ey pad©­ah, otuz gun ©¡rzind©¡ kim s©¡nd©¡n ba©­qa bir allaha yaxud insana dua ets©¡, ©­irl©¡r olan quyuya atylsyn.
+\v 8 Ey pad©­ah, indi bu qada©£an ©¡mrini ver, Midiya v©¡ Fars qanunlaryna ©¡sas©¡n d©¡yi©­ilm©¡z v©¡ hec vaxt pozulmayan bir f©¡rmany imzala>>.
+\v 9 Pad©­ah Dara bel©¡ bir f©¡rmany v©¡ qada©£an ©¡mrini imzalady.
+\p
+\v 10 Daniel bel©¡ bir f©¡rmanyn imzalandy©£yny oyr©¡ndikd©¡ oz evin©¡ qayytdy. Onun yuxary ota©£ynyn Yerus©¡lim©¡ t©¡r©¡f olan p©¡nc©¡r©¡l©¡ri acyq idi. Daniel ©¡vv©¡ll©¡r etdiyi kimi gund©¡ uc d©¡f©¡ diz cokub oz Allahyna dua etdi v©¡ Onun onund©¡ ©­ukur etdi.
+\v 11 Onda bu adamlar birlikd©¡ oraya gedib Danielin Allaha dua etdiyini v©¡ yalvardy©£yny gordul©¡r.
+\v 12 Sonra g©¡lib pad©­aha oz qada©£an ©¡mri bar©¡d©¡ dedil©¡r: <<Ey pad©­ah, s©¡n bel©¡ bir qada©£an ©¡mri imzalamysan ki, otuz gun ©¡rzind©¡ kim s©¡nd©¡n ba©­qa bir allaha yaxud insana dua ets©¡, ©­irl©¡r olan quyuya atylsyn?>> Pad©­ah cavab verdi: <<Bu q©¡rar d©¡yi©­ilm©¡z olan Midiya v©¡ Fars qanunlaryna ©¡sas©¡n q©¡tidir>>.
+\v 13 O vaxt onlar pad©­aha dedil©¡r: <<Ey pad©­ah, surgun olunmu©­ Y©¡hudalylardan olan Daniel s©¡ni v©¡ imzalady©£yn qada©£an ©¡mrini saymayaraq gund©¡ uc d©¡f©¡ dua edir>>.
+\v 14 Pad©­ah bu sozl©¡ri e©­id©¡nd©¡ cox k©¡d©¡rl©¡ndi v©¡ ur©¡yind©¡ niyy©¡t etdi ki, Danieli qurtarsyn. Pad©­ah h©¡tta gun©¡©­ batana q©¡d©¡r onu xilas etm©¡y©¡ caly©­dy.
+\v 15 Ancaq o adamlar birlikd©¡ pad©­ahyn yanyna g©¡lib ona dedil©¡r: <<Ey pad©­ah, bunu bil ki, Midiya v©¡ Fars qanunlaryna gor©¡ pad©­ahyn t©¡sdiq etdiyi qada©£an ©¡mri v©¡ f©¡rman d©¡yi©­ilm©¡z>>.
+\v 16 Bunu e©­itdikd©¡ pad©­ah ©¡mr etdi v©¡ Danieli g©¡tirib ©­irl©¡r olan quyuya atdylar. Pad©­ah Daniel©¡ bel©¡ dedi: <<Daim qulluq etdiyin Allahyn s©¡ni qurtarsyn!>>
+\v 17 Sonra bir da©­ g©¡tirilib quyunun a©£zyna qoyuldu. Danielin hokmund©¡ hec n©¡ d©¡yi©­m©¡sin dey©¡ pad©­ah ozunun mohur uzuyu v©¡ ©¡'yanlarynyn uzukl©¡ri il©¡ da©­y mohurl©¡di.
+\v 18 Sonra pad©­ah oz sarayyna qayytdy. Gec©¡ni yem©¡k yem©¡d©¡n v©¡ ©¡yl©¡nm©¡d©¡n kecirdi, yuxusu da qacdy.
+\p
+\v 19 S©¡h©¡r acylanda pad©­ah yerind©¡n qalxyb t©¡l©¡sik ©­irl©¡rin oldu©£u quyuya getdi.
+\v 20 Oraya yaxynla©­anda k©¡d©¡rli s©¡sl©¡ Danieli ca©£yryb dedi: <<Ey Daniel, var olan Allahyn qulu! Daim qulluq etdiyin Allahyn s©¡ni ©­irl©¡rd©¡n qurtara bildimi?>>
+\v 21 Onda Daniel pad©­aha dedi: <<Qoy pad©­ah h©¡mi©­©¡ sa©£ olsun!
+\v 22 Allahym oz m©¡l©¡yini gond©¡rib ©­irl©¡rin a©£zyny ba©£lady v©¡ onlar m©¡n©¡ toxunmadylar, cunki m©¡nim Allahyn onund©¡ t©¡qsirsiz oldu©£um bilindi. Ey pad©­ah, s©¡n©¡ qar©­y da hec bir cinay©¡t etm©¡mi©­©¡m>>.
+\v 23 Onda pad©­ah cox sevindi v©¡ Danieli quyudan cyxarma©£y ©¡mr etdi. Daniel quyudan cyxarylanda onun b©¡d©¡nind©¡ hec bir z©¡d©¡ yox idi, cunki oz Allahyna guv©¡nmi©­di.
+\v 24 Pad©­ah ©¡mr etdi v©¡ Danieli ittiham ed©¡n adamlar g©¡tirildi. Onlary u©­aqlary v©¡ arvadlary il©¡ birlikd©¡ ©­irl©¡rin oldu©£u quyuya atdylar. Quyunun dibin©¡ catmamy©­ ©­irl©¡r onlary qapyb sumukl©¡rini qyrdylar.
+\p
+\v 25 O zaman pad©­ah Dara butun dunyada ya©­ayan xalqlara, mill©¡tl©¡r©¡ v©¡ dill©¡r©¡ m©¡nsub olan adamlara bel©¡ yazdy: <<Sulhunuz bol olsun!
+\v 26 F©¡rman verir©¡m ki, butun pad©­ahly©£ymyn ©¡razisind©¡ olan adamlar Danielin Allahyndan qorxub titr©¡sinl©¡r, cunki O, var olan Allahdyr, ©¡b©¡di olaraq movcuddur, Onun pad©­ahly©£y da©£ylmaz v©¡ hokmranly©£y sonsuzdur.
+\v 27 O qurtaryb xilas ed©¡r, goyd©¡ v©¡ yerd©¡ ©¡lam©¡tl©¡r, mo'cuz©¡l©¡r gost©¡r©¡r. Danieli ©­irl©¡rin p©¡nc©¡sind©¡n O qurtardy>>.
+\p
+\v 28 Bu adam -- Daniel Daranyn, Fars Kirin pad©­ahly©£ynda u©£ur qazandy.
+\c 7
+\s Danielin birinci goruntusu
+\p
+\v 1 Babil pad©­ahy Bel©­assaryn pad©­ahly©£ynyn birinci ilind©¡ Daniel yatark©¡n bir yuxu gordu v©¡ ona goruntul©¡r g©¡ldi. Sonra yuxunu yazyb m©¡zmununu qeyd etdi.
+\v 2 Daniel dany©­ma©£a ba©­layyb dedi: m©¡n gec©¡ g©¡l©¡n goruntud©¡ gordum ki, budur, goyl©¡rin dord kul©¡yi boyuk bir d©¡nizin ustund©¡ carpy©­yr.
+\v 3 D©¡nizd©¡n bir-birin©¡ ox©­amayan dord boyuk heyvan cyxdy.
+\v 4 Birincisi ©­ir©¡ b©¡nz©¡yirdi, amma onun qartal qanadlary var idi. M©¡n baxark©¡n onun qanadlary qoparyldy v©¡ o yerd©¡n qaldyrylyb insan kimi ayaq ust©¡ qalxdy. Ona insan ur©¡yi verilmi©­di.
+\v 5 Ba©­qa birisi -- ikinci bir heyvan ayyya b©¡nz©¡yirdi. O, bir yany t©¡r©¡f©¡ ©¡yilmi©­di v©¡ a©£zynda -- di©­l©¡ri arasynda uc qabyr©£a sumuyu var idi. Ona bel©¡ deyildi: <<Qalx coxlu ©¡t ye>>.
+\v 6 Bundan sonra m©¡n b©¡bir©¡ b©¡nz©¡y©¡n ba©­qa bir heyvan gordum. Heyvanyn belind©¡ dord qu©­ qanady v©¡ onun dord ba©­y var idi. Ona hakimiyy©¡t verilmi©­di.
+\v 7 Bundan sonra m©¡n gec©¡ g©¡l©¡n goruntul©¡rd©¡ d©¡h©­©¡tli, heyb©¡tli v©¡ cox guclu olan dorduncu heyvany gordum. Onun boyuk d©¡mir di©­l©¡ri var idi. O h©¡r ©­eyi ©¡zib yeyir, qalyqlary is©¡ ayaqlary altynda tapdalayyrdy. O, heyvanlaryn hamysyndan f©¡rql©¡nirdi v©¡ on buynuzu var idi.
+\v 8 M©¡n buynuzlara baxyrdym ki, onlaryn arasyndan yen©¡ kicik bir buynuz cyxdy v©¡ ©¡vv©¡lki buynuzlardan ucu onun qar©­ysyndan goturuldu. Bu buynuzun insan gozl©¡ri kimi gozl©¡ri v©¡ t©¡k©¡bburl©¡ dany©­an a©£zy var idi.
+\p
+\v 9 N©¡hay©¡t, m©¡n gordum ki, taxtlar quruldu v©¡ ¨¡z©¡ld©¡n Var Olan oturdu. Onun ©¡ynind©¡ qar kimi b©¡yaz paltar var idi v©¡ saclary yun kimi a©£appaq idi. Taxty alov dill©¡ri t©¡k, carxlary yanar od kimi idi.
+\v 10 Onund©¡n odlu cay cyxyb axyrdy. Minl©¡rl©¡ n©¡f©¡r Ona xidm©¡t edir, on minl©¡rl©¡ n©¡f©¡r Onun huzurunda durmu©­du. M©¡hk©¡m©¡ iclasy ba©­landy v©¡ kitablar acyldy.
+\v 11 O zaman buynuzun soyl©¡diyi t©¡k©¡bburlu sozl©¡r m©¡nim diqq©¡timi c©¡lb etdi. Heyvan gozl©¡rimin qaba©£ynda olduruldu v©¡ b©¡d©¡ni parcalanyb yanan oda atyldy.
+\v 12 H©¡mcinin ba©­qa heyvanlaryn da hakimiyy©¡ti ©¡ll©¡rind©¡n alyndy, ancaq omurl©¡ri mu©¡yy©¡n mudd©¡t©¡ q©¡d©¡r uzadyldy.
+\p
+\v 13 Gec©¡ g©¡l©¡n goruntul©¡rd©¡ gordum ki, budur, b©¡©­©¡r o©£luna b©¡nz©¡r birisi goyun buludlary il©¡ g©¡lir. O, ¨¡z©¡ld©¡n Var Olana yaxynla©­dy v©¡ Onun huzuruna g©¡tirildi.
+\v 14 Ona hakimiyy©¡t, izz©¡t v©¡ pad©­ahlyq verilmi©­di ki, butun xalqlara, mill©¡tl©¡r©¡ v©¡ dill©¡r©¡ m©¡nsub adamlar ona xidm©¡t etsinl©¡r. Onun hakimiyy©¡ti sona yetm©¡y©¡c©¡k, ©¡b©¡di hakimiyy©¡tdir. Onun pad©­ahly©£y ©¡sla yox olmayacaq.
+\p
+\v 15 M©¡n Danielin is©¡ b©¡d©¡nimd©¡ ruhum titr©¡di v©¡ g©¡l©¡n goruntul©¡r m©¡ni vahim©¡y©¡ saldy.
+\v 16 Ayaq ust©¡ duran adamlardan birin©¡ yaxynla©­yb <<Butun bu ©­eyl©¡rin h©¡qiqi m©¡'nasy n©¡dir?>> dey©¡ soru©­dum. O adam bu ©­eyl©¡rin m©¡'nasyny m©¡n©¡ izah edib bildirdi:
+\v 17 <<Bu dord boyuk heyvan yerd©¡n cyxacaq dord pad©­ahlyqdyr.
+\v 18 Sonra pad©­ahly©£y Haqq-Taalanyn muq©¡dd©¡sl©¡ri alacaqlar, ©¡b©¡di v©¡ daim pad©­ahly©£a sahib olacaqlar>>.
+\v 19 Onda m©¡n ba©­qalaryndan f©¡rql©¡n©¡n dorduncu heyvan bar©¡d©¡ d©¡qiq izahat ist©¡dim. O, cox qorxunc idi, d©¡mir di©­l©¡ri v©¡ tunc dyrnaqlary il©¡ ©¡zib yeyirdi, qalyqlary is©¡ ayaqlary altynda tapdalayyrdy.
+\v 20 Onun ba©­ynda on buynuz var idi. Daha biri cyxdy v©¡ ucu onun onund©¡ du©­du. Bu h©¡min o buynuz idi ki, gozl©¡ri v©¡ t©¡k©¡bburl©¡ dany©­an a©£zy var idi v©¡ gorunu©­u o biri buynuzlaryndan daha heyb©¡tli idi.
+\v 21 M©¡n gordum ki, bu buynuz muq©¡dd©¡sl©¡rl©¡ doyu©­ub onlara ustun g©¡lir;
+\v 22 o vaxta q©¡d©¡r ki ¨¡z©¡ld©¡n Var Olan g©¡ldi, Haqq-Taalanyn muq©¡dd©¡sl©¡rinin xeyrin©¡ hokm verildi v©¡ pad©­ahly©£a muq©¡dd©¡sl©¡rin sahib oldu©£u vaxt yeti©­di.
+\p
+\v 23 O bunu bel©¡ izah etdi: <<Dorduncu heyvan yer uzund©¡ olacaq dorduncu pad©­ahlyqdyr. O ba©­qa pad©­ahlyqlardan f©¡rqli olub butun yer uzunu udacaq v©¡ h©¡r ©­eyi tapdalayyb ©¡z©¡c©¡k.
+\v 24 On buynuzun m©¡'nasy budur ki, bu pad©­ahlyqdan on pad©­ah cyxacaq. Onlardan sonra is©¡ ©¡vv©¡lkil©¡rd©¡n f©¡rqli ba©­qasy cyxyb uc pad©­ahy yyxacaq.
+\v 25 Haqq-Taalanyn ©¡leyhin©¡ sozl©¡r dey©¡c©¡k v©¡ Haqq-Taalanyn muq©¡dd©¡sl©¡rin©¡ zulm ed©¡c©¡k. H©¡tta t©¡qvimi v©¡ qanunlary d©¡yi©­m©¡y©¡ c©¡hd gost©¡r©¡c©¡k. Onlar bir il, iki il v©¡ yarym il ©¡rzind©¡ ona t©¡slim edil©¡c©¡k.
+\v 26 Sonra is©¡ m©¡hk©¡m©¡ qurulacaq v©¡ onun hakimiyy©¡ti ©¡lind©¡n alynacaq, ©¡b©¡dilik m©¡hv olub yox olacaq.
+\v 27 Pad©­ahlyq, hakimiyy©¡t v©¡ goyl©¡rin altyndaky butun pad©­ahlyqlaryn ©¡z©¡m©¡ti Haqq-Taalanyn muq©¡dd©¡s xalqyna veril©¡c©¡k. Onun pad©­ahly©£y ©¡b©¡di pad©­ahlyq olacaq v©¡ butun hokmdarlar Ona qulluq edib ita©¡t ed©¡c©¡kl©¡r>>.
+\p
+\v 28 Burada soz bitir. M©¡n Danieli is©¡ du©­unc©¡l©¡rim b©¡rk vahim©¡y©¡ saldy v©¡ b©¡nizim soldu. Ancaq bu sozl©¡ri yadymda saxladym.
+\c 8
+\s Danielin ikinci goruntusu
+\p
+\v 1 ¨¡vv©¡l m©¡n©¡ g©¡l©¡n goruntud©¡n sonra pad©­ah Bel©­assaryn hokmranly©£ynyn ucuncu ilind©¡ m©¡n Daniel©¡ ba©­qa bir goruntu g©¡ldi.
+\v 2 Goruntud©¡ ozumu Elam vilay©¡tinin ¨­u©­an qalasynda gordum. H©¡min goruntud©¡ m©¡n Ulay kanalynyn k©¡narynda dayanmy©­dym.
+\v 3 Ba©­ymy qaldyryb gordum ki, kanalyn k©¡narynda bir qoc durub. Onun iki buynuzu var idi. Buynuzlarynyn h©¡r ikisi uzun idi, biri dig©¡rind©¡n uzun idi v©¡ uzun olan sonradan cyxdy.
+\v 4 M©¡n gordum ki, bu qoc q©¡rb©¡, ©­imala v©¡ c©¡nuba t©¡r©¡f buynuz vurur. Hec bir heyvan onun qaba©£ynda dura bilmirdi v©¡ onun ©¡lind©¡n qurtaran yox idi. O ist©¡diyini etdi v©¡ ozunu yuks©¡ltdi.
+\p
+\v 5 M©¡n bu bar©¡d©¡ du©­un©¡rk©¡n q©¡rbd©¡n bir t©¡k©¡ g©¡ldi. Onun gozl©¡ri arasynda goz©¡ carpan bir buynuzu var idi. O, aya©£y yer©¡ toxunmadan butun yer uzunu kecdi.
+\v 6 O, kanalyn k©¡narynda durdu©£unu gorduyum iki buynuzu olan qocun yanyna g©¡ldi v©¡ boyuk qyz©£ynlyqla onun ustun©¡ atyldy.
+\v 7 M©¡n gordum ki, o qeyz©¡ g©¡lib qoca hucum etdi v©¡ qocu vurub iki buynuzunu qyrdy. Qocda onun qaba©£ynda durma©£a quvv©¡t yox idi. O, qocu yer©¡ yyxyb tapdalady. Qocu onun ©¡lind©¡n qurtaran olmady.
+\v 8 Bir mudd©¡t t©¡k©¡ ozunu cox yuks©¡ltdi, ancaq quvv©¡tl©¡n©¡nd©¡ boyuk buynuzu qyryldy. Onun ©¡v©¡zin©¡ goyl©¡rin dord s©¡mtin©¡ do©£ru yon©¡lmi©­ goz©¡ carpan dord buynuz cyxdy.
+\p
+\v 9 Onlaryn birind©¡n ba©­qa bir kicik buynuz cyxyb, c©¡nuba, ©­©¡rq©¡ v©¡ Goz©¡l olk©¡y©¡|fn do©£ru cox uzandy.
+\f 8:9 Goz©¡l olk©¡ -- Ysrail n©¡z©¡rd©¡ tutulur.
+\v 10 S©¡ma ordusuna q©¡d©¡r uzanyb bu ordunun v©¡ ulduzlaryn bir hiss©¡sini yer©¡ salaraq tapdalady.
+\v 11 H©¡tta bu ordunun Ba©­cysyna q©¡d©¡r ozunu yuks©¡ltdi. Onun daimi yandyrma qurbany dayandyryldy v©¡ muq©¡dd©¡s m©¡kany t©¡hqir olundu.
+\v 12 Asilik uzund©¡n bu ordu v©¡ daimi yandyrma qurbany kicik buynuza t©¡slim edildi. O, h©¡qiq©¡ti yer©¡ vurub etdiyi h©¡r i©­d©¡ u©£ur qazandy.
+\v 13 M©¡n bir muq©¡dd©¡sin s©¡sini e©­itdim v©¡ ba©­qa bir muq©¡dd©¡s dany©­ana sual verdi: <<Daimi yandyrma qurbany v©¡ viran©¡lik g©¡tir©¡n asilik bar©¡d©¡ki goruntu n©¡ vaxta q©¡d©¡r uzanyr? Muq©¡dd©¡s yerin v©¡ ordunun tapdalanmasyna n©¡ vaxta q©¡d©¡r icaz©¡ veril©¡c©¡k?>>
+\v 14 Sonra m©¡n©¡ dedi: <<Yki min uc yuz ax©­am v©¡ s©¡h©¡r kec©¡n©¡ q©¡d©¡r. Ondan sonra muq©¡dd©¡s yer b©¡rpa olunacaq>>.
+\p
+\v 15 M©¡n Daniel bu goruntunu gor©¡nd©¡ onun m©¡'nasyny oyr©¡nm©¡k ist©¡dim. Bu zaman qar©­ymda insan simasynda olan bir n©¡f©¡r dayandy.
+\v 16 M©¡n Ulay kanalyndan bir insan s©¡si e©­itdim. O nida edib <<ey C©¡brayyl, bu goruntunu ona izah et>> dedi.
+\v 17 O dayandy©£ym yer©¡ yaxynla©­dy. Yanyma catanda m©¡n d©¡h©­©¡t©¡ du©­ub uzust©¡ yyxyldym. O m©¡n©¡ dedi: <<Ey b©¡©­©¡r o©£lu, bil ki, bu goruntu axyr zamana aiddir>>.
+\v 18 O m©¡niml©¡ dany©­dy©£y vaxt uzust©¡ yyxylyb d©¡rin yuxuya getmi©­dim. O m©¡ni tutub ayaq ust©¡ qaldyrdy
+\v 19 v©¡ dedi: <<Bax daha sonra Allahyn q©¡z©¡b gunl©¡rind©¡ n©¡ ba©­ ver©¡c©¡yini s©¡n©¡ bildirir©¡m, cunki goruntu axyr zamanyn mu©¡yy©¡n vaxtyna aiddir.
+\p
+\v 20 Gorduyun iki buynuzlu qoc Midiya v©¡ Fars pad©­ahlarydyr.
+\v 21 Tuklu t©¡k©¡ is©¡ Yunan pad©­ahydyr, onun gozl©¡ri arasynda olan boyuk buynuz is©¡ birinci pad©­ahdyr.
+\v 22 Qyrylan buynuzun yerin©¡ cyxan dord buynuz o mill©¡td©¡n cyxacaq dord pad©­ahly©£y t©¡msil edir. Ancaq onlar birinci pad©­ah q©¡d©¡r guclu olmayacaqlar.
+\v 23 Onlaryn hakimiyy©¡tinin sonunda is©¡ asil©¡r az©£ynlyq ed©¡nd©¡ h©¡yasyz v©¡ hiyl©¡g©¡rlikd©¡ mahir bir pad©­ah cyxacaq.
+\v 24 O cox gucl©¡n©¡c©¡k, ancaq oz gucu il©¡ yox. Heyr©¡tl©¡ndirici da©£yntylar tor©¡d©¡c©¡k, etdiyi h©¡r i©­d©¡ u©£ur qazanacaq, igid adamlary v©¡ muq©¡dd©¡s xalqy qyracaq.
+\v 25 Oz hiyl©¡g©¡rliyi il©¡ m©¡krli i©­l©¡rind©¡ u©£ur qazanacaq v©¡ ur©¡yind©¡ ozun©¡ qurr©¡l©¡n©¡c©¡k. ¨¡min-amanlyqda ya©­ayan coxlu adamy h©¡lak ed©¡c©¡k v©¡ ba©­cylar Ba©­cysyna qar©­y cyxacaq, ancaq ©¡l d©¡ym©¡d©¡n m©¡hv olacaq.
+\v 26 Ax©­am v©¡ s©¡h©¡r bar©¡d©¡ s©¡n©¡ gost©¡ril©¡n bu goruntu h©¡qiq©¡tdir. Ancaq s©¡n bu goruntunu gizli saxla, cunki o, uzaq dovr©¡ aiddir>>.
+\p
+\v 27 Onda m©¡n Daniel taq©¡td©¡n du©­dum v©¡ bir nec©¡ gun x©¡st©¡ oldum. Sonra qalxyb pad©­ahyn i©­l©¡ri il©¡ m©¡©­©£ul olma©£a ba©­ladym. M©¡n bu goruntud©¡n ca©­qyn hala g©¡lmi©­dim, onu anlaya bilmirdim.
+\c 9
+\s Danielin oz xalqy ucun duasy
+\p
+\v 1 Midiya tayfasyndan Axa©­vero©­un o©£lu Daranyn pad©­ahly©£ynyn birinci ili idi. O, Xaldey olk©¡sin©¡ pad©­ah qoyulmu©­du.
+\v 2 Onun pad©­ahly©£ynyn birinci ilind©¡ m©¡n Daniel Yerus©¡limin viran©¡ qalaca©£y mudd©¡tin yetmi©­ il oldu©£u bar©¡d©¡ R©¡bbin Yeremya pey©£©¡mb©¡r©¡ gond©¡rdiyi sozu kitablardan anladym.
+\p
+\v 3 M©¡n Xudav©¡nd Allaha uz tutdum, cul geyib kul©¡ oturdum, oruc tutaraq dua v©¡ yalvary©­la Onu axtardym.
+\v 4 Allahym R©¡bb©¡ dua etdim v©¡ e'tiraf ed©¡r©¡k dedim: 
+\p <<S©¡n©¡ dua edir©¡m, ey boyuk v©¡ z©¡hmli Xudav©¡nd Allah! S©¡ni sev©¡nl©¡r v©¡ ©¡mrl©¡rin©¡ ©¡m©¡l ed©¡nl©¡r ucun ©¡hdin©¡ sadiq qalyb m©¡h©¡bb©¡t gost©¡rirs©¡n.
+\v 5 Biz gunah v©¡ t©¡qsir etdik, pislik edib S©¡n©¡ asi olduq. S©¡nin ©¡mrl©¡rind©¡n v©¡ hokml©¡rind©¡n uz dond©¡rdik.
+\v 6 Pad©­ahlarymyza, ba©­cylarymyza, atalarymyza v©¡ olk©¡nin butun xalqyna S©¡nin adynla soz dey©¡n qullaryn pey©£©¡mb©¡rl©¡r©¡ qulaq asmadyq.
+\v 7 Ey Xudav©¡nd, S©¡nd©¡ ©¡dal©¡t var, bizd©¡ is©¡ bu gunku kimi uz qaraly©£y! Bu, Y©¡huda ©¡halisin©¡, Yerus©¡limd©¡ ya©­ayanlara v©¡ S©¡n©¡ qar©­y etdikl©¡ri xainlikd©¡n otru surgun etdiyin butun olk©¡l©¡rd©¡, yaxynda v©¡ uzaqda olan Ysraillil©¡rin hamysyna aiddir.
+\v 8 Ya R©¡bb, bizim pad©­ahlarymyzyn, ba©­cylarymyzyn v©¡ atalarymyzyn uzu qaradyr, cunki S©¡n©¡ qar©­y gunah etmi©­ik.
+\v 9 M©¡rh©¡m©¡t v©¡ ba©£y©­lamaq is©¡ Xudav©¡nd Allahymyza m©¡xsusdur, cunki biz Ona qar©­y usyan etmi©­ik.
+\v 10 Allahymyz R©¡bbin sozun©¡ qulaq asmadyq, Oz qullary pey©£©¡mb©¡rl©¡r vasit©¡sil©¡ biz©¡ verdiyi qanunlaryna ©¡m©¡l etm©¡dik.
+\v 11 Butun Ysraillil©¡r S©¡nin qanununu pozub azdylar, S©¡nin sozun©¡ qulaq asmadylar. Buna gor©¡ d©¡ Allahyn qulu Musanyn Qanununda yazylmy©­ l©¡'n©¡t ba©­ymyza ya©£dy v©¡ and yerin©¡ yetdi, cunki Ona qar©­y gunah etdik.
+\v 12 O da ba©­ymyza boyuk b©¡la g©¡tir©¡r©¡k biz©¡ v©¡ hokm ed©¡n hakiml©¡rimiz©¡ qar©­y dediyi sozl©¡ri yerin©¡ yetirdi, cunki Yerus©¡lim©¡ g©¡l©¡n b©¡la goyl©¡r altynda olan hec bir yer©¡ g©¡lm©¡mi©­dir.
+\v 13 Musanyn Qanununda yazyldy©£y kimi butun bu b©¡la ba©­ymyza g©¡ldi. Ancaq biz Allahymyz R©¡bb©¡ uz tutmadyq ki, t©¡qsirl©¡rimizd©¡n don©¡k v©¡ Onun h©¡qiq©¡tini d©¡rk ed©¡k.
+\v 14 R©¡bb d©¡ bu b©¡lany ba©­ymyza g©¡tirm©¡y©¡ t©¡r©¡ddud etm©¡di, cunki Allahymyz R©¡bb etdiyi butun i©­l©¡rind©¡ ©¡dal©¡tlidir, ancaq biz S©¡nin s©¡sin©¡ qulaq asmadyq.
+\v 15 Ey Allahymyz Xudav©¡nd, S©¡n Oz xalqyny Misir torpa©£yndan quvv©¡tli ©¡linl©¡ cyxardyn v©¡ bu gun©¡ q©¡d©¡r davam ed©¡n izz©¡t qazandyn! Biz is©¡ gunah i©­l©¡tdik, pislik etdik.
+\v 16 Ey Xudav©¡nd, butun ©¡dal©¡tli i©­l©¡rin©¡ gor©¡ s©¡n©¡ yalvaryram, qeyz v©¡ q©¡z©¡bini Oz ©­©¡h©¡rin Yerus©¡limd©¡n, muq©¡dd©¡s da©£yndan dond©¡r. Cunki bizim gunahlarymyzdan v©¡ atalarymyzyn t©¡qsirl©¡rind©¡n otru Yerus©¡lim v©¡ S©¡nin xalqyn butun ©¡traf xalqlar arasynda rusvay oldu.
+\v 17 Ey Allahymyz, indi qulunun duasyny v©¡ yalvary©­laryny e©­it. Ey Xudav©¡nd, Oz xatirin©¡ i©­yqly uzunu viran olan muq©¡dd©¡s m©¡kanyna t©¡r©¡f cevir.
+\v 18 Ey Allahym, qulaq verib e©­it, gozunu acyb bizim viranlyqlarymyzy v©¡ S©¡n©¡ m©¡xsus olan ©­©¡h©¡ri gor. Cunki oz salehliyimiz©¡ gor©¡ deyil, S©¡nin boyuk m©¡rh©¡m©¡tin©¡ gor©¡ yalvary©­larymyzy S©¡nin onun©¡ t©¡qdim edirik.
+\v 19 Ey Xudav©¡nd, e©­it, ey Xudav©¡nd, ba©£y©­la, ey Xudav©¡nd, diqq©¡t et v©¡ h©¡r©¡k©¡t©¡ g©¡l. Ey Allahym, Oz adyn namin©¡ gecikm©¡, cunki ©­©¡h©¡rin v©¡ xalqyn S©¡n©¡ m©¡xsusdur>>.
+\s Yetmi©­ d©¡f©¡ yeddiillik dovr bar©¡d©¡ v©¡hy
+\p
+\v 20 M©¡n h©¡l©¡ dany©­yb duada ozumun v©¡ xalqym Ysrailin gunahlaryny e'tiraf ed©¡r©¡k Allahymyn muq©¡dd©¡s da©£y ucun yalvary©­ymy Allahym R©¡bb©¡ t©¡qdim ed©¡n zaman --
+\v 21 h©¡l©¡ dua ed©¡rk©¡n ©¡vv©¡l goruntud©¡ gorduyum insana b©¡nz©¡r m©¡l©¡k C©¡brayyl ax©­am qurbany veril©¡n vaxt c©¡ld ucaraq yanyma g©¡ldi.
+\v 22 O m©¡ni ba©­a saldy v©¡ m©¡niml©¡ dany©­yb dedi: <<Ey Daniel! Yndi m©¡n g©¡ldim ki, s©¡n©¡ mudriklik v©¡ d©¡rrak©¡ verim.
+\v 23 S©¡nin duanyn ba©­lan©£ycynda Allah cavab verdi v©¡ m©¡n d©¡ g©¡ldim ki, onu s©¡n©¡ catdyrym, cunki Allah s©¡ni cox sevir. Yndi is©¡ sozum bar©¡d©¡ du©­un v©¡ goruntunu bil.
+\p
+\v 24 S©¡nin xalqyn v©¡ muq©¡dd©¡s ©­©¡h©¡rin ucun yetmi©­ d©¡f©¡ yeddiillik dovr t©¡'yin olunmu©­dur ki, asilik bitsin, gunah sona catdyrylsyn, t©¡qsirl©¡r ucun k©¡ffar©¡ verilsin, ©¡b©¡di ©¡dal©¡t g©¡tirilsin, goruntu v©¡ pey©£©¡mb©¡rlik mohurl©¡nsin v©¡ ¨¡n Muq©¡dd©¡s yer m©¡sh edilsin.
+\v 25 Bunu bil v©¡ anla: Yerus©¡limi b©¡rpa edib tikm©¡k ucun veril©¡n f©¡rmanyn cyxmasyndan m©¡sh olunmu©­ hokmdara q©¡d©¡r yeddi yeddiillik dovr kec©¡c©¡k. Altmy©­ iki yeddiillik dovr ©¡rzind©¡ Yerus©¡lim yenid©¡n kuc©¡l©¡r v©¡ x©¡nd©¡kl©¡rl©¡ tikil©¡c©¡k, amma bu c©¡tin vaxtlarda olacaq.
+\v 26 Altmy©­ iki yeddiillik dovrd©¡n sonra m©¡sh olunan h©¡lak olacaq, amma bu ozu ucun olmayacaq. G©¡l©¡c©¡k hokmdaryn xalqy ©­©¡h©¡ri v©¡ Muq©¡dd©¡s yeri viran ed©¡c©¡k. Onun sonu da©­qyn kimi olacaq. Muharib©¡ sona q©¡d©¡r davam ed©¡c©¡k. Viran©¡likl©¡r olaca©£yna q©¡rar verilib.
+\v 27 H©¡min hokmdar yeddiillik bir dovr ©¡rzind©¡ coxlary il©¡ ©¡hd ba©£layacaq, amma yeddiillik dovrun ortasynda qurbanla t©¡qdimi dayandyracaq, m©¡'b©¡din qull©¡sind©¡ viran©¡lik g©¡tir©¡n iyr©¡nc ©­ey olacaq v©¡ viran©¡lik g©¡tir©¡n ©­ey onun t©¡'yin edilmi©­ aqib©¡tin©¡ q©¡d©¡r orada qalacaq>>.
+\c 10
+\s Daniel©¡ m©¡l©¡yin gorunm©¡si
+\p
+\v 1 Fars pad©­ahy Kirin hokmranly©£ynyn ucuncu ilind©¡ Belte©­assar adlanan Daniel©¡ bir v©¡hy g©¡ldi. Bu v©¡hy h©¡qiqi idi, amma anla©­ylmasy cox c©¡tin oldu. Goruntu il©¡ izah edil©¡nd©¡ o bu v©¡hyi d©¡rk etdi.
+\p
+\v 2 O gunl©¡r m©¡n Daniel uc h©¡ft©¡ yas tutdum.
+\v 3 Uc h©¡ft©¡ bit©¡n©¡ q©¡d©¡r m©¡n dadly yem©¡k yem©¡dim, ©¡t v©¡ ©­©¡rab dilim©¡ d©¡ym©¡di v©¡ hec bir ©¡tirli ya©£ surtm©¡dim.
+\p
+\v 4 Birinci ayyn iyirmi dorduncu gunu m©¡n boyuk D©¡cl©¡ cayynyn k©¡narynda idim.
+\v 5 Ba©­ymy qaldyryb gordum ki, qar©­ymda k©¡tan paltar geyinmi©­, beli xalis qyzylla qur©­anan bir n©¡f©¡r var.
+\v 6 Onun b©¡d©¡ni sary yaqut kimi, uzu ©­im©­©¡y©¡ b©¡nz©¡r, gozl©¡ri yanar m©¡©­'©¡ll©¡r t©¡k, qollary v©¡ ayaqlary cilalanmy©­ tunc kimi i©­yldayyrdy, dany©­yq s©¡si kutl©¡nin gurultusu kimi idi.
+\p
+\v 7 Yalnyz m©¡n Daniel bu goruntunu gordum, m©¡niml©¡ birg©¡ olan adamlar is©¡ bunu gorm©¡dil©¡r. Ancaq onlaryn arasyna el©¡ v©¡lv©¡l©¡ du©­du ki, gizl©¡nm©¡k ucun qacdylar.
+\v 8 M©¡n t©¡k qaldym. Bu boyuk goruntunu gor©¡nd©¡ m©¡nd©¡ quvv©¡t qalmady, uzumun simasy d©¡yi©­di v©¡ taq©¡td©¡n du©­dum.
+\v 9 M©¡n onun dany©­yq s©¡sini e©­itdim. Dany©­yq s©¡sini e©­id©¡nd©¡ d©¡rin yuxuya getdim v©¡ uzust©¡ du©­ub torpa©£a uzandym.
+\v 10 Bu vaxt m©¡n©¡ bir ©¡l toxundu v©¡ m©¡ni ©¡ll©¡riml©¡ dizl©¡rimin ustun©¡ qoydu.
+\v 11 O m©¡n©¡ dedi: <<Ey Allahyn sevimlisi olan Daniel! S©¡n©¡ dediyim sozl©¡ri d©¡rk et v©¡ aya©£a qalx, cunki indi s©¡nin yanyna gond©¡rilmi©­©¡m>>. O bu sozl©¡ri dey©¡nd©¡ m©¡n titr©¡y©¡r©¡k aya©£a qalxdym.
+\v 12 O m©¡n©¡ dedi: <<Qorxma, Daniel! D©¡rrak©¡ qazanma©£a meyl edib, Allahyn onund©¡ h©¡lim oldu©£un ucun ilk gund©¡n sozl©¡rin e©­idildi v©¡ m©¡n s©¡nin sozl©¡rin©¡ gor©¡ g©¡ldim.
+\v 13 Lakin Fars olk©¡sinin hamisi olan m©¡l©¡k iyirmi bir gun m©¡n©¡ qar©­y dayandy. O zaman ba©­ m©¡l©¡kl©¡rd©¡n biri olan Mikael kom©¡yim©¡ g©¡ldi, cunki m©¡n orada Fars olk©¡sinin hamisi olan m©¡l©¡kl©¡ birg©¡ qalmy©­dym.
+\v 14 Yndi g©¡ldim ki, g©¡l©¡c©¡kd©¡ xalqynyn ba©­yna n©¡ g©¡l©¡c©¡yini s©¡n©¡ ba©­a salym, cunki bu goruntu g©¡l©¡c©¡k dovr©¡ aiddir>>.
+\p
+\v 15 O bel©¡ sozl©¡r soyl©¡y©¡rk©¡n m©¡n uzust©¡ yer©¡ yyxylyb dinm©¡z qaldym.
+\v 16 Bu vaxt b©¡©­©¡r ovladyna b©¡nz©¡y©¡n bir n©¡f©¡r dodaqlaryma toxundu. M©¡n a©£zymy acyb dany©­ma©£a ba©­ladym v©¡ qar©­ymda durana dedim: <<A©£am, bu goruntuy©¡ gor©¡ ©¡zaba q©¡rq oldum v©¡ taq©¡tim qalmady.
+\v 17 M©¡n qulun a©£amla nec©¡ dany©­a bil©¡r©¡m? Cunki m©¡nim gucum tuk©¡ndi v©¡ canymda n©¡f©¡s qalmady>>.
+\p
+\v 18 Onda insan simasynda olan h©¡min ©­©¡xs yen©¡ m©¡n©¡ toxunub guc verdi.
+\v 19 O dedi: <<Ey Allahyn sevimlisi, qorxma, s©¡n©¡ sulh olsun, mohk©¡m ol, mohk©¡m ol!>> O m©¡niml©¡ dany©­anda m©¡n quvv©¡t tapyb dedim: <<Ey a©£am, dany©­, cunki s©¡n m©¡n©¡ guc verdin>>.
+\v 20 O dedi: <<Bilirs©¡nmi, m©¡n niy©¡ s©¡nin yanyna g©¡lmi©­©¡m? Yndi m©¡n Fars hamisi olan m©¡l©¡kl©¡ mubariz©¡ etm©¡y©¡ qayydyram. M©¡n g©¡linc©¡ Yunan hamisi olan m©¡l©¡k g©¡l©¡c©¡k.
+\v 21 Ancaq ©¡vv©¡lc©¡ m©¡n h©¡qiq©¡t Kitabynda yazylmy©­ ©­eyl©¡ri s©¡n©¡ bildir©¡c©¡y©¡m. Onlara qar©­y mubariz©¡d©¡ ba©­cynyz Mikaeld©¡n ba©­qa m©¡n©¡ kom©¡kci olan hec k©¡s yoxdur.
+\c 11
+\p
+\v 1 M©¡n Midiyaly Daranyn pad©­ahly©£ynyn birinci ilind©¡ ona dayaq olmaq v©¡ onu qorumaq ucun yanynda qaldym.
+\s ¨­imal v©¡ c©¡nub pad©­ahlarynyn muharib©¡si
+\p
+\v 2 Yndi h©¡qiq©¡ti s©¡n©¡ bildirir©¡m: Fars olk©¡sind©¡ daha uc pad©­ah olacaq. Dorduncusunun is©¡ hamysyndan cox var-dovl©¡ti olacaq v©¡ bunun hesabyna quvv©¡tl©¡n©¡nd©¡ hamyny Yunan pad©­ahly©£yna qar©­y qaldyracaq.
+\v 3 Sonra igid bir pad©­ah g©¡l©¡c©¡k, cox qudr©¡tli hokmdar olacaq v©¡ oz ist©¡diyini ed©¡c©¡k.
+\v 4 Ancaq onun g©¡ldiyi vaxt pad©­ahly©£y da©£ylyb goyl©¡rin dord kul©¡yinin s©¡mtin©¡ bolun©¡c©¡k, onun n©¡slin©¡ kecm©¡y©¡c©¡k v©¡ hokmranly©£y kimi guclu olmayacaq. Cunki onun pad©­ahly©£y da©£ylacaq v©¡ n©¡slind©¡n olmayan adamlara qalacaq.
+\p
+\v 5 C©¡nub pad©­ahy gucl©¡n©¡c©¡k, ancaq s©¡rk©¡rd©¡l©¡rind©¡n biri ondan daha guclu olacaq, hokmranlyq ed©¡c©¡k v©¡ qudr©¡tli hokmdar olacaq.
+\v 6 Ancaq bir nec©¡ ild©¡n sonra onlar razyly©£a g©¡l©¡c©¡kl©¡r. C©¡nub pad©­ahynyn qyzy ©­imal pad©­ahynyn yanyna ged©¡c©¡k ki, sulh sazi©­i ba©£lasynlar. Amma bu qadyn oz movqeyini saxlaya bilm©¡y©¡c©¡k. ¨­imal pad©­ahynyn omru d©¡, hakimiyy©¡ti d©¡ uzun surm©¡y©¡c©¡k. Qadyn, onu mu©­ayi©¡t ed©¡nl©¡r, atasy v©¡ o vaxt ona dayaq duranlar t©¡slim edil©¡c©¡k.
+\v 7 Lakin o qadynyn n©¡slind©¡n biri c©¡nub pad©­ahynyn yerin©¡ kec©¡c©¡k. O, ©­imal pad©­ahynyn ordusuna hucum edib onun qalasyna gir©¡c©¡k. Onlarla vuru©­ub ustun g©¡l©¡c©¡k.
+\v 8 H©¡tta onlaryn allahlaryny, tokm©¡ butl©¡rini qiym©¡tli qyzyl v©¡ gumu©­ qablary il©¡ birlikd©¡ Misir©¡ c©¡kib aparacaq. Bir nec©¡ il ©¡rzind©¡ ©­imal pad©­ahyny rahat buraxacaq.
+\v 9 H©¡rc©¡nd o da c©¡nub pad©­ahynyn olk©¡sin©¡ hucum ed©¡c©¡k, ancaq oz torpa©£yna qayydacaq.
+\p
+\v 10 Sonra ©­imal pad©­ahynyn o©£ullary silahlanyb coxlu qo©­un toplayacaqlar. Qo©­un sel kimi g©¡lib kec©¡c©¡k v©¡ ir©¡lil©¡y©¡r©¡k c©¡nub pad©­ahynyn qalasyna hucum ed©¡c©¡k.
+\v 11 C©¡nub pad©­ahy q©¡z©¡bl©¡nib cyxacaq v©¡ onunla -- ©­imal pad©­ahy il©¡ vuru©­acaq. O da boyuk bir qo©­un cyxaracaq, lakin bu qo©­un c©¡nub pad©­ahyna t©¡slim edil©¡c©¡k.
+\v 12 Qo©­un m©¡©£lub olanda c©¡nub pad©­ahynyn ur©¡yi qurr©¡l©¡n©¡r©¡k on minl©¡rl©¡ adamy h©¡lak ed©¡c©¡k, ancaq q©¡l©¡b©¡si uzun surm©¡y©¡c©¡k.
+\v 13 Cunki ©­imal pad©­ahy qayydyb ©¡vv©¡lkind©¡n daha boyuk qo©­un cyxaracaq v©¡ bir nec©¡ ild©¡n sonra tam silahlanmy©­ boyuk bir ordu il©¡ g©¡l©¡c©¡k.
+\p
+\v 14 O zaman bir coxlary c©¡nub pad©­ahyna qar©­y cyxacaqlar. Goruntu yerin©¡ yetsin dey©¡ s©¡nin xalqyndan qoluzorlular da aya©£a qalxacaqlar, ancaq u©£ur qazanmayacaqlar.
+\v 15 ¨­imal pad©­ahy g©¡lib hasarlara torpaq yy©£araq istehkamly ©­©¡h©¡ri alacaq. C©¡nubun quvv©¡l©¡ri onun qar©­ysynda tab g©¡tirm©¡y©¡c©¡k, secm©¡ qo©­unu da muqavim©¡t gost©¡r©¡ bilm©¡y©¡c©¡k.
+\v 16 Ystilacy ©­imal pad©­ahy ist©¡diyini ed©¡c©¡k v©¡ hec k©¡s onun qar©­ysynda dura bilm©¡y©¡c©¡k. Goz©¡l olk©¡d©¡ bir mudd©¡t qalacaq v©¡ orany viran etm©¡y©¡ gucu olacaq.
+\p
+\v 17 ¨­imal pad©­ahy olk©¡sinin butun quvv©¡l©¡ri il©¡ birg©¡ g©¡lm©¡yi q©¡rara alacaq. Sulh sazi©­inin ©­©¡rtl©¡rini t©¡klif edib yerin©¡ yetir©¡c©¡k v©¡ c©¡nub pad©­ahly©£yny m©¡hv etm©¡k ucun ona g©¡nc bir arvad ver©¡c©¡k, ancaq hiyl©¡si ba©­ tutmayacaq v©¡ ona kom©¡k olmayacaq.
+\v 18 Sonra n©¡z©¡rini sahil olk©¡l©¡rin©¡ cevir©¡c©¡k v©¡ onlaryn coxunu alacaq. Ancaq bir s©¡rk©¡rd©¡ onun etdiyi t©¡hqir©¡ son qoyacaq, h©¡tta t©¡hqirini oz ba©­yna g©¡tir©¡c©¡k.
+\v 19 Sonra n©¡z©¡rini oz olk©¡sinin qalalaryna t©¡r©¡f cevir©¡c©¡k. Ancaq budr©¡yib yyxylacaq v©¡ ondan bir ©¡s©¡r qalmayacaq.
+\v 20 Onun yerin©¡ kec©¡n pad©­ah pad©­ahlyq izz©¡ti ucun oz vergiyy©£anyny gond©¡r©¡c©¡k, ancaq az mudd©¡t sonra o da h©¡lak olacaq. Amma bu, usyan yaxud muharib©¡ zamany olmayacaq.
+\s Q©¡ddar ©­imal pad©­ahy
+\p
+\v 21 Onun yerin©¡ pad©­ahlyq izz©¡tin©¡ layiq olmayan nam©¡rd bir adam kec©¡c©¡k. O gozl©¡nilm©¡d©¡n g©¡lib yaltaqlyqla hakimiyy©¡ti q©¡sb ed©¡c©¡k.
+\v 22 Sel kimi istilacy qo©­unlar onun onund©¡n silinib supurul©¡c©¡k, onlar da, ©¡hdin ba©­cysy da m©¡hv olacaq.
+\v 23 Onunla ittifaq ba©£landyqdan sonra o hiyl©¡ i©­l©¡d©¡c©¡k v©¡ g©¡lib kicik bir mill©¡tl©¡ guc qazanacaq.
+\v 24 O gozl©¡nilm©¡d©¡n ©¡n munbit torpaqlary istila ed©¡c©¡k, atalarynyn v©¡ babalarynyn gorm©¡diyi i©­l©¡ri gor©¡c©¡k. Talan v©¡ qar©¡t olunmu©­ mal-dovl©¡ti adamlaryna paylayacaq v©¡ qalalara hucum etm©¡k niyy©¡tind©¡ olacaq, amma bu, uzun surm©¡y©¡c©¡k.
+\p
+\v 25 Sonra guc v©¡ c©¡sar©¡t toplayyb boyuk bir qo©­unla c©¡nub pad©­ahyna qar©­y cyxacaq. C©¡nub pad©­ahy da boyuk v©¡ cox guclu bir ordu il©¡ doyu©­©¡ gir©¡c©¡k, ancaq muqavim©¡t gost©¡r©¡ bilm©¡y©¡c©¡k, cunki ona qar©­y q©¡sd quracaqlar.
+\v 26 Onunla bir sufr©¡d©¡ oturanlar onu m©¡hv ed©¡c©¡kl©¡r. Ordusu silinib supurul©¡c©¡k v©¡ coxlu t©¡l©¡fat olacaq.
+\v 27 Bu pad©­ahlaryn h©¡r ikisinin ur©¡yind©¡ pislik olacaq v©¡ bir sufr©¡ arxasynda yalan dany©­acaqlar. Ancaq hec bir ©­ey ba©­ tutmayacaq, cunki onlaryn sonu mu©¡yy©¡n vaxtda olacaq.
+\p
+\v 28 ¨­imal pad©­ahy boyuk s©¡rv©¡tl©¡ oz olk©¡sin©¡ qayydacaq. Onun muq©¡dd©¡s ©¡hd©¡ qar©­y pis niyy©¡ti olacaq v©¡ h©¡r©¡k©¡t©¡ g©¡lib oz olk©¡sin©¡ don©¡c©¡k.
+\v 29 Mu©¡yy©¡n bir vaxt yen©¡ c©¡nubu istila ed©¡c©¡k, ancaq n©¡tic©¡ ©¡vv©¡lki kimi olmayacaq.
+\v 30 Kittim|fn g©¡mil©¡ri ona qar©­y g©¡l©¡c©¡kl©¡r v©¡ o ruhdan du©­ub geri don©¡c©¡k. Q©¡z©¡bl©¡nib muq©¡dd©¡s ©¡hd©¡ qar©­y h©¡r©¡k©¡t ed©¡c©¡k v©¡ yen©¡ muq©¡dd©¡s ©¡hd©¡ x©¡yan©¡t ed©¡nl©¡rl©¡ yax©­y davranacaq.
+\f 11:30 Kittim -- dar m©¡'nada Kipr adasy, geni©­ m©¡'nada is©¡ Aralyq d©¡nizi xalqlary, xususil©¡ Romalylar n©¡z©¡rd©¡ tutulur.
+\v 31 Onun gond©¡rdiyi qo©­unlar qalxyb qalany -- muq©¡dd©¡s m©¡kany murdarlayacaq, daimi yandyrma qurbanyny dayandyracaq v©¡ viran©¡lik g©¡tir©¡n iyr©¡nc ©­eyi qoyacaqlar.
+\v 32 O, ©¡hd©¡ x©¡yan©¡t ed©¡nl©¡ri yaltaqlyqla yoldan azdyracaq, lakin oz Allahyny tanyyan xalq quvv©¡tl©¡nib h©¡r©¡k©¡t©¡ g©¡l©¡c©¡k.
+\v 33 Xalqyn a©£ylly adamlary coxlaryny oyr©¡d©¡c©¡kl©¡r, ancaq bir mudd©¡t qylyncla oldurul©¡c©¡k, yandyrylacaq, ©¡sir du©­©¡c©¡k v©¡ qar©¡t edil©¡c©¡kl©¡r.
+\v 34 Onlar m©¡©£lub olanda bir q©¡d©¡r kom©¡k alacaqlar, ancaq cox adam riyakarcasyna onlara qo©­ulacaq.
+\v 35 A©£ylly adamlardan b©¡'zisi h©¡lak olacaq ki, qalanlary axyr zamana q©¡d©¡r paklanyb t©¡mizl©¡nsinl©¡r v©¡ l©¡k©¡siz olsunlar. Cunki axyr zaman yen©¡ d©¡ mu©¡yy©¡n vaxtda olacaq.
+\s ¨­imal pad©­ahynyn m©¡©£rurlu©£u
+\p
+\v 36 Bu pad©­ah ist©¡diyini ed©¡c©¡k, qururlanaraq ozunu butun allahlardan ustun sayacaq, allahlar Allahyna qar©­y e©­idilm©¡mi©­ kufr soyl©¡y©¡c©¡k v©¡ Allahyn q©¡z©¡bi icra olunana q©¡d©¡r u©£ur qazanacaq, cunki mu©¡yy©¡n edil©¡n ©­ey yerin©¡ yetm©¡lidir.
+\v 37 Hec bir allaha -- n©¡ oz atalarynyn allahlaryna, n©¡ d©¡ qadynlaryn sevdiyi ilah©¡y©¡ ehtiram gost©¡rm©¡y©¡c©¡k, cunki ozunu butun allahlardan ustun sayacaq.
+\v 38 Ancaq onun ©¡v©¡zin©¡ qalalar allahyny izz©¡tl©¡ndir©¡c©¡k, atalarynyn tanymady©£y bir allahy qyzyl, gumu©­, qiym©¡tli da©­lar v©¡ goz©¡l ©¡©­yalarla izz©¡tl©¡ndir©¡c©¡k.
+\v 39 O, yad allaha umid etm©¡kl©¡ ©¡n guclu qalalara hucum ed©¡c©¡k. Onu q©¡bul ed©¡nl©¡ri h©¡ddind©¡n artyq izz©¡tl©¡ndir©¡c©¡k, coxlu adama ba©­cy qoyacaq v©¡ mukafat olaraq torpa©£y bolu©­dur©¡c©¡k.
+\p
+\v 40 Axyr zamanda is©¡ c©¡nub pad©­ahy onunla vuru©­acaq. ¨­imal pad©­ahy oz doyu©­ arabalary, atlylary v©¡ coxlu g©¡mil©¡ri il©¡ qasyr©£a kimi onun ustun©¡ hucum c©¡k©¡c©¡k, muxt©¡lif olk©¡l©¡ri istila ed©¡c©¡k v©¡ onlardan sel kimi kec©¡c©¡k.
+\v 41 Goz©¡l olk©¡y©¡ d©¡ gir©¡c©¡k. Coxlu olk©¡ i©­©£al olunacaq, ancaq Edom, Moav v©¡ Ammonlularyn ba©­cylary onun ©¡lind©¡n qurtaracaqlar.
+\v 42 O, muxt©¡lif olk©¡l©¡r©¡ z©¡rb©¡ vuracaq, Misir olk©¡si d©¡ xilas ola bilm©¡y©¡c©¡k.
+\v 43 Misirin qyzyl-gumu©­ x©¡zin©¡l©¡rini v©¡ butun s©¡rv©¡tl©¡rini ©¡l©¡ kecir©¡c©¡k. Liviyalylar v©¡ Ku©­lular da ona tabe olacaqlar.
+\v 44 Ancaq ©­©¡rqd©¡n v©¡ ©­imaldan g©¡l©¡n x©¡b©¡rl©¡r onu narahat ed©¡c©¡k. Bir coxlaryny oldurub m©¡hv etm©¡k ucun boyuk qyz©£ynlyqla yola du©­©¡c©¡k.
+\v 45 Oz pad©­ah cadyrlaryny d©¡nizl©¡ goz©¡l muq©¡dd©¡s da©£yn arasynda quracaq. Ancaq onun aqib©¡ti catacaq v©¡ hec k©¡s ona kom©¡k ed©¡ bilm©¡y©¡c©¡k.
+\c 12
+\s Axyr zaman
+\p
+\v 1 O dovrd©¡ xalqyna m©¡nsub olanlaryn daya©£y ba©­ m©¡l©¡k Mikael qalxacaq v©¡ s©¡nin mill©¡tin yaranandan o vaxta q©¡d©¡r olmamy©­ ©¡zably dovr g©¡l©¡c©¡k. O dovrd©¡ s©¡nin xalqyndan kitabda ady yazylmy©­ olan h©¡r k©¡s xilas olacaq.
+\v 2 Torpa©£yn altynda yatanlaryn coxu ©¡b©¡di h©¡yat, b©¡'zil©¡ri is©¡ ©¡b©¡di x©¡cal©¡t v©¡ rusvaycylyq ucun oyanacaqlar.
+\v 3 A©£ylly adamlar goy qubb©¡sinin paryltysy kimi, coxlaryny salehliy©¡ dond©¡r©¡nl©¡r ulduzlar kimi ©¡b©¡di v©¡ daim parlayacaqlar.
+\v 4 Ancaq, s©¡n ey Daniel, axyr zamana q©¡d©¡r bu sozl©¡ri sirr saxla v©¡ bu kitaby mohurl©¡. Cox adam ozunu ora-bura vuracaq v©¡ bilik artacaq.
+\p
+\v 5 Onda m©¡n Daniel gordum ki, ba©­qa iki adam -- biri cayyn bu tayynda, biri is©¡ cayyn o tayynda durub.
+\v 6 Bir adam cayyn sulary uz©¡rind©¡ olan k©¡tan geyinmi©­ adama dedi: <<Bu ©¡caib hadis©¡l©¡rin sonu n©¡ vaxt olacaq?>>
+\v 7 M©¡n e©­itdim ki, cayyn sulary uz©¡rind©¡ olan k©¡tan geyinmi©­ adam sa©£ v©¡ sol ©¡lini goy©¡ qaldyryb ¨¡b©¡di Ya©­ayanyn adyna and icdi: <<Bir dovr, iki dovr v©¡ yarym dovr kec©¡c©¡k, muq©¡dd©¡s xalqyn gucu tamamil©¡ tuk©¡n©¡nd©¡n sonra butun bunlar qurtaracaq>>.
+\p
+\v 8 M©¡n bunu e©­itdim, ancaq ba©­a du©­m©¡yib soru©­dum: <<Ey a©£am, b©¡s bunlaryn n©¡tic©¡si nec©¡ olacaq?>>
+\v 9 O cavab verdi: <<Get, ey Daniel. Cunki bu sozl©¡r axyr zamana q©¡d©¡r sirr olacaq v©¡ mohurlu qalacaq.
+\v 10 Coxlary paklanyb l©¡k©¡siz v©¡ t©¡miz olacaq, pis adamlar is©¡ ©­©¡r i©­l©¡rind©¡n donm©¡y©¡c©¡kl©¡r. Pis adamlardan hec biri bu sozl©¡ri ba©­a du©­m©¡y©¡c©¡k, a©£ylly adamlar is©¡ ba©­a du©­©¡c©¡kl©¡r.
+\v 11 Daimi yandyrma qurbanlarynyn dayandyryldy©£y v©¡ viran©¡lik g©¡tir©¡n iyr©¡nc ©­eyin qoyuldu©£u vaxtdan min iki yuz doxsan gun kec©¡c©¡k.
+\v 12 Gozl©¡yib min uc yuz otuz be©­ gun©¡ yeti©­©¡n n©¡ b©¡xtiyardyr!
+\v 13 S©¡n is©¡ oz aqib©¡tin©¡ q©¡d©¡r ya©­a, cunki olub rahat olacaqsan v©¡ axir©¡t gunu dirilib qism©¡tini alacaqsan>>.
+\z 
+
+AzDAN DANEL 33
+
+
+
+
+33
+
+

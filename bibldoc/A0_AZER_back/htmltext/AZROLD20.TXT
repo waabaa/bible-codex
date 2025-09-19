@@ -1,0 +1,915 @@
+PRO 01:01 &Yacute;srail pad©­ah&yacute; Davud o©£lu S&uuml;leyman&yacute;n m©¡s©¡ll©¡ri:
+PRO 01:02 Hikm©¡t v©¡ t©¡rbiy©¡y©¡ malik olmaq, M&uuml;drik s&ouml;zl©¡ri d©¡rk etm©¡k &uuml;&ccedil;&uuml;n,
+PRO 01:03 Salehlik, ©¡dal©¡t, insaf bar©¡d©¡ &Yacute;drak t©¡rbiy©¡si almaq &uuml;&ccedil;&uuml;n,
+PRO 01:04 Cahill©¡r©¡ uzaqg&ouml;r©¡nlik, G©¡nc o©£lana bilik v©¡ d©¡rrak©¡ verm©¡k &uuml;&ccedil;&uuml;n;
+PRO 01:05 Qoy hikm©¡tli qulaq as&yacute;b m&uuml;drikliyini art&yacute;rs&yacute;n, D©¡rrak©¡li adam sa©£lam m©¡sl©¡h©¡t als&yacute;n.
+PRO 01:06 Bu yolla insanlar m©¡s©¡l v©¡ kinay©¡l©¡ri, Hikm©¡tlil©¡rin s&ouml;zl©¡rini v©¡ m&uuml;©¡mmalar&yacute;n&yacute; anlas&yacute;nlar.
+PRO 01:07 R©¡bb qorxusu bilik m©¡nb©¡yidir, Amma s©¡fehl©¡r hikm©¡t v©¡ t©¡rbiy©¡y©¡ xor baxar.
+PRO 01:08 O©£lum, ata t©¡rbiy©¡sin©¡ qulaq as, Anan&yacute;n &ouml;yr©¡tdikl©¡rini k©¡nara atma.
+PRO 01:09 Onlar ba©­&yacute;n&yacute; g&ouml;z©¡l &ccedil;©¡l©¡ng kimi, Boynunu boyunba©£&yacute; kimi b©¡z©¡r.
+PRO 01:10 O©£lum, qoyma s©¡ni g&uuml;nahkarlar azd&yacute;rs&yacute;n.
+PRO 01:11 Des©¡l©¡r ki: "G©¡l biziml©¡ pusqu qurub qan t&ouml;k©¡k, Nahaq yer©¡ g&uuml;nahs&yacute;zlar&yacute; g&uuml;d©¡k,
+PRO 01:12 G©¡l onlar&yacute; &ouml;l&uuml;l©¡r diyar&yacute; kimi diri-diri udaq, Tamam q©¡br©¡ d&uuml;©­©¡nl©¡r©¡ b©¡nz©¡sinl©¡r.
+PRO 01:13 Onda &ccedil;oxlu qiym©¡tli s©¡rv©¡t tapar&yacute;q, Evl©¡rimizi talan mal&yacute; il©¡ doldurar&yacute;q.
+PRO 01:14 Biz©¡ qo©­ul, Qoy kis©¡miz bir olsun",
+PRO 01:15 O©£lum, onlara qo©­ulma, Yollar&yacute;na ayaq basma.
+PRO 01:16 &Ccedil;&uuml;nki onlar&yacute;n ayaqlar&yacute; pisliy©¡ t©¡r©¡f qa&ccedil;ar, Qan t&ouml;km©¡y©¡ t©¡l©¡s©¡r.
+PRO 01:17 Bir qu©­un g&ouml;z&uuml; &ouml;n&uuml;nd©¡ T©¡l©¡ qurmaq faydas&yacute;zd&yacute;r.
+PRO 01:18 &Ccedil;&uuml;nki onlar&yacute;n qurdu©£u pusqu &ouml;z qanlar&yacute;n&yacute; t&ouml;km©¡k &uuml;&ccedil;&uuml;nd&uuml;r, G&uuml;dm©¡kl©¡ri &ouml;z canlar&yacute; &uuml;&ccedil;&uuml;nd&uuml;r.
+PRO 01:19 Tamahkar&yacute;n yolu h©¡mi©­©¡ bel©¡dir, Tamah&yacute; onun can&yacute;n&yacute; alar.
+PRO 01:20 Hikm©¡t bay&yacute;rda ucadan &ccedil;a©£&yacute;r&yacute;r, Meydanlarda onun s©¡si ucal&yacute;r.
+PRO 01:21 O, s©¡sli-k&uuml;yl&uuml; k&uuml;&ccedil;©¡l©¡rin ba©­&yacute;nda &ccedil;a©£&yacute;r&yacute;r, ¨­©¡h©¡r darvazalar&yacute;nda deyir:
+PRO 01:22 "Ey cahill©¡r, n©¡ vaxtad©¡k C©¡hal©¡ti sev©¡c©¡ksiniz? N©¡ vaxtad©¡k ri©­x©¡nd&ccedil;il©¡r ri©­x©¡ndd©¡n z&ouml;vq alacaq, Axmaqlar&yacute;n bilikd©¡n z©¡hl©¡si ged©¡c©¡k?
+PRO 01:23 M©¡z©¡mm©¡timd©¡n d&uuml;z©¡ls©¡ydiniz, Ruhumu &uuml;st&uuml;n&uuml;z©¡ t&ouml;k©¡rdim, S&ouml;zl©¡rimi siz©¡ bildir©¡rdim.
+PRO 01:24 Sizi &ccedil;a©£&yacute;randa m©¡ni r©¡dd etdiniz, ¨¡limi uzadanda ©¡h©¡miyy©¡t verm©¡diniz.
+PRO 01:25 B&uuml;t&uuml;n n©¡sih©¡tl©¡rimi bo©­ sayd&yacute;n&yacute;z, M©¡z©¡mm©¡tl©¡rimi q©¡bul etm©¡diniz.
+PRO 01:26 Ona g&ouml;r©¡ d©¡ sizin &uuml;z©¡riniz©¡ b©¡la g©¡l©¡nd©¡ g&uuml;l©¡c©¡y©¡m, D©¡h©­©¡t sizi b&uuml;r&uuml;y©¡nd©¡,
+PRO 01:27 Tufan kimi d©¡h©­©¡t siz©¡ h&uuml;cum &ccedil;©¡k©¡nd©¡, Siz©¡ qas&yacute;r©£a kimi b©¡la g©¡l©¡nd©¡, Dara, ©¡ziyy©¡t©¡ d&uuml;©­©¡nd©¡ istehza ed©¡c©¡y©¡m.
+PRO 01:28 O vaxt m©¡ni &ccedil;a©£&yacute;ranlara cavab verm©¡y©¡c©¡y©¡m, S©¡'yl©¡ axtarsalar da, m©¡ni tapa bilm©¡y©¡c©¡kl©¡r.
+PRO 01:29 &Ccedil;&uuml;nki onlar biliy©¡ nifr©¡t etdil©¡r, R©¡bd©¡n qorxmaq ist©¡m©¡dil©¡r,
+PRO 01:30 N©¡sih©¡timi ist©¡m©¡dil©¡r, H©¡r m©¡z©¡mm©¡timi r©¡dd etdil©¡r.
+PRO 01:31 Buna g&ouml;r©¡ d©¡ &ouml;z yollar&yacute;n&yacute;n b©¡hr©¡sini yey©¡c©¡kl©¡r, &Ouml;z n©¡sih©¡tl©¡ri il©¡ doyacaqlar.
+PRO 01:32 Cahili &ouml;zba©­&yacute;nal&yacute;©£&yacute; &ouml;ld&uuml;r©¡c©¡k, Axma©£&yacute; laqeydliyi m©¡hv ed©¡c©¡k.
+PRO 01:33 M©¡n©¡ qulaq asanlarsa ©¡min-amanl&yacute;qda ya©­ayacaq, Rahatl&yacute;q tapacaq, pislikd©¡n qorxmayacaq".
+PRO 02:01 O©£lum, ©¡g©¡r s&ouml;zl©¡rimi q©¡bul ets©¡n, ¨¡mrl©¡rimi qorusan,
+PRO 02:02 Qula©£&yacute;n&yacute; hikm©¡t©¡ t©¡r©¡f &ccedil;evirs©¡n, &Uuml;r©¡yini d©¡rrak©¡y©¡ t©¡r©¡f meyl etdirs©¡n,
+PRO 02:03 S©¡n, h©¡qiq©¡t©¡n, idrak&yacute; &ccedil;a©£&yacute;rsan, S©¡s ucald&yacute;b d©¡rrak©¡ni s©¡sl©¡s©¡n,
+PRO 02:04 Bunlar&yacute; g&uuml;m&uuml;©­ kimi axtarsan, Gizli x©¡zin©¡ kimi arasan,
+PRO 02:05 Onda R©¡bb qorxusunu anlayarsan, Allah&yacute; tan&yacute;yarsan.
+PRO 02:06 &Ccedil;&uuml;nki R©¡bb hikm©¡t verir, Onun a©£z&yacute;ndan bilik v©¡ d©¡rrak©¡ &ccedil;&yacute;x&yacute;r.
+PRO 02:07 O, ©¡m©¡lisalehl©¡rin sa©£lam ©­&uuml;urunu qoruyur, Kamalla g©¡z©¡nl©¡r©¡ sip©¡r olur.
+PRO 02:08 O, haqq&yacute;n yollar&yacute;n&yacute; qoruyur, M&ouml;'minl©¡rin yollar&yacute;n&yacute; hifz edir.
+PRO 02:09 Onda salehlik v©¡ ©¡dal©¡ti d©¡rk ed©¡rs©¡n, &Yacute;nsaf&yacute;, b&uuml;t&uuml;n yax©­&yacute; yollar&yacute; tan&yacute;yarsan.
+PRO 02:10 Hikm©¡t q©¡lbin©¡ dolar, Bilikd©¡n k&ouml;nl&uuml;n xo©­ olar.
+PRO 02:11 &Yacute;drak s©¡ni hifz ed©¡r, D©¡rrak©¡ s©¡ni qoruyar.
+PRO 02:12 Hikm©¡t s©¡ni pisl©¡rin yolundan, S&ouml;z&uuml; m©¡krli adamlardan qurtarar.
+PRO 02:13 Onlar d&uuml;z yollar&yacute; at&yacute;blar, Qaranl&yacute;q yollarda dolan&yacute;rlar.
+PRO 02:14 ¨­©¡r i©­ g&ouml;r©¡nd©¡ ©­ad olurlar, ¨­©¡rin m©¡krind©¡n xo©­hallan&yacute;rlar.
+PRO 02:15 Bu adamlar&yacute;n yollar&yacute; ©¡yridir, Onlar dola©­&yacute;q yollarla gedir.
+PRO 02:16 Hikm©¡t s©¡ni yad arvaddan, ¨­irin dilli ©¡xlaqs&yacute;z qad&yacute;ndan qurtarar.
+PRO 02:17 Bu qad&yacute;n g©¡nc vaxt&yacute; getdiyi ©¡rini at&yacute;b, Allah&yacute;n&yacute;n ©¡hdini unudub.
+PRO 02:18 Onun evi &ouml;l&uuml;m©¡, Yollar&yacute; q©¡biristanl&yacute;©£a aparar.
+PRO 02:19 Yan&yacute;na g©¡l©¡n kims©¡ geri qay&yacute;tmaz, Bir daha h©¡yat yollar&yacute;na &ccedil;atmaz.
+PRO 02:20 Bel©¡likl©¡, yax©­&yacute;lar&yacute;n yolu il©¡ ged©¡rs©¡n, Salehl©¡rin yollar&yacute;na ba©£l&yacute; qalarsan.
+PRO 02:21 &Ccedil;&uuml;nki ©¡m©¡lisalehl©¡r yer &uuml;z&uuml;nd©¡ sakin olacaq, Kamill©¡r burada qalacaq.
+PRO 02:22 Pis adamlar bu torpaqdan at&yacute;lacaq, Xainl©¡rin k&ouml;k&uuml; buradan qopar&yacute;lacaq.
+PRO 03:01 O©£lum, t©¡'limimi unutma, Qoy q©¡lbin ©¡mrl©¡rim©¡ ba©£lans&yacute;n.
+PRO 03:02 Onlar &ouml;mr&uuml;n&uuml; uzadar, H©¡yat&yacute;na ill©¡r, firavanl&yacute;q art&yacute;rar.
+PRO 03:03 Qoy s©¡ni xeyirxahl&yacute;q v©¡ s©¡daq©¡t t©¡rk etm©¡sin, Onlar&yacute; boynuna ba©£la, &uuml;r©¡yinin l&ouml;vh©¡sin©¡ yaz.
+PRO 03:04 Onda Allah&yacute;n v©¡ insanlar&yacute;n g&ouml;z&uuml;nd©¡ L&uuml;tf tap&yacute;b ©­©¡r©¡f©¡ &ccedil;atarsan.
+PRO 03:05 B&uuml;t&uuml;n q©¡lbinl©¡ R©¡bb©¡ g&uuml;v©¡n, &Ouml;z idrak&yacute;na e'tibar etm©¡.
+PRO 03:06 B&uuml;t&uuml;n yollar&yacute;nda Onu tan&yacute;, O s©¡nin yollar&yacute;n&yacute; d&uuml;z©¡ld©¡r.
+PRO 03:07 &Ouml;z g&ouml;z&uuml;nd©¡ &ouml;z&uuml;n&uuml; hikm©¡tli sanma, R©¡bd©¡n qorx, ©­©¡rd©¡n &ccedil;©¡kin.
+PRO 03:08 Bu, b©¡d©¡nin©¡ ©­©¡fa ver©¡r, S&uuml;m&uuml;kl©¡rin©¡ ilik olar.
+PRO 03:09 R©¡bbi var-d&ouml;vl©¡tinl©¡, M©¡hsulunun n&uuml;bar&yacute; il©¡ ©­©¡r©¡fl©¡ndir.
+PRO 03:10 Onda anbarlar&yacute;n ne'm©¡tl©¡ dolar, ¨­©¡rab &ccedil;©¡nl©¡rin t©¡z©¡ ©­©¡rabla da©­ar.
+PRO 03:11 O©£lum, R©¡bbin verdiyi t©¡rbiy©¡y©¡ xor baxma, Onun m©¡z©¡mm©¡tin©¡ nifr©¡t etm©¡.
+PRO 03:12 Ata sevdiyi o©£lunu nec©¡ m©¡z©¡mm©¡t ed©¡rs©¡, R©¡bb d©¡ sevdiyini el©¡ m©¡z©¡mm©¡t ed©¡r.
+PRO 03:13 Hikm©¡t©¡ &ccedil;atan, D©¡rrak©¡ tapan insan n©¡ b©¡xtiyard&yacute;r!
+PRO 03:14 Bunlar&yacute; qazanmaq g&uuml;m&uuml;©­ qazanmaqdan yax©­&yacute;d&yacute;r, Bu qazanc saf q&yacute;z&yacute;ldan d©¡y©¡rlidir.
+PRO 03:15 Hikm©¡t yaqutlardan qiym©¡tlidir, Xo©­lad&yacute;©£&yacute;n b&uuml;t&uuml;n ©­eyl©¡r ona tay deyil.
+PRO 03:16 Onun sa©£ ©¡lind©¡ uzun &ouml;m&uuml;r, Sol ©¡lind©¡ s©¡rv©¡t v©¡ ©­©¡r©¡f var.
+PRO 03:17 Onun yollar&yacute; b©¡y©¡nilir, B&uuml;t&uuml;n yollar&yacute; ©¡min-amand&yacute;r.
+PRO 03:18 Ona ba©£lananlar &uuml;&ccedil;&uuml;n o, h©¡yat a©£ac&yacute;d&yacute;r, Ondan m&ouml;hk©¡m yap&yacute;©­anlar n©¡ b©¡xtiyard&yacute;r!
+PRO 03:19 R©¡bb d&uuml;nyan&yacute;n t©¡m©¡lini hikm©¡tl©¡ qurub, D©¡rrak©¡ vasit©¡sil©¡ g&ouml;yl©¡ri b©¡rq©¡rar edib.
+PRO 03:20 Biliyi il©¡ d©¡rinlikl©¡r yar&yacute;l&yacute;b, G&ouml;yl©¡rd©¡n ©­eh &ccedil;il©¡nir.
+PRO 03:21 O©£lum, sa©£lam ©­&uuml;ura, d©¡rrak©¡y©¡ ba©£lan, Bunlardan g&ouml;z&uuml;n&uuml; &ccedil;©¡km©¡.
+PRO 03:22 Onlar s©¡nin h©¡yat&yacute;n olar, G&ouml;z©¡l nax&yacute;©­ kimi boynuna ba©£lanar.
+PRO 03:23 O zaman rahat g©¡z©¡rs©¡n, Ayaqlar&yacute;n b&uuml;dr©¡m©¡z.
+PRO 03:24 Qorxusuz, rahat yatarsan, ¨­irin yuxu taparsan.
+PRO 03:25 Q©¡fil f©¡lak©¡td©¡n, Pisl©¡r©¡ g©¡l©¡n b©¡ladan qorxma.
+PRO 03:26 &Ccedil;&uuml;nki g&uuml;v©¡ndiyin R©¡bdir, O qoymaz ki, s©¡n t©¡l©¡y©¡ d&uuml;©­©¡s©¡n.
+PRO 03:27 ¨¡lind©¡n yax©­&yacute;l&yacute;q g©¡lirs©¡, Buna layiq insanlardan ©¡sirg©¡m©¡.
+PRO 03:28 &Yacute;mkan&yacute;n varsa, qon©­una dem©¡: "Sonra g©¡l©¡rs©¡n, sabah ver©¡r©¡m".
+PRO 03:29 Yan&yacute;nda sakit ya©­ayan qon©­un &uuml;&ccedil;&uuml;n ¨­©¡r qurma.
+PRO 03:30 S©¡n©¡ pislik etm©¡y©¡nl©¡ Nahaq yer©¡ &ccedil;©¡ki©­m©¡.
+PRO 03:31 Zorak&yacute;ya qibt©¡ etm©¡, O ged©¡n yollar&yacute;n he&ccedil; birini se&ccedil;m©¡.
+PRO 03:32 &Ccedil;&uuml;nki az©£&yacute;nlar R©¡bd©¡ ikrah yaradar, R©¡bb ©¡m©¡lisalehl©¡rl©¡ dost olar.
+PRO 03:33 R©¡bb pisl©¡rin oca©£&yacute;na l©¡'n©¡t ed©¡r, Salehl©¡rin yurduna xeyir-dua ver©¡r.
+PRO 03:34 R©¡bb ri©­x©¡nd&ccedil;il©¡r©¡ istehza ed©¡r, M©¡zlumlara l&uuml;tf g&ouml;st©¡r©¡r.
+PRO 03:35 Hikm©¡tlil©¡r ©­©¡r©¡fi irs alacaq, Axma©£&yacute;n n©¡sibi ©­©¡r©¡fsizlik olacaq.
+PRO 04:01 Ey o©£ullar, atan&yacute;z&yacute;n verdiyi t©¡rbiy©¡ qula©£&yacute;n&yacute;zda qals&yacute;n, &Yacute;drak&yacute; d©¡rk etm©¡k &uuml;&ccedil;&uuml;n diqq©¡tli olun.
+PRO 04:02 &Ccedil;&uuml;nki siz©¡ yax©­&yacute; d©¡rs verir©¡m, T©¡'limimi atmay&yacute;n.
+PRO 04:03 M©¡n ata oca©£&yacute;nda u©­aq olanda, Anam&yacute;n yegan©¡ balas&yacute; olanda
+PRO 04:04 Atam m©¡n©¡ t©¡'lim ver©¡r©¡k dedi: "Qoy q©¡lbin s&ouml;z&uuml;m©¡ m&ouml;hk©¡m ba©£lans&yacute;n, ¨¡mrl©¡rim©¡ ©¡m©¡l et ki, &ouml;mr&uuml;n uzun olsun.
+PRO 04:05 Hikm©¡t qazan, idrak qazan, S&ouml;zl©¡rimi unutma, s&ouml;z&uuml;md©¡n &ccedil;&yacute;xma.
+PRO 04:06 Hikm©¡td©¡n ayr&yacute;lmasan, o s©¡ni qoruyar, ¨¡g©¡r onu sevs©¡n, s©¡ni saxlayar.
+PRO 04:07 Hikm©¡t h©¡r ©­eyd©¡n &uuml;st&uuml;nd&uuml;r, g©¡r©¡k onu qazanasan, &Yacute;draka sahib olmaq &uuml;&ccedil;&uuml;n var-yoxunu ver©¡s©¡n.
+PRO 04:08 Onu &uuml;st&uuml;n tutsan, s©¡ni ucaldar, ¨¡g©¡r ona ba©£lansan, s©¡ni ©­©¡r©¡f©¡ &ccedil;atd&yacute;rar.
+PRO 04:09 O s©¡nin ba©­&yacute;n&yacute;n g&ouml;z©¡l &ccedil;©¡l©¡ngi olar, Ba©­&yacute;na ©­©¡r©¡f tac&yacute; qoyar".
+PRO 04:10 O©£lum, m©¡ni dinl©¡, S&ouml;zl©¡rimi q©¡bul ets©¡n, &ouml;mr&uuml;n&uuml; uzadarsan.
+PRO 04:11 S©¡n©¡ hikm©¡t yolunun t©¡'limini verir©¡m, D&uuml;z yolda g©¡zdirir©¡m.
+PRO 04:12 Ged©¡nd©¡ add&yacute;mlar&yacute;n b&uuml;dr©¡m©¡z, Qa&ccedil;anda ayaqlar&yacute;n s&uuml;r&uuml;©­m©¡z.
+PRO 04:13 Ald&yacute;©£&yacute;n t©¡rbiy©¡y©¡ ba©£lan, ayr&yacute;lma, Onu saxla, o s©¡nin h©¡yat&yacute;nd&yacute;r.
+PRO 04:14 Pisl©¡rin yoluna ayaq basma, ¨­©¡r insan&yacute;n yollar&yacute; il©¡ getm©¡.
+PRO 04:15 &Ccedil;©¡kil, bu yolun yax&yacute;n&yacute;ndan bel©¡, ke&ccedil;m©¡, Uzaq dur, ba©­qa bir s©¡mtd©¡n yolu ke&ccedil;.
+PRO 04:16 &Ccedil;&uuml;nki ©­©¡r adamlar pislik etm©¡s©¡l©¡r, Yata bilm©¡zl©¡r. Kimis©¡ y&yacute;xmasalar, yuxular&yacute; qa&ccedil;ar.
+PRO 04:17 ¨­©¡rin &ccedil;&ouml;r©¡yini yey©¡rl©¡r, Zorak&yacute;l&yacute;©£&yacute;n ©­©¡rab&yacute;n&yacute; i&ccedil;©¡rl©¡r.
+PRO 04:18 Salehl©¡rin yolu is©¡ dan yeri t©¡k ©­©¡f©¡q sa&ccedil;ar, Nurunu art&yacute;raraq g&uuml;nd&uuml;z©¡ qovu©­ar.
+PRO 04:19 Pisl©¡rins©¡ yolu z&uuml;lm©¡tdir, Onlar n©¡y©¡ g&ouml;r©¡ b&uuml;dr©¡dikl©¡rini bilm©¡zl©¡r.
+PRO 04:20 O©£lum, s&ouml;zl©¡rim©¡ fikir ver, Dedikl©¡rim©¡ qulaq as.
+PRO 04:21 Onlar&yacute; g&ouml;zl©¡rinin &ouml;n&uuml;nd©¡n ay&yacute;rma, Onlar&yacute; &uuml;r©¡yind©¡ qoru.
+PRO 04:22 &Ccedil;&uuml;nki onlar&yacute; tapanlar H©¡yat v©¡ cansa©£l&yacute;©£&yacute; tapar.
+PRO 04:23 H©¡r ©­eyd©¡n ©¡vv©¡l &ouml;z &uuml;r©¡yini qoru, &Ccedil;&uuml;nki h©¡yat &ccedil;e©­m©¡si odur.
+PRO 04:24 ¨¡yri dan&yacute;©­&yacute;©£&yacute; a©£z&yacute;ndan g&ouml;t&uuml;r, Az©£&yacute;n dodaqlar&yacute; &ouml;z&uuml;nd©¡n uzaqla©­d&yacute;r.
+PRO 04:25 G&ouml;zl©¡rin ir©¡liy©¡ baxs&yacute;n, D&uuml;pp©¡d&uuml;z qar©­&yacute;na n©¡z©¡r sal.
+PRO 04:26 Getdiyin yolu d&uuml;z©¡lt, Yollar&yacute;n&yacute; sahmana sal.
+PRO 04:27 N©¡ sa©£a, n©¡ d©¡ sola d&ouml;n, Aya©£&yacute;n&yacute; pislikd©¡n &ccedil;©¡k.
+PRO 05:01 O©£lum, m©¡nim hikm©¡tim©¡ diqq©¡t yetir, Qula©£&yacute;n&yacute; m&uuml;drik s&ouml;zl©¡rim©¡ t©¡r©¡f &ccedil;evir.
+PRO 05:02 Onda d©¡rrak©¡y©¡ ba©£lanarsan, Dilin biliyi k©¡nara atmaz.
+PRO 05:03 ¨¡xlaqs&yacute;z qad&yacute;n&yacute;n doda©£&yacute;ndan sanki bal ax&yacute;r, Dili ©­irin, ya©£dan yum©­aqd&yacute;r.
+PRO 05:04 Amma aqib©¡ti yov©­an kimi ac&yacute;d&yacute;r, &Yacute;kia©£&yacute;zl&yacute; q&yacute;l&yacute;nc kimi k©¡skindir.
+PRO 05:05 Onun ayaqlar&yacute; &ouml;l&uuml;m©¡ apar&yacute;r, Onun add&yacute;mlar&yacute; &ouml;l&uuml;l©¡r diyar&yacute;na &ccedil;at&yacute;r.
+PRO 05:06 H©¡yat yoluna fikir vermir, Yollar&yacute; dola©­&yacute;qd&yacute;r, &ouml;z&uuml; d©¡ bilmir.
+PRO 05:07 &Yacute;ndi ey &ouml;vladlar, m©¡n©¡ qulaq as&yacute;n, Dilimd©¡n &ccedil;&yacute;xan s&ouml;zl©¡rd©¡n yay&yacute;nmay&yacute;n.
+PRO 05:08 Bel©¡ qad&yacute;ndan uzaq ol, Evinin qap&yacute;s&yacute;na yax&yacute;n getm©¡.
+PRO 05:09 Yoxsa ©­©¡r©¡fini yadlara ver©¡rs©¡n, &Ouml;mr&uuml;n&uuml; zal&yacute;mlara s©¡rf ed©¡rs©¡n.
+PRO 05:10 S©¡nin var-yoxunu yadlar yey©¡r, Qazanc&yacute;n &ouml;zg©¡nin evin©¡ ged©¡r.
+PRO 05:11 &Ouml;mr&uuml;n&uuml;n sonu &ccedil;atanda, Can&yacute;nda taq©¡t qalmayanda Ah-nal©¡ &ccedil;©¡k©¡r©¡k bel©¡ dey©¡rs©¡n:
+PRO 05:12 "M©¡n d©¡ t©¡rbiy©¡y©¡ nifr©¡t etdim, &Uuml;r©¡yimd©¡ m©¡z©¡mm©¡tl©¡r©¡ g&uuml;ld&uuml;m!
+PRO 05:13 M&uuml;©¡llimimin s&ouml;z&uuml;n©¡ baxmad&yacute;m, T©¡rbiy©¡&ccedil;il©¡rim©¡ qulaq asmad&yacute;m.
+PRO 05:14 Xalq&yacute;n, camaat&yacute;n aras&yacute;nda Az qala h©¡r c&uuml;r b©¡laya d&uuml;©­&uuml;m".
+PRO 05:15 &Ouml;z su anbar&yacute;ndan, &Ouml;z quyunun i&ccedil;m©¡li suyundan i&ccedil;.
+PRO 05:16 Niy©¡ s©¡nin qaynaqlar&yacute;n k&uuml;&ccedil;©¡l©¡r©¡, Su arxlar&yacute;n meydanlara ax&yacute;b getsin?
+PRO 05:17 Onlar yaln&yacute;z s©¡ninki olsun, Yadlara paylama.
+PRO 05:18 Qoy &ccedil;e©­m©¡n b©¡r©¡k©¡tli olsun, G©¡nc ik©¡n evl©¡ndiyin arvad&yacute;nla xo©­b©¡xt ya©­a!
+PRO 05:19 Sevimli maral&yacute;n, g&ouml;z©¡l ceyran&yacute;n H©¡mi©­©¡ s©¡ni &ouml;z d&ouml;©­l©¡ri il©¡ doydursun, Onun e©­qi il©¡ m©¡st ol.
+PRO 05:20 O©£lum, niy©¡ ©¡xlaqs&yacute;z qad&yacute;nla m©¡st olmal&yacute;san, Yad arvad&yacute; qoynuna almal&yacute;san?
+PRO 05:21 &Yacute;nsanlar&yacute;n yollar&yacute; R©¡bbin g&ouml;z&uuml; qar©­&yacute;s&yacute;ndad&yacute;r, Onlar&yacute;n h©¡r add&yacute;mlar&yacute;n&yacute; yoxlay&yacute;r.
+PRO 05:22 ¨­©¡r insan &ouml;z t©¡qsirl©¡rin©¡ g&ouml;r©¡ tutular, G&uuml;nah&yacute;n&yacute;n k©¡m©¡ndin©¡ dolanar.
+PRO 05:23 T©¡rbiy©¡sizliyi &uuml;z&uuml;nd©¡n h©¡lak olar, H©¡dsiz s©¡fehliyi &uuml;z&uuml;nd©¡n azar.
+PRO 06:01 O©£lum, qon©­una zamin durub, Yadlarla ©¡lbir olub,
+PRO 06:02 A©£z&yacute;ndan &ccedil;&yacute;xan s&ouml;zl©¡rl©¡ t©¡l©¡y©¡ d&uuml;©­m&uuml;s©¡ns©¡, A©£z&yacute;ndan &ccedil;&yacute;xan s&ouml;zl©¡rl©¡ ©¡l©¡ ke&ccedil;mis©¡ns©¡,
+PRO 06:03 Dem©¡k bu qon©­unun ©¡lin©¡ d&uuml;©­m&uuml;s©¡n. O©£lum, &ccedil;al&yacute;©­ &ouml;z&uuml;n&uuml; qurtar, Get onun aya©£&yacute;na d&uuml;©­, yalvar-yaxar.
+PRO 06:04 Qoy g&ouml;z&uuml;n©¡ yuxu getm©¡sin, Kirpikl©¡rin a©£&yacute;rla©­mas&yacute;n.
+PRO 06:05 &Ouml;z&uuml;n&uuml; ov&ccedil;unun ©¡lind©¡n ceyran kimi, Qu©­baz&yacute;n ©¡lind©¡n qu©­ kimi qurtar.
+PRO 06:06 Ey t©¡nb©¡l, qar&yacute;©­qalara diqq©¡t yetir, Onlar&yacute;n h©¡yat&yacute;ndan ibr©¡t g&ouml;t&uuml;r.
+PRO 06:07 Onlar&yacute;n n©¡ ba©­&ccedil;&yacute;lar&yacute; var, N©¡ n©¡zar©¡t&ccedil;il©¡ri, n©¡ d©¡ h&ouml;kmdarlar&yacute;.
+PRO 06:08 Yayda azuq©¡l©¡rini y&yacute;©£ar, Bi&ccedil;in vaxt&yacute; &ouml;zl©¡rin©¡ yem toplayarlar.
+PRO 06:09 Ey t©¡nb©¡l, n©¡ q©¡d©¡r yatacaqsan? N©¡ vaxt yuxudan oyanacaqsan?
+PRO 06:10 Bir az da uzan&yacute;b yuxuya dalsan, ¨¡l-qolunu uzadaraq yatsan,
+PRO 06:11 Yoxsulluq soy©£un&ccedil;u kimi &uuml;st&uuml;n©¡ g©¡l©¡r, Ehtiyac quldur kimi s©¡n©¡ h&uuml;cum &ccedil;©¡k©¡r.
+PRO 06:12 Yaramaz adam &#8211; ©­©¡r insan ¨¡yri dan&yacute;©­araq dolanar,
+PRO 06:13 G&ouml;z vurar, ayaqlar&yacute; il©¡ i©­ar©¡ ed©¡r, Barmaqlar&yacute; il©¡ g&ouml;st©¡r©¡r.
+PRO 06:14 Q©¡lbinin m©¡krli niyy©¡ti var, H©¡mi©­©¡ ©­©¡r qurar, nifaq salar.
+PRO 06:15 Ona g&ouml;r©¡ ba©­&yacute;na q©¡fild©¡n b©¡la g©¡l©¡r, Bird©¡n y&yacute;x&yacute;l&yacute;b &ccedil;ar©¡siz qalar.
+PRO 06:16 R©¡bbin z©¡hl©¡si alt&yacute; ©­eyd©¡n gedir, Yeddi ©­ey var, ona ikrah edir:
+PRO 06:17 T©¡k©¡bb&uuml;rl©¡ baxan g&ouml;zl©¡r; Yalan dan&yacute;©­an dil; Nahaq qan t&ouml;k©¡n ©¡ll©¡r;
+PRO 06:18 M©¡qs©¡di ©­©¡r olan &uuml;r©¡k; ¨­©¡r©¡ &ccedil;atmaq &uuml;&ccedil;&uuml;n qa&ccedil;an ayaqlar;
+PRO 06:19 N©¡f©¡sini yalanla &ccedil;&yacute;xaran yalan&ccedil;&yacute; ©­ahid; Qarda©­lar aras&yacute;nda nifaq salan ©­©¡xs.
+PRO 06:20 O©£lum, atan&yacute;n ©¡mrini yerin©¡ yetir, Anan&yacute;n &ouml;yr©¡tdikl©¡rini atma.
+PRO 06:21 Onlar&yacute; q©¡lbinin ba©­&yacute;na yap&yacute;©­d&yacute;r, H©¡mi©­©¡ onlar&yacute; boynuna ba©£la.
+PRO 06:22 G©¡z©¡nd©¡ onlar s©¡n©¡ yol g&ouml;st©¡r©¡r, Yatanda s©¡ni hifz ed©¡r, Oyananda s©¡n©¡ m©¡sl©¡h©¡t ver©¡r.
+PRO 06:23 Bu ©¡mr &ccedil;&yacute;raqd&yacute;r, bu t©¡'lim nurdur, T©¡rbiy©¡ &uuml;&ccedil;&uuml;n edil©¡n m©¡z©¡mm©¡t h©¡yat yoludur.
+PRO 06:24 Bunlar s©¡ni poz©£un qad&yacute;ndan, ¨­irindilli yad arvaddan qoruyar.
+PRO 06:25 Onun g&ouml;z©¡lliyin©¡ a©­iq olma, Onun kirpikl©¡rinin ©¡siri olma.
+PRO 06:26 Fahi©­©¡nin &uuml;z&uuml;nd©¡n insan bir tik©¡ &ccedil;&ouml;r©¡y©¡ m&ouml;htac qalar, Kimins©¡ zinakar arvad&yacute; insan&yacute;n qiym©¡tli can&yacute;n&yacute; ovlar.
+PRO 06:27 Bir ki©­i qoynuna od alanda ¨¡yin-ba©­&yacute; yanmazm&yacute;?
+PRO 06:28 K&ouml;z &uuml;z©¡rind©¡ g©¡z©¡nin Ayaqlar&yacute; bi©­m©¡zmi?
+PRO 06:29 Qon©­usunun arvad&yacute;n&yacute;n yan&yacute;na gir©¡nin d©¡ hal&yacute; bel©¡dir, O qad&yacute;na toxunan c©¡zas&yacute;n&yacute; &ccedil;©¡k©¡r.
+PRO 06:30 Qarn&yacute;n&yacute; doydurmaq &uuml;&ccedil;&uuml;n ac o©£ru o©£urlarsa, Kims©¡ onu q&yacute;namaz.
+PRO 06:31 Amma onu tutsalar, yeddi qat &ouml;d©¡m©¡lidir, Evinin var-yoxunu verm©¡lidir.
+PRO 06:32 Qad&yacute;nla zina ed©¡n qanmazd&yacute;r, &Ouml;z&uuml;n&uuml; m©¡hv etm©¡k ist©¡y©¡n bel©¡ ed©¡r.
+PRO 06:33 Bu ki©­inin n©¡sibi k&ouml;t©¡k, ©­©¡r©¡fsizlikdir, Biab&yacute;r&ccedil;&yacute;l&yacute;©£&yacute; &uuml;z©¡rind©¡n silinm©¡z.
+PRO 06:34 &Ccedil;&uuml;nki ©¡rini qeyr©¡t co©­durar, Ondan amans&yacute;zcas&yacute;na qisas alar.
+PRO 06:35 He&ccedil; n©¡ il©¡ ©¡rinin qar©­&yacute;s&yacute;n&yacute; almaq olmaz, N©¡ verils©¡ bel©¡, o raz&yacute;la©­maz.
+PRO 07:01 O©£lum, s&ouml;zl©¡rim©¡ ba©£l&yacute; qal, ¨¡mrl©¡rimi &ouml;z&uuml;nd©¡ saxla.
+PRO 07:02 ¨¡mrl©¡rim©¡ ba©£l&yacute; qalsan, ya©­ayacaqsan, T©¡'limimi g&ouml;z b©¡b©¡yin kimi qoru.
+PRO 07:03 Onlar&yacute; &uuml;z&uuml;k kimi barma©£&yacute;na ke&ccedil;ir, &Uuml;r©¡yinin l&ouml;vh©¡sin©¡ k&ouml;&ccedil;&uuml;r.
+PRO 07:04 Hikm©¡t©¡ de: "Bac&yacute;msan", &Yacute;draka s&ouml;yl©¡: "Yax&yacute;n dostumsan".
+PRO 07:05 Onlar s©¡ni ©¡xlaqs&yacute;z qad&yacute;ndan, ¨­irindilli yad arvaddan qoruyar.
+PRO 07:06 Evimin p©¡nc©¡r©¡sinin ©­©¡b©¡k©¡sind©¡n M©¡n bay&yacute;ra bax&yacute;rd&yacute;m.
+PRO 07:07 Bir d©¡st©¡ cahil g©¡nc aras&yacute;nda Qanmaz bir cavan&yacute; g&ouml;rd&uuml;m.
+PRO 07:08 Bu qad&yacute;n&yacute;n evinin tinin©¡ yax&yacute;n k&uuml;&ccedil;©¡d©¡n ke&ccedil;irdi, Onun evi olan yolla gedirdi.
+PRO 07:09 Alaqaranl&yacute;qda, g&uuml;n batanda, Gec©¡ d&uuml;©­©¡nd©¡, hava qaralanda.
+PRO 07:10 Fahi©­©¡ libasl&yacute;, q©¡lbi fitn©¡ dolu bu qad&yacute;n D©¡rhal onu qar©­&yacute;lad&yacute;.
+PRO 07:11 O, hayk&uuml;y&ccedil;&uuml;d&uuml;r, o, bih©¡yad&yacute;r, &Ouml;z evind©¡ oturmayand&yacute;r.
+PRO 07:12 Gah k&uuml;&ccedil;©¡y©¡, gah meydanlara &ccedil;&yacute;xar, H©¡r tin ba©­&yacute; bir pusqu qurar.
+PRO 07:13 O, o©£lan&yacute; tutub &ouml;pd&uuml;, H©¡yas&yacute;zcas&yacute;na bel©¡ dedi:
+PRO 07:14 "&Uuml;nsiyy©¡t qurban&yacute; k©¡sm©¡y©¡ borclu idim, ¨¡hdim©¡ bu g&uuml;n ©¡m©¡l etmi©­©¡m.
+PRO 07:15 Ona g&ouml;r©¡ s©¡ni g&ouml;rm©¡k &uuml;&ccedil;&uuml;n qar©­&yacute;na &ccedil;&yacute;xd&yacute;m, S©¡ni &ccedil;ox axtard&yacute;m, ax&yacute;r ki tapd&yacute;m.
+PRO 07:16 Yata©£&yacute;ma Misir k©¡tan&yacute;ndan toxunan ¨¡lvan &uuml;z &ccedil;©¡kmi©­©¡m.
+PRO 07:17 Yor©£an-d&ouml;©­©¡yim©¡ Mirra, ©¡zvay, dar&ccedil;&yacute;n s©¡pmi©­©¡m.
+PRO 07:18 G©¡l s&uuml;bh©¡ q©¡d©¡r doyunca sevi©­©¡k, E©­qd©¡n m©¡st olaq.
+PRO 07:19 ¨¡rim evd©¡ yoxdur, Uzaq bir s©¡f©¡r©¡ gedib.
+PRO 07:20 Pul kis©¡sini g&ouml;t&uuml;r&uuml;b, Ev©¡ ay b©¡dirl©¡n©¡nd©¡ qay&yacute;dacaq".
+PRO 07:21 F©¡ndl©¡r i©­l©¡dib onu tovlad&yacute;, ¨­irin dil©¡ tutub yoldan &ccedil;&yacute;xartd&yacute;.
+PRO 07:22 K©¡silm©¡y©¡ apar&yacute;lan bir &ouml;k&uuml;z kimi, K©¡m©¡nd©¡ sal&yacute;nan bir maral kimi Bu o©£lan o qad&yacute;n&yacute;n ard&yacute;nca d&uuml;©­d&uuml;.
+PRO 07:23 Ax&yacute;rda ciy©¡rin©¡ bir ox saplanacaq. U&ccedil;ub tez tora d&uuml;©­©¡n qu©­ kimi Bu o©£lan da can&yacute;n&yacute;n al&yacute;naca©£&yacute;n&yacute; bilmirdi.
+PRO 07:24 &Yacute;ndi, ey &ouml;vladlar, m©¡n©¡ qulaq as&yacute;n, Dilimd©¡n &ccedil;&yacute;xan s&ouml;zl©¡r©¡ laqeyd olmay&yacute;n.
+PRO 07:25 Qoyma q©¡lbin o qad&yacute;n&yacute;n yollar&yacute;na meyl etsin, Onun yoluna d&ouml;nm©¡.
+PRO 07:26 &Ccedil;&uuml;nki o qad&yacute;n n©¡ q©¡d©¡r insan&yacute; qurban edib, N©¡ q©¡d©¡r adam&yacute; &ouml;ld&uuml;r&uuml;b.
+PRO 07:27 Onun evinin yolu &ouml;l&uuml;l©¡r diyar&yacute;na apar&yacute;r, &Ouml;l&uuml;m m©¡nzilin©¡ gedib &ccedil;at&yacute;r.
+PRO 08:01 M©¡g©¡r hikm©¡t &ccedil;a©£&yacute;rm&yacute;rm&yacute;, M©¡g©¡r d©¡rrak©¡ s©¡sl©¡mirmi
+PRO 08:02 Uca yerl©¡rd©¡, yol k©¡nar&yacute;nda, Yollar ayr&yacute;c&yacute;nda dayan&yacute;b?
+PRO 08:03 Darvazalar&yacute;n yan&yacute;nda, ©­©¡h©¡rin qar©­&yacute;s&yacute;nda, Qap&yacute;lar&yacute;n kandar&yacute;nda &ccedil;a©£&yacute;r&yacute;r:
+PRO 08:04 "Ey insanlar, m©¡n sizi s©¡sl©¡yir©¡m, Ey b©¡©­©¡r &ouml;vladlar&yacute;, siz©¡ xitab edir©¡m.
+PRO 08:05 Ey cahill©¡r, uzaqg&ouml;r©¡n olun, Ey axmaqlar, a©£&yacute;llan&yacute;n.
+PRO 08:06 Dinl©¡yin, ©¡'la ©­eyl©¡rd©¡n dan&yacute;©­&yacute;ram, Dilimd©¡n d&uuml;z s&ouml;zl©¡r &ccedil;&yacute;x&yacute;r.
+PRO 08:07 A©£z&yacute;m h©¡qiq©¡t s&ouml;yl©¡yir, Dilim ©­©¡rd©¡n iyr©¡nir.
+PRO 08:08 A©£z&yacute;mdan yaln&yacute;z salehlik s&ouml;zl©¡ri &ccedil;&yacute;x&yacute;r, S&ouml;zl©¡rimd©¡ n©¡ ©­©¡r, n©¡ d©¡ ki yalan var.
+PRO 08:09 Anlayanlar &uuml;&ccedil;&uuml;n h©¡r ©­ey ayd&yacute;nd&yacute;r, Bilik qazananlar &uuml;&ccedil;&uuml;n bu, bir h©¡qiq©¡tdir.
+PRO 08:10 G&uuml;m&uuml;©­&uuml; yox, t©¡rbiy©¡mi q©¡bul edin, Saf q&yacute;z&yacute;ldan &ccedil;ox biliyi se&ccedil;in.
+PRO 08:11 &Ccedil;&uuml;nki hikm©¡t yaqutdan qiym©¡tlidir, &Yacute;nsan&yacute;n k&ouml;nl&uuml; ist©¡y©¡n ©­eyl©¡r ona tay deyil.
+PRO 08:12 M©¡n hikm©¡t©¡m, uzaqg&ouml;r©¡nlik m©¡nd©¡ m©¡sk©¡n sal&yacute;b, Biliyi, d©¡rrak©¡ni tapm&yacute;©­am.
+PRO 08:13 R©¡bb qorxusu pisliy©¡ nifr©¡t etm©¡kdir, Lov©£al&yacute;©£a, t©¡k©¡bb&uuml;r©¡, pis yola, Hiyl©¡li dil©¡ nifr©¡t ed©¡r©¡m.
+PRO 08:14 N©¡sih©¡t, sa©£lam ©­&uuml;ur m©¡nimdir, &Yacute;drak m©¡n©¡m, q&uuml;vv©¡m var.
+PRO 08:15 M©¡nim vasit©¡ml©¡ ©­ahlar h&ouml;kmranl&yacute;q edir, H&ouml;kmdarlar ©¡dal©¡tli f©¡rman verir.
+PRO 08:16 ¨¡dal©¡tli hakim olan b&uuml;t&uuml;n ba©­&ccedil;&yacute;lar v©¡ ©¡silzad©¡l©¡r M©¡nim vasit©¡ml©¡ h&ouml;km verir.
+PRO 08:17 M©¡ni sev©¡nl©¡ri sevir©¡m, M©¡ni s©¡'yl©¡ axtaran tap&yacute;r.
+PRO 08:18 S©¡rv©¡t v©¡ ©­©¡r©¡f, Da©£&yacute;lmaz var-d&ouml;vl©¡t v©¡ salehlik yan&yacute;mdad&yacute;r.
+PRO 08:19 Bar&yacute;m q&yacute;z&yacute;ldan, saf q&yacute;z&yacute;ldan d©¡y©¡rlidir, B©¡h©¡rim g&uuml;m&uuml;©­d©¡n qiym©¡tlidir.
+PRO 08:20 M©¡n salehlik yolunda, ¨¡dal©¡t yollar&yacute;n&yacute;n ortas&yacute;nda g©¡z©¡r©¡m.
+PRO 08:21 M©¡ni sev©¡nl©¡ri s©¡rv©¡t©¡ &ccedil;atd&yacute;raram, X©¡zin©¡l©¡rini dolduraram.
+PRO 08:22 R©¡bb &Ouml;z yolunun ba©­lan©£&yacute;c&yacute;nda, H©¡r i©­ind©¡n ©¡vv©¡l m©¡n©¡ malik oldu.
+PRO 08:23 Yarad&yacute;l&yacute;©­&yacute;n ©¡z©¡lind©¡n, D&uuml;nya yaranmazdan ©¡vv©¡l m©¡n var idim.
+PRO 08:24 D©¡rin sular olmazdan ©¡vv©¡l, Bol sulu &ccedil;e©­m©¡l©¡r olmazdan ©¡vv©¡l do©£ulmu©­am.
+PRO 08:25 Da©£lar yarad&yacute;lmazdan ©¡vv©¡l, T©¡p©¡l©¡r m&ouml;vcud olmazdan ©¡vv©¡l t©¡v©¡ll&uuml;d tapm&yacute;©­am.
+PRO 08:26 R©¡bb d&uuml;nyan&yacute;, &ccedil;&ouml;l&uuml;-d&uuml;z&uuml;, torpaqlar&yacute; yaradanda,
+PRO 08:27 G&ouml;yl©¡ri yaradanda, D©¡rinliyin &uuml;z&uuml; &uuml;st&uuml;nd©¡ bir dair©¡ &ccedil;©¡k©¡nd©¡,
+PRO 08:28 Buludlar&yacute; yuxar&yacute;da yerl©¡©­dir©¡nd©¡, D©¡rinlikd©¡ bulaqlar&yacute; ba©£layanda,
+PRO 08:29 Sular ©¡mrind©¡n &ccedil;&yacute;xmas&yacute;n dey©¡ d©¡niz©¡ s©¡dd &ccedil;©¡k©¡nd©¡, Yerin b&uuml;n&ouml;vr©¡l©¡rini t©¡'yin ed©¡nd©¡
+PRO 08:30 R©¡bbin yan&yacute;nda me'mar idim. H©¡r g&uuml;n f©¡r©¡hl©¡nirdim, H&uuml;zurunda h©¡mi©­©¡ sevinirdim.
+PRO 08:31 Yaratd&yacute;©£&yacute; al©¡m©¡ g&ouml;r©¡ sevinirdim, B©¡©­©¡r &ouml;vladlar&yacute;na g&ouml;r©¡ f©¡r©¡hl©¡nirdim.
+PRO 08:32 &Yacute;ndi, ey &ouml;vladlar, m©¡n©¡ qulaq as&yacute;n: Yoluma ba©£l&yacute; qalan n©¡ b©¡xtiyard&yacute;r!
+PRO 08:33 Verdiyim t©¡rbiy©¡y©¡ qulaq as&yacute;n, Hikm©¡t al&yacute;n, onu bir t©¡r©¡f©¡ atmay&yacute;n.
+PRO 08:34 M©¡n©¡ qulaq asan, H©¡r g&uuml;n darvazalar&yacute;m qar©­&yacute;s&yacute;nda duran, Qap&yacute;lar&yacute;mda dayan&yacute;b g&ouml;zl©¡y©¡n n©¡ b©¡xtiyard&yacute;r!
+PRO 08:35 &Ccedil;&uuml;nki m©¡ni tapan h©¡yat tapar, R©¡bbi raz&yacute; salar.
+PRO 08:36 M©¡ni ©¡ld©¡n ver©¡n can&yacute;na q©¡sd ed©¡r, M©¡n©¡ nifr©¡t ed©¡nl©¡rin ham&yacute;s&yacute; &ouml;l&uuml;m&uuml; sev©¡r".
+PRO 09:01 Hikm©¡t evini qurub, Yeddi dir©¡yini yonub,
+PRO 09:02 Heyvanlar&yacute;n&yacute; k©¡sib, ¨­©¡rab&yacute;n&yacute; haz&yacute;rlay&yacute;b, S&uuml;fr©¡sini d©¡ d&uuml;z©¡ldib.
+PRO 09:03 G&ouml;nd©¡rdiyi k©¡nizl©¡r ¨­©¡h©¡rin uca yerl©¡rind©¡n car &ccedil;©¡k©¡rl©¡r:
+PRO 09:04 "G©¡lin bura, ey cahill©¡r!" Qanmazlara bel©¡ dey©¡rl©¡r:
+PRO 09:05 "G©¡lin, &ccedil;&ouml;r©¡yimd©¡n yeyin, Haz&yacute;rlad&yacute;©£&yacute;m ©­©¡rabdan i&ccedil;in.
+PRO 09:06 C©¡hal©¡ti at&yacute;n, &ouml;m&uuml;r s&uuml;r&uuml;n, &Yacute;drak yollar&yacute; il©¡ d&uuml;z gedin".
+PRO 09:07 Ri©­x©¡nd&ccedil;ini t©¡nqid ed©¡n &ouml;z&uuml;n&uuml; r&uuml;svay&ccedil;&yacute;l&yacute;©£a salar, ¨­©¡r adam&yacute; danlayan ax&yacute;rda l©¡k©¡l©¡n©¡r.
+PRO 09:08 Ri©­x©¡nd&ccedil;ini danlama, yoxsa s©¡n©¡ nifr©¡t ed©¡r, M&uuml;drik insan&yacute; danlasan, s©¡ni sev©¡r.
+PRO 09:09 Hikm©¡tliy©¡ &ouml;y&uuml;d vers©¡n, hikm©¡tini art&yacute;racaq, Saleh©¡ bilik &ouml;yr©¡ts©¡n, m&uuml;drikliyini &ccedil;oxaldacaq.
+PRO 09:10 R©¡bb qorxusu hikm©¡tin ba©­lan©£&yacute;c&yacute;d&yacute;r, M&uuml;q©¡dd©¡si tan&yacute;maq idrakl&yacute; olmaqd&yacute;r.
+PRO 09:11 Hikm©¡tin vasit©¡sil©¡ &ouml;mr&uuml;n-g&uuml;n&uuml;n &ccedil;oxalar, H©¡yat&yacute;na ill©¡r ©¡lav©¡ olar.
+PRO 09:12 ¨¡g©¡r hikm©¡t qazansan, &ouml;z&uuml;n©¡ xeyir ver©¡rs©¡n, ¨¡g©¡r ri©­x©¡nd ets©¡n, z©¡r©¡rini &ouml;z&uuml;n &ccedil;©¡k©¡rs©¡n.
+PRO 09:13 Axmaq qad&yacute;n hay-k&uuml;y sal&yacute;r, Cahildir, he&ccedil; n©¡ qanm&yacute;r.
+PRO 09:14 O, evinin qap&yacute;s&yacute; &ouml;n&uuml;nd©¡ oturub, ¨­©¡h©¡rin uca yerl©¡rind©¡ k©¡til &uuml;st©¡ ©¡yl©¡©­ib,
+PRO 09:15 Yoldan &ouml;t©¡nl©¡ri, D&uuml;z yolda olanlar&yacute; &ccedil;a©£&yacute;r&yacute;r:
+PRO 09:16 "Bura g©¡lin, ey cahill©¡r!" Qanmazlara bel©¡ deyir:
+PRO 09:17 "O©£urluq su ©­irin olar, Gizli yeyil©¡n &ccedil;&ouml;r©¡yin ba©­qa l©¡zz©¡ti var".
+PRO 09:18 Lakin yan&yacute;na g©¡l©¡nl©¡r bilm©¡zl©¡r ki, Orada &ouml;l&uuml;m var, Bu qad&yacute;n&yacute;n &ccedil;a©£&yacute;rd&yacute;qlar&yacute; &ouml;l&uuml;l©¡r diyar&yacute;n&yacute;n d©¡rinliyind©¡dir.
+PRO 10:01 S&uuml;leyman&yacute;n m©¡s©¡ll©¡ri:
+PRO 10:02 ¨­©¡r yolla y&yacute;©£&yacute;lan x©¡zin©¡d©¡n fayda g&ouml;t&uuml;rm©¡k olmaz, Amma salehlik insan&yacute; &ouml;l&uuml;md©¡n qurtarar.
+PRO 10:03 R©¡bb saleh insan&yacute; ac qoymaz, O, acg&ouml;z pisl©¡ri doydurmaz.
+PRO 10:04 T©¡nb©¡lin ©¡ll©¡ri onu yoxsulla©­d&yacute;rar, &Ccedil;al&yacute;©­qan&yacute;n ©¡li s©¡rv©¡t qazanar.
+PRO 10:05 A©£&yacute;ll&yacute; o©£ul yayda m©¡hsul y&yacute;©£ar, Bi&ccedil;in vaxt&yacute; yatan o©£ul r&uuml;svay olar.
+PRO 10:06 Saleh insan&yacute;n ba©­&yacute;ndan b©¡r©¡k©¡t ya©£ar, ¨­©¡r adam&yacute;n dili zorak&yacute;l&yacute;©£&yacute; gizli saxlar.
+PRO 10:07 Salehl©¡rin h©¡yat&yacute;na baxmaq xeyir-dua g©¡tir©¡r, ¨­©¡r adam&yacute;n ad&yacute; batar.
+PRO 10:08 Q©¡lb©¡n hikm©¡tli olan ©¡mrl©¡ri q©¡bul ed©¡r, S©¡feh bo©­bo©£azl&yacute;©£&yacute; &uuml;z&uuml;nd©¡n itib-batar.
+PRO 10:09 Kamalla g©¡zib-dolanan dinc ya©­ar, Yolu ©¡yri olanlar &uuml;z©¡ &ccedil;&yacute;xar.
+PRO 10:10 G&ouml;z vuran ba©­&yacute;na b©¡la a&ccedil;ar, S©¡feh bo©­bo©£azl&yacute;©£&yacute; &uuml;z&uuml;nd©¡n itib-batar.
+PRO 10:11 Salehin a©£z&yacute; h©¡yat qayna©£&yacute; olar, Amma ©­©¡r adam&yacute;n dili zorak&yacute;l&yacute;©£&yacute; gizli saxlar.
+PRO 10:12 Nifr©¡t nifaq yaradar, Lakin m©¡h©¡bb©¡t b&uuml;t&uuml;n g&uuml;nahlar&yacute; &ouml;rt©¡r.
+PRO 10:13 D©¡rrak©¡linin dilind©¡n hikm©¡t t&ouml;k&uuml;l©¡r, Qanmaz k&uuml;r©¡yind©¡n k&ouml;t©¡kl©¡n©¡r.
+PRO 10:14 Hikm©¡tli adamlar bilik toplar, S©¡fehin bo©­bo©£azl&yacute;©£&yacute; onu b©¡laya yax&yacute;nla©­d&yacute;rar.
+PRO 10:15 Z©¡nginin var-d&ouml;vl©¡ti ona qalal&yacute; ©­©¡h©¡rdir, Kas&yacute;b&yacute; yoxsulluq b©¡laya salar.
+PRO 10:16 Salehin m&uuml;kafat&yacute; h©¡yatd&yacute;r, ¨­©¡r adam&yacute;nsa qazanc&yacute; g&uuml;nahd&yacute;r.
+PRO 10:17 T©¡rbiy©¡y©¡ ba©£lanan h©¡yat yolunda olar, M©¡z©¡mm©¡ti r©¡dd ed©¡n yolunu azar.
+PRO 10:18 Nifr©¡tini gizl©¡d©¡n yalan dan&yacute;©­ar, Axmaq h©¡r yana b&ouml;htanlar yayar.
+PRO 10:19 &Ccedil;ox s&ouml;zl©¡rl©¡ g&uuml;nah&yacute; azaltmaq olmaz, Dilini saxlayan a©£&yacute;ll&yacute;d&yacute;r.
+PRO 10:20 Saleh insan&yacute;n dili saf g&uuml;m&uuml;©­©¡ ox©­ar, ¨­©¡r adam&yacute;n q©¡lbinin d©¡y©¡ri az olar.
+PRO 10:21 Saleh &ouml;z dili il©¡ &ccedil;ox adam&yacute; doydurar, S©¡feh qanmazl&yacute;©£&yacute; &uuml;z&uuml;nd©¡n h©¡lak olar.
+PRO 10:22 R©¡bbin xeyir-duas&yacute; insana s©¡rv©¡t g©¡tir©¡r, Daha ona q&uuml;ss©¡ verm©¡z.
+PRO 10:23 Axmaq &uuml;&ccedil;&uuml;n ©­©¡r i©­ g&ouml;rm©¡k bir ©¡yl©¡nc©¡dir, D©¡rrak©¡linins©¡ hikm©¡ti var.
+PRO 10:24 ¨­©¡r adam n©¡d©¡n qorxursa, ba©­&yacute;na g©¡l©¡r, Saleh is©¡ murad&yacute;na &ccedil;atar.
+PRO 10:25 Qopan tufan ©­©¡ri s&uuml;p&uuml;r&uuml;b aparar, Salehin t©¡m©¡li ©¡b©¡di qalar.
+PRO 10:26 Di©­l©¡r©¡ sirk©¡, g&ouml;zl©¡r©¡ t&uuml;st&uuml; nec©¡ t©¡'sir edirs©¡, T©¡nb©¡l©¡ i©­ buyuran bunu el©¡ hiss ed©¡r.
+PRO 10:27 R©¡bb qorxusu &ouml;m&uuml;r uzadar, ¨­©¡r insanlar&yacute;n &ouml;mr&uuml;nd©¡n ill©¡r azalar.
+PRO 10:28 Salehl©¡ri sevinc g&ouml;zl©¡r, ¨­©¡r insanlar&yacute;n &uuml;midi bo©­a &ccedil;&yacute;xar.
+PRO 10:29 Kamilin p©¡nah&yacute; R©¡bbin yoludur. ¨­©¡r i©­ g&ouml;r©¡nin ba©­&yacute; b©¡la il©¡ doludur.
+PRO 10:30 Saleh he&ccedil; vaxt sars&yacute;lmaz, ¨­©¡r insanlar yer &uuml;z&uuml;nd©¡ qalmaz.
+PRO 10:31 Salehin a©£z&yacute; hikm©¡tl©¡ &ccedil;i&ccedil;©¡kl©¡n©¡r, Hiyl©¡li dill©¡r k©¡sil©¡r.
+PRO 10:32 Saleh insan&yacute;n dili raz&yacute; salma©£&yacute; bacarar, ¨­©¡r insan&yacute;n a©£z&yacute;ndan hiyl©¡li s&ouml;zl©¡r &ccedil;&yacute;xar.
+PRO 11:01 Aldad&yacute;c&yacute; t©¡r©¡zi R©¡bd©¡ ikrah yaradar, R©¡bb d&uuml;z &ccedil;©¡ki da©­&yacute;ndan raz&yacute; qalar.
+PRO 11:02 Lov©£al&yacute;q g©¡l©¡nd©¡ ©­©¡r©¡fsizlik g©¡tir©¡r, Hikm©¡t t©¡vaz&ouml;kar&yacute;n yan&yacute;na g©¡l©¡r.
+PRO 11:03 ¨¡m©¡lisalehi kamillik yolu aparar, X©¡yan©¡tkar ©¡yriliyind©¡n m©¡hv olar.
+PRO 11:04 He&ccedil; kimi var-d&ouml;vl©¡ti q©¡z©¡b g&uuml;n&uuml;nd©¡n xilas etm©¡z, Amma salehlik insan&yacute; &ouml;l&uuml;md©¡n qurtarar.
+PRO 11:05 Kamil insan&yacute;n yolunu salehliyi d&uuml;z ed©¡r, ¨­©¡r adam&yacute; pisliyi y&yacute;xar.
+PRO 11:06 ¨¡m©¡lisalehi salehliyi qurtarar, Xaini acg&ouml;zl&uuml;y&uuml; t©¡l©¡y©¡ salar.
+PRO 11:07 ¨­©¡r insan &ouml;l©¡r, &uuml;midi d©¡ bo©­a &ccedil;&yacute;xar, Pisl©¡rin arzusu itib-batar.
+PRO 11:08 Saleh dardan qurtular, Onun yerin©¡ pis insan dara d&uuml;©­©¡r.
+PRO 11:09 Allahs&yacute;z&yacute;n dili qon©­usunu m©¡hv ed©¡r, Bilik salehi xilas ed©¡r.
+PRO 11:10 Salehl©¡r xeyr©¡ &ccedil;atanda b&uuml;t&uuml;n ©­©¡h©¡r ©­ad olar, ¨­©¡r adamlar &ouml;l©¡nd©¡ sevinc haray&yacute; qalxar.
+PRO 11:11 ¨¡m©¡lisalehl©¡rin alq&yacute;©­&yacute; ©­©¡h©¡ri ©­©¡r©¡f©¡ &ccedil;atd&yacute;rar, Lakin ©­©¡rin qar©£&yacute;©­&yacute; oran&yacute; viran qoyar.
+PRO 11:12 Qanmaz qon©­usuna xor baxar, D©¡rrak©¡li insan dinc dayanar.
+PRO 11:13 S&ouml;zg©¡zdir©¡n sirl©¡ri a&ccedil;&yacute;b yayar, E'tibarl&yacute; adam s&ouml;z&uuml; gizli saxlar.
+PRO 11:14 D&uuml;z m©¡sl©¡h©¡t verilm©¡y©¡n yerd©¡ xalq y&yacute;x&yacute;lar, Do©£ru n©¡sih©¡t ver©¡n &ccedil;oxdursa, xalq qurtulu©­a &ccedil;atar.
+PRO 11:15 &Ouml;zg©¡y©¡ zamin duran &ouml;z&uuml;n&uuml; b©¡laya salar, Bel©¡ zaminlikd©¡n z©¡hl©¡si ged©¡n dinc ya©­ar.
+PRO 11:16 Mehriban qad&yacute;n ©­©¡r©¡fd©¡n, Zal&yacute;m insan is©¡ s©¡rv©¡td©¡n yap&yacute;©­ar.
+PRO 11:17 &Yacute;nsan&yacute;n sadiqliyi ona xeyir g©¡tir©¡r, Q©¡ddar adam &ouml;z&uuml;n©¡ ©¡zab ver©¡r.
+PRO 11:18 ¨­©¡r adam saxta m&uuml;kafat qazanar, Salehlik toxumu ©¡k©¡n, h©¡qiq©¡t©¡n, onun ©¡v©¡zini alar.
+PRO 11:19 Sidq &uuml;r©¡kd©¡n saleh olan h©¡yata qovu©­ar, ¨­©¡rin ard&yacute;nca d&uuml;©­©¡n &ouml;l&uuml;m©¡ &ccedil;atar.
+PRO 11:20 ¨¡yri &uuml;r©¡kli olmaq R©¡bd©¡ ikrah yaradar, O, yolu kamil olanlardan raz&yacute; qalar.
+PRO 11:21 Do©£rudan da, pis c©¡zas&yacute;z qalmaz, Salehl©¡rin n©¡sli xilas olar.
+PRO 11:22 Bir g&ouml;z©¡l qad&yacute;n&yacute;n xo©­ r©¡ftar&yacute; olmazsa, Burnuna q&yacute;z&yacute;l halqa tax&yacute;lm&yacute;©­ donuza b©¡nz©¡r.
+PRO 11:23 Salehl©¡r yaln&yacute;z yax©­&yacute;l&yacute;q arzular, ¨­©¡r adama q©¡z©¡b n©¡sib olar.
+PRO 11:24 ¨¡lia&ccedil;&yacute;q adam&yacute;n b©¡r©¡k©¡ti artar, Ba©­qas&yacute;n&yacute;n qazanc&yacute;n&yacute; yey©¡n ehtiyaca d&uuml;©­©¡r.
+PRO 11:25 Com©¡rd bollu©£a yeti©­©¡r, Su ver©¡n©¡ su veril©¡r.
+PRO 11:26 Tax&yacute;l&yacute; anbarda gizl©¡d©¡n©¡ camaat l©¡'n©¡t oxuyar, Onu satan&yacute;n ba©­&yacute;na b©¡r©¡k©¡t ya©£ar.
+PRO 11:27 S©¡'yl©¡ yax©­&yacute;l&yacute;©£&yacute;n ard&yacute;nca ged©¡n l&uuml;tf axtarar, ¨­©¡r ard&yacute;nca d&uuml;©­©¡n is©¡ ba©­&yacute;n&yacute; b©¡laya salar.
+PRO 11:28 S©¡rv©¡tin©¡ g&uuml;v©¡n©¡nl©¡r y&yacute;x&yacute;lar, Salehl©¡r is©¡ ya©­&yacute;l yarpaq kimi t©¡z©¡l©¡n©¡r.
+PRO 11:29 K&uuml;lf©¡tini ©¡zaba salan&yacute;n n©¡sibi yel t©¡k sovrular, Q©¡lbind©¡ hikm©¡t olana s©¡feh qul olar.
+PRO 11:30 Salehin bar&yacute; h©¡yat a©£ac&yacute;d&yacute;r, Hikm©¡tli insan canlar&yacute; qurtarar.
+PRO 11:31 ¨¡g©¡r bu d&uuml;nyada salehl©¡r©¡ bel©¡, c©¡za verilirs©¡, Pisl©¡r©¡, g&uuml;nahkarlara g&ouml;r n©¡ q©¡d©¡r c©¡za veril©¡r!
+PRO 12:01 T©¡rbiy©¡ni sev©¡n biliyi sev©¡r, M©¡z©¡mm©¡t©¡ nifr©¡t ed©¡n ©­&uuml;ursuzdur.
+PRO 12:02 R©¡bb yax©­&yacute; adamdan raz&yacute; qalar, Pisniyy©¡t adam&yacute; is©¡ m©¡hkum ed©¡r.
+PRO 12:03 &Yacute;nsan ©­©¡rl©¡ m&ouml;hk©¡m olmaz, Salehins©¡ k&ouml;k&uuml; sars&yacute;lmaz.
+PRO 12:04 Xeyirxah arvad ©¡rinin tac&yacute;d&yacute;r, Adbat&yacute;ran qad&yacute;n &ccedil;&uuml;r&uuml;m&uuml;©­ s&uuml;m&uuml;y©¡ ox©­ar.
+PRO 12:05 Salehl©¡rin m©¡qs©¡di ©¡dal©¡tdir, ¨­©¡r insanlar&yacute;n m©¡sl©¡h©¡ti hiyl©¡g©¡rlikdir.
+PRO 12:06 ¨­©¡r adamlar&yacute;n s&ouml;zl©¡ri &ouml;l&uuml;m &uuml;&ccedil;&uuml;n pusqu qurar, ¨¡m©¡lisalehl©¡r dili il©¡ xilas olar.
+PRO 12:07 Pisl©¡r y&yacute;x&yacute;l&yacute;b m©¡hv olar, Salehin evi da©£&yacute;lmaz.
+PRO 12:08 &Yacute;nsan a©£&yacute;ll&yacute; s&ouml;zl©¡rin©¡ g&ouml;r©¡ t©¡'rifl©¡n©¡r, Q©¡lbind©¡ hiyl©¡ olanlara xor bax&yacute;lar.
+PRO 12:09 ¨­&ouml;hr©¡tsiz, lakin qul sahibi olan insan Lov©£alanan, lakin &ccedil;&ouml;r©¡y©¡ m&ouml;htac adamdan yax©­&yacute;d&yacute;r.
+PRO 12:10 Saleh insan h©¡tta heyvanlar&yacute;n&yacute;n ehtiyac&yacute;n&yacute; duyar, ¨­©¡r insan&yacute;n m©¡rh©¡m©¡tind©¡ d©¡ zal&yacute;ml&yacute;q var.
+PRO 12:11 Torpa©£&yacute;n&yacute; ©¡kib-bec©¡r©¡n doyunca &ccedil;&ouml;r©¡k yey©¡r, Qanmaz bo©­ ©­eyl©¡rin ard&yacute;nca ged©¡r.
+PRO 12:12 ¨­©¡r adam pisl©¡rin ©­ikar&yacute;na qibt©¡ ed©¡r, Salehin k&ouml;k&uuml; p&ouml;hr©¡l©¡n©¡r.
+PRO 12:13 Pis adam&yacute; asi dili t©¡l©¡y©¡ salar, Saleh dara d&uuml;©­s©¡ d©¡, oradan salamat qurtarar.
+PRO 12:14 &Yacute;nsan&yacute;n dilind©¡n yax©­&yacute; s&ouml;z &ccedil;&yacute;xarsa, bol xeyir tapar, ¨¡linin z©¡hm©¡tinin ©¡v©¡zini alar.
+PRO 12:15 S©¡fehin yolu &ouml;z g&ouml;z&uuml;nd©¡ d&uuml;z g&ouml;r&uuml;n©¡r, Hikm©¡tli adam n©¡sih©¡ti dinl©¡r.
+PRO 12:16 S©¡feh d©¡rhal q©¡z©¡bini &uuml;z©¡ ver©¡r, Uzaqg&ouml;r©¡n ©­©¡r©¡fsizliyin &uuml;st&uuml;n&uuml; &ouml;rt©¡r.
+PRO 12:17 Do©£ru ©­ahid h©¡qiq©¡ti dan&yacute;©­ar, Yalan&ccedil;&yacute; ©­ahid hiyl©¡ qurar.
+PRO 12:18 D&uuml;©­&uuml;nm©¡d©¡n dan&yacute;©­an&yacute;n dili q&yacute;l&yacute;nc kimi yaralar, Hikm©¡tlinin dili is©¡ insanlar&yacute; sa©£aldar.
+PRO 12:19 D&uuml;z s&ouml;z ©¡b©¡di ya©­ar, Yalan&yacute;n &ouml;mr&uuml; az olar.
+PRO 12:20 ¨­©¡r quran&yacute;n q©¡lbind©¡ hiyl©¡ olar, N©¡sih©¡t verib s&uuml;lh©¡ &ccedil;a©£&yacute;ran sevinc tapar.
+PRO 12:21 Saleh he&ccedil; vaxt b©¡laya d&uuml;©­m©¡z, Pisl©¡rin ba©­&yacute; b©¡la il©¡ dolu olar.
+PRO 12:22 R©¡bb yalan&ccedil;&yacute; dil©¡ ikrah ed©¡r, H©¡qiq©¡ti yerin©¡ yetir©¡nl©¡rd©¡n is©¡ raz&yacute; qalar.
+PRO 12:23 Uzaqg&ouml;r©¡n bildiyini &ouml;z&uuml; &uuml;&ccedil;&uuml;n saxlar, Axmaq q©¡lbinin s©¡fehliyini ham&yacute;ya yayar.
+PRO 12:24 &Ccedil;al&yacute;©­qan&yacute;n ©¡li &ouml;z&uuml;n&uuml; a©£a ed©¡r, T©¡nb©¡llik insan&yacute; qula &ccedil;evir©¡r.
+PRO 12:25 Q©¡lbi narahat olan&yacute;n q©¡ddi ©¡yil©¡r, Xo©­ s&ouml;z k&ouml;nl&uuml; ©­ad ed©¡r.
+PRO 12:26 Saleh insan qon©­usuna da yol g&ouml;st©¡r©¡r, Lakin ©­©¡r insan&yacute;n yolu dola©­&yacute;qd&yacute;r.
+PRO 12:27 T©¡nb©¡lin ©¡lin©¡ ov d&uuml;©­s©¡ d©¡, onu bi©­irm©¡z, &Ccedil;al&yacute;©­qan qiym©¡tli s©¡rv©¡t©¡ &ccedil;atar.
+PRO 12:28 Salehliyin yollar&yacute;nda h©¡yat var, Kim bu yolla gets©¡, orada &ouml;l&uuml;m tapmaz.
+PRO 13:01 Hikm©¡tli o©£ul ata t©¡rbiy©¡sin©¡ qulaq asar, Ri©­x©¡nd&ccedil;i irad&yacute; qulaq ard&yacute;na vurar.
+PRO 13:02 &Yacute;nsan&yacute;n dilind©¡ yax©­&yacute; s&ouml;z olsa, onun xeyrini yey©¡r, Xain zorak&yacute;l&yacute;q ist©¡r.
+PRO 13:03 Dilini saxlayan can&yacute;n&yacute; qoruyar, Bo©­bo©£az ba©­&yacute;n&yacute; b©¡laya salar.
+PRO 13:04 T©¡nb©¡l arzulad&yacute;©£&yacute;na &ccedil;atmaz, &Ccedil;al&yacute;©­qan bollu©£a qovu©­ar.
+PRO 13:05 Saleh adam yalana nifr©¡t ed©¡r, ¨­©¡r insan&yacute;n s&ouml;zl©¡ri x©¡cal©¡t v©¡ r&uuml;svay&ccedil;&yacute;l&yacute;q g©¡tir©¡r.
+PRO 13:06 Kamillik yolunda olan&yacute; salehlik qoruyar, G&uuml;nahkar&yacute; ©­©¡r y&yacute;xar.
+PRO 13:07 Adam var ki, he&ccedil; n©¡yi yoxdur, &ouml;z&uuml;n&uuml; varl&yacute; g&ouml;st©¡rir, Adam var ki, mal&yacute; &ccedil;oxdur, &ouml;z&uuml;n&uuml; yoxsul g&ouml;st©¡rir.
+PRO 13:08 S©¡rv©¡t insan&yacute;n can&yacute;n&yacute; t©¡hl&uuml;k©¡d©¡n qurtarar, Yoxsul is©¡ h©¡d©¡-qorxu e©­itm©¡z.
+PRO 13:09 Saleh insanlar&yacute;n i©­&yacute;©£&yacute; k&ouml;nl&uuml; sevindir©¡r, ¨­©¡r insanlar&yacute;n &ccedil;&yacute;ra©£&yacute; s&ouml;n©¡r.
+PRO 13:10 T©¡k©¡bb&uuml;rd©¡n ancaq m&uuml;naqi©­©¡ yaranar, Yax©­&yacute; n©¡sih©¡t©¡ qulaq asan&yacute;n hikm©¡ti var.
+PRO 13:11 K©¡l©¡kl©¡ g©¡l©¡n s©¡rv©¡t azalar, Z©¡hm©¡tl©¡ qazan&yacute;lan s©¡rv©¡t is©¡ artar.
+PRO 13:12 Gecik©¡n &uuml;mid &uuml;r©¡yi x©¡st©¡l©¡ndirir, Arzuya &ccedil;atmaq h©¡yat a©£ac&yacute;d&yacute;r.
+PRO 13:13 &Ouml;y&uuml;d©¡ xor baxan &ouml;z can&yacute;n&yacute; h©¡lak ed©¡r, ¨¡mr©¡ ehtiram ed©¡nl©¡r©¡ m&uuml;kafat veril©¡r.
+PRO 13:14 Hikm©¡tli adam&yacute;n t©¡'limi h©¡yat qayna©£&yacute;d&yacute;r, &Yacute;nsan&yacute; &ouml;l&uuml;m t©¡l©¡sin©¡ d&uuml;©­m©¡kd©¡n geri qaytar&yacute;r.
+PRO 13:15 D©¡rin a©£l&yacute; olan l&uuml;tf qazan&yacute;r, Xainin yolu dola©­&yacute;qd&yacute;r.
+PRO 13:16 Uzaqg&ouml;r©¡n h©¡r g&ouml;rd&uuml;y&uuml; i©­i bilir, Axmaq &ouml;z s©¡fehliyini ham&yacute;ya g&ouml;st©¡rir.
+PRO 13:17 Pis qasid b©¡laya d&uuml;©­©¡r, E'tibarl&yacute; el&ccedil;i ©­©¡fa ver©¡r.
+PRO 13:18 T©¡rbiy©¡ni r©¡dd ed©¡n yoxsulla©­&yacute;b ©­©¡r©¡fd©¡n d&uuml;©­©¡r, M©¡z©¡mm©¡ti q©¡bul ed©¡n ©­©¡r©¡f©¡ yeti©­©¡r.
+PRO 13:19 Arzuya &ccedil;atmaq q©¡lb©¡, cana ©­irin g©¡l©¡r, Axmaq pislikd©¡n d&ouml;nm©¡y©¡ ikrah ed©¡r.
+PRO 13:20 Hikm©¡tli il©¡ oturub-duran hikm©¡t qazanar, Axmaqlarla ayaqla©­an b©¡db©¡xt olar.
+PRO 13:21 G&uuml;nahkar&yacute; ©­©¡r qovar, Salehin yax©­&yacute; bir ©¡v©¡zi var.
+PRO 13:22 Yax©­&yacute; insan n©¡v©¡l©¡rin©¡ d©¡ irs qoyar, G&uuml;nahkar&yacute;n y&yacute;©£d&yacute;©£&yacute; s©¡rv©¡t saleh©¡ qalar.
+PRO 13:23 Yoxsullar&yacute;n ©¡kini bol b©¡hr©¡ vers©¡ d©¡, ¨¡dal©¡t olmayan yerd©¡ bada ged©¡r.
+PRO 13:24 O©£lundan k&ouml;t©¡yi ©¡sirg©¡y©¡n sanki ona nifr©¡t ed©¡r, O©£lunu sev©¡n ona d&uuml;zg&uuml;n t©¡rbiy©¡ ver©¡r.
+PRO 13:25 Saleh yeyib doyar, ¨­©¡r adamsa ac qalar.
+PRO 14:01 Hikm©¡tli qad&yacute;n evini qurar, S©¡feh qad&yacute;n onu ©¡li il©¡ u&ccedil;urar.
+PRO 14:02 D&uuml;z yol tutan R©¡bd©¡n qorxar, Yolunu azan Ona xor baxar.
+PRO 14:03 S©¡feh lov©£a s&ouml;zl©¡rin©¡ g&ouml;r©¡ k&ouml;t©¡k qazanar, Hikm©¡tlinin dili onu qoruyar.
+PRO 14:04 &Ouml;k&uuml;z olmayan yerd©¡ axur t©¡miz olar, Amma bol m©¡hsul &ouml;k&uuml;z&uuml;n g&uuml;c&uuml; il©¡ yaranar.
+PRO 14:05 Do©£ru ©­ahid yalan dem©¡z, Yalan&ccedil;&yacute; ©­ahid yalandan &uuml;z©¡ durar.
+PRO 14:06 Ri©­x©¡nd&ccedil;i hikm©¡t axtaranda onu tapmaz, D©¡rrak©¡li adama bilik tapmaq asan olar.
+PRO 14:07 Axma©£&yacute;n qar©­&yacute;s&yacute;ndan &ccedil;©¡kil, Onun dilind©¡ a©£&yacute;ll&yacute; s&ouml;z tapmazsan.
+PRO 14:08 Uzaqg&ouml;r©¡n hikm©¡ti il©¡ &ouml;z yolunu anlar, Axmaq s©¡fehliyi il©¡ &ouml;z-&ouml;z&uuml;n&uuml; aldadar.
+PRO 14:09 S©¡fehl©¡r g&uuml;naha ri©­x©¡nd ed©¡r, ¨¡m©¡lisalehl©¡r bir-birini m©¡mnun ed©¡r.
+PRO 14:10 &Uuml;r©¡k &ouml;z d©¡rdini bil©¡r, &Ouml;zg©¡l©¡r onun sevincin©¡ ©­©¡rik olmaz.
+PRO 14:11 ¨­©¡rin evi tar-mar olar, ¨¡m©¡lisalehl©¡rin yurdu &ccedil;i&ccedil;©¡k a&ccedil;ar.
+PRO 14:12 Yol var ki, insan&yacute;n qar©­&yacute;s&yacute;nda d&uuml;z g&ouml;r&uuml;n&uuml;r, Amma sonu &ouml;l&uuml;md&uuml;r.
+PRO 14:13 &Uuml;r©¡k g&uuml;l©¡nd©¡ d©¡ q©¡mli olar, Sevincin sonunda da k©¡d©¡r var.
+PRO 14:14 Az©£&yacute;n &uuml;r©¡klil©¡r &ouml;z yollar&yacute;n&yacute;n b©¡hr©¡sini doyunca yeyir, Yax©­&yacute; adam is©¡ ©¡m©¡linin ©¡v©¡zini al&yacute;r.
+PRO 14:15 Cahil h©¡r s&ouml;z©¡ inanar, Uzaqg&ouml;r©¡n h©¡r add&yacute;m&yacute;na n©¡z©¡r salar.
+PRO 14:16 Hikm©¡tli qorxub pislikd©¡n d&ouml;n©¡r, Axmaq ehtiyats&yacute;zd&yacute;r, &ouml;z&uuml;n©¡ g&uuml;v©¡n©¡r.
+PRO 14:17 H&ouml;vs©¡l©¡siz s©¡feh-s©¡feh i©­ g&ouml;r©¡r, Pisniyy©¡t adama nifr©¡t edil©¡r.
+PRO 14:18 Cahil s©¡fehliyi irs alar, Uzaqg&ouml;r©¡nin ba©­&yacute;na bilik tac&yacute; qoyular.
+PRO 14:19 Pisl©¡r yax©­&yacute;lar&yacute;n qar©­&yacute;s&yacute;nda, ¨­©¡r adam is©¡ salehin qap&yacute;s&yacute;nda ©¡yil©¡r.
+PRO 14:20 Yoxsula qon©­usu da nifr©¡t ed©¡r, Z©¡ngini is©¡ &ccedil;ox adam sev©¡r.
+PRO 14:21 Qon©­usunu xor g&ouml;r©¡n g&uuml;naha batar, M©¡zluma s©¡xav©¡t g&ouml;st©¡r©¡n n©¡ b©¡xtiyard&yacute;r!
+PRO 14:22 ¨­©¡r quranlar yolundan azm&yacute;rlarm&yacute;? M©¡qs©¡di xeyirxahl&yacute;q olan xeyirxahl&yacute;©£a, s©¡daq©¡t©¡ &ccedil;atar.
+PRO 14:23 H©¡r z©¡hm©¡td©¡ bir fayda var, Bo©­ s&ouml;zl©¡r insan&yacute; ehtiyac i&ccedil;ind©¡ qoyar.
+PRO 14:24 Hikm©¡tlinin ba©­&yacute;na s©¡rv©¡t tac&yacute; qoyular, Axmaqlar s©¡fehliyi il©¡ tan&yacute;nar.
+PRO 14:25 Do©£ru ©­ahid canlar&yacute; qurtarar, Yalan&ccedil;&yacute; ©­ahid hiyl©¡ qurar.
+PRO 14:26 R©¡bd©¡n qorxan tam arxay&yacute;nd&yacute;r, &Ccedil;&uuml;nki R©¡bb onun &ouml;vladlar&yacute;n&yacute;n p©¡nah&yacute;d&yacute;r.
+PRO 14:27 R©¡bb qorxusu h©¡yat qayna©£&yacute;d&yacute;r, &Yacute;nsan&yacute; &ouml;l&uuml;m t©¡l©¡sin©¡ d&uuml;©­m©¡kd©¡n geri qaytar&yacute;r.
+PRO 14:28 Pad©­ah&yacute;n ©¡z©¡m©¡ti xalq&yacute;n &ccedil;oxlu©£u il©¡ bilin©¡r, ¨¡g©¡r t©¡b©¡©¡l©¡ri olmasa, h&ouml;kmdar s&uuml;qut ed©¡r.
+PRO 14:29 Gec q©¡z©¡bl©¡n©¡nin b&ouml;y&uuml;k d©¡rrak©¡si var, H&ouml;vs©¡l©¡sizl©¡rd©¡n s©¡fehlik &ccedil;&yacute;xar.
+PRO 14:30 &Uuml;r©¡yin rahatl&yacute;©£&yacute; cana h©¡yat ver©¡r, Pax&yacute;ll&yacute;qsa s&uuml;m&uuml;kl©¡ri &ccedil;&uuml;r&uuml;d©¡r.
+PRO 14:31 Kas&yacute;ba z&uuml;lm ed©¡n Yaradan&yacute;na xor baxar, Yoxsula l&uuml;tf g&ouml;st©¡r©¡n Ona h&ouml;rm©¡t ed©¡r.
+PRO 14:32 ¨­©¡r adam pisliyi &uuml;z&uuml;nd©¡n qovular, Salehin &ouml;l&uuml;m&uuml;nd©¡ bel©¡, p©¡nah&yacute; var.
+PRO 14:33 Hikm©¡t d©¡rrak©¡linin q©¡lbind©¡ &ouml;z&uuml;n©¡ rahat yuva qurar, H©¡tta axmaqlar&yacute;n aras&yacute;nda da b©¡lli olar.
+PRO 14:34 Salehlik bir mill©¡ti ucaldar, G&uuml;nah &uuml;mm©¡tl©¡ri utand&yacute;rar.
+PRO 14:35 Pad©­ah a©£&yacute;ll&yacute; qulundan raz&yacute; qalar, Adbat&yacute;ransa onun q©¡z©¡bin©¡ d&uuml;&ccedil;ar olar.
+PRO 15:01 H©¡lim cavab hirsi yat&yacute;rar, S©¡rt s&ouml;z q©¡z©¡bi alovland&yacute;rar.
+PRO 15:02 Hikm©¡tlinin dili biliyi m©¡dh ed©¡r, Axmaqlar&yacute;n dilind©¡n s©¡fehlik t&ouml;k&uuml;l©¡r.
+PRO 15:03 R©¡bbin g&ouml;z&uuml; h©¡r yer©¡ baxar, Pisl©¡r©¡, yax©­&yacute;lara n©¡z©¡r salar.
+PRO 15:04 ¨­©¡fa g©¡tir©¡n dil h©¡yat a©£ac&yacute;d&yacute;r, ¨¡yri dil &uuml;r©¡k q&yacute;rar.
+PRO 15:05 S©¡feh ata t©¡rbiy©¡sini ©¡l©¡ salar, M©¡z©¡mm©¡ti q©¡bul ed©¡n uzaqg&ouml;r©¡n olar.
+PRO 15:06 Salehin evind©¡ b&ouml;y&uuml;k x©¡zin©¡ ya©­ar, ¨­©¡r insan&yacute;n is©¡ g©¡lirind©¡ ©¡zab var.
+PRO 15:07 Hikm©¡tlinin dili bilik s©¡p©¡l©¡yir, Axma©£&yacute;n q©¡lbi bunu ed©¡ bilmir.
+PRO 15:08 R©¡bb ©­©¡r insan&yacute;n etdiyi qurbandan ikrah edir, ¨¡m©¡lisalehl©¡rin duas&yacute;ndan is©¡ raz&yacute; qal&yacute;r.
+PRO 15:09 R©¡bb ©­©¡r insan&yacute;n yollar&yacute;ndan ikrah ed©¡r, Amma salehliyin ard&yacute;nca ged©¡ni sev©¡r.
+PRO 15:10 D&uuml;z yolu buraxana ©­idd©¡tli t&ouml;hm©¡t veril©¡r, M©¡z©¡mm©¡t©¡ nifr©¡t ed©¡n©¡ &ouml;l&uuml;m g©¡l©¡r.
+PRO 15:11 &Ouml;l&uuml;m, H©¡lak yeri R©¡bb©¡ a©­kard&yacute;r, G&ouml;r O, insan &uuml;r©¡yind©¡n nec©¡ agahd&yacute;r.
+PRO 15:12 Ri©­x©¡nd&ccedil;i irad&yacute; sevm©¡z, Hikm©¡tlil©¡rin yan&yacute;na g©¡lm©¡z.
+PRO 15:13 Q©¡lbin sevinci &uuml;z&uuml; xo©­ ed©¡r, &Uuml;r©¡yin k©¡d©¡ri k&ouml;nl&uuml; s&yacute;nd&yacute;rar.
+PRO 15:14 D©¡rrak©¡linin k&ouml;nl&uuml; bilik axtarar, Axmaqlar&yacute;n a©£z&yacute; s©¡fehlikl©¡ qidalanar.
+PRO 15:15 M©¡zlumun h©¡r g&uuml;n&uuml; qarad&yacute;r, &Uuml;r©¡yi b©¡xt©¡v©¡rin el©¡ bil daima ziyaf©¡ti var.
+PRO 15:16 R©¡bb qorxusu il©¡ qazan&yacute;lan az ©­ey Qay©£&yacute; il©¡ y&yacute;©£&yacute;lan b&ouml;y&uuml;k x©¡zin©¡d©¡n yax©­&yacute;d&yacute;r.
+PRO 15:17 Sevgi dolu bir yerd©¡ g&ouml;y©¡rti yem©¡k Nifr©¡t dolu bir yerd©¡ ya©£l&yacute; dana ©¡ti yem©¡kd©¡n yax©­&yacute;d&yacute;r.
+PRO 15:18 K©¡mh&ouml;vs©¡l©¡ dava yaradar, S©¡birli m&uuml;naqi©­©¡ni sovu©­durar.
+PRO 15:19 T©¡nb©¡lin yolunu tikanlar basar, ¨¡m©¡lisalehl©¡rin yolu ba©­ yoldur.
+PRO 15:20 Hikm©¡tli o©£ul atas&yacute;n&yacute; sevindir©¡r, Axmaq anas&yacute;na xor baxar.
+PRO 15:21 Qanmaz s©¡fehlikd©¡n sevin©¡r, D©¡rrak©¡li d&uuml;z yolla ged©¡r.
+PRO 15:22 M©¡sl©¡h©¡tsiz niyy©¡t bo©­a &ccedil;&yacute;xar, Do©£ru n©¡sih©¡t ver©¡n &ccedil;oxdursa, u©£ur qazand&yacute;rar.
+PRO 15:23 &Yacute;nsan m&uuml;nasib cavab vers©¡, ©­ad olar, S&ouml;z&uuml; yerind©¡ dem©¡k n©¡ yax©­&yacute;d&yacute;r!
+PRO 15:24 A©£&yacute;ll&yacute; insan a©­a©£&yacute;dan -- &ouml;l&uuml;l©¡r diyar&yacute;ndan ayr&yacute;lmaq &uuml;&ccedil;&uuml;n H©¡yat yolunu tutub yuxar&yacute; ged©¡r.
+PRO 15:25 R©¡bb t©¡k©¡bb&uuml;rl&uuml;n&uuml;n evini y&yacute;xar, Dul qad&yacute;n&yacute;n s©¡rh©¡dini qoruyar.
+PRO 15:26 Pisl©¡rin m©¡qs©¡dl©¡ri R©¡bd©¡ ikrah yaradar, Ona xo©­ g©¡l©¡nl©¡rin s&ouml;zl©¡rini t©¡miz sayar.
+PRO 15:27 Tamahkar k&uuml;lf©¡tini ©¡zaba salar, R&uuml;©­v©¡t©¡ nifr©¡t ed©¡nin &ouml;mr&uuml; uzun olar.
+PRO 15:28 Saleh insan cavab verm©¡zd©¡n ©¡vv©¡l q©¡lbind©¡ d&uuml;©­&uuml;n©¡r, ¨­©¡r insan&yacute;n dilind©¡n pislik t&ouml;k&uuml;l©¡r.
+PRO 15:29 R©¡bb ©­©¡r adamdan gen dayanar, Saleh insanlar&yacute;n duas&yacute;na qulaq asar.
+PRO 15:30 Nurlu g&ouml;zl©¡r q©¡lbi sevindir©¡r, Yax©­&yacute; x©¡b©¡r q©¡ddi d&uuml;z©¡ld©¡r.
+PRO 15:31 H©¡yatverici m©¡z©¡mm©¡t©¡ qulaq asan Hikm©¡tlil©¡rin i&ccedil;©¡risind©¡ ya©­ar.
+PRO 15:32 T©¡rbiy©¡ni r©¡dd ed©¡n &ouml;z can&yacute;na xor baxar, M©¡z©¡mm©¡t©¡ qulaq asan anlay&yacute;©­ qazanar.
+PRO 15:33 R©¡bb qorxusu hikm©¡t t©¡rbiy©¡si ver©¡r, T©¡vaz&ouml;karl&yacute;q ©­©¡r©¡fd©¡n ©¡vv©¡l g©¡l©¡r.
+PRO 16:01 &Uuml;r©¡yin fikirl©¡ri insandan, Dilin cavab&yacute; is©¡ R©¡bd©¡ndir.
+PRO 16:02 &Yacute;nsan&yacute;n b&uuml;t&uuml;n yollar&yacute; &ouml;z g&ouml;z&uuml;nd©¡ t©¡miz say&yacute;lar, Lakin R©¡bb &uuml;r©¡kl©¡ri yoxlar.
+PRO 16:03 G&ouml;r©¡c©¡yin i©­l©¡ri R©¡bb©¡ ver, Onda niyy©¡tl©¡rin yerin©¡ yet©¡r.
+PRO 16:04 R©¡bb h©¡r ©­eyi m©¡qs©¡din©¡ m&uuml;vafiq yarad&yacute;b, O, pis insan&yacute; b©¡la g&uuml;n&uuml; &uuml;&ccedil;&uuml;n yarad&yacute;b.
+PRO 16:05 R©¡bb q©¡lbi t©¡k©¡bb&uuml;rl&uuml;l©¡rd©¡n ikrah ed©¡r, Do©£rudan da, onlar c©¡zas&yacute;z qalmaz.
+PRO 16:06 Xeyirxahl&yacute;q v©¡ s©¡daq©¡t h©¡r t©¡qsiri k©¡ffar©¡ ed©¡r, &Yacute;nsan R©¡bb qorxusuna g&ouml;r©¡ pislikd©¡n d&ouml;n©¡r.
+PRO 16:07 R©¡bb insan&yacute;n h©¡yat&yacute;ndan raz&yacute; qald&yacute;sa, D&uuml;©­m©¡nl©¡rini bel©¡, onunla bar&yacute;©­d&yacute;rar.
+PRO 16:08 Salehlikl©¡ qazan&yacute;lan az ©­ey Haqs&yacute;z yolla olan bol g©¡lird©¡n yax©­&yacute;d&yacute;r.
+PRO 16:09 &Yacute;nsan &uuml;r©¡yind©¡ &ouml;z&uuml; &uuml;&ccedil;&uuml;n yol qurar, Amma R©¡bbin verdiyi istiqam©¡tl©¡ add&yacute;mlar.
+PRO 16:10 Pad©­ah uzaqg&ouml;r©¡nlikl©¡ dilind©¡n s&ouml;zl©¡r &ccedil;&yacute;xarar, Qoy onda m©¡hk©¡m©¡d©¡ ©¡dal©¡td©¡n yan ke&ccedil;m©¡sin.
+PRO 16:11 R©¡bb d&uuml;zg&uuml;n t©¡r©¡zi v©¡ &ccedil;©¡kini t©¡l©¡b ed©¡r, O, torbadak&yacute; h©¡r &ccedil;©¡ki da©­&yacute;n&yacute; m&uuml;©¡yy©¡n ed©¡r.
+PRO 16:12 ¨­©¡r i©­ g&ouml;rm©¡k pad©­ahlarda ikrah yaradar, &Ccedil;&uuml;nki salehlikl©¡ taxtlar m&ouml;hk©¡m olar.
+PRO 16:13 Saleh adam&yacute;n dili pad©­ahlar&yacute; raz&yacute; salar, Onlar d&uuml;z dan&yacute;©­an&yacute; sev©¡r.
+PRO 16:14 Pad©­ah&yacute;n hidd©¡ti &ouml;l&uuml;m el&ccedil;isidir, Amma hikm©¡tli insan bu hidd©¡ti yat&yacute;r&yacute;r.
+PRO 16:15 Pad©­ah&yacute;n &uuml;z&uuml; nuranidirs©¡, dem©¡k, h©¡yat var, Raz&yacute;l&yacute;©£&yacute; yaz ya©£&yacute;©­&yacute; g©¡tir©¡n buluda ox©­ar.
+PRO 16:16 Q&yacute;z&yacute;ldan &ccedil;ox hikm©¡t qazanmaq yax©­&yacute;d&yacute;r, G&uuml;m&uuml;©­&uuml; yox, idrak&yacute; y&yacute;©£maq &uuml;st&uuml;n tutular.
+PRO 16:17 ¨¡m©¡lisalehl©¡r pislikd©¡n d&ouml;nm©¡k yolunu tutar, Yoluna diqq©¡t ed©¡n can&yacute;n&yacute; qoruyar.
+PRO 16:18 ¨¡c©¡ld©¡n ©¡vv©¡l t©¡k©¡bb&uuml;r g©¡l©¡r, F©¡lak©¡td©¡n ©¡vv©¡l lov©£al&yacute;q ruhu g©¡l©¡r.
+PRO 16:19 M©¡zlumlar aras&yacute;nda sad©¡q©¡lbli olmaq T©¡k©¡bb&uuml;rl&uuml;l©¡rl©¡ talan mal&yacute; b&ouml;l&uuml;©­d&uuml;rm©¡kd©¡n yax©­&yacute;d&yacute;r.
+PRO 16:20 S&ouml;zd©¡n hikm©¡t alan xeyir tapar, R©¡bb©¡ g&uuml;v©¡n©¡n insan n©¡ b©¡xtiyard&yacute;r!
+PRO 16:21 Q©¡lbind©¡ hikm©¡t olan d©¡rrak©¡li adlanar, ¨­irindilli olan m&uuml;drikliyi art&yacute;rar.
+PRO 16:22 A©£&yacute;l insan &uuml;&ccedil;&uuml;n h©¡yat &ccedil;e©­m©¡sidir, Axma©£a t©¡rbiy©¡ verm©¡k s©¡fehlikdir.
+PRO 16:23 Hikm©¡tlinin &uuml;r©¡yi dilin©¡ t©¡rbiy©¡ verir, A©£z&yacute;ndak&yacute; m&uuml;drik s&ouml;zl©¡ri art&yacute;q edir.
+PRO 16:24 Xo©­ s&ouml;zl©¡r sanki p©¡t©¡kd©¡ bald&yacute;r, Cana ©­irinlik, s&uuml;m&uuml;kl©¡r©¡ ©­©¡fad&yacute;r.
+PRO 16:25 Yol var ki, insan&yacute;n qar©­&yacute;s&yacute;nda d&uuml;z g&ouml;r&uuml;n&uuml;r, Amma sonu &ouml;l&uuml;md&uuml;r.
+PRO 16:26 ¨¡m©¡k&ccedil;i qarn&yacute; &uuml;&ccedil;&uuml;n z©¡hm©¡t &ccedil;©¡kir, Acl&yacute;q onu m©¡cbur edir.
+PRO 16:27 Yaramaz ©­©¡r quyusu qazar, Dili alov kimi yand&yacute;r&yacute;b-yaxar.
+PRO 16:28 Hiyl©¡g©¡r adam dava yaradar, Qeyb©¡t&ccedil;i ©¡ziz dostlar&yacute; ay&yacute;rar.
+PRO 16:29 Zorak&yacute; qon©­ular&yacute;n&yacute; aldadar, Onlar&yacute; yax©­&yacute; olmayan yola aparar.
+PRO 16:30 Niyy©¡ti hiyl©¡li olan g&ouml;z vurar, Dodaq b&uuml;z©¡r, ©­©¡r qurar.
+PRO 16:31 A©£aran sa&ccedil;lar ©­©¡r©¡f tac&yacute;d&yacute;r, Salehlik yolunun qazanc&yacute;d&yacute;r.
+PRO 16:32 &Yacute;gid olmaqdan s©¡birli olmaq yax©­&yacute;d&yacute;r, N©¡fs©¡ hakim olmaq ©­©¡h©¡ri almaqdan &uuml;st&uuml;nd&uuml;r.
+PRO 16:33 ¨¡t©¡yin &uuml;st&uuml;n©¡ p&uuml;©­k at&yacute;lar, Amma h&ouml;km R©¡bd©¡n g©¡l©¡r.
+PRO 17:01 Quru bir lo©£mas&yacute; olan dinc ev M&uuml;naqi©­©¡li olan, ziyaf©¡t dolu evd©¡n yax©­&yacute;d&yacute;r.
+PRO 17:02 A©£&yacute;ll&yacute; n&ouml;k©¡r adbat&yacute;ran o©£lun a©£as&yacute; olar, Qarda©­lar aras&yacute;nda miras pay&yacute; alar.
+PRO 17:03 Q&yacute;z&yacute;l-g&uuml;m&uuml;©­ isti k&uuml;r©¡d©¡ yoxlanar, R©¡bb is©¡ &uuml;r©¡yi ara©­d&yacute;rar.
+PRO 17:04 Pis adam&yacute;n diqq©¡ti ©­©¡r a©£&yacute;zdad&yacute;r, Yalan&ccedil;&yacute; fitn©¡kar&yacute;n s&ouml;zl©¡rin©¡ qulaq as&yacute;r.
+PRO 17:05 Yoxsula ri©­x©¡nd ed©¡n Yaradan&yacute;na xor bax&yacute;r, Ba©­qas&yacute;n&yacute;n b©¡las&yacute;na sevin©¡n c©¡zas&yacute;z qalm&yacute;r.
+PRO 17:06 N©¡v©¡l©¡r ah&yacute;llar&yacute;n tac&yacute;d&yacute;r, O©£ullar&yacute;n ©­©¡r©¡fi atalar&yacute;d&yacute;r.
+PRO 17:07 Sarsa©£a b©¡la©£©¡tli s&ouml;z yara©­mad&yacute;©£&yacute; kimi ¨¡silzad©¡y©¡ d©¡ yalan&ccedil;&yacute; dil yara©­maz.
+PRO 17:08 R&uuml;©­v©¡t ver©¡nin g&ouml;z&uuml;nd©¡ r&uuml;©­v©¡t bir tilsimdir, &Ccedil;&uuml;nki hans&yacute; t©¡r©¡f©¡ gets©¡, u©£ur g©¡tirir.
+PRO 17:09 G&uuml;nah&yacute; &ouml;rt©¡n m©¡h©¡bb©¡t axtarar, S&ouml;zg©¡zdir©¡n ©¡ziz dostlar&yacute; ay&yacute;rar.
+PRO 17:10 Qanan insan &uuml;&ccedil;&uuml;n bir irad Axma©£a vurulan y&uuml;z z©¡rb©¡d©¡n d©¡ art&yacute;q t©¡'sir edir.
+PRO 17:11 Pis insan ancaq &uuml;syankarl&yacute;q axtarar, Onun ©¡leyhin©¡ q©¡ddar qasid g&ouml;nd©¡ril©¡r.
+PRO 17:12 Balalar&yacute;n&yacute; itirmi©­ bir ay&yacute;ya rast g©¡lm©¡k S©¡fah©¡t©¡ batm&yacute;©­ axmaqla rastla©­maqdan yax©­&yacute;d&yacute;r.
+PRO 17:13 Kim yax©­&yacute;l&yacute;q ©¡v©¡zin©¡ pislik ets©¡, Evind©¡n pislik ayr&yacute;lmaz.
+PRO 17:14 Davan&yacute;n ba©­lanmas&yacute; su b©¡ndinin a&ccedil;&yacute;lmas&yacute;na b©¡nz©¡r, Dava ba©­lanmam&yacute;©­ m&uuml;naqi©­©¡ni t©¡rk et.
+PRO 17:15 ¨­©¡r©¡ haqq verm©¡k, salehi m©¡hkum etm©¡k -- H©¡r ikisi R©¡bd©¡ ikrah yarad&yacute;r.
+PRO 17:16 Axmaq hikm©¡t qazanmaq ist©¡m©¡z, Bunun &uuml;&ccedil;&uuml;n pul s©¡rf etm©¡k fayda verm©¡z.
+PRO 17:17 Dost h©¡r zaman sev©¡r, Qarda©­ dar g&uuml;n &uuml;&ccedil;&uuml;n do©£ulur.
+PRO 17:18 Qanmaz ba©­qas&yacute; il©¡ ©¡lbir olar, O, qon©­usuna zamin durar.
+PRO 17:19 Asiliyi sev©¡n m&uuml;naqi©­©¡ni sev©¡r, Qap&yacute;s&yacute;n&yacute; ucaldan ©¡c©¡lini s©¡sl©¡r.
+PRO 17:20 ¨¡yri &uuml;r©¡kli xeyir tapmaz, Hiyl©¡g©¡r dilli insan&yacute; b©¡laya salar.
+PRO 17:21 Axma©£&yacute;n atas&yacute; d©¡rd©¡ d&uuml;©­©¡r, Sarsa©£&yacute;n atas&yacute;n&yacute;n sevinci it©¡r.
+PRO 17:22 &Uuml;r©¡k sevinci can &uuml;&ccedil;&uuml;n ©¡n yax©­&yacute; m©¡lh©¡mdir, K&ouml;nl&uuml;n s&yacute;nmas&yacute; s&uuml;m&uuml;kl©¡ri qurudar.
+PRO 17:23 ¨­©¡r qoltu©£una r&uuml;©­v©¡t g&ouml;t&uuml;r©¡r ki, ¨¡dal©¡t yollar&yacute;n&yacute; pozsun.
+PRO 17:24 Qanan adam hikm©¡t©¡ baxar, Axma©£&yacute;n g&ouml;zl©¡ri d&uuml;nyan&yacute;n o tay&yacute;n&yacute; axtarar.
+PRO 17:25 Axmaq o©£ul atas&yacute;na q©¡m-k©¡d©¡r ver©¡r, Onu do©£an anas&yacute;n&yacute; qubarladar.
+PRO 17:26 Saleh insan&yacute; c©¡rim©¡ etm©¡k yax©­&yacute; deyil, ¨¡silzad©¡ni d&uuml;zl&uuml;y&uuml;n©¡ g&ouml;r©¡ d&ouml;ym©¡k yax©­&yacute; deyil.
+PRO 17:27 &Ccedil;oxbil©¡n az dan&yacute;©­ar, M&uuml;drik h©¡limlik ruhunda olar.
+PRO 17:28 S©¡feh bel©¡, sakit dayansa, hikm©¡tli hesab edil©¡r, A©£z&yacute;n&yacute; yumsa, d©¡rrak©¡li g&ouml;r&uuml;n©¡r.
+PRO 18:01 T©¡nhal&yacute;©£&yacute; sev©¡n niyy©¡tinin ard&yacute;nca d&uuml;©­&uuml;r, Sa©£lam ©­&uuml;ura zidd gedir.
+PRO 18:02 Axmaq d©¡rrak©¡ni deyil, Fikrini ortaya t&ouml;km©¡yi sevir.
+PRO 18:03 ¨­©¡r insanla h&ouml;rm©¡tsizlik, ¨­©¡r©¡fsizlikl©¡ r&uuml;svay&ccedil;&yacute;l&yacute;q g©¡l©¡r.
+PRO 18:04 Dilin s&ouml;zl©¡rind©¡n d©¡rin sular yaranar, Hikm©¡t qayna©£&yacute;ndan &ccedil;ay axar.
+PRO 18:05 M©¡hk©¡m©¡d©¡ salehi haqs&yacute;z &ccedil;&yacute;xarmaq &uuml;&ccedil;&uuml;n Pis adama t©¡r©¡fke©­lik etm©¡k yax©­&yacute; deyil.
+PRO 18:06 Axma©£&yacute;n dili m&uuml;naqi©­©¡y©¡ giri©­©¡r, A©£z&yacute; &ouml;z&uuml;n&uuml; d&ouml;yd&uuml;r©¡r.
+PRO 18:07 Axma©£&yacute;n a©£z&yacute; onu b©¡laya salar, Dili can&yacute;na t©¡l©¡ qurar.
+PRO 18:08 Qeyb©¡t&ccedil;inin s&ouml;zl©¡ri ©­irin tik©¡l©¡r©¡ b©¡nz©¡r, M©¡'d©¡nin ©¡n d©¡rin yerl©¡rin©¡ d&uuml;©­©¡r.
+PRO 18:09 L©¡ng i©­l©¡y©¡n da©£&yacute;d&yacute;c&yacute;ya yolda©­d&yacute;r.
+PRO 18:10 R©¡bbin ad&yacute; q&uuml;vv©¡tli bir qalad&yacute;r, Saleh qa&ccedil;&yacute;b ona p©¡nah apar&yacute;r.
+PRO 18:11 Varl&yacute; &uuml;&ccedil;&uuml;n s©¡rv©¡ti ona qala ©­©¡h©¡ridir, &Ouml;z g&uuml;man&yacute;nda &ouml;z&uuml; &uuml;&ccedil;&uuml;n p©¡nah hasar&yacute; tikir.
+PRO 18:12 &Uuml;r©¡yin t©¡k©¡bb&uuml;r&uuml; ©¡c©¡ld©¡n ©¡vv©¡l g©¡l©¡r, T©¡vaz&ouml;karl&yacute;q ©­©¡r©¡fd©¡n ©¡vv©¡l g©¡l©¡r.
+PRO 18:13 E©­itm©¡zd©¡n qabaq cavab verm©¡k S©¡fehlik v©¡ r&uuml;svay&ccedil;&yacute;l&yacute;qd&yacute;r.
+PRO 18:14 X©¡st©¡nin &uuml;r©¡yi b&uuml;t&uuml;n a©£r&yacute;lar&yacute; &ccedil;©¡k©¡r. Amma &uuml;r©¡yi s&yacute;n&yacute;qd&yacute;rsa, buna nec©¡ d&ouml;z©¡r?
+PRO 18:15 D©¡rrak©¡li &uuml;r©¡k bilik qazanar, Hikm©¡tlinin qula©£&yacute; bilik axtarar.
+PRO 18:16 &Yacute;nsan&yacute;n h©¡diyy©¡si ona yol a&ccedil;ar, B&ouml;y&uuml;k adamlar&yacute;n h&uuml;zuruna aparar.
+PRO 18:17 &Yacute;ddias&yacute;n&yacute; ©¡vv©¡l dey©¡n haql&yacute; g&ouml;r&uuml;n©¡r, Amma ©¡leyhdar&yacute; g©¡lib onu istintaq ed©¡r.
+PRO 18:18 P&uuml;©­k atmaq davalar&yacute; yat&yacute;rar, Sava©­anlar&yacute; bir-birind©¡n ay&yacute;rar.
+PRO 18:19 &Yacute;ncik qarda©­&yacute;n k&ouml;nl&uuml;n&uuml; almaq qalal&yacute; ©­©¡h©¡ri almaqdan daha &ccedil;©¡tindir, Bel©¡ davalar qap&yacute;s&yacute; c©¡ft©¡li qala kimidir.
+PRO 18:20 A©£z&yacute;n&yacute;n b©¡h©¡ri il©¡, Dilinin s©¡m©¡r©¡si il©¡ insan&yacute;n qarn&yacute; doyar.
+PRO 18:21 &Ouml;l&uuml;m v©¡ h©¡yat dilin ©¡lind©¡dir, Onu sev©¡nl©¡r bar&yacute;ndan yeyir.
+PRO 18:22 Arvad alan u©£ur qazanar, R©¡bbin raz&yacute;l&yacute;©£&yacute;n&yacute; alar.
+PRO 18:23 Yoxsul r©¡hm ist©¡y©¡r, Z©¡ngin is©¡ s©¡rt cavab ver©¡r.
+PRO 18:24 Dost &ccedil;oxaldan &ouml;z-&ouml;z&uuml;n&uuml; y&yacute;xar, Amma qarda©­dan daha yax&yacute;n dost da var.
+PRO 19:01 Kamalla ya©­ayan yoxsul insan ¨­©¡r dan&yacute;©­an axmaqdan yax©­&yacute;d&yacute;r.
+PRO 19:02 &Yacute;nsan &uuml;&ccedil;&uuml;n nadanl&yacute;q yax©­&yacute; deyil. T©¡l©¡s©¡n t©¡rs©¡ d&uuml;©­©¡r.
+PRO 19:03 &Yacute;nsan &ouml;z s©¡fehliyi il©¡ yolunu alt-&uuml;st ed©¡r, &Uuml;r©¡yind©¡ is©¡ R©¡bb©¡ hidd©¡tl©¡n©¡r.
+PRO 19:04 Var-d&ouml;vl©¡t dost art&yacute;rar, Kas&yacute;b&yacute; is©¡ dostlar&yacute; atar.
+PRO 19:05 Yalan&ccedil;&yacute; ©­ahid c©¡zas&yacute;z qalmaz, Yalandan &uuml;z©¡ duran qurtulu©­ tapmaz.
+PRO 19:06 &Ccedil;oxlar&yacute; n©¡cab©¡tlinin &uuml;z&uuml;n&uuml; g&ouml;rm©¡k ist©¡r, S©¡xav©¡tli adamla &ccedil;oxlar&yacute; dostluq ed©¡r.
+PRO 19:07 Yoxsuldan qarda©­&yacute;n&yacute;n da z©¡hl©¡si ged©¡r, Dostlar&yacute; ondan lap uzaq g©¡z©¡r, Yalvararaq ard&yacute;nca d&uuml;©­s©¡ d©¡, yax&yacute;n&yacute;na g©¡lm©¡z.
+PRO 19:08 Anlay&yacute;©­ qazanan &ouml;z can&yacute;n&yacute; sev©¡r, D©¡rrak©¡y©¡ ba©£lanan u©£ur qazanar.
+PRO 19:09 Yalan&ccedil;&yacute; ©­ahid c©¡zas&yacute;z qalmaz, Yalandan &uuml;z©¡ duran h©¡lak olar.
+PRO 19:10 Axma©£a d©¡bd©¡b©¡li h©¡yat yara©­mad&yacute;©£&yacute; kimi Qulun a©£alara h&ouml;km etm©¡si d©¡ yara©­maz.
+PRO 19:11 &Yacute;nsan&yacute;n a©£l&yacute; hidd©¡ti l©¡ngid©¡r, Ba©­qas&yacute;n&yacute;n g&uuml;nah&yacute;n&yacute; ba©£&yacute;©­lamaq ona ©­©¡r©¡f g©¡tir©¡r.
+PRO 19:12 Pad©­ah&yacute;n q©¡z©¡bi aslan n©¡'r©¡sin©¡ b©¡nz©¡r, Raz&yacute;l&yacute;©£&yacute; &ccedil;©¡m©¡n©¡ d&uuml;©­©¡n ©­eh©¡ b©¡nz©¡r.
+PRO 19:13 Axmaq o©£ul atas&yacute;na b©¡la olar, Davakar arvad k©¡silm©¡y©¡n damc&yacute;ya ox©­ar.
+PRO 19:14 &Yacute;nsana ev, var-d&ouml;vl©¡t atalardan miras qalar, A©£&yacute;ll&yacute; arvad&yacute; is©¡ R©¡bb n©¡sib ed©¡r.
+PRO 19:15 T©¡nb©¡llik insana d©¡rin yuxu g©¡tir©¡r, Avaral&yacute;q insan&yacute; ac qoyar.
+PRO 19:16 ¨¡mr©¡ ©¡m©¡l ed©¡n can&yacute;n&yacute; saxlar, Yoluna baxmayan h©¡lak olar.
+PRO 19:17 Kas&yacute;ba s©¡xav©¡t g&ouml;st©¡r©¡n sanki R©¡bb©¡ borc ver©¡r, &Ccedil;&uuml;nki onun ©¡v©¡zi R©¡bd©¡n g©¡l©¡r.
+PRO 19:18 &Uuml;mid vark©¡n o©£luna t©¡rbiy©¡ ver, &Ouml;l&uuml;m&uuml;n©¡ bais olma.
+PRO 19:19 K©¡mh&ouml;vs©¡l©¡ insan c©¡rim©¡y©¡ d&uuml;©­©¡r, Onu qurtarsan bel©¡, yen©¡ d©¡ davam ed©¡r.
+PRO 19:20 N©¡sih©¡t©¡ qulaq as, t©¡rbiy©¡ni q©¡bul et, Bunun n©¡tic©¡sind©¡ hikm©¡tli olarsan.
+PRO 19:21 &Yacute;nsan&yacute;n q©¡lbind©¡ &ccedil;ox amal&yacute; var, Amma R©¡bbin niyy©¡ti h©¡yata ke&ccedil;©¡r.
+PRO 19:22 &Yacute;nsan e'tibar arzular, Yoxsul adam f&yacute;r&yacute;ldaq&ccedil;&yacute;dan yax©­&yacute;d&yacute;r.
+PRO 19:23 R©¡bb qorxusu insana h©¡yat ver©¡r, Ona ©­©¡r yax&yacute;nla©­maz, tox yatar.
+PRO 19:24 T©¡nb©¡l ©¡lini qabda olana bat&yacute;rar, A©£z&yacute;na bel©¡, aparmaz.
+PRO 19:25 Ri©­x©¡nd&ccedil;ini d&ouml;ys©¡n, cahil insan uzaqg&ouml;r©¡n olar, D©¡rrak©¡lini danlasan, biliyini art&yacute;rar.
+PRO 19:26 Kim ki atas&yacute;n&yacute; soyub, anas&yacute;n&yacute; qovar, X©¡cal©¡t g©¡tir©¡n &ouml;vladd&yacute;r, ad bat&yacute;rar.
+PRO 19:27 O©£lum, bilik ver©¡n s&ouml;zl©¡rd©¡n d&ouml;nm©¡k ist©¡s©¡n, T©¡rbiy©¡y©¡ qulaq asmaqdan vaz ke&ccedil;!
+PRO 19:28 Yaramaz ©­ahid ©¡dal©¡t©¡ ri©­x©¡nd ed©¡r, Pisl©¡rin a©£z&yacute; acg&ouml;zl&uuml;kl©¡ ©­©¡ri yey©¡r.
+PRO 19:29 Ri©­x©¡nd&ccedil;il©¡r &uuml;&ccedil;&uuml;n m©¡hk©¡m©¡, Axmaqlar&yacute;n k&uuml;r©¡yi &uuml;&ccedil;&uuml;n k&ouml;t©¡k haz&yacute;rlanar.
+PRO 20:01 ¨­©¡rab insanlar&yacute; ©¡l©¡ salar, Kefl©¡ndirici i&ccedil;ki onlar&yacute; dala©­d&yacute;rar, S©¡rxo©­ olan m&uuml;drik olmaz.
+PRO 20:02 Pad©­ah&yacute;n vahim©¡si aslan n©¡'r©¡sin©¡ b©¡nz©¡r, Onu ©¡s©¡bl©¡©­dir©¡n can&yacute;n&yacute; itir©¡r.
+PRO 20:03 M&uuml;naqi©­©¡d©¡n &ccedil;©¡kinm©¡k insana ©­©¡r©¡f g©¡tir©¡r, H©¡r s©¡feh davaya giri©­©¡r.
+PRO 20:04 M&ouml;vs&uuml;m&uuml;nd©¡ kotan s&uuml;rm©¡y©¡n t©¡nb©¡l ©¡kin&ccedil;i Bi&ccedil;in vaxt&yacute; he&ccedil; n©¡ tapmaz.
+PRO 20:05 &Uuml;r©¡yin d&uuml;©­&uuml;nc©¡l©¡ri d©¡rin sulara ox©­ar, D©¡rrak©¡li adam onu &ccedil;©¡kib &ccedil;&yacute;xarar.
+PRO 20:06 &Yacute;nsanlar&yacute;n &ccedil;oxu s©¡daq©¡tind©¡n d©¡m vurar. Amma sadiq adam&yacute; haradan tapmaq olar?
+PRO 20:07 Saleh kamal&yacute; il©¡ ya©­ar, &Ouml;z&uuml;nd©¡n sonra g©¡l©¡n n©¡sli b©¡xtiyar olar.
+PRO 20:08 N©¡ zaman ki pad©­ah h&ouml;km &uuml;&ccedil;&uuml;n taxta &ccedil;&yacute;xar, G&ouml;zl©¡ri il©¡ b&uuml;t&uuml;n pisliyi sovurar.
+PRO 20:09 Kim dey©¡r ki, q©¡lbimi t©¡mizl©¡mi©­©¡m, G&uuml;nah&yacute;m&yacute; silmi©­©¡m?
+PRO 20:10 Aldad&yacute;c&yacute; &ouml;l&ccedil;&uuml;, aldad&yacute;c&yacute; &ccedil;©¡ki -- H©¡r ikisi R©¡bd©¡ ikrah yaradar.
+PRO 20:11 H©¡tta u©­aq da ©¡m©¡ll©¡ri il©¡, &Yacute;©­l©¡rinin saf, do©£ru yoxsa ©¡ksin©¡ olmas&yacute; il©¡ tan&yacute;nar.
+PRO 20:12 E©­id©¡n qulaq, g&ouml;r©¡n g&ouml;zl©¡r; Bunlar&yacute;n h©¡r ikisini yaradan R©¡bdir.
+PRO 20:13 Sevm©¡ yatma©£&yacute;, yoxsulla©­arsan, Ay&yacute;q ol, onda bol &ccedil;&ouml;r©¡y©¡ &ccedil;atarsan.
+PRO 20:14 M&uuml;©­t©¡ri dey©¡r: "Pisdir, pis mald&yacute;r", Amma al&yacute;b ged©¡nd©¡ &ouml;z&uuml;n&uuml; &ouml;y©¡r.
+PRO 20:15 Q&yacute;z&yacute;l v©¡ &ccedil;ox yaqut var, Amma a©£&yacute;ll&yacute; s&ouml;z dan&yacute;©­an dil qiym©¡tli c©¡vahirdir.
+PRO 20:16 &Ouml;zg©¡y©¡ zamin duran&yacute;n libas&yacute;n&yacute; al, Onu q©¡ribl©¡r &uuml;&ccedil;&uuml;n girov saxla.
+PRO 20:17 K©¡l©¡kl©¡ ©¡ld©¡ edil©¡n &ccedil;&ouml;r©¡k ©¡vv©¡lc©¡ ©­irin olar, Ax&yacute;rda a©£z&yacute; &ccedil;&yacute;nq&yacute;lla doldurar.
+PRO 20:18 N©¡sih©¡t alaraq m&ouml;hk©¡m q©¡rar &ccedil;&yacute;xar, M&uuml;harib©¡ni sa©£lam m©¡sl©¡h©¡tl©¡ apar.
+PRO 20:19 S&ouml;zg©¡zdir©¡n sirl©¡ri a&ccedil;&yacute;b yayar, G©¡r©¡k bo©­bo©£aza qo©­ulmayasan.
+PRO 20:20 Kim ki atas&yacute;na, anas&yacute;na qar©£&yacute;©­ ed©¡r, Z&uuml;lm©¡t©¡ d&uuml;©­©¡rk©¡n &ccedil;&yacute;ra©£&yacute; s&ouml;n©¡r.
+PRO 20:21 T©¡l©¡sik al&yacute;nan m&uuml;lk Ax&yacute;rda xeyir g©¡tirm©¡z.
+PRO 20:22 Dem©¡ "bu pisliyin ©¡v©¡zini &ccedil;&yacute;xaca©£am" R©¡bbi g&ouml;zl©¡, qoy O s©¡ni xilas etsin.
+PRO 20:23 F©¡rqli &ccedil;©¡ki da©­lar&yacute; R©¡bd©¡ ikrah yaradar, O, aldad&yacute;c&yacute; t©¡r©¡zid©¡n xo©­lanmaz.
+PRO 20:24 Ki©­iy©¡ add&yacute;m atd&yacute;ran R©¡bdir. B©¡s tutdu©£u yolu insan nec©¡ anlas&yacute;n?
+PRO 20:25 D&uuml;©­&uuml;nm©¡d©¡n n©¡zir ed©¡n &ouml;z&uuml;n&uuml; t©¡l©¡y©¡ salar, Sonra &ouml;z ©¡hdi bar©¡d©¡ &ccedil;ox fikirl©¡©­m©¡li olar.
+PRO 20:26 Hikm©¡tli pad©­ah pisl©¡ri sovurar, Onlar d©¡yirman da©­&yacute;nda &uuml;y&uuml;d&uuml;l©¡r.
+PRO 20:27 R©¡bbin &ccedil;&yacute;ra©£&yacute; insan&yacute;n &uuml;r©¡yin©¡ &ouml;z nurunu salar, Daxilinin d©¡rin yerl©¡rini ara©­d&yacute;rar.
+PRO 20:28 Pad©­ah&yacute; m©¡h©¡bb©¡t v©¡ s©¡daq©¡t qoruyar, Taxt&yacute;n&yacute; xeyirxahl&yacute;q m&ouml;hk©¡m saxlar.
+PRO 20:29 G©¡ncl©¡ri q&uuml;vv©¡ti ©­©¡r©¡fl©¡ndir©¡r, A©£ sa&ccedil;lar qocalara zin©¡t ver©¡r.
+PRO 20:30 Yaralay&yacute;c&yacute; z©¡rb©¡l©¡r pis insan&yacute; d&uuml;z©¡ld©¡ bil©¡r, K&ouml;t©¡kl©¡m©¡k daxilin d©¡rin yerl©¡rin©¡ t©¡'sir ed©¡ bil©¡r.
+PRO 21:01 Pad©­ah&yacute;n &uuml;r©¡yi R©¡bbin ©¡lind©¡dir, Onu su arx&yacute; kimi ist©¡diyi s©¡mt©¡ d&ouml;nd©¡r©¡r.
+PRO 21:02 &Yacute;nsan&yacute;n yolu &ouml;z g&ouml;z&uuml;nd©¡ d&uuml;z say&yacute;lar, Lakin &uuml;r©¡kl©¡ri R©¡bb yoxlayar.
+PRO 21:03 R©¡bb Ona qurban t©¡qdimind©¡n &ccedil;ox Salehliy©¡, ©¡dal©¡t©¡ riay©¡t edilm©¡sini ist©¡r.
+PRO 21:04 T©¡k©¡bb&uuml;rl&uuml; bax&yacute;©­, lov©£a &uuml;r©¡k Pisl©¡rin i©­&yacute;©£&yacute; v©¡ g&uuml;nah&yacute;d&yacute;r.
+PRO 21:05 &Ccedil;al&yacute;©­qan&yacute;n niyy©¡ti xeyir g©¡tir©¡r, T©¡l©¡s©¡n ehtiyac i&ccedil;in©¡ d&uuml;©­©¡r.
+PRO 21:06 Yalan&ccedil;&yacute;l&yacute;qla qazan&yacute;lan x©¡zin©¡ Havaya yay&yacute;lan sis-dumand&yacute;r, bir &ouml;l&uuml;m t©¡l©¡sidir.
+PRO 21:07 Zorak&yacute;l&yacute;©£&yacute;na g&ouml;r©¡ pisl©¡r s&uuml;p&uuml;r&uuml;l&uuml;b at&yacute;lacaq, &Ccedil;&uuml;nki onlar ©¡dal©¡t©¡ ©¡m©¡l etm©¡k ist©¡mir.
+PRO 21:08 G&uuml;nahkar&yacute;n yolu dola©­&yacute;qd&yacute;r, Pak insan&yacute;n etdiyi do©£ru say&yacute;l&yacute;r.
+PRO 21:09 Davakar arvadla bir evd©¡ ya©­amaqdansa Dam&yacute;n bir k&uuml;nc&uuml;nd©¡ ya©­amaq yax©­&yacute;d&yacute;r.
+PRO 21:10 Pis insan ©­©¡r©¡ can atar, Qon©­usu g&ouml;z&uuml;nd©¡ l&uuml;tf tapmaz.
+PRO 21:11 Ri©­x©¡nd&ccedil;ini c©¡rim©¡ ets©¡n, cahil bundan hikm©¡t alar, Hikm©¡tli ibr©¡td©¡n bilik qazanar.
+PRO 21:12 Saleh insan pisl©¡rin evi bar©¡d©¡ d&uuml;©­&uuml;n©¡r, &Ccedil;&uuml;nki pisl©¡r alt-&uuml;st olub b©¡laya d&uuml;©­©¡r.
+PRO 21:13 Qula©£&yacute;n&yacute; tutub kas&yacute;b&yacute;n f©¡ryad&yacute;n&yacute; e©­itm©¡y©¡nin F©¡ryad&yacute;na cavab verilm©¡y©¡c©¡k.
+PRO 21:14 Gizli h©¡diyy©¡ q©¡z©¡bi, Qoltuqdak&yacute; r&uuml;©­v©¡t hidd©¡ti yat&yacute;rar.
+PRO 21:15 Haqq &ouml;z yerin©¡ g©¡l©¡nd©¡ saleh sevin©¡r, ¨­©¡r i©­ g&ouml;r©¡nin ba©­&yacute; b©¡laya d&uuml;©­©¡r.
+PRO 21:16 Kim ki a©£&yacute;l yolundan &ccedil;&yacute;xar, &Ouml;l&uuml;l©¡r aras&yacute;nda uyuyar.
+PRO 21:17 Z&ouml;vq-s©¡faya d&uuml;©­k&uuml;n olan ehtiyaca d&uuml;©­©¡r, ¨­©¡rab v©¡ ya©£l&yacute; yem©¡k h©¡risi s©¡rv©¡t tapmaz.
+PRO 21:18 Pis insan salehin yerin©¡, Xain ©¡m©¡lisalehin ©¡v©¡zin©¡ girov veril©¡r.
+PRO 21:19 Davakar, deying©¡n arvadla ya©­amaqdansa &Ccedil;&ouml;ll&uuml;kd©¡ ya©­amaq yax©­&yacute;d&yacute;r.
+PRO 21:20 Hikm©¡tlinin evind©¡ ist©¡nil©¡n x©¡zin©¡ v©¡ bolluq var, Axma©£&yacute;n n©¡yi varsa, yeyib-qurtarar.
+PRO 21:21 Salehlik v©¡ s©¡daq©¡tin ard&yacute;nca ged©¡n H©¡yat, salehlik v©¡ ©­©¡r©¡f tapar.
+PRO 21:22 Bir hikm©¡tli q©¡hr©¡manlar&yacute;n ©­©¡h©¡rin©¡ h&uuml;cum &ccedil;©¡k©¡r, Al&yacute;nmaz qalan&yacute; darmada©£&yacute;n ed©¡r.
+PRO 21:23 A©£z&yacute;n&yacute;, dilini tutan insan Can&yacute;n&yacute; b©¡lalardan saxlar.
+PRO 21:24 Lov©£a, t©¡k©¡bb&uuml;rl&uuml; adam ri©­x©¡nd&ccedil;i adlan&yacute;r, Lov©£aland&yacute;qca lov©£alan&yacute;r.
+PRO 21:25 T©¡nb©¡lin arzusu onu &ouml;l&uuml;m©¡ apar&yacute;r, &Ccedil;&uuml;nki ©¡ll©¡ri z©¡hm©¡td©¡n qa&ccedil;&yacute;r.
+PRO 21:26 T©¡nb©¡l b&uuml;t&uuml;n g&uuml;n &ccedil;ox ©­ey arzular, Salehs©¡ ©¡sirg©¡m©¡d©¡n azuq©¡ paylar.
+PRO 21:27 ¨­©¡r adam&yacute;n etdiyi qurban iyr©¡ncdir, Pis niyy©¡tl©¡ t©¡qdim olunarsa, daha pisdir.
+PRO 21:28 Yalan&ccedil;&yacute; ©­ahid h©¡lak olar, S&ouml;z e©­id©¡n h©¡mi©­©¡ dan&yacute;©­d&yacute;r&yacute;lar.
+PRO 21:29 ¨­©¡r adam &uuml;z&uuml;n&uuml; s©¡rtl©¡©­dir©¡r, ¨¡m©¡lisaleh tutdu©£u yolu m&ouml;hk©¡ml©¡ndir©¡r.
+PRO 21:30 He&ccedil; bir hikm©¡t, d©¡rrak©¡, ibr©¡t R©¡bbin qar©­&yacute;s&yacute;nda dayana bilm©¡z.
+PRO 21:31 D&ouml;y&uuml;©­ g&uuml;n&uuml; &uuml;&ccedil;&uuml;n atlar haz&yacute;rlanar, Amma z©¡f©¡ri R©¡bb qazand&yacute;rar.
+PRO 22:01 Yax©­&yacute; ad b&ouml;y&uuml;k s©¡rv©¡td©¡n, L&uuml;tfkarl&yacute;q is©¡ q&yacute;z&yacute;l-g&uuml;m&uuml;©­d©¡n &uuml;st&uuml;nd&uuml;r.
+PRO 22:02 Z©¡ngin v©¡ yoxsul insan bir ©­eyd©¡ bir-birin©¡ b©¡nz©¡yir: H©¡r ikisini yaradan R©¡bdir.
+PRO 22:03 Uzaqg&ouml;r©¡n qabaqcadan ©­©¡ri g&ouml;r&uuml;b ondan qa&ccedil;ar, Cahil is©¡ ir©¡li &ccedil;&yacute;xar, ziyan tapar.
+PRO 22:04 T©¡vaz&ouml;karl&yacute;©£&yacute;n v©¡ R©¡bb qorxusunun n©¡tic©¡si S©¡rv©¡t, ©­©¡r©¡f, h©¡yatd&yacute;r.
+PRO 22:05 ¨¡yri yol tikanl&yacute;d&yacute;r, orada t©¡l©¡l©¡r var, Can&yacute;n&yacute; qoruyan bundan uzaqla©­ar.
+PRO 22:06 U©­a©£a t©¡rbiy©¡ ver ki, layiqli yol tutsun, O qocalanda da bu yoldan d&ouml;nm©¡z.
+PRO 22:07 Z©¡ngin yoxsulun a©£as&yacute; olar, Borclu adam borc ver©¡n©¡ qul olar.
+PRO 22:08 Haqs&yacute;zl&yacute;q ©¡k©¡n ©­©¡r bi&ccedil;©¡r, Onun q©¡z©¡binin d©¡y©¡n©¡yi m©¡hv edil©¡r.
+PRO 22:09 ¨¡lia&ccedil;&yacute;q b©¡r©¡k©¡t qazanar, &Ccedil;&uuml;nki &ccedil;&ouml;r©¡yind©¡n kas&yacute;ba paylar.
+PRO 22:10 Ri©­x©¡nd&ccedil;i adam&yacute; qovsan, m&uuml;naqi©­©¡ qurtarar, &Ccedil;©¡ki©­m©¡, ©­©¡r©¡fsizlik sona &ccedil;atar.
+PRO 22:11 &Uuml;r©¡k t©¡mizliyini sev©¡n, Dilind©¡n l&uuml;tfkar s&ouml;zl©¡r t&ouml;k&uuml;l©¡n pad©­ah&yacute;n dostudur.
+PRO 22:12 R©¡bbin g&ouml;zl©¡ri biliyi qoruyar, Xainin s&ouml;zl©¡rini is©¡ bo©­a &ccedil;&yacute;xarar.
+PRO 22:13 T©¡nb©¡l dey©¡r: "Bay&yacute;rda aslan var, K&uuml;&ccedil;©¡y©¡ &ccedil;&yacute;xsam, m©¡ni par&ccedil;alar".
+PRO 22:14 ¨¡xlaqs&yacute;z qad&yacute;n&yacute;n a©£z&yacute; d©¡rin &ccedil;uxura ox©­ar, R©¡bbin l©¡'n©¡tin©¡ g©¡l©¡n ora y&yacute;x&yacute;lar.
+PRO 22:15 S©¡fehlik u©­a©£&yacute;n q©¡lbind©¡n yap&yacute;©­ar, K&ouml;t©¡kl©¡ t©¡nbeh edil©¡nd©¡ bu ondan uzaqla©­ar.
+PRO 22:16 Varlanmaq &uuml;&ccedil;&uuml;n kas&yacute;ba z&uuml;lm ed©¡n, Z©¡ngin adama ver©¡n ehtiyaca d&uuml;©­©¡r.
+PRO 22:17 Qula©£&yacute;n&yacute; a&ccedil;, hikm©¡tlil©¡rin s&ouml;zl©¡rini e©­it, &Uuml;r©¡yini m©¡nim biliyim©¡ ver.
+PRO 22:18 Onlar&yacute; sin©¡n©¡ doldursan, Onlar&yacute;n ham&yacute;s&yacute;n&yacute; dilin©¡ salsan, yax©­&yacute; olar.
+PRO 22:19 R©¡bb©¡ g&uuml;v©¡n©¡s©¡n dey©¡ Bu g&uuml;n bunlar&yacute; s©¡n©¡ bildirir©¡m.
+PRO 22:20 S©¡n©¡ n©¡sih©¡tl©¡, bilikl©¡ dolu ©¡'la m©¡s©¡ll©¡r yazmam&yacute;©­amm&yacute;?
+PRO 22:21 Qoy bunlar haqq s&ouml;z&uuml;n h©¡qiq©¡tini s©¡n©¡ bildirsinl©¡r ki, Hara s©¡ni g&ouml;nd©¡rs©¡l©¡r, d&uuml;z m©¡'lumat g©¡tir©¡s©¡n.
+PRO 22:22 Kas&yacute;b&yacute; f©¡qir oldu©£u &uuml;&ccedil;&uuml;n soyma, Darvazada m©¡zlumu z&uuml;lm©¡ salma.
+PRO 22:23 &Ccedil;&uuml;nki onlar&yacute;n m&uuml;naqi©­©¡sin©¡ R©¡bb baxar, Onlar&yacute; soyanlar&yacute; soyub-talayar.
+PRO 22:24 Tez q©¡z©¡bl©¡n©¡n©¡ yolda©­ olma, K©¡mh&ouml;vs©¡l©¡ il©¡ yola &ccedil;&yacute;xma.
+PRO 22:25 Yoxsa onun yollar&yacute;na al&yacute;©­arsan, Can&yacute;n&yacute; t©¡l©¡y©¡ salarsan.
+PRO 22:26 Ba©­qalar&yacute;n&yacute;n borclar&yacute;na zamin durmaqdan, Bel©¡ i©­©¡ ©¡l atmaqdan &ccedil;©¡kin.
+PRO 22:27 &Ouml;d©¡m©¡y©¡ pulun olmasa, Alt&yacute;ndan yata©£&yacute;n&yacute; apararlar.
+PRO 22:28 Ata-babalar&yacute;ndan qalan Q©¡dim s©¡rh©¡d da©­&yacute;n&yacute;n yerini d©¡yi©­m©¡.
+PRO 22:29 &Yacute;©­ind©¡ mahir olan&yacute; g&ouml;r&uuml;rs©¡nmi? S&yacute;ravi adamlar&yacute;n deyil, ©­ahlar&yacute;n h&uuml;zurunda dayanar.
+PRO 23:01 Bir a©£a il©¡ s&uuml;fr©¡y©¡ ©¡yl©¡©­©¡nd©¡ Qar©­&yacute;nda olana yax©­&yacute; bax.
+PRO 23:02 &Yacute;©­tahan &ccedil;ox olsa da, bo©£az&yacute;na b&yacute;&ccedil;aq qoy.
+PRO 23:03 Onun l©¡ziz x&ouml;r©¡kl©¡rin©¡ tamah salma, &Ccedil;&uuml;nki bu yem©¡k adam&yacute; aldadar.
+PRO 23:04 S©¡rv©¡t qazanmaq &uuml;&ccedil;&uuml;n &ouml;z&uuml;n&uuml; ©¡ld©¡n salma, &Yacute;drakl&yacute; ol, bu fikird©¡n vaz ke&ccedil;.
+PRO 23:05 G&ouml;z&uuml;n&uuml; s©¡rv©¡t©¡ diks©¡n, yox olar, Bird©¡n qanadlanar, u&ccedil;ub qartal t©¡k g&ouml;y©¡ qalxar.
+PRO 23:06 X©¡sisin &ccedil;&ouml;r©¡yini yem©¡, Onun l©¡ziz x&ouml;r©¡kl©¡rin©¡ tamah salma.
+PRO 23:07 O, &uuml;r©¡yind©¡ h©¡r ©­eyin hesab&yacute;n&yacute; ed©¡r. Dilind©¡ s©¡n©¡ "ye, i&ccedil;" dey©¡r, Amma &uuml;r©¡yi il©¡ dili bir deyil.
+PRO 23:08 Yediyin lo©£man&yacute; qusarsan, Dediyin b&uuml;t&uuml;n ©­irin s&ouml;zl©¡r bo©­a &ccedil;&yacute;xar.
+PRO 23:09 Axma©£&yacute;n qula©£&yacute;na s&ouml;z dem©¡, &Ccedil;&uuml;nki s©¡nin a©£&yacute;ll&yacute; s&ouml;zl©¡rin©¡ xor baxar.
+PRO 23:10 Q©¡dim s©¡rh©¡d da©­&yacute;n&yacute;n yerini d©¡yi©­m©¡, Yetiml©¡rin ©¡kinin©¡ girm©¡.
+PRO 23:11 &Ccedil;&uuml;nki onlar&yacute;n Hamisi q&uuml;vv©¡tlidir, S©¡ninl©¡ olan m&uuml;naqi©­©¡y©¡ O baxar.
+PRO 23:12 Q©¡lbini t©¡rbiy©¡y©¡, Qulaqlar&yacute;n&yacute; bilik s&ouml;zl©¡rin©¡ ver.
+PRO 23:13 U©­a©£a t©¡rbiy©¡ ver, bundan vaz ke&ccedil;m©¡, T©¡rbiy©¡ k&ouml;t©¡yi ona &ouml;l&uuml;m g©¡tirm©¡z.
+PRO 23:14 ¨¡g©¡r s©¡n onu k&ouml;t©¡kl©¡s©¡n, Can&yacute;n&yacute; &ouml;l&uuml;l©¡r diyar&yacute;ndan xilas ed©¡rs©¡n.
+PRO 23:15 O©£lum, &uuml;r©¡yin hikm©¡tlidirs©¡, M©¡nim d©¡ &uuml;r©¡yim sevin©¡r.
+PRO 23:16 Dilind©¡n d&uuml;z s&ouml;zl©¡r &ccedil;&yacute;xarsa, K&ouml;nl&uuml;m sevincd©¡n cu©­a g©¡l©¡r.
+PRO 23:17 &Uuml;r©¡yin g&uuml;nahkarlara qibt©¡ etm©¡sin, Ancaq b&uuml;t&uuml;n g&uuml;n R©¡bb qorxusu il©¡ ya©­a.
+PRO 23:18 S©¡nin d©¡ bir aqib©¡tin var, &Uuml;midin bo©­a &ccedil;&yacute;xmaz.
+PRO 23:19 O©£lum, dinl©¡, hikm©¡tli ol, Q©¡lbini d&uuml;z yola ba©£la.
+PRO 23:20 ¨­©¡raba d&uuml;©­k&uuml;n ©¡yya©­lara, ¨¡t qapan qar&yacute;nqululara qo©­ulma.
+PRO 23:21 &Ccedil;&uuml;nki ©¡yya©­ v©¡ qar&yacute;nqulu yoxsulla©­ar, Yeyib-i&ccedil;ib, m©¡st olan c&yacute;r-c&yacute;nd&yacute;r i&ccedil;ind©¡ qalar.
+PRO 23:22 Do©£ma atana qulaq as, Qoca anana xor baxma.
+PRO 23:23 H©¡qiq©¡t al, onu satma, Hikm©¡ti, t©¡rbiy©¡ni, idrak&yacute; qoruyub-saxla.
+PRO 23:24 Salehin atas&yacute; bolluca f©¡r©¡hl©¡n©¡c©¡k, Hikm©¡tli &ouml;vlad&yacute; onu sevindir©¡c©¡k.
+PRO 23:25 Qoy ata-anan sevinsin, S©¡ni do©£an f©¡r©¡hl©¡nsin.
+PRO 23:26 O©£lum, m©¡n©¡ fikir ver, G&ouml;zl©¡rin m©¡nim yollar&yacute;m&yacute; n©¡z©¡rd©¡n ke&ccedil;irsin.
+PRO 23:27 Fahi©­©¡ d©¡rin bir &ccedil;uxurdur, Yad arvad dar quyudur.
+PRO 23:28 Quldur kimi pusqu qurar, &Yacute;nsanlar aras&yacute;nda xainl©¡ri art&yacute;rar.
+PRO 23:29 Kimdir yasl&yacute;? Kimdir d©¡rdli? Kimin m&uuml;naqi©­©¡si var? Kimin ©­ikay©¡ti var? Kim bo©­ yer©¡ yaraland&yacute;? Kimin g&ouml;zl©¡ri q&yacute;zarar?
+PRO 23:30 ¨­©¡rab i&ccedil;m©¡y©¡ oturub qalxmayan, Gedib m&uuml;xt©¡lif ©­©¡rab dadanlard&yacute;r!
+PRO 23:31 ¨­©¡rab&yacute;n al r©¡ngin©¡, Q©¡d©¡hd©¡ parlamas&yacute;na, rahat i&ccedil;ilm©¡sin©¡ baxma.
+PRO 23:32 Ax&yacute;rda ilan kimi sancar, ¨¡f'i ilan kimi z©¡h©¡rl©¡r.
+PRO 23:33 G&ouml;zl©¡rin©¡ q©¡rib©¡ ©­eyl©¡r g&ouml;r&uuml;n©¡r, Q©¡lbin©¡ ©¡yri fikirl©¡r g©¡l©¡r.
+PRO 23:34 &Ouml;z&uuml;n&uuml; d©¡nizin ortas&yacute;nda sanarsan, Sanki g©¡mi dir©¡yinin ba©­&yacute;nda yatm&yacute;san.
+PRO 23:35 Dey©¡rs©¡n: "M©¡ni vurublar, hiss etm©¡mi©­©¡m, M©¡ni d&ouml;y&uuml;bl©¡r, he&ccedil; bilm©¡mi©­©¡m. Yen©¡ i&ccedil;m©¡k &uuml;&ccedil;&uuml;n n©¡ zaman ay&yacute;laca©£am?"
+PRO 24:01 Pis adamlara qibt©¡ etm©¡, Onlara qo©­ulmaq ist©¡m©¡.
+PRO 24:02 &Ccedil;&uuml;nki &uuml;r©¡kl©¡rind©¡ zal&yacute;ml&yacute;©£&yacute; fikirl©¡©­©¡r, Dill©¡ri q©¡ddarl&yacute;qdan dan&yacute;©­ar.
+PRO 24:03 Hikm©¡tl©¡ ev tikil©¡r, D©¡rrak©¡ il©¡ m&ouml;hk©¡ml©¡n©¡r.
+PRO 24:04 M©¡nzill©¡r bilik vasit©¡sil©¡, H©¡r c&uuml;r d©¡y©¡rli, yax©­&yacute; ©­eyl©¡rl©¡ dolar.
+PRO 24:05 Hikm©¡tli ki©­i q&uuml;vv©¡tli olar, Bilikli adam &ouml;z g&uuml;c&uuml;n&uuml; art&yacute;rar.
+PRO 24:06 Sa©£lam m©¡sl©¡h©¡tl©¡ m&uuml;harib©¡ ed©¡ bil©¡rs©¡n, Do©£ru n©¡sih©¡t ver©¡n &ccedil;oxdursa, azadl&yacute;©£a &ccedil;atarsan.
+PRO 24:07 S©¡feh &uuml;&ccedil;&uuml;n hikm©¡t ©¡l&ccedil;atmazd&yacute;r, Darvazada susub a©£z&yacute;n&yacute; a&ccedil;m&yacute;r.
+PRO 24:08 ¨­©¡r quran fitn©¡kar adlanar,
+PRO 24:09 S©¡fehin pis ©¡m©¡ll©¡ri g&uuml;nah say&yacute;lar, Ri©­x©¡nd&ccedil;il©¡r insanlarda ikrah yaradar.
+PRO 24:10 Dar g&uuml;nd©¡ taq©¡td©¡n d&uuml;©­s©¡n, Nec©¡ d©¡ z©¡if adamsan!
+PRO 24:11 &Ouml;l&uuml;m©¡ apar&yacute;lanlar&yacute; qurtar, Q&yacute;r©£&yacute;n t©¡hl&uuml;k©¡si alt&yacute;nda olanlar&yacute; geri &ccedil;©¡k.
+PRO 24:12 Des©¡n ki, bax bundan x©¡b©¡rim yox idi, &Uuml;r©¡kl©¡ri yoxlayan bunu g&ouml;rm©¡zmi? Can&yacute;n&yacute; qoruyan bunu bilm©¡zmi? &Yacute;nsan ©¡m©¡lin©¡ g&ouml;r©¡ Ondan ©¡v©¡z almazm&yacute;?
+PRO 24:13 O©£lum, bal ye, xeyri var, ¨­an&yacute; bal&yacute;n&yacute;n ©­irin dad&yacute; dama©£&yacute;nda qalar.
+PRO 24:14 Bil ki, hikm©¡t d©¡ can&yacute;n &uuml;&ccedil;&uuml;n bel©¡ olar, Onu tapsan, n©¡tic©¡si d©¡ var, &Uuml;midin bo©­a &ccedil;&yacute;xmaz.
+PRO 24:15 Ey ©­©¡r insan, salehin yurdu &uuml;&ccedil;&uuml;n pusqu qurma, Onun evini soyma.
+PRO 24:16 Saleh yeddi d©¡f©¡ y&yacute;x&yacute;lsa bel©¡, yen©¡ qalxar, ¨­©¡r insan b&uuml;dr©¡s©¡, b©¡laya d&uuml;&ccedil;ar olar.
+PRO 24:17 D&uuml;©­m©¡ninin y&yacute;x&yacute;lmas&yacute;na sevinm©¡, Onun b&uuml;dr©¡m©¡sin©¡ g&ouml;r©¡ &uuml;r©¡yin f©¡r©¡hl©¡nm©¡sin.
+PRO 24:18 Yoxsa R©¡bb g&ouml;r©¡r, bundan xo©­u g©¡lm©¡z, D&uuml;©­m©¡nin &uuml;z©¡rind©¡n q©¡z©¡bini g&ouml;t&uuml;r©¡r.
+PRO 24:19 Pislik ed©¡nl©¡r©¡ g&ouml;r©¡ q©¡z©¡bl©¡nm©¡, ¨­©¡r insanlara qibt©¡ etm©¡,
+PRO 24:20 &Ccedil;&uuml;nki pis insan&yacute;n ax&yacute;r&yacute; yoxdur, ¨­©¡r adam&yacute;n &ccedil;&yacute;ra©£&yacute; s&ouml;n©¡r.
+PRO 24:21 O©£lum, R©¡bd©¡n v©¡ pad©­ahdan qorx, X©¡yan©¡tkarlarla yolda©­ olmaqdan &ccedil;©¡kin.
+PRO 24:22 Onlar&yacute;n b©¡las&yacute; q©¡fild©¡n g©¡lir. H©¡r ikisinin ver©¡c©¡yi c©¡zan&yacute; kim bilir?
+PRO 24:23 Bu s&ouml;zl©¡ri d©¡ hikm©¡tlil©¡r deyib:
+PRO 24:24 Pis insana "s©¡n salehs©¡n" dey©¡ni xalqlar q&yacute;nayar, &Uuml;mm©¡tl©¡r l©¡'n©¡t ya©£d&yacute;rar.
+PRO 24:25 Amma onu danlayanlar xeyir tapar, Ba©­lar&yacute;ndan bol b©¡r©¡k©¡t ya©£ar.
+PRO 24:26 &Yacute;nsana do©£ru cavab ver©¡n Sanki onun &uuml;z&uuml;nd©¡n &ouml;p©¡r.
+PRO 24:27 ¨¡vv©¡lc©¡ &ccedil;&ouml;ld©¡ki i©­ini qurtar, Z©¡mi sal, sonra evini tik.
+PRO 24:28 Qon©­unun ©¡leyhin©¡ haqs&yacute;z ©­ahidlik etm©¡, Qoy dilind©¡n yalan s&ouml;z &ccedil;&yacute;xmas&yacute;n.
+PRO 24:29 Dem©¡: "M©¡n©¡ etdiyini m©¡n d©¡ ona ed©¡c©¡y©¡m, Onun ©¡m©¡linin ©¡v©¡zini ver©¡c©¡y©¡m".
+PRO 24:30 T©¡nb©¡lin z©¡misind©¡n, Qanmaz&yacute;n &uuml;z&uuml;ml&uuml;y&uuml;nd©¡n ke&ccedil;dim.
+PRO 24:31 G&ouml;rd&uuml;m h©¡r yan&yacute; tikan bas&yacute;b, Gicitk©¡n b&uuml;r&uuml;y&uuml;b, da©­&yacute;-divar&yacute; u&ccedil;ub.
+PRO 24:32 Baxaraq ona diqq©¡t yetirdim, Bundan ibr©¡t g&ouml;t&uuml;rd&uuml;m:
+PRO 24:33 Bir az da uzan&yacute;b yuxuya dalsan, ¨¡l-qolunu uzadaraq yatsan,
+PRO 24:34 Yoxsulluq &uuml;st&uuml;n©¡ soy©£un&ccedil;u kimi, Ehtiyac &uuml;st&uuml;n©¡ quldur kimi h&uuml;cum &ccedil;©¡k©¡r.
+PRO 25:01 Bunlar da S&uuml;leyman&yacute;n m©¡s©¡ll©¡ridir. Y©¡huda pad©­ah&yacute; Xizqiyan&yacute;n adamlar&yacute; bir yer©¡ y&yacute;©£&yacute;l&yacute;b bunlar&yacute;n &uuml;z&uuml;n&uuml; k&ouml;&ccedil;&uuml;rtd&uuml;.
+PRO 25:02 Allah&yacute;n i©­l©¡rinin m&uuml;©¡mmas&yacute; Onu ©­©¡r©¡fl©¡ndir©¡r, Bu i©­l©¡ri a©­kar etm©¡k pad©­ahlara ©­©¡r©¡f g©¡tir©¡r.
+PRO 25:03 G&ouml;y&uuml;n y&uuml;ks©¡kliyini, yerin d©¡rinliyini, Pad©­ah&yacute;n da q©¡lbind©¡n ke&ccedil;©¡nl©¡ri bilm©¡k olmaz.
+PRO 25:04 Tullant&yacute;n&yacute; g&uuml;m&uuml;©­d©¡n ay&yacute;rsan, Z©¡rg©¡r©¡ ©¡l i©­i qalar.
+PRO 25:05 ¨¡g©¡r ©­©¡r adam pad©­ah&yacute;n yan&yacute;ndan ayr&yacute;larsa, Taxt&yacute; salehlikl©¡ m&ouml;hk©¡ml©¡n©¡r.
+PRO 25:06 Pad©­ah&yacute;n h&uuml;zurunda &ouml;z&uuml;n&uuml; ucaltma, R&uuml;tb©¡lil©¡rin yan&yacute;nda dayanma.
+PRO 25:07 &Ccedil;&uuml;nki "buyur yuxar&yacute;" d©¡'v©¡tini almaq Bir ©¡silzad©¡ qar©­&yacute;s&yacute;nda a©­a©£&yacute; endirilm©¡kd©¡n yax©­&yacute;d&yacute;r.
+PRO 25:08 G&ouml;rd&uuml;y&uuml;n ©­eyl©¡r bar©¡d©¡ Dava yaratma©£a t©¡l©¡sm©¡. Sonra qon©­un s©¡ni utand&yacute;rsa, n©¡ ed©¡rs©¡n?
+PRO 25:09 M&uuml;naqi©­©¡ni qon©­unla &ouml;z&uuml;n h©¡ll et, &Ouml;zg©¡nin sirrini a&ccedil;ma.
+PRO 25:10 Yoxsa h©¡r e©­id©¡n s©¡n©¡ xor baxar, Bu s©¡ni e'tibardan salar.
+PRO 25:11 Yerind©¡ deyil©¡n s&ouml;zl©¡r, G&uuml;m&uuml;©­ oymalar i&ccedil;ind©¡ q&yacute;z&yacute;l almalara b©¡nz©¡r.
+PRO 25:12 S&ouml;z©¡baxan insana hikm©¡tlinin m©¡z©¡mm©¡ti Q&yacute;z&yacute;l s&yacute;r©£a, q&yacute;z&yacute;l b©¡z©¡k kimidir.
+PRO 25:13 Bi&ccedil;in zaman&yacute; qar kimi s©¡rinlik nec©¡dirs©¡, E'tibarl&yacute; el&ccedil;i d©¡ onu g&ouml;nd©¡r©¡n &uuml;&ccedil;&uuml;n bel©¡dir. O, a©£as&yacute;n&yacute;n ruhunu t©¡z©¡l©¡yir.
+PRO 25:14 Kim ki verm©¡diyi b©¡x©­i©­l©¡rl©¡ &ouml;y&uuml;n&uuml;r, Ya©£&yacute;©­s&yacute;z buluda v©¡ k&uuml;l©¡y©¡ b©¡nz©¡yir.
+PRO 25:15 S©¡birl©¡ h&ouml;kmdar&yacute; da inand&yacute;rmaq olar, ¨­irin dil s&uuml;m&uuml;kl©¡ri bel©¡, yum©­aldar.
+PRO 25:16 Bal tapsan, laz&yacute;mi q©¡d©¡r ye, Acg&ouml;zl&uuml;kl©¡ yes©¡n, qusarsan.
+PRO 25:17 Qon©­unun evin©¡ az-az get, Yoxsa bez©¡r, s©¡n©¡ nifr©¡t ed©¡r.
+PRO 25:18 Kim ki qon©­usuna qar©­&yacute; yalandan ©­ahidlik edir, Toppuza, q&yacute;l&yacute;nca, iti oxa b©¡nz©¡yir.
+PRO 25:19 Dar g&uuml;nd©¡ nam©¡rd©¡ bel ba©£lamaq &Ccedil;&uuml;r&uuml;k di©­©¡, ©­ik©¡st aya©£a g&uuml;v©¡nm©¡y©¡ b©¡nz©¡yir.
+PRO 25:20 Q©¡lbi qubarl&yacute;ya n©¡©£m©¡ s&ouml;yl©¡m©¡k Soyuq havada l&uuml;t qoyulma©£a, Soda &uuml;st©¡ sirk©¡ t&ouml;k&uuml;lm©¡y©¡ b©¡nz©¡yir.
+PRO 25:21 D&uuml;©­m©¡nin acd&yacute;rsa, onu yedizdir, Susuzdursa, ona su ver.
+PRO 25:22 Bel©¡ etm©¡kl©¡ sanki ba©­&yacute;na k&ouml;z t&ouml;k©¡rs©¡n, Bunun ©¡v©¡zini R©¡bd©¡n alarsan.
+PRO 25:23 ¨­imal k&uuml;l©¡yi ya©£&yacute;©­ g©¡tirir, Qeyb©¡t&ccedil;i dil is©¡ insan&yacute;n &uuml;z&uuml;n©¡ q©¡z©¡b g©¡tirir.
+PRO 25:24 Davakar arvadla bir evd©¡ ya©­amaqdansa Dam&yacute;n bir k&uuml;nc&uuml;nd©¡ ya©­amaq yax©­&yacute;d&yacute;r.
+PRO 25:25 Susuzluqdan yanana s©¡rin su nec©¡dirs©¡, Uzaq diyardan g©¡l©¡n xo©­ x©¡b©¡r d©¡ el©¡dir.
+PRO 25:26 ¨¡g©¡r saleh adam pis insana t©¡slim olarsa, Bulanan bula©£a, murdarlanan quyuya b©¡nz©¡yir.
+PRO 25:27 Q©¡d©¡rind©¡n &ccedil;ox bal yem©¡k xeyirli olmad&yacute;©£&yacute; kimi T©¡'rif©¡ uymaq da yax©­&yacute; deyil.
+PRO 25:28 N©¡fsini saxlaya bilm©¡y©¡n Da©£&yacute;lm&yacute;©­, hasars&yacute;z ©­©¡h©¡r©¡ b©¡nz©¡yir.
+PRO 26:01 Yay f©¡slin©¡ qar, bi&ccedil;in©¡ ya©£&yacute;©­ yara©­mad&yacute;©£&yacute; kimi Axma©£a da ©­©¡r©¡f yara©­maz.
+PRO 26:02 S©¡r&ccedil;©¡nin ora-bura u&ccedil;du©£u kimi, Qaranqu©­un g©¡lib-getdiyi kimi Nahaq qar©£&yacute;©­ da bo©­dur.
+PRO 26:03 Ata qam&ccedil;&yacute;, e©­©­©¡y©¡ noxta nec©¡ yara©­&yacute;rsa, Axma©£&yacute;n k&uuml;r©¡yin©¡ d©¡ el©¡ k&ouml;t©¡k yara©­&yacute;r.
+PRO 26:04 Axma©£a s©¡fehliyin©¡ g&ouml;r©¡ cavab verm©¡, Yoxsa ona b©¡nz©¡rs©¡n.
+PRO 26:05 Axma©£a s©¡fehliyin©¡ g&ouml;r©¡ el©¡ bir cavab ver ki, &Ouml;z g&ouml;z&uuml;nd©¡ hikm©¡tli g&ouml;r&uuml;nm©¡sin.
+PRO 26:06 Kim ki axmaq vasit©¡sil©¡ x©¡b©¡r g&ouml;nd©¡rir, &Ouml;z ayaqlar&yacute;n&yacute; k©¡sib ziyan &ccedil;©¡k©¡n©¡ b©¡nz©¡yir.
+PRO 26:07 Axma©£&yacute;n a©£z&yacute;ndan &ccedil;&yacute;xan m©¡s©¡l Topal&yacute;n aya©£&yacute;n&yacute;n axsama©£&yacute;na b©¡nz©¡yir.
+PRO 26:08 Axma©£&yacute; t©¡'rifl©¡m©¡k Sapanda qoyulan da©­a b©¡nz©¡yir.
+PRO 26:09 S©¡rxo©­ tikanl&yacute; buda©£&yacute; ©¡lind©¡ tutdu©£u kimi Axmaq da m©¡s©¡l &ccedil;©¡k©¡r.
+PRO 26:10 Axma©£&yacute;, h©¡r yoldan &ouml;t©¡ni muzdla tutan Ham&yacute;n&yacute; yaralayan na©­&yacute; oxatan kimidir.
+PRO 26:11 Hans&yacute; axmaq &ouml;z s©¡fehliyini t©¡krarlay&yacute;rsa, Qusdu©£una qay&yacute;dan it©¡ ox©­ay&yacute;r.
+PRO 26:12 &Ouml;z g&ouml;z&uuml;nd©¡ hikm©¡tli say&yacute;lan&yacute; g&ouml;rm&uuml;s©¡nmi? Axma©£a ondan art&yacute;q &uuml;mid var.
+PRO 26:13 T©¡nb©¡l dey©¡r: "Yolda aslan var, ¨­ir k&uuml;&ccedil;©¡l©¡ri dolan&yacute;r".
+PRO 26:14 Qap&yacute; &ouml;z oxu &uuml;st&uuml;nd©¡ nec©¡ f&yacute;rlan&yacute;rsa, T©¡nb©¡l d©¡ yata©£&yacute;nda el©¡ f&yacute;rlan&yacute;r.
+PRO 26:15 T©¡nb©¡l ©¡lini qabda olana bat&yacute;rar, A©£z&yacute;na aparma©£a ©¡rin©¡r.
+PRO 26:16 T©¡nb©¡l &ouml;z g&ouml;z&uuml;nd©¡ A©£&yacute;ll&yacute; cavab ver©¡n yeddi n©¡f©¡rd©¡n d©¡ &ccedil;ox hikm©¡tli g&ouml;r&uuml;n©¡r.
+PRO 26:17 Ona aid olmayan m&uuml;naqi©­©¡y©¡ qar&yacute;©­an El©¡ bil k&uuml;&ccedil;©¡d©¡ki iti qulaqlar&yacute;ndan tutur.
+PRO 26:18 Odlu, &ouml;ld&uuml;r&uuml;c&uuml; oxlar atan d©¡li nec©¡dirs©¡,
+PRO 26:19 Qon©­usunu aldad&yacute;b "zarafat etdim" dey©¡n d©¡ el©¡dir.
+PRO 26:20 Odun qurtaranda ocaq s&ouml;n©¡r, Qeyb©¡t&ccedil;i olmayan yerd©¡ dava bit©¡r.
+PRO 26:21 Nec©¡ ki k&ouml;m&uuml;r k&ouml;z salar, odun al&yacute;©­ar, Davakar adam da m&uuml;naqi©­©¡ni bu c&uuml;r alovland&yacute;rar.
+PRO 26:22 Qeyb©¡t&ccedil;inin s&ouml;zl©¡ri ©­irin tik©¡l©¡r©¡ b©¡nz©¡r, M©¡'d©¡nin ©¡n d©¡rin yerl©¡rin©¡ d&uuml;©­©¡r.
+PRO 26:23 H©¡rar©¡tli dili, ©­©¡r dolu &uuml;r©¡yi olan insan G&uuml;m&uuml;©­&uuml; suya &ccedil;©¡kilmi©­ saxs&yacute; qaba ox©­ay&yacute;r.
+PRO 26:24 D&uuml;©­m©¡n kinini dili alt&yacute;nda gizl©¡d©¡r, Q©¡lbind©¡ hiyl©¡sini saxlar.
+PRO 26:25 Onun mehriban dan&yacute;©­&yacute;©£&yacute;na inanma, Q©¡lbin©¡ yeddi c&uuml;r iyr©¡nclik doldurub.
+PRO 26:26 Nifr©¡tini f&yacute;r&yacute;ldaqla gizl©¡ts©¡ d©¡, ¨­©¡ri icma qar©­&yacute;s&yacute;nda &uuml;z©¡ &ccedil;&yacute;xar.
+PRO 26:27 Quyu qazan &ouml;z&uuml; quyuya d&uuml;©­©¡r, Da©­ is©¡ onu yuvarlayan&yacute;n &uuml;st&uuml;n©¡ g©¡l©¡r.
+PRO 26:28 Yalan dan&yacute;©­an dil sancd&yacute;©£&yacute; adamlara nifr©¡tini g&ouml;st©¡r©¡r, Yaltaqlanan a©£&yacute;z h©¡r yan&yacute; xarabaya &ccedil;evir©¡r.
+PRO 27:01 Sabahk&yacute; g&uuml;n&uuml;nl©¡ &ouml;y&uuml;nm©¡, G&uuml;n&uuml;n n©¡ do©£aca©£&yacute;n&yacute; bilm©¡zs©¡n.
+PRO 27:02 Qoy s©¡ni &ouml;z&uuml;n yox, ba©­qalar&yacute; t©¡'rifl©¡sin, S©¡n©¡ t©¡'rifi &ouml;z dilin yox, yad s&ouml;yl©¡sin.
+PRO 27:03 Da©­&yacute;n, qumun &ccedil;©¡kisi a©£&yacute;rd&yacute;r, S©¡fehin ©¡sib-co©­mas&yacute; bunlar&yacute;n ikisind©¡n d©¡ a©£&yacute;rd&yacute;r.
+PRO 27:04 Hidd©¡t amans&yacute;zd&yacute;r, q©¡z©¡bs©¡ a©­&yacute;b-da©­ar, Pax&yacute;ll&yacute;q daha bet©¡rdir, ona nec©¡ d&ouml;zm©¡k olar?
+PRO 27:05 A©­kar irad gizli m©¡h©¡bb©¡td©¡n &uuml;st&uuml;nd&uuml;r.
+PRO 27:06 Dostun vurdu©£u yara onun s©¡daq©¡tin©¡ g&ouml;r©¡dir, Amma d&uuml;©­m©¡n &ouml;pd&uuml;kc©¡ &ouml;p©¡r.
+PRO 27:07 Toxun k&ouml;nl&uuml; ©­an&yacute; bal&yacute;n&yacute; bel©¡, r©¡dd ed©¡r, Lakin ac olana ac&yacute; ©­eyl©¡r bel©¡, ©­irin g©¡l©¡r.
+PRO 27:08 Yurdundan ayr&yacute; d&uuml;©­©¡n insan Bir qu©­ kimi yuvas&yacute;ndan ayr&yacute; d&uuml;©­&uuml;r.
+PRO 27:09 G&ouml;z©¡l ©¡tir v©¡ buxurun &uuml;r©¡y©¡ verdiyi l©¡zz©¡t kimi Dostun n©¡sih©¡ti d©¡ insana xo©­ g©¡l©¡r.
+PRO 27:10 H©¡m &ouml;z dostunu, h©¡m d©¡ atan&yacute;n dostunu t©¡rk etm©¡, Dara d&uuml;©­©¡nd©¡ qarda©­&yacute;n&yacute;n evin©¡ getm©¡. Yax&yacute;n qon©­u uzaq qohumdan yax©­&yacute;d&yacute;r.
+PRO 27:11 O©£lum, hikm©¡tli ol, qoy q©¡lbim sevinsin, Onda m©¡ni utand&yacute;rana cavab ver©¡ bil©¡r©¡m.
+PRO 27:12 Uzaqg&ouml;r©¡n qabaqcadan ©­©¡ri g&ouml;r&uuml;b ondan qa&ccedil;ar, Cahil is©¡ ir©¡li &ccedil;&yacute;xar, ziyan tapar.
+PRO 27:13 &Ouml;zg©¡y©¡ zamin duran&yacute;n libas&yacute;n&yacute; al, Onu q©¡rib qad&yacute;n &uuml;&ccedil;&uuml;n girov saxla.
+PRO 27:14 Kim ki qon©­usunu s&uuml;bh erk©¡n ucadan salamlar, O zaman salam&yacute; s&ouml;y&uuml;©­ say&yacute;lar.
+PRO 27:15 Davakar qad&yacute;n ya©£&yacute;©­da daman damc&yacute;ya ox©­ar.
+PRO 27:16 Onu yel kimi dayand&yacute;rmaq olmaz, Zeytun ya©£&yacute; kimi ovucda saxlamaq olmaz.
+PRO 27:17 D©¡mir d©¡miri itil©¡r, &Yacute;nsan insan&yacute;n a©£l&yacute;n&yacute; iti ed©¡r.
+PRO 27:18 ¨¡ncir bec©¡r©¡n bar&yacute;n&yacute; yey©¡r, A©£as&yacute;n&yacute;n qeydin©¡ qalan ©­©¡r©¡fl©¡ndiril©¡r.
+PRO 27:19 Sif©¡tin ©¡ksi suyun &uuml;z&uuml;n©¡ d&uuml;©­d&uuml;y&uuml; kimi &Yacute;nsan&yacute;n &uuml;r©¡yi d©¡ onu el©¡ g&ouml;st©¡r©¡r.
+PRO 27:20 &Ouml;l&uuml;m v©¡ H©¡lak yeri doymad&yacute;©£&yacute; kimi &Yacute;nsan&yacute;n da g&ouml;z&uuml; doymaz.
+PRO 27:21 &Yacute;sti k&uuml;r©¡d©¡ q&yacute;z&yacute;l-g&uuml;m&uuml;©­ yoxlanar, &Yacute;nsan da ba©­qalar&yacute;n&yacute;n t©¡'rifi il©¡ tan&yacute;nar.
+PRO 27:22 Bu©£dan&yacute; h©¡v©¡ngd©¡st©¡d©¡ d&ouml;ys©¡n, k©¡p©¡yi &ccedil;&yacute;xar, Amma s©¡fehi n©¡ q©¡d©¡r d&ouml;ys©¡n, s©¡fehliyi &ccedil;&yacute;xmaz.
+PRO 27:23 S&uuml;r&uuml;n©¡ yax©­&yacute; bax, nax&yacute;r&yacute;na n©¡z©¡r yetir,
+PRO 27:24 N©¡ var-d&ouml;vl©¡t ©¡b©¡didir, n©¡ d©¡ tac n©¡sild©¡n-n©¡sl©¡ ke&ccedil;ir.
+PRO 27:25 Saman y&yacute;©£&yacute;landan sonra t©¡z©¡ ot bit©¡nd©¡, Da©£larda ot bi&ccedil;il©¡nd©¡
+PRO 27:26 Quzular&yacute;n s©¡ni geyindir©¡r, T©¡k©¡l©¡rini sat&yacute;b tarla ala bil©¡rs©¡n.
+PRO 27:27 Ke&ccedil;il©¡r s©¡n©¡ yem©¡k &uuml;&ccedil;&uuml;n o q©¡d©¡r s&uuml;d ver©¡r ki, Bu, evin azuq©¡sin©¡, k©¡nizl©¡rinin dolan&yacute;©­&yacute;©£&yacute;na &ccedil;atar.
+PRO 28:01 ¨­©¡r insan onu qovan yox ik©¡n qa&ccedil;ar, Saleh aslan kimi m©¡rd dayanar.
+PRO 28:02 &Ouml;lk©¡d©¡ &uuml;syan olanda r©¡hb©¡rl©¡r artar, D©¡rrak©¡li, i©­bil©¡n adam olsa, &ouml;lk©¡ni uzun m&uuml;dd©¡t qoruyar.
+PRO 28:03 Bir yoxsul ki©­i kas&yacute;blar&yacute; incid©¡rs©¡, Bu, ©¡kini yuyub aparan, q&yacute;tl&yacute;q yaradan g&uuml;cl&uuml; ya©£&yacute;©­a b©¡nz©¡r.
+PRO 28:04 Qanunu pozanlar pisi t©¡'rifl©¡r, Qanuna ©¡m©¡l ed©¡nl©¡r onlara qar©­&yacute; &ccedil;&yacute;xar.
+PRO 28:05 Pis insanlar n©¡ bilir ki, ©¡dal©¡t n©¡dir, R©¡bbi axtaranlar bunu d©¡rk edir.
+PRO 28:06 Kamalla ya©­ayan yoxsul insan ¨¡yri yolla s©¡rv©¡t qazanandan yax©­&yacute;d&yacute;r.
+PRO 28:07 Qanan o©£ul qanunu yerin©¡ yetir©¡r, Qar&yacute;nquluya qo©­ulan atas&yacute;na x©¡cal©¡t &ccedil;©¡kdir©¡r.
+PRO 28:08 Kim ki m&uuml;amil©¡ il©¡, s©¡l©¡ml©¡ var-d&ouml;vl©¡t y&yacute;©£ar, Onun var&yacute; ax&yacute;rda kas&yacute;blara s©¡xav©¡t g&ouml;st©¡r©¡n©¡ qalar.
+PRO 28:09 Kim ki qanunu e©­itm©¡m©¡k &uuml;&ccedil;&uuml;n qulaqlar&yacute;n&yacute; ba©£lay&yacute;r, Onun dualar&yacute; iyr©¡ncdir.
+PRO 28:10 Kim ki ©¡m©¡lisalehl©¡ri ©¡yri yola &ccedil;©¡k©¡r, &Ouml;z qazd&yacute;©£&yacute; quyuya d&uuml;©­©¡r, Kamill©¡r©¡ yax©­&yacute; ©­eyl©¡r irs qalar.
+PRO 28:11 Z©¡ngin &ouml;z&uuml;n&uuml; hikm©¡tli sanar, Amma m&uuml;drik kas&yacute;b onun q©¡lbini oxuyar.
+PRO 28:12 Salehl©¡rin z©¡f©¡ri ham&yacute;ya ©­©¡r©¡f g©¡tir©¡r, Amma pisl©¡r hakim olsa, ham&yacute; gizl©¡n©¡r.
+PRO 28:13 G&uuml;nahlar&yacute;n&yacute; &ouml;rt-basd&yacute;r ed©¡n u©£ur qazanmaz, Onu e'tiraf ed©¡r©¡k t©¡rk ed©¡n m©¡rh©¡m©¡t tapar.
+PRO 28:14 H©¡mi©­©¡ R©¡bd©¡n qorxan b©¡xtiyard&yacute;r, &Uuml;r©¡yi inadkar b©¡laya d&uuml;©­©¡r.
+PRO 28:15 Kas&yacute;b xalq&yacute;n &uuml;z©¡rind©¡ olan pis h&ouml;kmdar N©¡rild©¡y©¡n aslan, h&uuml;cum ed©¡n ay&yacute;ya ox©­ar.
+PRO 28:16 D©¡rrak©¡siz h&ouml;kmdar q©¡ddar, z&uuml;lmkar olar, Haram qazanca nifr©¡t ed©¡nin &ouml;mr&uuml; uzanar.
+PRO 28:17 Qant&ouml;k©¡n qorxub m©¡zara d&uuml;©­©¡n©¡d©¡k qa&ccedil;ar. Qoy he&ccedil; kim ona k&ouml;m©¡k etm©¡sin.
+PRO 28:18 Kamillik yolu il©¡ ged©¡n qurtular, ¨¡yri yolda olanlar q©¡fl©¡t©¡n y&yacute;x&yacute;lar.
+PRO 28:19 Torpa©£&yacute;n&yacute; ©¡kib-bec©¡r©¡n doyunca &ccedil;&ouml;r©¡k yey©¡r, Bo©­ ©­eyl©¡rin ard&yacute;nca ged©¡n m&uuml;flisl©¡©­©¡r.
+PRO 28:20 E'tibarl&yacute; insan&yacute;n b©¡r©¡k©¡ti boldur, Tez varlanmaq ist©¡y©¡n c©¡zas&yacute;z qalm&yacute;r.
+PRO 28:21 T©¡r©¡fke©­lik yax©­&yacute; deyil, Ki©­i bir lo©£ma &ccedil;&ouml;r©¡k &uuml;&ccedil;&uuml;n g&uuml;nah i©­l©¡d©¡ bil©¡r.
+PRO 28:22 X©¡sis var-d&ouml;vl©¡t ard&yacute;nca d&uuml;©­©¡r, Bilm©¡d©¡n yoxsullu©£a yeti©­©¡r.
+PRO 28:23 Kim ki ba©­qas&yacute;n&yacute; danlay&yacute;r, Ya©£l&yacute; dil©¡ tutandan &ccedil;ox ax&yacute;rda o, l&uuml;tf qazan&yacute;r.
+PRO 28:24 Ata-anas&yacute;n&yacute; soyub "g&uuml;nah deyildir" dey©¡n, Q&yacute;r&yacute;c&yacute; insana yolda©­d&yacute;r.
+PRO 28:25 Tamahkar dava yaradar, R©¡bb©¡ g&uuml;v©¡n©¡n bollu©£a &ccedil;atar.
+PRO 28:26 &Ouml;z a©£l&yacute;na g&uuml;v©¡n©¡n axmaqd&yacute;r, Hikm©¡tl©¡ g©¡zib-dolanan azad olur.
+PRO 28:27 Yoxsula ©¡l tutan m&ouml;htac qalm&yacute;r, Ona m©¡h©¡l qoymayan l©¡'n©¡t qazan&yacute;r.
+PRO 28:28 Pisl©¡r hakim olsa, ham&yacute; gizl©¡n©¡r, Onlar yox olanda salehl©¡r &ccedil;oxalar.
+PRO 29:01 M©¡z©¡mm©¡tl©¡r©¡ baxmay&yacute;b dikba©­l&yacute;q ed©¡n Bird©¡n y&yacute;x&yacute;l&yacute;b &ccedil;ar©¡siz qalar.
+PRO 29:02 Salehl©¡r artanda xalq sevin©¡r, Pis h&ouml;kmdar olanda xalq nal©¡ &ccedil;©¡k©¡r.
+PRO 29:03 Hikm©¡t sev©¡n atas&yacute;n&yacute; sevindir©¡r, Fahi©­©¡l©¡r©¡ a©­na olan&yacute;n ©¡lind©¡n var-yoxu ged©¡r.
+PRO 29:04 Pad©­ah &ouml;lk©¡ni ©¡dal©¡tl©¡ m&ouml;hk©¡ml©¡ndir©¡r, A©£&yacute;r vergil©¡r qoyansa &ouml;lk©¡ni s&uuml;qut etdir©¡r.
+PRO 29:05 Bir ki©­i ki qon©­usunu ya©£l&yacute; dil©¡ tutur, Onun add&yacute;mlar&yacute; &uuml;&ccedil;&uuml;n tor qurur.
+PRO 29:06 Pisin g&uuml;nah&yacute; &ouml;z&uuml;n©¡ t©¡l©¡dir, Saleh sevincind©¡n haray &ccedil;©¡kir.
+PRO 29:07 Saleh kas&yacute;blar&yacute;n haqq&yacute;n&yacute; g&ouml;r&uuml;r, Pis adam bunu d©¡rk etmir.
+PRO 29:08 Ri©­x©¡nd&ccedil;il©¡r ©­©¡h©¡ri &ccedil;axna©­d&yacute;rar, Hikm©¡tlil©¡r is©¡ q©¡z©¡bi yat&yacute;rar.
+PRO 29:09 Hikm©¡tli s©¡fehi m©¡hk©¡m©¡y©¡ vers©¡, S©¡feh co©­ub la©£ ed©¡r, dinclik ged©¡r.
+PRO 29:10 Qana susayanlar kamil insana nifr©¡t ed©¡r, ¨¡m©¡lisalehl©¡r can qurtarar.
+PRO 29:11 Axmaq h©¡ddini a©­&yacute;b &ouml;z&uuml;nd©¡n &ccedil;&yacute;xar, Hikm©¡tli s©¡birli dayanar.
+PRO 29:12 H&ouml;kmdar yalan s&ouml;z©¡ qulaq asarsa, B&uuml;t&uuml;n xidm©¡t&ccedil;il©¡ri ©­©¡r insana &ccedil;evril©¡r.
+PRO 29:13 Yoxsul insan v©¡ zal&yacute;m bir-birin©¡ bir ©­eyd©¡ b©¡nz©¡yir: H©¡r ikisinin g&ouml;zl©¡rini i©­&yacute;qland&yacute;ran R©¡bdir.
+PRO 29:14 Pad©­ah kas&yacute;blara h©¡qiq©¡tl©¡ h&ouml;km vers©¡, Taxt&yacute; ©¡b©¡di m&ouml;hk©¡ml©¡n©¡r.
+PRO 29:15 K&ouml;t©¡k v©¡ m©¡z©¡mm©¡t hikm©¡t g©¡tir©¡r, &Ouml;zba©­&yacute;na qalan u©­aq anas&yacute;n&yacute; r&uuml;svay ed©¡r.
+PRO 29:16 Pisl©¡r &ccedil;oxalanda cinay©¡t artar, Salehl©¡r g&ouml;r©¡c©¡k ki, onlar nec©¡ y&yacute;x&yacute;lacaqlar.
+PRO 29:17 O©£luna t©¡rbiy©¡ ver ki, can&yacute;n dinc olsun, K&ouml;nl&uuml;n bundan l©¡zz©¡t als&yacute;n.
+PRO 29:18 &Yacute;lahi s&ouml;z nazil olmayanda xalqda h©¡rc-m©¡rclik olar. Qanuna ©¡m©¡l ed©¡n n©¡ b©¡xtiyard&yacute;r!
+PRO 29:19 Qula s&ouml;zl©¡ t©¡rbiy©¡ verm©¡k olmaz, &Ccedil;&uuml;nki ba©­a d&uuml;©­s©¡ bel©¡, qulaq asmaz.
+PRO 29:20 D&uuml;©­&uuml;nm©¡d©¡n dan&yacute;©­ana baxm&yacute;sanm&yacute;? Axma©£a ondan art&yacute;q &uuml;mid var.
+PRO 29:21 Kim ©¡rk&ouml;y&uuml;n qul b&ouml;y&uuml;ts©¡, Ax&yacute;rda bu ona d©¡rd ver©¡r.
+PRO 29:22 Q©¡z©¡bli insan dava yaradar, K©¡mh&ouml;vs©¡l©¡ g&uuml;nah&yacute; art&yacute;rar.
+PRO 29:23 &Yacute;nsan&yacute; t©¡k©¡bb&uuml;r&uuml; al&ccedil;aldar, T©¡vaz&ouml;kar ©­©¡r©¡f©¡ &ccedil;atar.
+PRO 29:24 O©£ruya qo©­ulan &ouml;z-&ouml;z&uuml;n©¡ d&uuml;©­m©¡ndir, And i&ccedil;s©¡ d©¡, m©¡hk©¡m©¡d©¡ h©¡qiq©¡ti s&ouml;yl©¡m©¡z.
+PRO 29:25 &Yacute;nsandan qorxan &ouml;z&uuml;n&uuml; t©¡l©¡y©¡ salar, Amma R©¡bb©¡ g&uuml;v©¡n©¡n arxay&yacute;n ya©­ar.
+PRO 29:26 &Ccedil;oxu h&ouml;kmdar&yacute;n h&uuml;zurunu arzular, Amma insan ©¡dal©¡ti R©¡bd©¡ tapar.
+PRO 29:27 Salehl©¡r haqs&yacute;zlardan, Pis insanlarsa ©¡m©¡lisalehl©¡rd©¡n ikrah ed©¡r.
+PRO 30:01 Yaqe o©£lu Aqurun s&ouml;zl©¡ri, onun k©¡lam&yacute;. Bu adam &Yacute;tiel©¡, &Yacute;tiel v©¡ Ukala bel©¡ dedi:
+PRO 30:02 H©¡qiq©¡t©¡n, m©¡n ham&yacute;dan a©£&yacute;ls&yacute;zam, &Yacute;nsan idrak&yacute;na malik deyil©¡m.
+PRO 30:03 N©¡ hikm©¡t &ouml;yr©¡nmi©­©¡m, N©¡ d©¡ M&uuml;q©¡dd©¡sin biliyind©¡n x©¡b©¡rim var.
+PRO 30:04 Kim g&ouml;yl©¡r©¡ qalx&yacute;b endi? Kim yeli ovcunda toplad&yacute;? Kim sular&yacute; paltar&yacute;na sar&yacute;d&yacute;? Yer &uuml;z&uuml;n&uuml;n h©¡r t©¡r©¡fini kim yaratd&yacute;? Ad&yacute; n©¡dir? O©£lunun ad&yacute; n©¡dir? Bilirs©¡nmi?
+PRO 30:05 Allah&yacute;n h©¡r bir k©¡lam&yacute; safd&yacute;r, Ona p©¡nah g©¡tir©¡nl©¡rin sip©¡ri Odur.
+PRO 30:06 Onun s&ouml;z&uuml;n©¡ he&ccedil; n©¡yi ©¡lav©¡ etm©¡, Yoxsa s©¡ni t©¡nbeh ed©¡r, yalan&yacute;n&yacute; &ccedil;&yacute;xarar.
+PRO 30:07 Ey Allah, S©¡nd©¡n iki ©­ey ist©¡yir©¡m, N©¡ q©¡d©¡r &ouml;mr&uuml;m var, m©¡nd©¡n onlar&yacute; ©¡sirg©¡m©¡:
+PRO 30:08 Saxta, yalan s&ouml;zl©¡r qoy m©¡nd©¡n uzaq olsun; M©¡ni n©¡ yoxsul, n©¡ d©¡ z©¡ngin et, Ancaq m©¡n©¡ g&uuml;nd©¡lik &ccedil;&ouml;r©¡yimi ver.
+PRO 30:09 Varlansam, "R©¡bb kimdir?" dey©¡ S©¡n©¡ k&uuml;fr ed©¡r©¡m, Yoxsul olsam, o©£urlaram v©¡ Allah&yacute;m&yacute;n ad&yacute;n&yacute; l©¡k©¡l©¡r©¡m.
+PRO 30:10 Quldan a©£as&yacute;na satq&yacute;nl&yacute;q etm©¡, Yoxsa s©¡n©¡ qar©£&yacute;©­ ed©¡r, bu t©¡qsirl©¡ y&uuml;kl©¡n©¡rs©¡n.
+PRO 30:11 Adam var ki, atas&yacute;na qar©£&yacute;©­ edir, Anas&yacute;na alq&yacute;©­ etmir.
+PRO 30:12 Adam var ki, &ouml;z&uuml;n&uuml; t©¡miz san&yacute;r, Amma murdarl&yacute;qdan t©¡mizl©¡nm©¡yib.
+PRO 30:13 Adam var ki, yuxar&yacute;dan a©­a©£&yacute; baxar, T©¡k©¡bb&uuml;rl©¡ baxmaq &uuml;&ccedil;&uuml;n g&ouml;zl©¡rini qald&yacute;rar.
+PRO 30:14 Adam var ki, di©­l©¡ri q&yacute;l&yacute;nca b©¡nz©¡r, El©¡ bil &ccedil;©¡n©¡sin©¡ b&yacute;&ccedil;aqlar d&uuml;z&uuml;b, Yer &uuml;z&uuml;nd©¡n m©¡zlumlar&yacute; udar, &Yacute;nsanlar&yacute;n i&ccedil;ind©¡n f©¡qirl©¡ri m©¡hv ed©¡r.
+PRO 30:15 Z©¡linin iki q&yacute;z&yacute; var, "Ver, ver" deyib ba©£&yacute;rar.
+PRO 30:16 &Ouml;l&uuml;l©¡r diyar&yacute;, q&yacute;s&yacute;r b©¡tn, Sudan doymayan torpaq, "B©¡sdir" dem©¡y©¡n alov.
+PRO 30:17 Kim ki atas&yacute;na ri©­x©¡nd edir, Anas&yacute;n&yacute;n s&ouml;z&uuml;n&uuml; xor g&ouml;r&uuml;r, D©¡r©¡l©¡rd©¡ki qar©£alar onun g&ouml;zl©¡rini de©­©¡c©¡k, Qartal balalar&yacute; onun b©¡b©¡kl©¡rini yey©¡c©¡k.
+PRO 30:18 M©¡nim a©£l&yacute;m k©¡sm©¡y©¡n &uuml;&ccedil; ©­ey var, Anlamad&yacute;©£&yacute;m d&ouml;rd ©­ey var:
+PRO 30:19 S©¡mada qartal&yacute;n yolu, Qayada ilan&yacute;n yolu, D©¡nizd©¡ g©¡minin yolu, Ki©­i il©¡ g©¡nc qad&yacute;n&yacute;n yolu.
+PRO 30:20 Zinakar qad&yacute;n&yacute;n da yolu bel©¡dir: Yey©¡r, a©£z&yacute;n&yacute; sil©¡r, "N©¡ pis i©­ g&ouml;rm&uuml;©­©¡m ki?" dey©¡r.
+PRO 30:21 Yer &uuml;&ccedil; ©­eyd©¡n l©¡rz©¡y©¡ g©¡lir, D&ouml;rd ©­ey var ki, ona tab g©¡tirmir:
+PRO 30:22 Qulun pad©­ah olmas&yacute;, Sarsa©£&yacute;n doyunca &ccedil;&ouml;r©¡k tapmas&yacute;,
+PRO 30:23 Nifr©¡t©¡layiq qad&yacute;n&yacute;n ©¡r©¡ getm©¡si, Qarava©­&yacute;n &ouml;z xan&yacute;m&yacute;n yerin©¡ ke&ccedil;m©¡si.
+PRO 30:24 Yer &uuml;z&uuml;nd©¡ d&ouml;rd ©­ey var, Ki&ccedil;ik olsa da, hikm©¡ti &ccedil;oxdur:
+PRO 30:25 Qar&yacute;©­qalar q&uuml;vv©¡tli olmayan birlikdir, Yemini yayda t©¡dar&uuml;k edir;
+PRO 30:26 Qayadov©­anlar&yacute; da g&uuml;cl&uuml; olmayan birlikdir,
+PRO 30:27 &Ccedil;©¡yirtk©¡l©¡rin ©­ah&yacute; yoxdur, Lakin ham&yacute;s&yacute; d©¡st©¡-d©¡st©¡ ir©¡lil©¡yir;
+PRO 30:28 K©¡rt©¡nk©¡l©¡ni ©¡ll©¡ tutmaq olur, Amma o, pad©­ah saraylar&yacute;na &ccedil;&yacute;x&yacute;r.
+PRO 30:29 &Uuml;&ccedil; m©¡xluq var ki, yeri©­i g&ouml;z©¡ldir, D&ouml;rd m©¡xluq var ki, gedi©­i g&ouml;z©¡ldir:
+PRO 30:30 Heyvanlar&yacute;n ©¡n g&uuml;cl&uuml;s&uuml;, He&ccedil; n©¡yin qar©­&yacute;s&yacute;ndan geri d&ouml;nm©¡y©¡n ©­ir,
+PRO 30:31 D&ouml;y&uuml;©­k©¡n xoruz, t©¡k©¡, Qo©­un qaba©£&yacute;na &ccedil;&yacute;xan pad©­ah.
+PRO 30:32 ¨¡g©¡r &ouml;z&uuml;n&uuml; ucaltmaqla sarsaql&yacute;q etmis©¡ns©¡, Fikrind©¡ pis niyy©¡tin varsa, ©¡linl©¡ a©£z&yacute;n&yacute; tut.
+PRO 30:33 &Ccedil;&uuml;nki s&uuml;d&uuml; &ccedil;alxalayanda ya©£ &ccedil;&yacute;xd&yacute;©£&yacute; kimi, Burnu s&yacute;xanda qan &ccedil;&yacute;xd&yacute;©£&yacute; kimi Q©¡z©¡bi q&yacute;z&yacute;©­d&yacute;randa da dava yaranar.
+PRO 31:01 Lemuel pad©­ah&yacute;n s&ouml;zl©¡ri, anas&yacute;n&yacute;n ona &ouml;yr©¡tdiyi k©¡lam.
+PRO 31:02 N©¡ deyim, o©£lum, ey do©£du©£um o©£ul, N©¡zir-niyazla ©¡ld©¡ etdiyim o©£ul?
+PRO 31:03 G&uuml;c&uuml;n&uuml; qad&yacute;nlara, Yollar&yacute;n&yacute; pad©­ahlar&yacute; m©¡hv©¡ aparanlara s©¡rf etm©¡.
+PRO 31:04 Ey Lemuel, ©­©¡rab i&ccedil;m©¡k pad©­ahlara yara©­maz, Kefl©¡ndirici i&ccedil;kiy©¡ alud©¡ olmaq h&ouml;kmdarlara yara©­maz.
+PRO 31:05 &Yacute;&ccedil;©¡nd©¡ qayda-qanunu unudarlar, B&uuml;t&uuml;n m©¡zlumlar&yacute;n haqq&yacute;n&yacute; pozarlar.
+PRO 31:06 Kefl©¡ndirici i&ccedil;kini d&uuml;©­k&uuml;n©¡, ¨­©¡rab&yacute; d©¡rdliy©¡ verin.
+PRO 31:07 Qoy i&ccedil;ib yoxsullu©£unu unutsun, &Ouml;z d©¡rdini daha yada salmas&yacute;n.
+PRO 31:08 Dilsiz©¡ g&ouml;r©¡ a©£&yacute;z a&ccedil;, B&uuml;t&uuml;n m&ouml;htaclar&yacute;n haqq&yacute;n&yacute; qoru.
+PRO 31:09 A©£z&yacute;n&yacute; a&ccedil;, ©¡dal©¡tl©¡ h&ouml;km ver, M©¡zlumlar&yacute;n, f©¡qirl©¡rin haqq&yacute;n&yacute; yerin©¡ yetir.
+PRO 31:10 Xeyirxah arvad tapan kimdir? O, yaqutlardan daha qiym©¡tlidir.
+PRO 31:11 ¨¡rinin q©¡lbi ondan arxay&yacute;nd&yacute;r, Dayanmadan b©¡r©¡k©¡t qazan&yacute;r.
+PRO 31:12 &Ouml;m&uuml;r boyu ©¡rin©¡ pislik deyil, yax©­&yacute;l&yacute;q g©¡tirir,
+PRO 31:13 Yunu, k©¡tan&yacute; tap&yacute;b se&ccedil;ir, ¨¡lind©¡n h©¡r i©­ z&ouml;vql©¡ g©¡lir.
+PRO 31:14 Ticar©¡t g©¡mil©¡rin©¡ b©¡nz©¡yir, Uzaqlardan g©¡l©¡n ruzini g©¡tirir.
+PRO 31:15 Alaqaranl&yacute;qda yuxudan durur, Ail©¡sin©¡ yem©¡k haz&yacute;rlay&yacute;r, K©¡nizl©¡rin©¡ d©¡ paylay&yacute;r.
+PRO 31:16 Tarlaya baxandan sonra sat&yacute;n al&yacute;r, ¨¡linin z©¡hm©¡ti il©¡ ba©£ sal&yacute;r.
+PRO 31:17 Belini m&ouml;hk©¡m ba©£lay&yacute;r, Qollar&yacute; g&uuml;c &uuml;st&uuml;nd©¡n g&uuml;c al&yacute;r.
+PRO 31:18 Ticar©¡tin ©­irinliyind©¡n dad&yacute;r, B&uuml;t&uuml;n gec©¡ boyu &ccedil;&yacute;ra©£&yacute; yan&yacute;r.
+PRO 31:19 ¨¡ll©¡ri il©¡ c©¡hr©¡ ©¡yirir, &Yacute;yini b©¡rkidir.
+PRO 31:20 M©¡zlumlar &uuml;&ccedil;&uuml;n ©¡lia&ccedil;&yacute;qd&yacute;r, F©¡qirl©¡r©¡ ©¡l tutur.
+PRO 31:21 Qar ya©£anda ail©¡si &uuml;&ccedil;&uuml;n qay©£&yacute;s&yacute; olmaz, &Ccedil;&uuml;nki ham&yacute;s&yacute; q&yacute;rm&yacute;z&yacute; paltar geyinib.
+PRO 31:22 Yor©£an-d&ouml;©­©¡k &uuml;&ccedil;&uuml;n &ouml;rt&uuml;k toxuyur, &Ouml;z libas&yacute; t&uuml;nd-q&yacute;rm&yacute;z&yacute; inc©¡ k©¡tandand&yacute;r.
+PRO 31:23 ¨¡ri ©­©¡h©¡r darvazalar&yacute;nda yax©­&yacute; tan&yacute;n&yacute;r, El a©£saqqallar&yacute; il©¡ oturub-durur.
+PRO 31:24 Qad&yacute;n tacirl©¡r©¡ qur©­aqlar&yacute;, Toxudu©£u k©¡tan paltarlar&yacute; sat&yacute;r.
+PRO 31:25 Q&uuml;vv©¡y©¡, ©­©¡r©¡f©¡ b&uuml;r&uuml;n&uuml;r, G©¡l©¡c©¡k &uuml;z&uuml;n©¡ g&uuml;l&uuml;r.
+PRO 31:26 A©£z&yacute;n&yacute; a&ccedil;anda hikm©¡t ax&yacute;r, Dilind©¡n s©¡daq©¡t t©¡'limi &ccedil;&yacute;x&yacute;r.
+PRO 31:27 Ail©¡sinin i©­ini idar©¡ edir, T©¡nb©¡l©¡ layiq olan &ccedil;&ouml;r©¡yi yemir.
+PRO 31:28 &Ouml;vladlar&yacute; aya©£a qalx&yacute;b onu alq&yacute;©­lay&yacute;r, ¨¡ri onu t©¡'rifl©¡yir:
+PRO 31:29 "Xeyirxah qad&yacute;nlar &ccedil;oxdur, Amma s©¡nin tay&yacute;n yoxdur".
+PRO 31:30 Qad&yacute;n&yacute;n m©¡lah©¡ti aldad&yacute;c&yacute;, g&ouml;z©¡lliyi fanidir, Yaln&yacute;z R©¡bd©¡n qorxan qad&yacute;n t©¡'rif©¡ layiqdir.
+PRO 31:31 Ona ©¡linin b©¡hr©¡sini verin, Qoy ©­©¡h©¡r darvazas&yacute;nda ©¡m©¡ll©¡ri ona t©¡'rif g©¡tirsin.

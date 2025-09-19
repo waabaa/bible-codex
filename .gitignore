@@ -1,0 +1,11 @@
+node_modules
+.env
+.env.local
+.supabase
+.supabase/functions
+.DS_Store
+npm-debug.log*
+apps/web/.next
+apps/web/out
+.venv
+local_bible.db*

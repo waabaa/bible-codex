@@ -1,0 +1,942 @@
+1CH 01:01 Ad©¡m, ¨­et, Eno©­,
+1CH 01:02 Qenan, Mahalalel, Yered,
+1CH 01:03 Xanok, Metu©­elah, Lemek,
+1CH 01:04 Nuh, Sam, Ham v©¡ Yaf©¡s.
+1CH 01:05 Yaf©¡sin o©£ullar&yacute;: Qomer, Maqoq, Maday, Yavan, Tuval, Me©­ek v©¡ Tiras.
+1CH 01:06 Qomerin o©£ullar&yacute;: A©­kenaz, Rifat v©¡ Toqarma.
+1CH 01:07 Yavan&yacute;n o©£ullar&yacute;: Eli©­a, Tar©­i©­, Kittim v©¡ Rodanim.
+1CH 01:08 Ham&yacute;n o©£ullar&yacute;: Ku©­, Misrayim, Put v©¡ K©¡n'an.
+1CH 01:09 Ku©­un o©£ullar&yacute;: Seva, Xavila, Savta, Raama v©¡ Savteka. Raaman&yacute;n o©£ullar&yacute;: ¨­eva v©¡ Dedan.
+1CH 01:10 Ku©­dan N©¡mrud t&ouml;r©¡di. O, yer &uuml;z&uuml;nd©¡ ilk q&uuml;dr©¡tli adam oldu.
+1CH 01:11 Misrayimin n©¡sill©¡ri bunlard&yacute;r: Ludlular, Anaml&yacute;lar, Lehavl&yacute;lar, Naftuhlular,
+1CH 01:12 Patruslular, Fili©­tlil©¡rin ©¡cdad&yacute; olan Kasluhlular, h©¡m&ccedil;inin Kaftorlular.
+1CH 01:13 K©¡n'an&yacute;n n©¡sill©¡ri bunlard&yacute;r: ilk o©£lu Sidon, Xet,
+1CH 01:14 Yevuslular, Emorlular, Qirqa©­l&yacute;lar,
+1CH 01:15 Xivlil©¡r, Arql&yacute;lar, Sinlil©¡r,
+1CH 01:16 Ervadl&yacute;lar, Semarl&yacute;lar v©¡ Xamatl&yacute;lar.
+1CH 01:17 Sam&yacute;n o©£ullar&yacute;: Elam, A©­©­ur, Arpak©­ad, Lud, Aram, Us, Xul, Geter v©¡ Me©­ek.
+1CH 01:18 Arpak©­addan ¨­elah t&ouml;r©¡di v©¡ ¨­elahdan Ever t&ouml;r©¡di.
+1CH 01:19 Everin iki o©£lu oldu: birinin ad&yacute; Peleq idi, &ccedil;&uuml;nki onun d&ouml;vr&uuml;nd©¡ yer &uuml;z&uuml; b&ouml;l&uuml;nd&uuml;. Qarda©­&yacute;n&yacute;n ad&yacute; Yoqtan idi.
+1CH 01:20 Yoqtan&yacute;n o©£ullar&yacute; bunlar idi: Almodad, ¨­elef, Xasarmavet, Yerah,
+1CH 01:21 Hadoram, Uzal, Diqla,
+1CH 01:22 Eval, Avimael, ¨­eva,
+1CH 01:23 Ofir, Xavila v©¡ Yovav. Bunlar&yacute;n ham&yacute;s&yacute; Yoqtan&yacute;n o©£ullar&yacute; idi.
+1CH 01:24 Sam, Arpak©­ad, ¨­elah,
+1CH 01:25 Ever, Peleq, Reu,
+1CH 01:26 Seruq, Naxor, Terah,
+1CH 01:27 &Yacute;bram, y©¡'ni &Yacute;brahim.
+1CH 01:28 &Yacute;brahimin o©£ullar&yacute;: &Yacute;shaq v©¡ &Yacute;smail.
+1CH 01:29 Onlar&yacute;n o©£ullar&yacute; bunlard&yacute;r: &Yacute;smailin ilk o©£lu Nevayot, sonra Qedar, Adbeel, Mivsam,
+1CH 01:30 Mi©­ma, Duma, Massa, Xadad, Tema,
+1CH 01:31 Yetur, Nafi©­ v©¡ Qedma; bunlar &Yacute;smailin o©£ullar&yacute;d&yacute;r.
+1CH 01:32 &Yacute;brahimin cariy©¡si Qeturan&yacute;n do©£du©£u o©£ullar bunlard&yacute;r: Zimran, Yoq©­an, Medan, Midyan, &Yacute;©­baq v©¡ ¨­uah. Yoq©­an&yacute;n o©£ullar&yacute;: ¨­eva v©¡ Dedan.
+1CH 01:33 Midyan&yacute;n o©£ullar&yacute;: Efa, Efer, Xanok, Avida v©¡ Eldaa. Bunlar&yacute;n ham&yacute;s&yacute; Qeturan&yacute;n &ouml;vladlar&yacute;d&yacute;r.
+1CH 01:34 &Yacute;brahimd©¡n &Yacute;shaq t&ouml;r©¡di. &Yacute;shaq&yacute;n o©£ullar&yacute;: Esav v©¡ &Yacute;srail.
+1CH 01:35 Esav&yacute;n o©£ullar&yacute;: Elifaz, Reuel, Yeu©­, Yalam v©¡ Qorah.
+1CH 01:36 Elifaz&yacute;n o©£ullar&yacute;: Teman, Omar, Sefi, Qatam, Qenaz, Timna v©¡ Amaleq.
+1CH 01:37 Reuelin o©£ullar&yacute;: Naxat, Zerah, ¨­amma v©¡ Mizza.
+1CH 01:38 Seirin o©£ullar&yacute;: Lotan, ¨­oval, Siveon, Ana, Di©­on, Eser v©¡ Di©­an.
+1CH 01:39 Lotan&yacute;n o©£ullar&yacute;: Xori v©¡ Homam; Lotan&yacute;n bac&yacute;s&yacute; Timna.
+1CH 01:40 ¨­oval&yacute;n o©£ullar&yacute;: Alvan, Manaxat, Eval, ¨­efo v©¡ Onam. Siveonun o©£ullar&yacute;: Ayya v©¡ Ana.
+1CH 01:41 Anan&yacute;n o©£lu Di©­on. Di©­onun o©£ullar&yacute;: Xamran, E©­ban, &Yacute;tran v©¡ Keran.
+1CH 01:42 Eserin o©£ullar&yacute;: Bilhan, Zaavan v©¡ Yaaqan. Di©­an&yacute;n o©£ullar&yacute;: Us v©¡ Aran.
+1CH 01:43 &Yacute;sraillil©¡r©¡ bir k©¡s pad©­ahl&yacute;q etm©¡zd©¡n ©¡vv©¡l Edom &ouml;lk©¡sind©¡ pad©­ahl&yacute;q ed©¡n adamlar bunlard&yacute;r: Beor o©£lu Bela. Onun ©­©¡h©¡ri Dinhava idi.
+1CH 01:44 Bela &ouml;ld&uuml; v©¡ onun yerin©¡ Bosradan olan Zerah o©£lu Yovav pad©­ah oldu.
+1CH 01:45 Yovav &ouml;ld&uuml; v©¡ onun yerin©¡ Temanl&yacute;lar&yacute;n &ouml;lk©¡sind©¡n olan Xu©­am pad©­ah oldu.
+1CH 01:46 Xu©­am &ouml;ld&uuml; v©¡ onun yerin©¡ Moav &ccedil;&ouml;l&uuml;nd©¡ Midyanl&yacute;lar&yacute; q&yacute;ran Bedad o©£lu Hadad pad©­ah oldu. Onun ©­©¡h©¡ri Avit idi.
+1CH 01:47 Hadad &ouml;ld&uuml; v©¡ onun yerin©¡ Masreqadan olan Samla pad©­ah oldu.
+1CH 01:48 Samla &ouml;ld&uuml; v©¡ onun yerin©¡ Rexovot-Hannahardan olan ¨­aul pad©­ah oldu.
+1CH 01:49 ¨­aul &ouml;ld&uuml; v©¡ onun yerin©¡ Akbor o©£lu Baal-Xanan pad©­ah oldu.
+1CH 01:50 Baal-Xanan &ouml;ld&uuml; v©¡ onun yerin©¡ Hadad pad©­ah oldu. Onun ©­©¡h©¡ri Pau idi. Onun arvad&yacute;n&yacute;n ad&yacute; Me-Zahav q&yacute;z&yacute; Matred q&yacute;z&yacute; Mehetavel idi.
+1CH 01:51 Hadad &ouml;ld&uuml; v©¡ bunlar Edomun ba©­&ccedil;&yacute;lar&yacute; oldular: ba©­&ccedil;&yacute; Timna, ba©­&ccedil;&yacute; Alva, ba©­&ccedil;&yacute; Yetet,
+1CH 01:52 ba©­&ccedil;&yacute; Oholivama, ba©­&ccedil;&yacute; Ela, ba©­&ccedil;&yacute; Pinon,
+1CH 01:53 ba©­&ccedil;&yacute; Qenaz, ba©­&ccedil;&yacute; Teman, ba©­&ccedil;&yacute; Mivsar,
+1CH 01:54 ba©­&ccedil;&yacute; Maqdiel, ba©­&ccedil;&yacute; &Yacute;ram. Edomun ba©­&ccedil;&yacute;lar&yacute; bunlard&yacute;r.
+1CH 02:01 &Yacute;srailin o©£ullar&yacute; bunlard&yacute;r: Ruven, ¨­imeon, Levi, Y©¡huda, &Yacute;ssakar, Zevulun,
+1CH 02:02 Dan, Yusif, Binyamin, Naftali, Qad v©¡ A©­er.
+1CH 02:03 Y©¡hudan&yacute;n o©£ullar&yacute;: Er, Onan v©¡ ¨­ela; onun bu &uuml;&ccedil; o©£lu K©¡n'anl&yacute; Bet-¨­uadan do©£uldu. Y©¡hudan&yacute;n ilk o©£lu Er R©¡bbin g&ouml;z&uuml;nd©¡ pis adam idi v©¡ R©¡bb onu &ouml;ld&uuml;rd&uuml;.
+1CH 02:04 Y©¡hudan&yacute;n g©¡lini Tamar ona Peresi v©¡ Zerah&yacute; do©£du. Y©¡hudan&yacute;n c©¡misi be©­ o©£lu var idi.
+1CH 02:05 Peresin o©£ullar&yacute;: Xesron v©¡ Xamul.
+1CH 02:06 Zerah&yacute;n o©£ullar&yacute;: Zimri, Etan, Heman, Kalkol v©¡ Dara; bunlar c©¡misi be©­ n©¡f©¡r idi.
+1CH 02:07 Karminin o©£lu h©¡sr olunmu©­ ©­eyd©¡ xainlik edib &Yacute;sraili b©¡laya salan Akan idi.
+1CH 02:08 Etan&yacute;n o©£lu Azarya idi.
+1CH 02:09 Xesronun o©£ullar&yacute;: Yeraxmeel, Ram v©¡ Kalev.
+1CH 02:10 Ramdan Amminadav t&ouml;r©¡di v©¡ Amminadavdan Y©¡hudal&yacute;lar&yacute;n r©¡hb©¡ri Nax©­on t&ouml;r©¡di;
+1CH 02:11 Nax©­ondan Salmon t&ouml;r©¡di v©¡ Salmondan Boaz t&ouml;r©¡di;
+1CH 02:12 Boazdan Oved t&ouml;r©¡di v©¡ Ovedd©¡n Yessey t&ouml;r©¡di;
+1CH 02:13 Yesseyin o©£ullar&yacute; bunlar idi: ilk o©£lu Eliav, ikincisi Avinadav, &uuml;&ccedil;&uuml;nc&uuml;s&uuml; ¨­imea,
+1CH 02:14 d&ouml;rd&uuml;nc&uuml;s&uuml; Netanel, be©­incisi Radday,
+1CH 02:15 alt&yacute;nc&yacute;s&yacute; Osem, yeddincisi Davud;
+1CH 02:16 onlar&yacute;n bac&yacute;lar&yacute; Seruya v©¡ Aviqail idi. Seruyan&yacute;n &uuml;&ccedil; o©£lu var idi: Avi©­ay, Yoav v©¡ Asahel.
+1CH 02:17 Aviqail Amasan&yacute; do©£du; Amasan&yacute;n atas&yacute; &Yacute;smailli Yeter idi.
+1CH 02:18 Xesron o©£lu Kalevin arvad&yacute; Azuva v©¡ Yeriot ona &ouml;vladlar do©£du. Kalevin Azuvadan olan o©£ullar&yacute; bunlard&yacute;r: Ye©­er, ¨­ovav v©¡ Ardon.
+1CH 02:19 Azuva &ouml;ld&uuml;. Kalev Efrat&yacute; arvad ald&yacute; v©¡ o da Kalev©¡ Xuru do©£du.
+1CH 02:20 Xurdan Uri t&ouml;r©¡di; Urid©¡n Besalel t&ouml;r©¡di.
+1CH 02:21 Bundan sonra Xesron altm&yacute;©­ ya©­&yacute;nda ik©¡n Gilead&yacute;n atas&yacute; olan Makirin q&yacute;z&yacute;n&yacute; ald&yacute; v©¡ onunla yax&yacute;nl&yacute;q etdi; o, Xesrona Sequvu do©£du.
+1CH 02:22 Sequv Yairin atas&yacute; idi. Yairin Gilead torpa©£&yacute;nda iyirmi &uuml;&ccedil; ©­©¡h©¡ri var idi.
+1CH 02:23 Amma Ge©­urlular v©¡ Araml&yacute;lar onlardan Xavvot-Yairi ald&yacute;lar, bundan ba©­qa, Qenat&yacute; v©¡ onun q©¡s©¡b©¡l©¡rini d©¡ -- c©¡misi altm&yacute;©­ ©­©¡h©¡ri ald&yacute;lar. Bunlar&yacute;n ham&yacute;s&yacute; Gilead&yacute;n atas&yacute; olan Makirin n©¡sill©¡ri idi.
+1CH 02:24 Xesron Kalev-Efratada &ouml;ld&uuml;kd©¡n sonra Xesronun arvad&yacute; Aviya ona Teqoan&yacute;n atas&yacute; A©­xuru do©£du.
+1CH 02:25 Xesronun ilk o©£lu Yeraxmeelin o©£ullar&yacute;: ilk o©£lu Ram, Buna, Oren, Osem v©¡ Axiya.
+1CH 02:26 Yeraxmeelin ba©­qa bir arvad&yacute; var idi, onun ad&yacute; Atara idi; Onam&yacute;n anas&yacute; o idi.
+1CH 02:27 Yeraxmeelin ilk o©£lu Ram&yacute;n o©£ullar&yacute;: Maas, Yamin v©¡ Eqer.
+1CH 02:28 Onam&yacute;n o©£ullar&yacute;: ¨­ammay v©¡ Yada. ¨­ammay&yacute;n o©£ullar&yacute;: Nadav v©¡ Avi©­ur.
+1CH 02:29 Avi©­urun arvad&yacute;n&yacute;n ad&yacute; Avihail idi. O, Avi©­ura Axban&yacute; v©¡ Molidi do©£du.
+1CH 02:30 Nadav&yacute;n o©£ullar&yacute;: Seled v©¡ Appayim. Seled o©£ulsuz &ouml;ld&uuml;.
+1CH 02:31 Appayimin o©£lu &Yacute;©­i idi; &Yacute;©­inin o©£lu ¨­e©­an idi; ¨­e©­an&yacute;n o©£lu Axlay idi.
+1CH 02:32 ¨­ammay&yacute;n qarda©­&yacute; Yadan&yacute;n o©£ullar&yacute;: Yeter v©¡ Yonatan. Yeter o©£ulsuz &ouml;ld&uuml;.
+1CH 02:33 Yonatan&yacute;n o©£ullar&yacute;: Pelet v©¡ Zaza. Bunlar Yeraxmeelin n©¡sill©¡ri idi.
+1CH 02:34 ¨­e©­an&yacute;n o©£ullar&yacute; yox idi, yaln&yacute;z q&yacute;zlar&yacute; var idi. ¨­e©­an&yacute;n bir Misirli qulu var idi, onun ad&yacute; Yarxa idi.
+1CH 02:35 ¨­e©­an qulu Yarxaya q&yacute;z&yacute;n&yacute; arvad olmaq &uuml;&ccedil;&uuml;n verdi. Arvad&yacute; ona Attay&yacute; do©£du.
+1CH 02:36 Attaydan Natan t&ouml;r©¡di; Natandan Zavad t&ouml;r©¡di;
+1CH 02:37 Zavaddan Eflal t&ouml;r©¡di; Eflaldan Oved t&ouml;r©¡di;
+1CH 02:38 Ovedd©¡n Yehu t&ouml;r©¡di; Yehudan Azarya t&ouml;r©¡di;
+1CH 02:39 Azaryadan Xeles t&ouml;r©¡di; Xelesd©¡n Eleasa t&ouml;r©¡di;
+1CH 02:40 Eleasadan Sismay t&ouml;r©¡di; Sismaydan ¨­allum t&ouml;r©¡di;
+1CH 02:41 ¨­allumdan Yeqamya t&ouml;r©¡di; Yeqamyadan Eli©­ama t&ouml;r©¡di.
+1CH 02:42 Yeraxmeelin qarda©­&yacute; Kalevin o©£ullar&yacute;: Zifin atas&yacute; ilk o©£lu Me©­a, Xevronun atas&yacute; Mare©­a.
+1CH 02:43 Xevronun o©£ullar&yacute;: Qorah, Tappuah, Reqem v©¡ ¨­ema.
+1CH 02:44 ¨­emadan Yorqoam&yacute;n atas&yacute; olan Raxam t&ouml;r©¡di; Reqemd©¡n ¨­ammay t&ouml;r©¡di.
+1CH 02:45 ¨­ammay&yacute;n o©£lu Maon idi. Maon Bet-Suru tikdi.
+1CH 02:46 Kalevin cariy©¡si Efa Xaran&yacute;, Mosan&yacute; v©¡ Qazezi do©£du. Xaran Qazezin atas&yacute; idi.
+1CH 02:47 Yahday&yacute;n o©£ullar&yacute;: Regem, Yotam, Ge©­an, Pelet, Efa v©¡ ¨­aaf.
+1CH 02:48 Kalevin cariy©¡si Maaka ¨­everi v©¡ Tirxanan&yacute; do©£du.
+1CH 02:49 O h©¡m d©¡ Madmannan&yacute;n atas&yacute; ¨­aaf&yacute;, Makbenan&yacute;n v©¡ Givean&yacute;n atas&yacute; ¨­evan&yacute; do©£du. Kalevin q&yacute;z&yacute; Aksa idi.
+1CH 02:50 Bunlar Kalevin n©¡sill©¡ri idi.Efratan&yacute;n ilk o©£lu Xurun o©£ullar&yacute; bunlard&yacute;r: Qiryat-Yearimin atas&yacute; ¨­oval,
+1CH 02:51 Bet-Lexemin atas&yacute; Salma, Bet-Qaderin atas&yacute; Xaref.
+1CH 02:52 Qiryat-Yearimin atas&yacute; ¨­oval&yacute;n n©¡sill©¡ri bunlard&yacute;r: Haroelil©¡r, Manaxatl&yacute;lar&yacute;n yar&yacute;s&yacute;.
+1CH 02:53 Qiryat-Yearimin sakinl©¡ri: Yeterlil©¡r, Putlular, ¨­umal&yacute;lar, Mi©­ral&yacute;lar; bunlar&yacute;n aras&yacute;ndan Soral&yacute;lar v©¡ E©­taollular &ccedil;&yacute;xd&yacute;lar.
+1CH 02:54 Salman&yacute;n n©¡sill©¡ri: Bet-Lexemlil©¡r, Netofal&yacute;lar, Atrot-Bet-Yoavl&yacute;lar, Manaxatl&yacute;lar&yacute;n yar&yacute;s&yacute; v©¡ Soral&yacute;lar.
+1CH 02:55 Yabesd©¡ ya©­ayan mirz©¡l©¡rin n©¡sill©¡ri: Tireal&yacute;lar, ¨­imeal&yacute;lar, Sukal&yacute;lar; bunlar Bet-Rekav&yacute;n atas&yacute; Xammat&yacute;n n©¡slind©¡n olan Qenlil©¡rdir.
+1CH 03:01 Davudun Xevronda do©£ulan o©£ullar&yacute; bunlard&yacute;r: ilk o©£lu &Yacute;zreelli Axinoamdan do©£ulan Amnon, ikincisi Karmelli Aviqaild©¡n do©£ulan Daniel,
+1CH 03:02 &uuml;&ccedil;&uuml;nc&uuml;s&uuml; Ge©­ur pad©­ah&yacute; Talmay&yacute;n q&yacute;z&yacute; Maakadan do©£ulan Av©­alom, d&ouml;rd&uuml;nc&uuml;s&uuml; Haqqitd©¡n do©£ulan Adoniya,
+1CH 03:03 be©­incisi Avitaldan do©£ulan ¨­efatya, alt&yacute;nc&yacute;s&yacute; arvad&yacute; Eqladan do©£ulan &Yacute;tream.
+1CH 03:04 Davudun bu alt&yacute; o©£lu Xevronda do©£uldu. Davud orada yeddi il alt&yacute; ay pad©­ahl&yacute;q etdi, Yerus©¡limd©¡ is©¡ otuz &uuml;&ccedil; il pad©­ahl&yacute;q etdi.
+1CH 03:05 Davudun Yerus©¡limd©¡ do©£ulan o©£ullar&yacute; bunlard&yacute;r: Ammielin q&yacute;z&yacute; Bat-¨­evadan do©£ulan d&ouml;rd o©£lu: ¨­imea, ¨­ovav, Natan v©¡ S&uuml;leyman;
+1CH 03:06 daha doqquz o©£lu: &Yacute;vxar, Eli©­ua, Elpelet,
+1CH 03:07 Noqah, Nefeq, Yafia,
+1CH 03:08 Eli©­ama, Elyada v©¡ Elifelet.
+1CH 03:09 Cariy©¡l©¡rd©¡n do©£ulan o©£ullar&yacute;ndan ba©­qa, Davudun b&uuml;t&uuml;n o©£ullar&yacute; bunlard&yacute;r. Tamar da onlar&yacute;n bac&yacute;s&yacute;d&yacute;r.
+1CH 03:10 S&uuml;leyman&yacute;n o©£lu Rexavam, onun o©£lu Aviya, onun o©£lu Asa, onun o©£lu Yeho©­afat,
+1CH 03:11 onun o©£lu Yehoram, onun o©£lu Axazya, onun o©£lu Yoa©­,
+1CH 03:12 onun o©£lu Amasya, onun o©£lu Azarya, onun o©£lu Yotam,
+1CH 03:13 onun o©£lu Axaz, onun o©£lu Xizqiya, onun o©£lu Mena©­©­e,
+1CH 03:14 onun o©£lu Amon, onun o©£lu Yo©­iya.
+1CH 03:15 Yo©­iyan&yacute;n o©£ullar&yacute;: ilk o©£lu Yoxanan, ikincisi Yehoyaqim, &uuml;&ccedil;&uuml;nc&uuml;s&uuml; Sidqiya, d&ouml;rd&uuml;nc&uuml;s&uuml; ¨­allum.
+1CH 03:16 Yehoyaqimin o©£ullar&yacute;: onun o©£lu Yekonya, onun o©£lu Sidqiya.
+1CH 03:17 ¨¡sir apar&yacute;lm&yacute;©­ Yehoyakinin o©£ullar&yacute;: ¨­aaltiel,
+1CH 03:18 Malkiram, Pedaya, ¨­enassar, Yeqamya, Ho©­ama v©¡ Nedavya.
+1CH 03:19 Pedayan&yacute;n o©£ullar&yacute;: Zerubbabil v©¡ ¨­imey. Zerubbabilin o©£ullar&yacute;: Me©­ullam v©¡ Xananya; onlar&yacute;n bac&yacute;s&yacute; ¨­elomit;
+1CH 03:20 daha be©­ o©£lu: Xa©­uva, Ohel, Berekya, Xasadya v©¡ Yu©­av-Xesed.
+1CH 03:21 Xananyan&yacute;n n©¡sill©¡ri: Pelatya, Ye©­aya, Refayan&yacute;n o©£ullar&yacute;, Arnan&yacute;n o©£ullar&yacute;, Avdiyan&yacute;n o©£ullar&yacute;, ¨­ekanyan&yacute;n o©£ullar&yacute;.
+1CH 03:22 ¨­ekanyan&yacute;n o©£lu ¨­emaya idi. ¨­emayan&yacute;n alt&yacute; o©£lu: Xattu©­, &Yacute;qal, Bariah, Nearya v©¡ ¨­afat.
+1CH 03:23 Nearyan&yacute;n &uuml;&ccedil; o©£lu: Elyoenay, Xizqiya v©¡ Azriqam.
+1CH 03:24 Elyoenay&yacute;n yeddi o©£lu: Hodavya, Elya©­iv, Pelaya, Aqquv, Yoxanan, Delaya v©¡ Anani.
+1CH 04:01 Y©¡hudan&yacute;n o©£ullar&yacute;: Peres, Xesron, Karmi, Xur v©¡ ¨­oval.
+1CH 04:02 ¨­oval&yacute;n o©£lu Reayadan Yaxat t&ouml;r©¡di; Yaxatdan Axumay v©¡ Lahad t&ouml;r©¡di; bunlar Soral&yacute;lar&yacute;n n©¡sill©¡ri idi.
+1CH 04:03 Etam&yacute;n o©£ullar&yacute; bunlard&yacute;r: &Yacute;zreel, &Yacute;©­ma v©¡ &Yacute;dba©­; onlar&yacute;n bac&yacute;s&yacute;n&yacute;n ad&yacute; Haslelponidir.
+1CH 04:04 Penueld©¡n Qedor, Ezerd©¡n is©¡ Xu©­a t&ouml;r©¡di. Bunlar Bet-Lexemin atas&yacute; Efratan&yacute;n ilk o©£lu Xurun &ouml;vladlar&yacute;d&yacute;r.
+1CH 04:05 Teqoan&yacute;n atas&yacute; A©­xurun iki arvad&yacute; var idi: Xela v©¡ Naara.
+1CH 04:06 Naara ona bunlar&yacute; do©£du: Axuzzam, Xefer, Temeni v©¡ Axa©­tari; bunlar Naaran&yacute;n o©£ullar&yacute; idi.
+1CH 04:07 Xelan&yacute;n o©£ullar&yacute;: Seret, &Yacute;sxar, Etnan v©¡ Qos.
+1CH 04:08 Qosdan Anuv, Soveva v©¡ Harum o©£lu Axarxelin n©¡sill©¡ri t&ouml;r©¡di.
+1CH 04:09 Yabes qarda©­lar&yacute;ndan daha h&ouml;rm©¡tli idi. Anas&yacute; "onu a©£r&yacute; il©¡ do©£dum" deyib ad&yacute;n&yacute; Yabes qoymu©­du.
+1CH 04:10 Yabes &Yacute;srailin Allah&yacute;n&yacute; &ccedil;a©£&yacute;r&yacute;b dedi: "Ka©­ S©¡n m©¡n©¡ xeyir-dua ver©¡ydin! Torpaqlar&yacute;m&yacute; geni©­l©¡ndir, m©¡n©¡ k&ouml;m©¡k ol v©¡ ©¡zab &ccedil;©¡km©¡yim dey©¡ m©¡ni ©­©¡rd©¡n qoru". Allah da ist©¡diyi ©­eyi ona verdi.
+1CH 04:11 ¨­uxan&yacute;n qarda©­&yacute; Keluvdan Mexir t&ouml;r©¡di; Mexird©¡n E©­ton t&ouml;r©¡di;
+1CH 04:12 E©­tondan Bet-Rafa, Paseah&yacute;n v©¡ &Yacute;r-Naxa©­&yacute;n atas&yacute; Texinna t&ouml;r©¡di; bunlar Rekal&yacute;lard&yacute;r.
+1CH 04:13 Qenaz&yacute;n o©£ullar&yacute;: Otniel v©¡ Seraya. Otnielin o©£ullar&yacute; Xatat v©¡
+1CH 04:14 Ofran&yacute;n atas&yacute; olan Meonotay. Serayadan Ge-Xara©­imin atas&yacute; Yoav t&ouml;r©¡di; bu ©­©¡h©¡rin sakinl©¡ri ustalar oldu©£una g&ouml;r©¡ bel©¡ adlan&yacute;rd&yacute;.
+1CH 04:15 Yefunnenin o©£lu Kalevin o©£ullar&yacute;: &Yacute;ru, Ela v©¡ Naam; Elan&yacute;n o©£lu Qenaz idi.
+1CH 04:16 Yehallelelin o©£ullar&yacute;: Zif, Zifa, Tirya v©¡ Asarel.
+1CH 04:17 Ezran&yacute;n o©£ullar&yacute;: Yeter, Mered, Efer, Yalon. Meredin arvad ald&yacute;©£&yacute; fir'on q&yacute;z&yacute; Bityan&yacute;n o©£ullar&yacute;: M©¡ry©¡m, ¨­ammay v©¡ E©­temoan&yacute;n atas&yacute; &Yacute;©­bah.
+1CH 04:18 Y©¡hudal&yacute; arvad&yacute; is©¡ bunlar&yacute; do©£du: Gedorun atas&yacute; Yered, Sokonun atas&yacute; Xever v©¡ Zanoah&yacute;n atas&yacute; Yequtiel.
+1CH 04:19 Naxam&yacute;n bac&yacute;s&yacute; Hodiyan&yacute;n arvad&yacute; idi. Onun o©£ullar&yacute;ndan Qarmili Qeila v©¡ Maakal&yacute; E©­temoa t&ouml;r©¡di.
+1CH 04:20 ¨­imeonun o©£ullar&yacute;: Amnon, Rinna, Ben-Xanan v©¡ Tilon. &Yacute;©­inin o©£ullar&yacute;: Zoxet v©¡ Ben-Zoxet.
+1CH 04:21 Y©¡hudan&yacute;n o©£lu ¨­elan&yacute;n n©¡sill©¡ri: Lexan&yacute;n atas&yacute; Er, Mare©­an&yacute;n atas&yacute; Laada v©¡ Bet-A©­beada olan inc©¡ k©¡tan toxuyanlar&yacute;n n©¡sill©¡ri,
+1CH 04:22 Yoqim v©¡ Kozeval&yacute;lar, Yoa©­ v©¡ Saraf. Bunlar Moavda arvad ald&yacute;lar v©¡ Lexem©¡ qay&yacute;td&yacute;lar. Bu, q©¡dim hadis©¡l©¡rdir.
+1CH 04:23 Onlar dulus&ccedil;u idil©¡r, Netaimd©¡ v©¡ Gederada ya©­ay&yacute;rd&yacute;lar. Pad©­ah &uuml;&ccedil;&uuml;n i©­ g&ouml;r©¡r©¡k orada qal&yacute;rd&yacute;lar.
+1CH 04:24 ¨­imeonun o©£ullar&yacute;: Nemuel, Yamin, Yariv, Zerah v©¡ ¨­aul;
+1CH 04:25 ¨­aulun o©£lu ¨­allum, onun o©£lu Mivsam, onun o©£lu Mi©­ma.
+1CH 04:26 Mi©­man&yacute;n o©£ullar&yacute;: onun o©£lu Xammuel, onun o©£lu Zakur, onun o©£lu ¨­imey.
+1CH 04:27 ¨­imeyin on alt&yacute; o©£lu v©¡ alt&yacute; q&yacute;z&yacute; var idi, lakin qohumlar&yacute;n&yacute;n o©£ullar&yacute; &ccedil;ox deyildi v©¡ onlar&yacute;n b&uuml;t&uuml;n n©¡sli Y©¡huda o©£ullar&yacute; q©¡d©¡r &ccedil;oxalmad&yacute;.
+1CH 04:28 Onlar bu yerl©¡rd©¡ ya©­ay&yacute;rd&yacute;lar: Beer-¨­eva, Molada, Xasar-¨­ual,
+1CH 04:29 Bilha, Esem, Tolad,
+1CH 04:30 Betuel, Xorma, Ziqlaq,
+1CH 04:31 Bet-Markavot, Xasar-Susim, Bet-Biri v©¡ ¨­aarayim; Davudun pad©­ahl&yacute;q etdiyi d&ouml;vr©¡ q©¡d©¡r onlar&yacute;n ©­©¡h©¡rl©¡ri bunlard&yacute;r.
+1CH 04:32 Onlar&yacute;n q©¡s©¡b©¡l©¡ri bunlard&yacute;r: Etam, Ayin, Rimmon, Token v©¡ A©­an -- c©¡mi be©­ ©­©¡h©¡r.
+1CH 04:33 Bu ©­©¡h©¡rl©¡rin ©¡traf&yacute;nda Baala q©¡d©¡r olan b&uuml;t&uuml;n k©¡ndl©¡r d©¡ onlar&yacute;n ya©­ad&yacute;qlar&yacute; yerl©¡rdir. Onlar&yacute;n n©¡sil ©­©¡c©¡r©¡si bel©¡dir:
+1CH 04:34 Me©­ovav, Yamlek, Amasya o©£lu Yo©­a,
+1CH 04:35 Yoel, Asiel o©£lu Seraya o©£lu Yo©­ivya o©£lu Yehu,
+1CH 04:36 Elyoenay, Yaaqova, Ye©­oxaya, Asaya, Adiel, Yesimiel, Benaya,
+1CH 04:37 ¨­emaya o©£lu ¨­imri o©£lu Yedaya o©£lu Allon o©£lu ¨­ifi o©£lu Ziza;
+1CH 04:38 bu adlar&yacute; &ccedil;©¡kil©¡nl©¡r n©¡sil r©¡hb©¡rl©¡ri idi v©¡ onlar&yacute;n n©¡sill©¡ri art&yacute;b &ccedil;oxalm&yacute;©­d&yacute;.
+1CH 04:39 Onlar s&uuml;r&uuml;l©¡ri &uuml;&ccedil;&uuml;n otlaq axtarmaqdan &ouml;tr&uuml; Qedorun yax&yacute;nl&yacute;©£&yacute;na, d©¡r©¡nin ©­©¡rq t©¡r©¡fin©¡ q©¡d©¡r getdil©¡r.
+1CH 04:40 Bol v©¡ yax©­&yacute; otlaq tapd&yacute;lar, &ouml;lk©¡ d©¡ geni©­, sakit v©¡ dinc idi. Onlardan ©¡vv©¡l orada Haml&yacute;lar ya©­ay&yacute;rd&yacute;.
+1CH 04:41 Bu adlar&yacute; yaz&yacute;lanlar Y©¡huda pad©­ah&yacute; Xizqiyan&yacute;n d&ouml;vr&uuml;nd©¡ g©¡lib &ouml;z &ccedil;ad&yacute;rlar&yacute;nda olan Haml&yacute;lar&yacute; v©¡ orada olan Meonlular&yacute; q&yacute;rd&yacute;lar. Onlar&yacute; tamamil©¡ m©¡hv edib yerl©¡rind©¡ ya©­ad&yacute;lar, &ccedil;&uuml;nki orada s&uuml;r&uuml;l©¡ri &uuml;&ccedil;&uuml;n otlaq var idi; bu g&uuml;n©¡ q©¡d©¡r d©¡ bel©¡dir.
+1CH 04:42 H©¡min ¨­imeonlulardan be©­ y&uuml;z n©¡f©¡r Seir da©£&yacute;na getdi. &Yacute;©­inin o©£ullar&yacute; Pelatya, Naarya, Refaya v©¡ Uzziel onlara ba©­&ccedil;&yacute;l&yacute;q edirdi.
+1CH 04:43 Onlar sa©£ qalan Amaleqli qa&ccedil;anlar&yacute; q&yacute;rd&yacute;lar. Onlar bu g&uuml;n©¡ q©¡d©¡r d©¡ orada ya©­ay&yacute;rlar.
+1CH 05:01 &Yacute;srailin ilk o©£lu Ruven idi, amma atas&yacute;n&yacute;n yata©£&yacute;n&yacute; murdarlad&yacute;©£&yacute; &uuml;&ccedil;&uuml;n onun ilk o©£ulluq haqq&yacute; &Yacute;srailin o©£lu Yusifin n©¡slin©¡ verildi v©¡ Ruvenin n©¡sli ©­©¡c©¡r©¡d©¡ ilk o©£ul kimi say&yacute;lmad&yacute;.
+1CH 05:02 Ancaq Y©¡huda qarda©­lar&yacute; aras&yacute;nda daha g&uuml;cl&uuml; oldu v©¡ h&ouml;kmdar onun n©¡slind©¡n &ccedil;&yacute;xd&yacute;. &Yacute;lk o©£ulluq haqq&yacute; is©¡ Yusifin idi.
+1CH 05:03 &Yacute;srailin ilk o©£lu Ruvenin o©£ullar&yacute;: Xanok, Pallu, Xesron v©¡ Karmi.
+1CH 05:04 Yoelin n©¡sli: onun o©£lu ¨­emaya, onun o©£lu Qoq, onun o©£lu ¨­imey,
+1CH 05:05 onun o©£lu Mikeya, onun o©£lu Reaya, onun o©£lu Baal,
+1CH 05:06 onun o©£lu Beera; onu A©­©­ur pad©­ah&yacute; Tiqlat-Pileser ©¡sir aparm&yacute;©­d&yacute;. Beera Ruvenlil©¡rin ba©­&ccedil;&yacute;s&yacute; idi.
+1CH 05:07 N©¡sil ©­©¡c©¡r©¡l©¡rin©¡ g&ouml;r©¡ onlar&yacute;n qohumlar&yacute; bunlar idi: ba©­&ccedil;&yacute; Yeiel, Z©¡k©¡riyy©¡,
+1CH 05:08 Yoel o©£lu ¨­ema o©£lu Azaz o©£lu Bela; o, Aroerd©¡ ya©­ay&yacute;rd&yacute;, torpa©£&yacute; Nevoya v©¡ Baal-Meona q©¡d©¡r uzan&yacute;rd&yacute;.
+1CH 05:09 ¨­©¡rq©¡ t©¡r©¡f F©¡rat &ccedil;ay&yacute;n&yacute;n bu tay&yacute;ndak&yacute; &ccedil;&ouml;l&uuml;n ba©­lan©£&yacute;c yerin©¡ q©¡d©¡r torpaqlar onun idi, &ccedil;&uuml;nki Gilead torpa©£&yacute;nda &ccedil;oxlu heyvanlar&yacute; var idi.
+1CH 05:10 ¨­aulun d&ouml;vr&uuml;nd©¡ bu adamlar H©¡c©¡rlil©¡rl©¡ m&uuml;harib©¡ edib onlar&yacute; m©¡©£lub etdil©¡r v©¡ Gilead&yacute;n ©­©¡rqind©¡ki b&uuml;t&uuml;n torpaqlarda H©¡c©¡rlil©¡rin &ccedil;ad&yacute;rlar&yacute;nda ya©­ad&yacute;lar.
+1CH 05:11 Qadl&yacute;lar Salkaya q©¡d©¡r uzanan Ba©­an torpa©£&yacute;nda Ruvenlil©¡rin qar©­&yacute;s&yacute;nda ya©­ad&yacute;lar.
+1CH 05:12 Ba©­anda ba©­&ccedil;&yacute; Yoel, k&ouml;m©¡k&ccedil;isi ¨­afam, sonra Yanay v©¡ ¨­afat idi.
+1CH 05:13 &Ouml;z n©¡sill©¡rind©¡n olan qohumlar&yacute; bunlard&yacute;r: Mikael, Me©­ullam, ¨­eva, Yoray, Yakan, Ziya v©¡ Ever -- c©¡mi yeddi n©¡f©¡r;
+1CH 05:14 bunlar Buz o©£lu Yaxdo o©£lu Ye©­i©­ay o©£lu Mikael o©£lu Gilead o©£lu Yaroah o©£lu Xuri o©£lu Avixailin o©£ullar&yacute; idi.
+1CH 05:15 Guni o©£lu Avdiel o©£lu Axi onlar&yacute;n n©¡sil ba©­&ccedil;&yacute;s&yacute; idi.
+1CH 05:16 Onlar Gileadda, Ba©­anda v©¡ onun q©¡s©¡b©¡l©¡rind©¡, ¨­aronun s©¡rh©¡dl©¡rin©¡ q©¡d©¡r uzanan b&uuml;t&uuml;n otlaq torpaqlar&yacute;nda ya©­ad&yacute;lar.
+1CH 05:17 Y©¡huda pad©­ah&yacute; Yotam&yacute;n v©¡ &Yacute;srail pad©­ah&yacute; Yarovam&yacute;n d&ouml;vr&uuml;nd©¡ onlar&yacute;n ham&yacute;s&yacute; n©¡sil ©­©¡c©¡r©¡l©¡rind©¡ qeyd olundu.
+1CH 05:18 Ruvenlil©¡rd©¡n, Qadl&yacute;lardan, Mena©­©­e q©¡bil©¡sinin yar&yacute;s&yacute;ndan olan, qalxan v©¡ q&yacute;l&yacute;nc da©­&yacute;yan, ox atan, d&ouml;y&uuml;©­ &uuml;&ccedil;&uuml;n t©¡'lim g&ouml;rm&uuml;©­ v©¡ d&ouml;y&uuml;©­m©¡yi bacaran igid adamlar q&yacute;rx d&ouml;rd min yeddi y&uuml;z altm&yacute;©­ n©¡f©¡r idi.
+1CH 05:19 Onlar H©¡c©¡rlil©¡rd©¡n olan Yeturun, Nafi©­in v©¡ Nadav&yacute;n n©¡sill©¡ri il©¡ m&uuml;harib©¡ etdil©¡r.
+1CH 05:20 &Yacute;sraillil©¡r d&uuml;©­m©¡nl©¡ri il©¡ d&ouml;y&uuml;©­d©¡ k&ouml;m©¡k ald&yacute;qlar&yacute; &uuml;&ccedil;&uuml;n H©¡c©¡rlil©¡ri v©¡ onlarla olanlar&yacute;n ham&yacute;s&yacute;n&yacute; m©¡©£lub etdil©¡r, &ccedil;&uuml;nki &Yacute;sraillil©¡r d&ouml;y&uuml;©­ zaman&yacute; Allah&yacute; &ccedil;a©£&yacute;rd&yacute;lar v©¡ Ona g&uuml;v©¡ndikl©¡ri &uuml;&ccedil;&uuml;n Allah onlar&yacute; e©­itdi.
+1CH 05:21 Onlar d&uuml;©­m©¡nl©¡rinin heyvanlar&yacute;n&yacute; -- ©¡lli min d©¡v©¡sini, iki y&uuml;z ©¡lli min qoyun-ke&ccedil;isini, iki min e©­©­©¡yini ©¡l©¡ ke&ccedil;irdil©¡r v©¡ y&uuml;z min adam&yacute;n&yacute; g&ouml;t&uuml;r&uuml;b apard&yacute;lar.
+1CH 05:22 H©¡lak olanlar &ccedil;ox oldu, &ccedil;&uuml;nki bu d&ouml;y&uuml;©­ Allahdan idi. Onlar ©¡sirlik zaman&yacute;na q©¡d©¡r H©¡c©¡rlil©¡rin yerl©¡rind©¡ ya©­ad&yacute;lar.
+1CH 05:23 Mena©­©­e q©¡bil©¡sinin yar&yacute;s&yacute;n&yacute;n n©¡sill©¡ri d©¡ h©¡min torpaqda ya©­ad&yacute;lar; onlar &ccedil;oxal&yacute;b Ba©­andan Baal-Xermona, Senir©¡ v©¡ Xermon da©£&yacute;na q©¡d©¡r uzanan torpa©£a yay&yacute;ld&yacute;lar.
+1CH 05:24 Onlar&yacute;n n©¡sil ba©­&ccedil;&yacute;lar&yacute; bunlard&yacute;r: Efer, &Yacute;©­i, Eliel, Azriel, Yeremya, Hodavya v©¡ Yaxdiel; bunlar igid d&ouml;y&uuml;©­&ccedil;&uuml;l©¡r, adl&yacute;-sanl&yacute; adamlar v©¡ n©¡sil ba©­&ccedil;&yacute;lar&yacute; idi.
+1CH 05:25 Amma onlar atalar&yacute;n&yacute;n Allah&yacute;na qar©­&yacute; xainlik etdil©¡r v©¡ onlar&yacute;n &ouml;n&uuml;nd©¡ Allah&yacute;n m©¡hv etdiyi &ouml;lk©¡ xalqlar&yacute;n&yacute;n allahlar&yacute;na sitayi©­ edib x©¡yan©¡t etdil©¡r.
+1CH 05:26 Onda &Yacute;srailin Allah&yacute; A©­©­ur pad©­ah&yacute; Pulda, y©¡'ni Tiqlat-Pileserd©¡ niyy©¡t oyand&yacute;rd&yacute;, o da Ruvenlil©¡ri, Qadl&yacute;lar&yacute; v©¡ Mena©­©­e q©¡bil©¡sinin yar&yacute;s&yacute;n&yacute; ©¡sir apar&yacute;b Xalaha, Xavora, Haraya v©¡ Qozan &ccedil;ay&yacute;n&yacute;n sahilind©¡ yerl©¡©­dirdi. Onlar bu g&uuml;n©¡ q©¡d©¡r d©¡ oradad&yacute;r.
+1CH 06:01 Levinin o©£ullar&yacute;: Ger©­on, Qohat v©¡ Merari.
+1CH 06:02 Qohat&yacute;n o©£ullar&yacute;: Amram, &Yacute;shar, Xevron v©¡ Uzziel.
+1CH 06:03 Amram&yacute;n &ouml;vladlar&yacute;: Harun, Musa v©¡ M©¡ry©¡m. Harunun o©£ullar&yacute;: Nadav, Avihu, Eleazar v©¡ &Yacute;tamar.
+1CH 06:04 Eleazardan Pinxas t&ouml;r©¡di; Pinxasdan Avi©­ua t&ouml;r©¡di;
+1CH 06:05 Avi©­uadan Buqqi t&ouml;r©¡di; Buqqid©¡n Uzzi t&ouml;r©¡di;
+1CH 06:06 Uzzid©¡n Zerahya t&ouml;r©¡di; Zerahyadan Merayot t&ouml;r©¡di;
+1CH 06:07 Merayotdan Amarya t&ouml;r©¡di; Amaryadan Axituv t&ouml;r©¡di;
+1CH 06:08 Axituvdan Sadoq t&ouml;r©¡di; Sadoqdan Aximaas t&ouml;r©¡di;
+1CH 06:09 Aximaasdan Azarya t&ouml;r©¡di; Azaryadan Yoxanan t&ouml;r©¡di;
+1CH 06:10 Yoxanandan Azarya t&ouml;r©¡di; Yerus©¡limd©¡ S&uuml;leyman&yacute;n tikdiyi m©¡'b©¡dd©¡ Azarya kahin idi.
+1CH 06:11 Azaryadan Amarya t&ouml;r©¡di; Amaryadan Axituv t&ouml;r©¡di;
+1CH 06:12 Axituvdan Sadoq t&ouml;r©¡di; Sadoqdan ¨­allum t&ouml;r©¡di;
+1CH 06:13 ¨­allumdan Xilqiya t&ouml;r©¡di; Xilqiyadan Azarya t&ouml;r©¡di;
+1CH 06:14 Azaryadan Seraya t&ouml;r©¡di; Serayadan Yehosadaq t&ouml;r©¡di;
+1CH 06:15 Navuxodonosorun vasit©¡sil©¡ R©¡bb Y©¡hudal&yacute;lar&yacute; v©¡ Yerus©¡limlil©¡ri s&uuml;rg&uuml;n etdiyi zaman Yehosadaq da s&uuml;rg&uuml;n olundu.
+1CH 06:16 Levinin o©£ullar&yacute;: Ger©­on, Qohat v©¡ Merari.
+1CH 06:17 Ger©­onun o©£ullar&yacute;n&yacute;n adlar&yacute; bel©¡dir: Livni v©¡ ¨­imey.
+1CH 06:18 Qohat&yacute;n o©£ullar&yacute;: Amram, &Yacute;shar, Xevron v©¡ Uzziel.
+1CH 06:19 Merarinin o©£ullar&yacute;: Maxli v©¡ Mu©­i. N©¡sill©¡rin©¡ g&ouml;r©¡ Levilil©¡rin &ouml;vladlar&yacute; bunlard&yacute;r.
+1CH 06:20 Ger©­onun n©¡sli: onun o©£lu Livni, onun o©£lu Yaxat, onun o©£lu Zimma,
+1CH 06:21 onun o©£lu Yoah, onun o©£lu &Yacute;ddo, onun o©£lu Zerah, onun o©£lu Yeatray.
+1CH 06:22 Qohat&yacute;n n©¡sli: onun o©£lu Amminadav, onun o©£lu Qorah, onun o©£lu Assir,
+1CH 06:23 onun o©£lu Elqana, onun o©£lu Evyasaf, onun o©£lu Assir,
+1CH 06:24 onun o©£lu Taxat, onun o©£lu Uriel, onun o©£lu Uzziya v©¡ onun o©£lu ¨­aul.
+1CH 06:25 Elqanan&yacute;n o©£ullar&yacute;: Amasay, Aximot v©¡ Elqana;
+1CH 06:26 Elqanan&yacute;n n©¡sli: onun o©£lu Sofay, onun o©£lu Naxat,
+1CH 06:27 onun o©£lu Eliav, onun o©£lu Yeroxam, onun o©£lu Elqana.
+1CH 06:28 ¨­amuelin o©£ullar&yacute;: ilk o©£lu Yoel v©¡ ikincisi Aviya.
+1CH 06:29 Merarinin n©¡sli: onun o©£lu Maxli, onun o©£lu Livni, onun o©£lu ¨­imey, onun o©£lu Uzza,
+1CH 06:30 onun o©£lu ¨­ima, onun o©£lu Haqqiya, onun o©£lu Asaya.
+1CH 06:31 ¨¡hd sand&yacute;©£&yacute; rahatl&yacute;q yerin©¡ qoyulduqdan sonra R©¡bbin evind©¡ musiqi xidm©¡ti &uuml;z©¡rind©¡ Davudun qoydu©£u adamlar bunlard&yacute;r.
+1CH 06:32 S&uuml;leyman Yerus©¡limd©¡ R©¡bbin m©¡'b©¡dini tik©¡n©¡ q©¡d©¡r onlar R©¡bbin m©¡sk©¡ni olan H&uuml;zur &ccedil;ad&yacute;r&yacute;n&yacute;n &ouml;n&uuml;nd©¡ ilahi oxumaqla xidm©¡t edirdil©¡r v©¡ n&ouml;vb©¡l©¡rin©¡ g&ouml;r©¡ &ouml;z xidm©¡tl©¡rind©¡ dayan&yacute;rd&yacute;lar.
+1CH 06:33 Orada xidm©¡t ed©¡nl©¡r v©¡ onlar&yacute;n o©£ullar&yacute; bunlard&yacute;r: Qohat&yacute;n n©¡slind©¡n ilahi oxuyan Heman; onun n©¡sil ©­©¡c©¡r©¡si bel©¡dir: Yoel o©£lu ¨­amuel o©£lu
+1CH 06:34 Elqana o©£lu Yeroxam o©£lu Eliel o©£lu Toah o©£lu
+1CH 06:35 Suf o©£lu Elqana o©£lu Maxat o©£lu Amasay o©£lu
+1CH 06:36 Elqana o©£lu Yoel o©£lu Azarya o©£lu Sefanya o©£lu
+1CH 06:37 Taxat o©£lu Assir o©£lu Evyasaf o©£lu Qorah o©£lu
+1CH 06:38 &Yacute;shar o©£lu Qohat o©£lu Levi o©£lu &Yacute;srail o©£lu.
+1CH 06:39 Sa©£&yacute;nda xidm©¡t ed©¡n qohumu As©¡f; onun n©¡sil ©­©¡c©¡r©¡si bel©¡dir: Berekya o©£lu ¨­ima o©£lu
+1CH 06:40 Mikael o©£lu Baaseya o©£lu Malkiya o©£lu
+1CH 06:41 Etni o©£lu Zerah o©£lu Adaya o©£lu
+1CH 06:42 Etan o©£lu Zimma o©£lu ¨­imey o©£lu
+1CH 06:43 Yaxat o©£lu Ger©­on o©£lu Levi o©£lu.
+1CH 06:44 Sol t©¡r©¡find©¡ xidm©¡t ed©¡n qohumlar&yacute; Merarinin n©¡slind©¡n Etan; onun n©¡sil ©­©¡c©¡r©¡si bel©¡dir: Qi©­i o©£lu Avdi o©£lu Malluk o©£lu
+1CH 06:45 Xa©­avya o©£lu Amasya o©£lu Xilqiya o©£lu
+1CH 06:46 Amsi o©£lu Bani o©£lu ¨­emer o©£lu
+1CH 06:47 Maxli o©£lu Mu©­i o©£lu Merari o©£lu Levi o©£lu.
+1CH 06:48 Onlar&yacute;n qohumlar&yacute; olan Levilil©¡r R©¡bbin m©¡sk©¡ni olan Allah evinin b&uuml;t&uuml;n xidm©¡t i©­l©¡rin©¡ t©¡'yin olunmu©­du.
+1CH 06:49 Harunun v©¡ onun n©¡slinin &ouml;hd©¡sin©¡ is©¡ bu i©­l©¡r qoyulmu©­du: yand&yacute;rma qurbangah&yacute;nda v©¡ buxur qurbangah&yacute;nda t©¡qdim g©¡tirilm©¡si, ¨¡n M&uuml;q©¡dd©¡s yer©¡ aid h©¡r i©­ -- &Yacute;sraillil©¡rin g&uuml;nahlar&yacute;n&yacute; k©¡ffar©¡ etm©¡k &uuml;&ccedil;&uuml;n Allah&yacute;n qulu Musan&yacute;n ©¡mr etdiyi b&uuml;t&uuml;n i©­l©¡r.
+1CH 06:50 Harunun n©¡sli budur: onun o©£lu Eleazar, onun o©£lu Pinxas, onun o©£lu Avi©­ua,
+1CH 06:51 onun o©£lu Buqqi, onun o©£lu Uzzi, onun o©£lu Zerahya,
+1CH 06:52 onun o©£lu Merayot, onun o©£lu Amarya, onun o©£lu Axituv,
+1CH 06:53 onun o©£lu Sadoq, onun o©£lu Aximaas.
+1CH 06:54 Levilil©¡rin &ouml;z torpaqlar&yacute;nda ya©­ad&yacute;©£&yacute; yerl©¡r bunlard&yacute;r: ilk p&uuml;©­k Qohat n©¡slind©¡n olan Harunun &ouml;vladlar&yacute;na d&uuml;©­d&uuml;y&uuml; &uuml;&ccedil;&uuml;n onlara
+1CH 06:55 Y©¡huda torpa©£&yacute;nda olan Xevronu v©¡ onun ©¡traf&yacute;ndak&yacute; otlaqlar&yacute; verdil©¡r.
+1CH 06:56 Ancaq bu ©­©¡h©¡rin &ccedil;&ouml;l&uuml;n&uuml; v©¡ k©¡ndl©¡rini Yefunne o©£lu Kalev©¡ verdil©¡r.
+1CH 06:57 Harunun n©¡slin©¡ bu ©­©¡h©¡rl©¡ri verdil©¡r: s&yacute;©£&yacute;nacaq ©­©¡h©¡ri olan Xevron, Livna il©¡ otlaqlar&yacute;, Yattir, E©­temoa il©¡ otlaqlar&yacute;,
+1CH 06:58 Xilenl©¡ otlaqlar&yacute;, Devirl©¡ otlaqlar&yacute;,
+1CH 06:59 A©­anla otlaqlar&yacute;, Bet-¨­eme©­l©¡ otlaqlar&yacute;;
+1CH 06:60 Binyamin q©¡bil©¡sinin torpa©£&yacute;ndan Geva il©¡ otlaqlar&yacute;, Alemetl©¡ otlaqlar&yacute;, Anatotla otlaqlar&yacute;; onlar&yacute;n b&uuml;t&uuml;n ©­©¡h©¡rl©¡ri n©¡sill©¡rin©¡ g&ouml;r©¡ on &uuml;&ccedil; ©­©¡h©¡rdir.
+1CH 06:61 Dig©¡r Qohat &ouml;vladlar&yacute;na is©¡ Mena©­©­e q©¡bil©¡sinin yar&yacute;s&yacute;n&yacute;n torpa©£&yacute;ndan p&uuml;©­k©¡ g&ouml;r©¡ on ©­©¡h©¡r verildi.
+1CH 06:62 Ger©­on &ouml;vladlar&yacute;na n©¡sill©¡rin©¡ g&ouml;r©¡ &Yacute;ssakar q©¡bil©¡sinin, A©­er q©¡bil©¡sinin, Naftali q©¡bil©¡sinin v©¡ Ba©­anda olan Mena©­©­e q©¡bil©¡sinin torpa©£&yacute;ndan on &uuml;&ccedil; ©­©¡h©¡r verildi.
+1CH 06:63 Merari &ouml;vladlar&yacute;na n©¡sill©¡rin©¡ g&ouml;r©¡ Ruven, Qad v©¡ Zevulun q©¡bil©¡l©¡rinin torpa©£&yacute;ndan p&uuml;©­kl©¡ on iki ©­©¡h©¡r verildi.
+1CH 06:64 &Yacute;srail &ouml;vladlar&yacute; Levilil©¡r©¡ bu ©­©¡h©¡rl©¡ri v©¡ onlar&yacute;n otlaqlar&yacute;n&yacute; verdil©¡r.
+1CH 06:65 Y©¡huda, ¨­imeon v©¡ Binyamin q©¡bil©¡l©¡rinin torpa©£&yacute;ndan adlar&yacute; g&ouml;st©¡ril©¡n bu ©­©¡h©¡rl©¡ri p&uuml;©­k©¡ g&ouml;r©¡ verdil©¡r.
+1CH 06:66 Qohat n©¡slind©¡n b©¡'zil©¡rin©¡ Efrayim q©¡bil©¡sin©¡ aid ©­©¡h©¡rl©¡ri verdil©¡r.
+1CH 06:67 Efrayimin da©£l&yacute;q b&ouml;lg©¡sind©¡ s&yacute;©£&yacute;nacaq ©­©¡h©¡ri olan ¨­ekeml©¡ otlaqlar&yacute;, Gezerl©¡ otaqlar&yacute;,
+1CH 06:68 Yoqmeamla otlaqlar&yacute;, Bet-Xoronla otlaqlar&yacute;,
+1CH 06:69 Ayyalonla otlaqlar&yacute;, Qat-Rimmonla otlaqlar&yacute;.
+1CH 06:70 Mena©­©­e q©¡bil©¡sinin yar&yacute;s&yacute;n&yacute;n torpa©£&yacute;ndan Anerl©¡ otlaqlar&yacute;, Bileamla otlaqlar&yacute; Qohat n©¡slinin qalan&yacute;na verildi.
+1CH 06:71 Ger©­on n©¡slin©¡ bu yerl©¡r verildi: o©£ullar&yacute;na Mena©­©­e q©¡bil©¡sinin yar&yacute;s&yacute;n&yacute;n torpa©£&yacute;ndan Ba©­andak&yacute; Qolanla otlaqlar&yacute;, A©­tarotla otlaqlar&yacute;,
+1CH 06:72 &Yacute;ssakar q©¡bil©¡sinin torpa©£&yacute;ndan Qede©­l©¡ otlaqlar&yacute;, Davratla otlaqlar&yacute;,
+1CH 06:73 Ramotla otlaqlar&yacute;, Aneml©¡ otlaqlar&yacute;,
+1CH 06:74 A©­er q©¡bil©¡sinin torpa©£&yacute;ndan Ma©­alla otlaqlar&yacute;, Avdonla otlaqlar&yacute;,
+1CH 06:75 Xuqoqla otlaqlar&yacute;, Rexovla otlaqlar&yacute;,
+1CH 06:76 Naftali q©¡bil©¡sinin torpa©£&yacute;ndan Qalileyada olan Qede©­l©¡ otlaqlar&yacute;, Xammonla otlaqlar&yacute;, Qiryatayiml©¡ otlaqlar&yacute;.
+1CH 06:77 Merari n©¡slinin dig©¡r adamlar&yacute;na bu yerl©¡r verildi: Zevulun q©¡bil©¡sinin torpa©£&yacute;ndan Rimmono il©¡ otlaqlar&yacute;, Tavorla otlaqlar&yacute;;
+1CH 06:78 Yerixonun qar©­&yacute;s&yacute;ndak&yacute;, &Yacute;ordan &ccedil;ay&yacute;n&yacute;n ©­©¡rq t©¡r©¡find©¡ olan Ruven q©¡bil©¡sinin torpa©£&yacute;ndan s©¡hradak&yacute; Beserl©¡ otlaqlar&yacute;, Yahasla otlaqlar&yacute;,
+1CH 06:79 Qedemotla otlaqlar&yacute;, Meyfaatla otlaqlar&yacute;;
+1CH 06:80 Qad q©¡bil©¡sinin torpa©£&yacute;ndan Gileaddak&yacute; Ramotla otlaqlar&yacute;, Maxanayiml©¡ otlaqlar&yacute;,
+1CH 06:81 Xe©­bonla otlaqlar&yacute;, Yazerl©¡ otlaqlar&yacute;.
+1CH 07:01 &Yacute;ssakar&yacute;n o©£ullar&yacute;: Tola, Pua, Ya©­uv v©¡ ¨­imron -- c©¡misi d&ouml;rd n©¡f©¡r.
+1CH 07:02 Tolan&yacute;n o©£ullar&yacute;: Uzzi, Refaya, Yeriel, Yaxmay, &Yacute;vsam v©¡ ¨­amuel; bunlar Tolan&yacute;n n©¡sil ba©­&ccedil;&yacute;lar&yacute; idi. Davudun d&ouml;vr&uuml;nd©¡ onlar&yacute;n n©¡slind©¡n olan igid d&ouml;y&uuml;©­&ccedil;&uuml;l©¡r iyirmi iki min alt&yacute; y&uuml;z n©¡f©¡r idi.
+1CH 07:03 Uzzinin n©¡sli: &Yacute;zrahya v©¡ onun o©£ullar&yacute;: Mikael, Avdiya, Yoel, &Yacute;©­©­iya -- c©¡misi be©­ n©¡f©¡r; onlar&yacute;n ham&yacute;s&yacute; ba©­&ccedil;&yacute; idi.
+1CH 07:04 Bunlardan ba©­qa, n©¡sil ©­©¡c©¡r©¡l©¡rin©¡ g&ouml;r©¡ d&ouml;y&uuml;©­©¡ bil©¡n d©¡st©¡l©¡rd©¡ otuz alt&yacute; min n©¡f©¡r var idi, &ccedil;&uuml;nki onlar&yacute;n &ccedil;oxlu arvadlar&yacute; v©¡ o©£ullar&yacute; var idi.
+1CH 07:05 &Yacute;ssakar&yacute;n b&uuml;t&uuml;n n©¡sill©¡ri aras&yacute;nda igid d&ouml;y&uuml;©­&ccedil;&uuml;l©¡r olan qohumlar&yacute; n©¡sil ©­©¡c©¡r©¡sin©¡ g&ouml;r©¡ c©¡misi s©¡ks©¡n yeddi min n©¡f©¡r idi.
+1CH 07:06 Binyaminin o©£ullar&yacute;: Bela, Beker v©¡ Yediael -- c©¡misi &uuml;&ccedil; n©¡f©¡r.
+1CH 07:07 Belan&yacute;n o©£ullar&yacute;: Esbon, Uzzi, Uzziel, Yerimot v©¡ &Yacute;ri -- c©¡misi be©­ n©¡f©¡r n©¡sil ba©­&ccedil;&yacute;s&yacute;. Onlar&yacute;n n©¡slind©¡n olan igid d&ouml;y&uuml;©­&ccedil;&uuml;l©¡r n©¡sil ©­©¡c©¡r©¡l©¡rin©¡ g&ouml;r©¡ iyirmi iki min otuz d&ouml;rd n©¡f©¡r idi.
+1CH 07:08 Bekerin o©£ullar&yacute;: Zemira, Yoa©­, Eliezer, Elyoenay, Omri, Yeremot, Aviya, Anatot v©¡ Alemet; bunlar&yacute;n ham&yacute;s&yacute; Bekerin o©£ullar&yacute; idi.
+1CH 07:09 N©¡sil ba©­&ccedil;&yacute;lar&yacute;n&yacute;n ©­©¡c©¡r©¡sin©¡ g&ouml;r©¡ onlar&yacute;n igid d&ouml;y&uuml;©­&ccedil;&uuml;l©¡ri iyirmi min iki y&uuml;z n©¡f©¡r idi.
+1CH 07:10 Yediaelin n©¡sli: Bilhan v©¡ onun o©£ullar&yacute; Yeu©­, Binyamin, Ehud, Kenaana, Zetan, Tar©­i©­ v©¡ Axi©­axar;
+1CH 07:11 bunlar&yacute;n ham&yacute;s&yacute; Yediaelin n©¡sil ba©­&ccedil;&yacute;lar&yacute; idi. Onlardan d&ouml;y&uuml;©­©¡ bil©¡n igid d&ouml;y&uuml;©­&ccedil;&uuml;l©¡r on yeddi min iki y&uuml;z n©¡f©¡r idi.
+1CH 07:12 &Yacute;rin n©¡sill©¡ri: ¨­uflular v©¡ Xuflular. Xu©­lular is©¡ Axerin n©¡slind©¡n idi.
+1CH 07:13 Naftalinin o©£ullar&yacute;: Yaxasiel, Quni, Yeser, ¨­allum; bunlar Bilhan&yacute;n n©¡sill©¡ri idi.
+1CH 07:14 Mena©­©­enin o©£ullar&yacute;: Araml&yacute; cariy©¡sinin do©£du©£u Asriel; h©¡min qad&yacute;n&yacute;n do©£du©£u Gilead&yacute;n atas&yacute; Makir.
+1CH 07:15 Makir Xuflulardan v©¡ ¨­uflulardan bir arvad ald&yacute;; onun bac&yacute;s&yacute;n&yacute;n ad&yacute; Maaka idi. Selofxad is©¡ onlar&yacute;n qohumu idi; onun yaln&yacute;z q&yacute;zlar&yacute; var idi.
+1CH 07:16 Makirin arvad&yacute;n&yacute;n da ad&yacute; Maaka idi; o, bir o©£ul do©£ub ad&yacute;n&yacute; Pere©­ qoydu. Pere©­in qarda©­&yacute;n&yacute;n ad&yacute; ¨­ere©­ idi, onun o©£ullar&yacute; is©¡ Ulam v©¡ Reqem idi.
+1CH 07:17 Ulam&yacute;n o©£lu Bedan idi. Mena©­©­e o©£lu Makir o©£lu Gilead&yacute;n n©¡sli bunlard&yacute;r.
+1CH 07:18 Onun bac&yacute;s&yacute; Hammoleket &Yacute;©­hodu, Aviezeri v©¡ Maxlan&yacute; do©£du.
+1CH 07:19 ¨­emidan&yacute;n o©£ullar&yacute;: Axyan, ¨­ekem, Liqxi v©¡ Aniam.
+1CH 07:20 Efrayimin n©¡sli: ¨­utelah, onun o©£lu Bered, onun o©£lu Taxat, onun o©£lu Eleada, onun o©£lu Taxat,
+1CH 07:21 onun o©£lu Zavad, onun o©£lu ¨­utelah. Efrayimin ba©­qa o©£ullar&yacute; Ezer v©¡ Elead&yacute; o torpa©£&yacute;n yerli sakinl©¡ri olan Qatl&yacute;lar &ouml;ld&uuml;rd&uuml;l©¡r, &ccedil;&uuml;nki onlar&yacute;n heyvanlar&yacute;n&yacute; o©£urlama©£a getmi©­dil©¡r.
+1CH 07:22 Atalar&yacute; Efrayim uzun m&uuml;dd©¡t onlara yas tutdu v©¡ qohumlar&yacute; ona t©¡s©¡lli verm©¡k &uuml;&ccedil;&uuml;n g©¡ldil©¡r.
+1CH 07:23 Sonra o, arvad&yacute;n&yacute;n yan&yacute;na girdi, qad&yacute;n hamil©¡ oldu v©¡ bir o©£ul do©£du; atas&yacute; onun ad&yacute;n&yacute; Beria qoydu, &ccedil;&uuml;nki evin©¡ b©¡la &uuml;z vermi©­di.
+1CH 07:24 Onun ¨­eera adl&yacute; q&yacute;z&yacute; da var idi. O, A©­a©£&yacute; v©¡ Yuxar&yacute; Bet-Xoronu, Uzzen-¨­eeran&yacute; tikdi.
+1CH 07:25 Efrayimin ba©­qa o©£lu Refah, onun o©£lu Re©­ef, onun o©£lu Telah, onun o©£lu Taxan,
+1CH 07:26 onun o©£lu Ladan, onun o©£lu Ammihud, onun o©£lu Eli©­ama,
+1CH 07:27 onun o©£lu Nun, onun o©£lu Ye©­ua.
+1CH 07:28 Onlar&yacute;n m&uuml;lkl©¡ri v©¡ ya©­ad&yacute;qlar&yacute; yerl©¡r bunlard&yacute;r: Bet-Ell©¡ q©¡s©¡b©¡l©¡ri, ©­©¡rq t©¡r©¡fd©¡ Naaran, q©¡rb t©¡r©¡fd©¡ Gezerl©¡ q©¡s©¡b©¡l©¡ri, ¨­ekeml©¡ q©¡s©¡b©¡l©¡ri, Ayya il©¡ q©¡s©¡b©¡l©¡ri,
+1CH 07:29 h©¡m d©¡ Mena©­©­elil©¡rin torpa©£&yacute;na yax&yacute;n olan Bet-¨­eanla q©¡s©¡b©¡l©¡ri, Taanakla q©¡s©¡b©¡l©¡ri, Megiddo il©¡ q©¡s©¡b©¡l©¡ri, Dorla q©¡s©¡b©¡l©¡ri. &Yacute;srail o©£lu Yusifin n©¡sli bu yerl©¡rd©¡ ya©­ad&yacute;.
+1CH 07:30 A©­erin &ouml;vladlar&yacute;: &Yacute;mna, &Yacute;©­va, &Yacute;©­vi, Beria v©¡ onlar&yacute;n bac&yacute;s&yacute; Serah.
+1CH 07:31 Berian&yacute;n o©£ullar&yacute;: Xever v©¡ Birzayitin atas&yacute; olan Malkiel.
+1CH 07:32 Xever bunlar&yacute;n atas&yacute; idi: Yaflet, ¨­omer, Xotam v©¡ onlar&yacute;n bac&yacute;s&yacute; ¨­ua.
+1CH 07:33 Yafletin o©£ullar&yacute; bunlard&yacute;r: Pasak, Bimhal v©¡ A©­vat.
+1CH 07:34 ¨­emerin o©£ullar&yacute;: Axi, Rohqa, Xubba v©¡ Aram.
+1CH 07:35 Onun qarda©­&yacute; Helemin o©£ullar&yacute;: Sofah, &Yacute;mna, ¨­ele©­ v©¡ Amal.
+1CH 07:36 Sofah&yacute;n o©£ullar&yacute;: Suah, Xarnefer, ¨­ual, Beri, &Yacute;mra,
+1CH 07:37 Beser, Hod, ¨­amma, ¨­il©­a, &Yacute;tran v©¡ Beera.
+1CH 07:38 Yeterin o©£ullar&yacute;: Yefunne, Pispa v©¡ Ara.
+1CH 07:39 Ullan&yacute;n o©£ullar&yacute;: Arah, Xanniel v©¡ Risya.
+1CH 07:40 A©­erin n©¡slind©¡n olan bu adamlar&yacute;n ham&yacute;s&yacute; n©¡sil ba©­&ccedil;&yacute;lar&yacute;, se&ccedil;ilmi©­ adamlar, igid d&ouml;y&uuml;©­&ccedil;&uuml;l©¡r v©¡ ba©­ r©¡isl©¡r idi. Onlardan d&ouml;y&uuml;©­©¡ bil©¡n adamlar n©¡sil ©­©¡c©¡r©¡l©¡rin©¡ g&ouml;r©¡ iyirmi alt&yacute; min n©¡f©¡r idi.
+1CH 08:01 Binyaminin o©£ullar&yacute; bunlard&yacute;r: ilk o©£lu Bela, ikincisi A©­bel, &uuml;&ccedil;&uuml;nc&uuml;s&uuml; Axrah,
+1CH 08:02 d&ouml;rd&uuml;nc&uuml;s&uuml; Noxa, be©­incisi Rafa.
+1CH 08:03 Belan&yacute;n o©£ullar&yacute; bunlard&yacute;r: Addar, Gera, Avihud,
+1CH 08:04 Avi©­ua, Naaman, Axoah,
+1CH 08:05 Gera, ¨­efufan v©¡ Xuram.
+1CH 08:06 Gevada ya©­ayanlar&yacute;n n©¡sil ba©­&ccedil;&yacute;lar&yacute; olan, sonra is©¡ Manaxata k&ouml;&ccedil;&uuml;r&uuml;l©¡n Ehudun o©£ullar&yacute; bunlard&yacute;r:
+1CH 08:07 Naaman, Axiya v©¡ onlar&yacute; k&ouml;&ccedil;&uuml;r©¡n Gera. Geradan Uzza v©¡ Axixud t&ouml;r©¡di.
+1CH 08:08 ¨­axarayim arvadlar&yacute; Xu©­im v©¡ Baaran&yacute; bo©­ad&yacute;qdan sonra Moav &ouml;lk©¡sind©¡ &ouml;vlad atas&yacute; oldu;
+1CH 08:09 arvad&yacute; Xode©­ ona bunlar&yacute; do©£du: Yovav, Sivya, Me©­a, Malkam,
+1CH 08:10 Yeus, Sakya v©¡ Mirma; onun bu o©£ullar&yacute; n©¡sil ba©­&ccedil;&yacute;lar&yacute; idi.
+1CH 08:11 Xu©­im is©¡ ona Avituvu v©¡ Elpaal&yacute; do©£mu©­du.
+1CH 08:12 Elpaal&yacute;n o©£ullar&yacute;: Ever, Mi©­am v©¡ ¨­amed; ¨­amed Ono il©¡ Lodu, onun q©¡s©¡b©¡l©¡rini tikdi.
+1CH 08:13 Ayyalonda ya©­ayanlar&yacute;n n©¡sil ba©­&ccedil;&yacute;lar&yacute; Beria v©¡ ¨­ema idi. Onlar Qatda ya©­ayanlar&yacute; qovdular.
+1CH 08:14 Berian&yacute;n o©£ullar&yacute;: Axyo, ¨­a©­aq, Yeremot,
+1CH 08:15 Zevadya, Arad, Eder,
+1CH 08:16 Mikael, &Yacute;©­pa v©¡ Yoxa.
+1CH 08:17 Elpaal&yacute;n o©£ullar&yacute;: Zevadya, Me©­ullam, Xizqi, Xever,
+1CH 08:18 &Yacute;©­meray, &Yacute;zlia v©¡ Yovav.
+1CH 08:19 ¨­imeyin o©£ullar&yacute;: Yaqim, Zikri, Zavdi,
+1CH 08:20 Elienay, Silletay, Eliel,
+1CH 08:21 Adaya, Beraya v©¡ ¨­imrat.
+1CH 08:22 ¨­a©­aq&yacute;n o©£ullar&yacute;: &Yacute;©­pan, Ever, Eliel,
+1CH 08:23 Avdon, Zikri, Xanan,
+1CH 08:24 Xananya, Elam, Antotiya,
+1CH 08:25 &Yacute;fdeya v©¡ Penuel.
+1CH 08:26 Yeroxam&yacute;n o©£ullar&yacute;: ¨­am©­eray, ¨­exarya, Atalya,
+1CH 08:27 Yaare©­ya, &Yacute;lyas v©¡ Zikri.
+1CH 08:28 Bunlar n©¡sil ©­©¡c©¡r©¡l©¡rin©¡ g&ouml;r©¡ n©¡sil ba©­&ccedil;&yacute;lar&yacute; idi v©¡ Yerus©¡limd©¡ ya©­ad&yacute;lar.
+1CH 08:29 Giveonun atas&yacute; Yeiel Giveonda ya©­ay&yacute;rd&yacute; v©¡ arvad&yacute;n&yacute;n ad&yacute; Maaka idi.
+1CH 08:30 &Yacute;lk o©£lu Avdon idi, o biril©¡ri is©¡ bunlar idi: Sur, Qi©­, Baal, Nadav,
+1CH 08:31 Gedor, Axyo, Zeker,
+1CH 08:32 ¨­iman&yacute;n atas&yacute; Miqlot. Onlar qohumlar&yacute;n&yacute;n yan&yacute;nda, Yerus©¡limd©¡ qohumlar&yacute; il©¡ birg©¡ ya©­ay&yacute;rd&yacute;lar.
+1CH 08:33 Nerd©¡n Qi©­ t&ouml;r©¡di v©¡ Qi©­d©¡n ¨­aul t&ouml;r©¡di; ¨­auldan Yonatan, Malki-¨­ua, Avinadav v©¡ E©­baal t&ouml;r©¡di.
+1CH 08:34 Yonatan&yacute;n o©£lu Merib-Baal idi; Merib-Baaldan Mikeya t&ouml;r©¡di.
+1CH 08:35 Mikeyan&yacute;n o©£ullar&yacute;: Piton, Melek, Tarea v©¡ Axaz.
+1CH 08:36 Axazdan Yehoadda t&ouml;r©¡di; Yehoaddadan Alemet, Azmavet v©¡ Zimri t&ouml;r©¡di; Zimrid©¡n Mosa t&ouml;r©¡di;
+1CH 08:37 Mosadan Bina t&ouml;r©¡di; Binan&yacute;n o©£lu Rafa, onun o©£lu Elasa, onun o©£lu Asel.
+1CH 08:38 Aselin alt&yacute; o©£lu var idi, onlar&yacute;n adlar&yacute; bel©¡dir: Azriqam, Bokru, &Yacute;smail, ¨­earya, Avdiya v©¡ Xanan; bunlar&yacute;n ham&yacute;s&yacute; Aselin o©£ullar&yacute; idi.
+1CH 08:39 Onun qarda©­&yacute; Eseqin o©£ullar&yacute;: ilk o©£lu Ulam, ikincisi Yeu©­ v©¡ &uuml;&ccedil;&uuml;nc&uuml;s&uuml; Elifelet.
+1CH 08:40 Ulam&yacute;n o©£ullar&yacute; oxatan igid d&ouml;y&uuml;©­&ccedil;&uuml;l©¡r idi. O©£ullar&yacute; v©¡ n©¡v©¡l©¡ri &ccedil;ox idi: y&uuml;z ©¡lli n©¡f©¡r. Bunlar&yacute;n ham&yacute;s&yacute; Binyaminin n©¡slind©¡ndir.
+1CH 09:01 Bel©¡c©¡ b&uuml;t&uuml;n &Yacute;sraillil©¡r n©¡sil ©­©¡c©¡r©¡l©¡rind©¡ qeyd olunmu©­dular v©¡ bunlar &Yacute;srail pad©­ahlar&yacute;n&yacute;n kitab&yacute;nda yaz&yacute;lm&yacute;©­d&yacute;r.Y©¡hudal&yacute;lar xainlikl©¡rin©¡ g&ouml;r©¡ Babil©¡ s&uuml;rg&uuml;n olunmu©­dular.
+1CH 09:02 &Yacute;lk d©¡f©¡ m&uuml;lkl©¡rin©¡ qay&yacute;d&yacute;b ya©­ayanlar &Yacute;sraillil©¡rd©¡n b©¡'zi adamlar, kahinl©¡r, Levilil©¡r v©¡ m©¡'b©¡d qulluq&ccedil;ular&yacute; idi.
+1CH 09:03 Yerus©¡limd©¡ is©¡ Y©¡hudal&yacute;lardan, Binyaminlil©¡rd©¡n, Efrayimlil©¡rd©¡n v©¡ Mena©­©­elil©¡rd©¡n olan bu adamlar ya©­ad&yacute;lar.
+1CH 09:04 Y©¡hudan&yacute;n o©£lu Peresin n©¡slind©¡n: Bani o©£lu &Yacute;mri o©£lu Omri o©£lu Ammihud o©£lu Utay.
+1CH 09:05 ¨­elan&yacute;n n©¡slind©¡n: ilk o©£lu Asaya v©¡ onun o©£ullar&yacute;.
+1CH 09:06 Zerah&yacute;n n©¡slind©¡n: Yeuel v©¡ onun qohumlar&yacute;. Ham&yacute;s&yacute; birlikd©¡ alt&yacute; y&uuml;z doxsan n©¡f©¡r idi.
+1CH 09:07 Binyaminin n©¡slind©¡n: Hassenua o©£lu Hodavya o©£lu Me©­ullam o©£lu Sallu,
+1CH 09:08 Yeroxam o©£lu &Yacute;vniya, Mikri o©£lu Uzzi o©£lu Ela v©¡ &Yacute;vniya o©£lu Reuel o©£lu ¨­efatya o©£lu Me©­ullam.
+1CH 09:09 Onlar qohumlar&yacute; il©¡ birg©¡ n©¡sil ©­©¡c©¡r©¡l©¡rin©¡ g&ouml;r©¡ doqquz y&uuml;z ©¡lli alt&yacute; n©¡f©¡r idi. Bunlar&yacute;n ham&yacute;s&yacute; n©¡sil ba©­&ccedil;&yacute;lar&yacute; idi.
+1CH 09:10 Kahinl©¡rd©¡n: Yedaya, Yehoyariv, Yakin,
+1CH 09:11 Allah m©¡'b©¡dinin r©¡isi Axituv o©£lu Merayot o©£lu Sadoq o©£lu Me©­ullam o©£lu Xilqiya o©£lu Azarya,
+1CH 09:12 Malkiya o©£lu Pa©­xur o©£lu Yeroxam o©£lu Adaya v©¡ &Yacute;mmer o©£lu Me©­illemit o©£lu Me©­ullam o©£lu Yaxzera o©£lu Adiel o©£lu Maasay.
+1CH 09:13 Bunlar n©¡sil ba©­&ccedil;&yacute;lar&yacute; idi. Onlar qohumlar&yacute; il©¡ birg©¡ -- Allah m©¡'b©¡dinin xidm©¡ti i©­ind©¡ bacar&yacute;ql&yacute; olan bu adamlar min yeddi y&uuml;z altm&yacute;©­ n©¡f©¡r idi.
+1CH 09:14 Levilil©¡rd©¡n: Merarinin n©¡slind©¡n Xa©­avya o©£lu Azriqam o©£lu Xa©­©­uv o©£lu ¨­emaya,
+1CH 09:15 Baqbaqqar, Xere©­, Qalal, As©¡f o©£lu Zikri o©£lu Mikeya o©£lu Mattanya,
+1CH 09:16 Yedutun o©£lu Qalal o©£lu ¨­emaya o©£lu Avdiya v©¡ Netofal&yacute;lar&yacute;n k©¡ndl©¡rind©¡ ya©­ayan Elqana o©£lu Asa o©£lu Berekya.
+1CH 09:17 Qap&yacute;&ccedil;&yacute;lar: ¨­allum, Aqquv, Talmon, Aximan v©¡ onlar&yacute;n qohumlar&yacute;. ¨­allum onlar&yacute;n ba©­&ccedil;&yacute;s&yacute; idi.
+1CH 09:18 Onlar bu g&uuml;n©¡ q©¡d©¡r d©¡ m©¡'b©¡din ©­©¡rq t©¡r©¡fd©¡ki pad©­ah qap&yacute;s&yacute;nda ke©­ik &ccedil;©¡kirl©¡r. Levilil©¡rin d&uuml;©­©¡rg©¡ qap&yacute;&ccedil;&yacute;lar&yacute; bunlard&yacute;r.
+1CH 09:19 Qorah o©£lu Evyasaf o©£lu Qore o©£lu ¨­allum v©¡ onun Qorah n©¡slind©¡n olan qohumlar&yacute; m©¡'b©¡din astanalar&yacute;nda ke©­ik&ccedil;il©¡rin xidm©¡t i©­in©¡ ba©­&ccedil;&yacute;l&yacute;q edirdil©¡r. ¨¡vv©¡ll©¡r onlar&yacute;n babalar&yacute; R©¡bbin d&uuml;©­©¡rg©¡sinin gir©¡c©¡k yerinin ke©­iyini &ccedil;©¡kirdil©¡r.
+1CH 09:20 Eleazar o©£lu Pinxas onlar&yacute;n ba©­&ccedil;&yacute;s&yacute; idi v©¡ R©¡bb onunla idi.
+1CH 09:21 H&uuml;zur &ccedil;ad&yacute;r&yacute;n&yacute;n giri©­ind©¡ Me©­elemya o©£lu Z©¡k©¡riyy©¡ qap&yacute;&ccedil;&yacute; idi.
+1CH 09:22 Astanalarda qap&yacute;&ccedil;&yacute; olmaq &uuml;&ccedil;&uuml;n se&ccedil;il©¡n b&uuml;t&uuml;n bu adamlar iki y&uuml;z on iki n©¡f©¡r idi. Onlar &ouml;z k©¡ndl©¡rind©¡ n©¡sil ©­©¡c©¡r©¡l©¡rind©¡ qeyd edilmi©­l©¡r. Onlar&yacute; v©¡zif©¡l©¡rin©¡ Davud v©¡ g&ouml;r&uuml;c&uuml; ¨­amuel t©¡'yin etmi©­di.
+1CH 09:23 Bu adamlar v©¡ onlar&yacute;n n©¡sill©¡ri &ccedil;ad&yacute;r&yacute;n v©¡ R©¡bbin m©¡'b©¡dinin qap&yacute;lar&yacute;nda ke©­ik &ccedil;©¡kirdil©¡r.
+1CH 09:24 Bu ke©­ik&ccedil;il©¡r m©¡'b©¡din d&ouml;rd t©¡r©¡find©¡ -- ©­©¡rq, q©¡rb, ©­imal v©¡ c©¡nub qap&yacute;lar&yacute;nda dururdular.
+1CH 09:25 &Ouml;z k©¡ndl©¡rind©¡ ya©­ayan qohumlar&yacute; vaxtdan-vaxta yeddi g&uuml;nl&uuml;y©¡ onlar&yacute;n yan&yacute;na g©¡lm©¡li idi.
+1CH 09:26 Allah m©¡'b©¡dinin otaqlar&yacute;n&yacute;n v©¡ x©¡zin©¡l©¡rinin ke©­iyini &ccedil;©¡km©¡k Levili olan qap&yacute;&ccedil;&yacute;lar&yacute;n d&ouml;rd n©¡f©¡r r©¡isinin &ouml;hd©¡sind©¡ idi.
+1CH 09:27 Onlar gec©¡ d©¡ Allah m©¡'b©¡dinin ©¡traf&yacute;nda qal&yacute;rd&yacute;lar, &ccedil;&uuml;nki onun ke©­iyini &ccedil;©¡km©¡k v©¡ h©¡r s©¡h©¡r qap&yacute;lar&yacute; a&ccedil;maq onlar&yacute;n i©­i idi.
+1CH 09:28 Onlar&yacute;n b©¡'zil©¡ri xidm©¡t &uuml;&ccedil;&uuml;n olan qablara bax&yacute;rd&yacute;lar: bunlar&yacute; say&yacute;b i&ccedil;©¡ri g©¡tirir v©¡ say&yacute;b bay&yacute;ra apar&yacute;rd&yacute;lar.
+1CH 09:29 B©¡'zil©¡ri is©¡ ba©­qa ©¡©­yalar, b&uuml;t&uuml;n t©¡qdis olunmu©­ ©­eyl©¡r v©¡ un, ©­©¡rab, ya©£, k&uuml;nd&uuml;r, ©¡dviyyatlar &uuml;z©¡rind©¡ n©¡zar©¡t&ccedil;i qoyulmu©­du.
+1CH 09:30 Kahinl©¡rd©¡n b©¡'zisi ©¡dviyyatlardan qat&yacute;©­&yacute;q madd©¡ haz&yacute;rlay&yacute;rd&yacute;.
+1CH 09:31 K&ouml;k©¡l©¡r bi©­irilm©¡si Qorah n©¡slind©¡n olan ¨­allumun ilk o©£lu olan Levili Mattityan&yacute;n &ouml;hd©¡sind©¡ idi.
+1CH 09:32 Onlar&yacute;n Qohat n©¡slind©¡n olan qohumlar&yacute;ndan b©¡'zisin©¡ is©¡ h©¡r ¨­©¡nb©¡ g&uuml;n&uuml; &ccedil;&ouml;r©¡k haz&yacute;rlanmas&yacute; tap©­&yacute;r&yacute;lm&yacute;©­d&yacute;.
+1CH 09:33 Levilil©¡rin n©¡sil ba©­&ccedil;&yacute;lar&yacute; olan ilahi&ccedil;il©¡r ba©­qa xidm©¡td©¡n azad olub, m©¡'b©¡din otaqlar&yacute;nda qal&yacute;rd&yacute;lar, &ccedil;&uuml;nki onlar gec©¡-g&uuml;nd&uuml;z &ouml;z i©­l©¡ri il©¡ m©¡©­©£ul olmal&yacute; idil©¡r.
+1CH 09:34 Bunlar n©¡sil ©­©¡c©¡r©¡l©¡rin©¡ g&ouml;r©¡ Levilil©¡rin n©¡sil ba©­&ccedil;&yacute;lar&yacute; idi v©¡ Yerus©¡limd©¡ ya©­ay&yacute;rd&yacute;lar.
+1CH 09:35 Giveonun atas&yacute; Yeiel Giveonda ya©­ay&yacute;rd&yacute; v©¡ arvad&yacute;n&yacute;n ad&yacute; Maaka idi.
+1CH 09:36 &Yacute;lk o©£lu Avdon idi, o biril©¡ri is©¡ bunlar idi: Sur, Qi©­, Baal, Ner, Nadav,
+1CH 09:37 Gedor, Axyo, Z©¡k©¡riyy©¡ v©¡ Miqlot
+1CH 09:38 Miqlotdan ¨­ima t&ouml;r©¡di. Onlar qohumlar&yacute;n&yacute;n yan&yacute;nda, Yerus©¡limd©¡ qohumlar&yacute; il©¡ birg©¡ ya©­ay&yacute;rd&yacute;lar.
+1CH 09:39 Nerd©¡n Qi©­ t&ouml;r©¡di; Qi©­d©¡n ¨­aul t&ouml;r©¡di; ¨­auldan Yonatan, Malki-¨­ua, Avinadav v©¡ E©­baal t&ouml;r©¡di.
+1CH 09:40 Yonatan&yacute;n o©£lu Merib-Baal idi; Merib-Baaldan Mikeya t&ouml;r©¡di.
+1CH 09:41 Mikeyan&yacute;n o©£ullar&yacute;: Piton, Melek, Taxrea v©¡ Axaz.
+1CH 09:42 Axazdan Yehoadda t&ouml;r©¡di; Yehoaddadan Alemet, Azmavet v©¡ Zimri t&ouml;r©¡di; Zimrid©¡n Mosa t&ouml;r©¡di;
+1CH 09:43 Mosadan Bina t&ouml;r©¡di; Binan&yacute;n o©£lu Rafa, onun o©£lu Elasa, onun o©£lu Asel.
+1CH 09:44 Aselin alt&yacute; o©£lu var idi, onlar&yacute;n adlar&yacute; bel©¡dir: Azriqam, Bokru, &Yacute;smail, ¨­earya, Avdiya v©¡ Xanan; bunlar&yacute;n ham&yacute;s&yacute; Aselin o©£ullar&yacute; idi.
+1CH 10:01 Fili©­tlil©¡r &Yacute;sraillil©¡rl©¡ d&ouml;y&uuml;©­d&uuml;. &Yacute;sraillil©¡r Fili©­tlil©¡rin &ouml;n&uuml;nd©¡n qa&ccedil;d&yacute;lar v©¡ q&yacute;r&yacute;lanlar Gilboa da©£&yacute;nda qald&yacute;.
+1CH 10:02 Fili©­tlil©¡r ¨­aulla o©£ullar&yacute;n&yacute; t©¡'qib edib, ¨­aulun o©£ullar&yacute; Yonatan&yacute;, Avinadav&yacute; v©¡ Malki-¨­uan&yacute; &ouml;ld&uuml;rd&uuml;l©¡r.
+1CH 10:03 D&ouml;y&uuml;©­ ¨­aulun ©¡traf&yacute;nda ©­idd©¡tl©¡n©¡nd©¡ oxatanlar onu tapd&yacute;lar v©¡ a©£&yacute;r yaralad&yacute;lar.
+1CH 10:04 ¨­aul &ouml;z silahdar&yacute;na dedi: "Q&yacute;l&yacute;nc&yacute;n&yacute; &ccedil;©¡k, m©¡ni vur, yoxsa bu s&uuml;nn©¡tsizl©¡r g©¡lib m©¡niml©¡ ©¡yl©¡n©¡c©¡kl©¡r". Lakin silahdar&yacute; &ccedil;ox qorxdu©£undan bunu etm©¡k ist©¡m©¡di. Ona g&ouml;r©¡ d©¡ ¨­aul q&yacute;l&yacute;nc&yacute;n&yacute; g&ouml;t&uuml;r&uuml;b &ouml;z&uuml;n&uuml; onun &uuml;st&uuml;n©¡ y&yacute;xd&yacute;.
+1CH 10:05 ¨­aulun &ouml;ld&uuml;y&uuml;n&uuml; g&ouml;rd&uuml;kd©¡ silahdar&yacute; da &ouml;z&uuml;n&uuml; q&yacute;l&yacute;nc&yacute;n&yacute;n &uuml;st&uuml;n©¡ y&yacute;x&yacute;b ¨­aulla birg©¡ &ouml;ld&uuml;.
+1CH 10:06 Bel©¡c©¡ ¨­aul v©¡ &uuml;&ccedil; o©£lu &ouml;ld&uuml;, b&uuml;t&uuml;n n©¡sli d©¡ onunla birg©¡ &ouml;ld&uuml;.
+1CH 10:07 D©¡r©¡d©¡ olan b&uuml;t&uuml;n &Yacute;sraillil©¡r &ouml;z ordular&yacute;n&yacute;n qa&ccedil;d&yacute;©£&yacute;n&yacute; v©¡ ¨­aulla o©£ullar&yacute;n&yacute;n &ouml;ld&uuml;y&uuml;n&uuml; g&ouml;r©¡nd©¡ ©­©¡h©¡rl©¡rini qoyub qa&ccedil;d&yacute;lar. Fili©­tlil©¡r g©¡lib o yerl©¡rd©¡ ya©­ad&yacute;lar.
+1CH 10:08 Ert©¡si g&uuml;n Fili©­tlil©¡r &ouml;ld&uuml;r&uuml;l©¡nl©¡ri soymaq &uuml;&ccedil;&uuml;n g©¡l©¡nd©¡ Gilboa da©£&yacute;nda ¨­aulla o©£ullar&yacute;n&yacute;n meyitini tapd&yacute;lar.
+1CH 10:09 Onun paltarlar&yacute;n&yacute; soyundurdular, ba©­&yacute;n&yacute; v©¡ silahlar&yacute;n&yacute; g&ouml;t&uuml;rd&uuml;l©¡r, &ouml;z b&uuml;tl©¡rinin m©¡'b©¡din©¡ v©¡ xalqa xo©­ x©¡b©¡r verm©¡k &uuml;&ccedil;&uuml;n Fili©­tlil©¡rin &ouml;lk©¡sinin h©¡r t©¡r©¡fin©¡ qasid g&ouml;nd©¡rdil©¡r.
+1CH 10:10 ¨­aulun silahlar&yacute;n&yacute; &ouml;z allahlar&yacute;n&yacute;n m©¡'b©¡din©¡ qoydular v©¡ ba©­&yacute;n&yacute; Daqon m©¡'b©¡din©¡ m&yacute;xlad&yacute;lar.
+1CH 10:11 Yave©­-Gilead ©¡halisi Fili©­tlil©¡rin ¨­aula etdikl©¡rini e©­id©¡nd©¡
+1CH 10:12 onlar&yacute;n b&uuml;t&uuml;n igidl©¡ri qalx&yacute;b ¨­aulla o©£ullar&yacute;n&yacute;n c©¡s©¡dini g&ouml;t&uuml;r©¡r©¡k Yave©­©¡ g©¡tirdil©¡r. Onlar&yacute;n s&uuml;m&uuml;kl©¡rini g&ouml;t&uuml;r&uuml;b Yave©­d©¡ olan pal&yacute;d a©£ac&yacute;n&yacute;n alt&yacute;nda basd&yacute;rd&yacute;lar v©¡ yeddi g&uuml;n oruc tutdular.
+1CH 10:13 Bel©¡c©¡ ¨­aul R©¡bb©¡ qar©­&yacute; xainlik etdiyi &uuml;&ccedil;&uuml;n &ouml;ld&uuml;. O, R©¡bbin s&ouml;z&uuml;n©¡ ©¡m©¡l etm©¡yib, cindara m&uuml;raci©¡t etdi,
+1CH 10:14 amma R©¡bd©¡n m©¡sl©¡h©¡t ist©¡m©¡di. Ona g&ouml;r©¡ d©¡ R©¡bb onu &ouml;ld&uuml;rd&uuml; v©¡ pad©­ahl&yacute;©£&yacute; Yesseyin o©£lu Davuda verdi.
+1CH 11:01 B&uuml;t&uuml;n &Yacute;sraillil©¡r Xevrona, Davudun yan&yacute;na topla©­&yacute;b dedil©¡r: "Bax biz s©¡nin s&uuml;m&uuml;y&uuml;nd©¡n, s©¡nin ©¡tind©¡nik.
+1CH 11:02 ¨¡vv©¡lki vaxtlarda, ¨­aul pad©­ah&yacute;m&yacute;z olanda da &Yacute;sraillil©¡ri y&uuml;r&uuml;©­l©¡r©¡ aparan v©¡ g©¡tir©¡n s©¡n idin. Allah&yacute;n R©¡bb s©¡n©¡ demi©­di ki, xalq&yacute;m &Yacute;srail©¡ s©¡n &ccedil;obanl&yacute;q ed©¡c©¡ks©¡n, xalq&yacute;m &Yacute;srail &uuml;z©¡rind©¡ s©¡n h&ouml;kmdar olacaqsan".
+1CH 11:03 &Yacute;srailin b&uuml;t&uuml;n a©£saqqallar&yacute; Xevrona, pad©­ah&yacute;n yan&yacute;na g©¡ldil©¡r. Davud Xevronda, R©¡bbin &ouml;n&uuml;nd©¡ onlarla ©¡hd k©¡sdi v©¡ onlar ¨­amuel vasit©¡sil©¡ R©¡bbin s&ouml;yl©¡diyi s&ouml;z©¡ g&ouml;r©¡ Davudu &Yacute;srail &uuml;z©¡rind©¡ pad©­ah olmaq &uuml;&ccedil;&uuml;n m©¡sh etdil©¡r.
+1CH 11:04 Davud v©¡ b&uuml;t&uuml;n &Yacute;sraillil©¡r Yerus©¡lim©¡ g©¡ldil©¡r. O vaxt ©­©¡h©¡r Yevus adlan&yacute;rd&yacute; v©¡ burada Yevuslular ya©­ay&yacute;rd&yacute;.
+1CH 11:05 Onlar Davuda dedil©¡r: "S©¡n buraya gir©¡ bilm©¡zs©¡n". Ancaq Davud indi "Davudun ©­©¡h©¡ri" adlanan Sion qalas&yacute;n&yacute; ald&yacute;.
+1CH 11:06 Davud dedi: "Yevuslular&yacute; ham&yacute;dan ©¡vv©¡l kim m©¡©£lub ets©¡, r©¡is v©¡ ordu ba©­&ccedil;&yacute;s&yacute; o olacaq". Seruya o©£lu Yoav ham&yacute;dan ©¡vv©¡l Yevusa qalxd&yacute; v©¡ buna g&ouml;r©¡ d©¡ o, ba©­&ccedil;&yacute; oldu:
+1CH 11:07 Davud qalada ya©­ay&yacute;rd&yacute; v©¡ buna g&ouml;r©¡ onu "Davudun ©­©¡h©¡ri" adland&yacute;rd&yacute;lar.
+1CH 11:08 O, qala yamac&yacute;ndan qalan&yacute;n ©¡traf&yacute;na q©¡d©¡r b&uuml;t&uuml;n yerl©¡ri tikdi. Yoav is©¡ ©­©¡h©¡rin qalan hiss©¡sini b©¡rpa etdi.
+1CH 11:09 Davud getdikc©¡ y&uuml;ks©¡lirdi, &ccedil;&uuml;nki Ordular R©¡bbi onunla idi.
+1CH 11:10 Davudun igid d&ouml;y&uuml;©­&ccedil;&uuml;l©¡rinin ba©­&ccedil;&yacute;lar&yacute; b&uuml;t&uuml;n &Yacute;sraillil©¡rl©¡ birg©¡ R©¡bbin s&ouml;z&uuml;n©¡ g&ouml;r©¡ Davudu &Yacute;srail &uuml;z©¡rind©¡ pad©­ah etm©¡k &uuml;&ccedil;&uuml;n onun pad©­ahl&yacute;©£&yacute;nda ©­&uuml;ca©¡t g&ouml;st©¡rirdil©¡r.
+1CH 11:11 Davudun igid d&ouml;y&uuml;©­&ccedil;&uuml;l©¡rinin siyah&yacute;s&yacute; bel©¡dir: "otuz igid"in ba©­&ccedil;&yacute;s&yacute; olan Xakmoni o©£lu Ya©­oveam. O, bir h&uuml;cumda &uuml;&ccedil; y&uuml;z n©¡f©¡ri niz©¡si il©¡ vurub &ouml;ld&uuml;rd&uuml;.
+1CH 11:12 Ondan sonra "&uuml;&ccedil; igid"d©¡n biri olan Axoahl&yacute; Dodo o©£lu Eleazar idi.
+1CH 11:13 Fili©­tlil©¡r d&ouml;y&uuml;©­m©¡k &uuml;&ccedil;&uuml;n Pas-Dammimd©¡ topla©­anda o da Davudla birg©¡ orada idi. Orada arpa ©¡kil©¡n bir tarla sah©¡si var idi. Xalq Fili©­tlil©¡rin &ouml;n&uuml;nd©¡n qa&ccedil;d&yacute;.
+1CH 11:14 Lakin Eleazar v©¡ d&ouml;y&uuml;©­&ccedil;&uuml;l©¡ri bu sah©¡nin ortas&yacute;nda durub oran&yacute; qorudular v©¡ Fili©­tlil©¡ri q&yacute;rd&yacute;lar. R©¡bb &Yacute;sraillil©¡ri xilas edib b&ouml;y&uuml;k z©¡f©¡r qazand&yacute;rd&yacute;.
+1CH 11:15 Otuz ba©­&ccedil;&yacute; aras&yacute;ndan "&uuml;&ccedil; igid" qayaya, Davudun yan&yacute;na, Adullam ma©£aras&yacute;na enib g©¡ldi. Fili©­tlil©¡rin ordusu Refaim vadisind©¡ ordugah qurmu©­du.
+1CH 11:16 Bu zaman Davud qalada idi, Fili©­tlil©¡rin bir ke©­ik&ccedil;i d©¡st©¡si is©¡ Bet-Lexemd©¡ idi.
+1CH 11:17 Davud h©¡sr©¡t &ccedil;©¡k©¡r©¡k dedi: "Ka©­ ki biri Bet-Lexem darvazas&yacute;n&yacute;n yan&yacute;ndak&yacute; quyudan m©¡n©¡ i&ccedil;m©¡k &uuml;&ccedil;&uuml;n su g©¡tir©¡ydi!"
+1CH 11:18 Bu &uuml;&ccedil; n©¡f©¡r Fili©­tlil©¡rin ordugah&yacute;n&yacute; yararaq darvazan&yacute;n yan&yacute;nda olan Bet-Lexem quyusundan su &ccedil;©¡kdil©¡r v©¡ onu g&ouml;t&uuml;r&uuml;b Davuda g©¡tirdil©¡r. Lakin Davud suyu i&ccedil;m©¡k ist©¡m©¡di v©¡ R©¡bb©¡ t©¡qdim olaraq yer©¡ t&ouml;kd&uuml;.
+1CH 11:19 O dedi: "Allah&yacute;m bunu etm©¡kd©¡n m©¡ni uzaq el©¡sin. Bu adamlar&yacute;n qan&yacute;n&yacute; i&ccedil;©¡c©¡y©¡mmi? Ax&yacute; canlar&yacute;n&yacute; t©¡hl&uuml;k©¡y©¡ salaraq bu suyu g©¡tirdil©¡r". Buna g&ouml;r©¡ d©¡ bu suyu i&ccedil;m©¡k ist©¡m©¡di. Bunlar&yacute; "&uuml;&ccedil; igid" etmi©­di.
+1CH 11:20 Yoav&yacute;n qarda©­&yacute; Avi©­ay bu "&uuml;&ccedil; igid"in ba©­&ccedil;&yacute;s&yacute; idi. O, niz©¡sini qald&yacute;r&yacute;b &uuml;&ccedil; y&uuml;z n©¡f©¡ri q&yacute;rd&yacute;. O da "&uuml;&ccedil; igid" kimi ad qazanm&yacute;©­d&yacute;.
+1CH 11:21 ¨¡slind©¡ "&uuml;&ccedil; igid"d©¡n ikiqat art&yacute;q ©­&ouml;hr©¡ti var idi v©¡ onlara ba©­&ccedil;&yacute; oldu, lakin "&uuml;&ccedil; igid"in aras&yacute;nda deyildi.
+1CH 11:22 Yehoyada o©£lu Benaya da b&ouml;y&uuml;k i©­l©¡r g&ouml;rm&uuml;©­ igid adam idi. O, Qavseeld©¡n g©¡lmi©­di. Benaya iki Moavl&yacute; igidi &ouml;ld&uuml;rd&uuml;. O, qarl&yacute; g&uuml;nd©¡ &ccedil;uxura enib bir ©­ir &ouml;ld&uuml;rd&uuml;.
+1CH 11:23 O h©¡m d©¡ boyu be©­ qulac olan bir Misirlini &ouml;ld&uuml;rd&uuml;. Misirlinin ©¡lind©¡ toxucu d©¡zgah&yacute;n&yacute;n ©¡ri©­ taxtas&yacute; boyda niz©¡ var idi. Benaya onun &uuml;st&uuml;n©¡ d©¡y©¡n©¡kl©¡ getdi, niz©¡ni Misirlinin ©¡lind©¡n &ccedil;©¡kib ald&yacute; v©¡ onu &ouml;z niz©¡si il©¡ &ouml;ld&uuml;rd&uuml;.
+1CH 11:24 Bunlar&yacute; Yehoyada o©£lu Benaya etdi, buna g&ouml;r©¡ d©¡ onun "&uuml;&ccedil; igid" q©¡d©¡r ©­&ouml;hr©¡ti var idi.
+1CH 11:25 O,"otuz igid"d©¡n daha ©­&ouml;hr©¡tli idi, lakin "&uuml;&ccedil; igid" kimi deyildi. Davud onu &ouml;z ke©­ik&ccedil;il©¡rin©¡ ba©­&ccedil;&yacute; qoydu.
+1CH 11:26 Ordunun igid d&ouml;y&uuml;©­&ccedil;&uuml;l©¡ri bunlard&yacute;r: Yoav&yacute;n qarda©­&yacute; Asahel, Bet-Lexemli Dodo o©£lu Elxanan,
+1CH 11:27 Harorlu ¨­ammot, Pelonlu Xeles,
+1CH 11:28 Teqoal&yacute; &Yacute;qqe©­ o©£lu &Yacute;ra, Anatotlu Aviezer,
+1CH 11:29 Xu©­al&yacute; Sibbekay, Axoahl&yacute; &Yacute;lay,
+1CH 11:30 Netofal&yacute; Mahray, Netofal&yacute; Baana o©£lu Xeled,
+1CH 11:31 Binyamin &ouml;vladlar&yacute;ndan Giveal&yacute; Rivay o©£lu &Yacute;tay, Piratonlu Benaya,
+1CH 11:32 Qaa©­ vadisind©¡n olan Xuray, Araval&yacute; Aviel,
+1CH 11:33 Baxarumlu Azmavet, ¨­aalvonlu Elyaxba,
+1CH 11:34 Gizonlu Ha©­emin o©£ullar&yacute;, Hararl&yacute; ¨­age o©£lu Yonatan,
+1CH 11:35 Hararl&yacute; Sakar o©£lu Axiam, Ur o©£lu Elifal,
+1CH 11:36 Mekeral&yacute; Xefer, Pelonlu Axiya,
+1CH 11:37 Karmelli Xesro, Ezbay o©£lu Naaray,
+1CH 11:38 Natan&yacute;n qarda©­&yacute; Yoel, Haqri o©£lu Mivxar,
+1CH 11:39 Ammonlu Seleq, Seruya o©£lu Yoav&yacute;n silahdar&yacute; olan Berotlu Naxray,
+1CH 11:40 Yeterli &Yacute;ra, Yeterli Qarev,
+1CH 11:41 Xetli Uriya, Axlay o©£lu Zavad,
+1CH 11:42 Ruvenlil©¡rin ba©­&ccedil;&yacute;s&yacute; Ruvenli ¨­iza o©£lu Adina v©¡ onunla birg©¡ otuz n©¡f©¡r,
+1CH 11:43 Maaka o©£lu Xanan v©¡ Metenli Yeho©­afat,
+1CH 11:44 A©­teratl&yacute; Uzziya, Aroerli Xotam&yacute;n o©£ullar&yacute; ¨­ama v©¡ Yeiel,
+1CH 11:45 ¨­imri o©£lu Yediael v©¡ qarda©­&yacute; Tisli Yoxa,
+1CH 11:46 Maxavl&yacute; Eliel v©¡ Elnaam&yacute;n o©£ullar&yacute; Yerivay, Yo©­avya v©¡ Moavl&yacute; &Yacute;tma,
+1CH 11:47 Eliel, Oved v©¡ Mesoval&yacute; Yaasiel.
+1CH 12:01 Davud, Qi©­ o©£lu ¨­auldan gizl©¡n©¡n vaxt bir ne&ccedil;©¡ n©¡f©¡r Ziqlaqa, Davudun yan&yacute;na g©¡ldi. Onlar d&ouml;y&uuml;©­d©¡ ona k&ouml;m©¡k ed©¡n igidl©¡r aras&yacute;nda idi.
+1CH 12:02 Binyamin n©¡slind©¡n, ¨­aulun qohumlar&yacute;ndan olan bu adamlar yayla silahlan&yacute;b sa©£ v©¡ sol ©¡ll©¡ sapanddan da©­ atma©£&yacute; v©¡ yayla ox atma©£&yacute; bacar&yacute;rd&yacute;lar. Onlar&yacute;n adlar&yacute; bel©¡dir:
+1CH 12:03 onlar&yacute;n ba©­&ccedil;&yacute;s&yacute; olan Giveal&yacute; ¨­emaan&yacute;n o©£ullar&yacute;, Axiezer v©¡ Yoa©­, Azmavetin o©£ullar&yacute; Yeziel v©¡ Pelet, Beraka v©¡ Anatotlu Yehu,
+1CH 12:04 "otuz igid"d©¡n biri olan v©¡ onlara ba©­&ccedil;&yacute;l&yacute;q ed©¡n Giveonlu &Yacute;©­maya, Yeremya, Yaxaziel, Yoxanan, Gederal&yacute; Yozavad,
+1CH 12:05 Eluzay, Yerimot, Bealya, ¨­emarya, Xaruflu ¨­efatya,
+1CH 12:06 Qorah&yacute;n n©¡slind©¡n olan Elqana, &Yacute;©­©­iya, Azarel, Yoezer, Ya©­oveam,
+1CH 12:07 Gedorlu Yeroxam o©£ullar&yacute; Yoela v©¡ Zevadya.
+1CH 12:08 Qadl&yacute;lardan sip©¡r v©¡ niz©¡ i©­l©¡d©¡ bil©¡n, d&ouml;y&uuml;©­m©¡yi bacaran igidl©¡r Davudun t©¡r©¡fin©¡ ke&ccedil;dil©¡r v©¡ &ccedil;&ouml;ld©¡ki qalaya g©¡ldil©¡r. Onlar&yacute;n &uuml;zl©¡ri ©­ir &uuml;z&uuml; kimi idi v©¡ da©£lardak&yacute; ceyranlar kimi qa&ccedil;a bilirdil©¡r.
+1CH 12:09 Bu ba©­&ccedil;&yacute;lar&yacute;n adlar&yacute; bel©¡dir: Ezer, ikincisi Avdiya, &uuml;&ccedil;&uuml;nc&uuml;s&uuml; Eliav,
+1CH 12:10 d&ouml;rd&uuml;nc&uuml;s&uuml; Mi©­manna, be©­incisi Yeremya,
+1CH 12:11 alt&yacute;nc&yacute;s&yacute; Attay, yeddincisi Eliel,
+1CH 12:12 s©¡kkizincisi Yoxanan, doqquzuncusu Elzavad,
+1CH 12:13 onuncusu Yeremya, on birincisi Makbannay;
+1CH 12:14 bunlar Qadl&yacute;lardan olan qo©­un ba©­&ccedil;&yacute;lar&yacute; idi. ¨¡n z©¡ifi y&uuml;z adam&yacute;n, ©¡n g&uuml;cl&uuml;s&uuml; is©¡ min adam&yacute;n qaba©£&yacute;na &ccedil;&yacute;xa bil©¡rdi.
+1CH 12:15 Onlar birinci ayda &Yacute;ordan &ccedil;ay&yacute; b&uuml;t&uuml;n sahill©¡ri boyu da©­anda onu ke&ccedil;ib vadil©¡rd©¡ ya©­ayanlar&yacute;n ham&yacute;s&yacute;n&yacute; ©­©¡rq©¡ v©¡ q©¡rb©¡ t©¡r©¡f qovdular.
+1CH 12:16 Binyaminlil©¡rd©¡n v©¡ Y©¡hudal&yacute;lardan da Davudun yan&yacute;na, qalaya adamlar g©¡ldil©¡r.
+1CH 12:17 Davud onlar&yacute; qar©­&yacute;lama©£a &ccedil;&yacute;xd&yacute; v©¡ onlara dedi: "¨¡g©¡r m©¡n©¡ k&ouml;m©¡k &uuml;&ccedil;&uuml;n s&uuml;lhl©¡ g©¡lmisinizs©¡, g&ouml;z&uuml;m &uuml;st©¡ yeriniz var, ancaq zorak&yacute;l&yacute;q etm©¡diyim halda m©¡ni d&uuml;©­m©¡nl©¡rim©¡ t©¡slim etm©¡k &uuml;&ccedil;&uuml;n g©¡lmisinizs©¡, atalar&yacute;m&yacute;z&yacute;n Allah&yacute; bunu g&ouml;rs&uuml;n v©¡ h&ouml;km etsin".
+1CH 12:18 Ruh "otuz igid"in ba©­&ccedil;&yacute;s&yacute; Amasay&yacute;n &uuml;z©¡rin©¡ endi v©¡ o dedi: "Ey Davud, biz s©¡ninl©¡yik, Ey Yessey o©£lu, biz s©¡nin t©¡r©¡find©¡yik. S&uuml;lh, s&uuml;lh olsun s©¡n©¡ v©¡ s©¡n©¡ k&ouml;m©¡k ed©¡n©¡, &Ccedil;&uuml;nki Allah&yacute;n s©¡n©¡ k&ouml;m©¡k edir".Davud onlar&yacute; g&ouml;t&uuml;r&uuml;b d©¡st©¡ ba©­&ccedil;&yacute;lar&yacute; t©¡'yin etdi.
+1CH 12:19 Davud Fili©­tlil©¡rl©¡ birg©¡ m&uuml;harib©¡ etm©¡k &uuml;&ccedil;&uuml;n ¨­aulun &uuml;st&uuml;n©¡ g©¡l©¡nd©¡ Mena©­©­elil©¡rd©¡n d©¡ b©¡'zil©¡ri Davudun t©¡r©¡fin©¡ ke&ccedil;dil©¡r, ancaq Fili©­tlil©¡r©¡ k&ouml;m©¡k etm©¡dil©¡r. &Ccedil;&uuml;nki Fili©­tlil©¡rin a©£alar&yacute; m©¡sl©¡h©¡tl©¡©­ib "Davud bizim ba©­&yacute;m&yacute;z&yacute; verib a©£as&yacute; ¨­aulla bar&yacute;©­acaq" dedil©¡r v©¡ onu geri g&ouml;nd©¡rdil©¡r.
+1CH 12:20 Davud Ziqlaqa ged©¡rk©¡n onun t©¡r©¡fin©¡ ke&ccedil;©¡n Mena©­©­elil©¡r bunlard&yacute;r: Adnah, Yozavad, Yediael, Mikael, Yozavad, Elihu v©¡ Silletay; onlar&yacute;n ham&yacute;s&yacute; Mena©­©­elil©¡r aras&yacute;nda minba©­&yacute; idil©¡r.
+1CH 12:21 Onlar quldur d©¡st©¡sin©¡ qar©­&yacute; d&ouml;y&uuml;©­d©¡ Davuda k&ouml;m©¡k etdil©¡r, &ccedil;&uuml;nki onlar&yacute;n ham&yacute;s&yacute; igid adamlar idi. Sonra onlar qo©­un ba©­&ccedil;&yacute;lar&yacute; oldular.
+1CH 12:22 Bel©¡c©¡ g&uuml;nd©¡n-g&uuml;n©¡ Davuda k&ouml;m©¡k etm©¡k &uuml;&ccedil;&uuml;n onun yan&yacute;na d&ouml;y&uuml;©­&ccedil;&uuml;l©¡r g©¡lirdi v©¡ onun ordusu Allah ordusu q©¡d©¡r b&ouml;y&uuml;k oldu.
+1CH 12:23 R©¡bbin s&ouml;z&uuml;n©¡ g&ouml;r©¡ ¨­aulun pad©­ahl&yacute;©£&yacute;n&yacute; Davuda verm©¡k &uuml;&ccedil;&uuml;n onun yan&yacute;na, Xevrona g©¡l©¡n silahlanm&yacute;©­ d&ouml;y&uuml;©­&ccedil;&uuml;l©¡rin say&yacute; bel©¡dir:
+1CH 12:24 Y©¡hudal&yacute;lardan alt&yacute; min s©¡kkiz y&uuml;z n©¡f©¡r sip©¡r v©¡ niz©¡ il©¡ silahlanm&yacute;©­ ©¡sg©¡r;
+1CH 12:25 ¨­imeonlulardan d&ouml;y&uuml;©­ &uuml;&ccedil;&uuml;n yeddi min y&uuml;z n©¡f©¡r igid d&ouml;y&uuml;©­&ccedil;&uuml;;
+1CH 12:26 Levilil©¡rd©¡n d&ouml;rd min alt&yacute; y&uuml;z n©¡f©¡r;
+1CH 12:27 Harun evinin r©¡hb©¡ri Yehoyada v©¡ onunla birg©¡ &uuml;&ccedil; min yeddi y&uuml;z n©¡f©¡r;
+1CH 12:28 g©¡nc v©¡ igid bir d&ouml;y&uuml;©­&ccedil;&uuml; olan Sadoq v©¡ onun n©¡slind©¡n olan iyirmi iki ba©­&ccedil;&yacute;;
+1CH 12:29 ¨­aulun qohumlar&yacute; olan Binyaminlil©¡rin ©¡ks©¡riyy©¡ti o vaxta q©¡d©¡r ¨­aul s&uuml;lal©¡sin©¡ sadiq qald&yacute;©£&yacute; &uuml;&ccedil;&uuml;n onlardan yaln&yacute;z &uuml;&ccedil; min n©¡f©¡r;
+1CH 12:30 Efrayimlil©¡rd©¡n iyirmi min s©¡kkiz y&uuml;z n©¡f©¡r igid v©¡ &ouml;z n©¡sill©¡rinin adl&yacute;-sanl&yacute; adamlar&yacute;;
+1CH 12:31 Mena©­©­e q©¡bil©¡sinin yar&yacute;s&yacute;n&yacute;n aras&yacute;ndan g©¡lib Davudu pad©­ah etm©¡k &uuml;&ccedil;&uuml;n t©¡'yin olunmu©­ on s©¡kkiz min n©¡f©¡r;
+1CH 12:32 &Yacute;ssakarl&yacute;lardan d&ouml;vr&uuml;n v©¡ziyy©¡tin©¡ g&ouml;r©¡ &Yacute;srail©¡ n©¡ etm©¡k laz&yacute;m g©¡ldiyini bil©¡n adamlar &#8211; iki y&uuml;z n©¡f©¡r ba©­&ccedil;&yacute; v©¡ onlar&yacute;n ©¡mri alt&yacute;nda olan b&uuml;t&uuml;n qohumlar&yacute;;
+1CH 12:33 Zevulunlulardan d&ouml;y&uuml;©­m©¡yi bacaran v©¡ b&uuml;t&uuml;n silahlarla d&ouml;y&uuml;©­ nizam&yacute;n&yacute; qura bil©¡n v©¡ sidq &uuml;r©¡kd©¡n k&ouml;m©¡k ed©¡n ©¡lli min n©¡f©¡r;
+1CH 12:34 Naftalilil©¡rd©¡n min ba©­&ccedil;&yacute; v©¡ onlarla birg©¡ sip©¡r v©¡ niz©¡si olan otuz yeddi min n©¡f©¡r;
+1CH 12:35 Danl&yacute;lardan d&ouml;y&uuml;©­ nizam&yacute;n&yacute; qura bil©¡n iyirmi s©¡kkiz min alt&yacute; y&uuml;z n©¡f©¡r;
+1CH 12:36 A©­erlil©¡rd©¡n d&ouml;y&uuml;©­m©¡yi bacaran v©¡ d&ouml;y&uuml;©­ nizam&yacute;n&yacute; qura bil©¡n q&yacute;rx min n©¡f©¡r;
+1CH 12:37 &Yacute;ordan &ccedil;ay&yacute;n&yacute;n o tay&yacute;nda ya©­ayan Ruvenlil©¡rd©¡n, Qadl&yacute;lardan v©¡ Mena©­©­e q©¡bil©¡sinin yar&yacute;s&yacute;ndan d&ouml;y&uuml;©­ &uuml;&ccedil;&uuml;n h©¡r c&uuml;r silah&yacute; olan y&uuml;z iyirmi min n©¡f©¡r.
+1CH 12:38 D&ouml;y&uuml;©­m©¡yi bacaran bu k&ouml;n&uuml;ll&uuml; d&ouml;y&uuml;©­&ccedil;&uuml;l©¡rin ham&yacute;s&yacute; Davudu b&uuml;t&uuml;n &Yacute;srail &uuml;z©¡rind©¡ pad©­ah etm©¡k &uuml;&ccedil;&uuml;n Xevrona g©¡ldi. &Yacute;sraillil©¡rin qalan hiss©¡si d©¡ Davudu yekdillikl©¡ pad©­ah etm©¡k niyy©¡tind©¡ idi.
+1CH 12:39 D&ouml;y&uuml;©­&ccedil;&uuml;l©¡r orada &uuml;&ccedil; g&uuml;n Davudla birg©¡ qald&yacute;lar v©¡ yeyib-i&ccedil;dil©¡r, &ccedil;&uuml;nki qohumlar&yacute; onlar &uuml;&ccedil;&uuml;n haz&yacute;rl&yacute;q g&ouml;rm&uuml;©­d&uuml;.
+1CH 12:40 Yax&yacute;n adamlar&yacute; da &Yacute;ssakara, Zevuluna v©¡ Naftaliy©¡ q©¡d©¡r uzaqda ya©­ayanlar da onlara e©­©­©¡kl©¡r, d©¡v©¡l©¡r, qat&yacute;rlar v©¡ &ouml;k&uuml;zl©¡r &uuml;st&uuml;nd©¡ ©¡rzaq -- yax©­&yacute; un, s&yacute;x&yacute;lm&yacute;©­ ©¡ncir, ki©­mi©­, ©­©¡rab, ya©£, mal-qara v©¡ qoyun-ke&ccedil;i g©¡tirmi©­dil©¡r. O zaman &Yacute;sraild©¡ ©­adl&yacute;q idi.
+1CH 13:01 Davud minba©­&yacute;lar, y&uuml;zba©­&yacute;lar v©¡ b&uuml;t&uuml;n ba©­&ccedil;&yacute;larla m©¡sl©¡h©¡tl©¡©­di.
+1CH 13:02 O b&uuml;t&uuml;n &Yacute;srail camaat&yacute;na dedi: "¨¡g©¡r bu i©­ siz©¡ xo©­ g©¡ls©¡ v©¡ Allah&yacute;m&yacute;z R©¡bbin irad©¡si il©¡ olsa, &Yacute;srailin h©¡r t©¡r©¡find©¡ ya©­ayan soyda©­lar&yacute;m&yacute;za, onlarla birg©¡ otla©£&yacute; olan ©­©¡h©¡rl©¡rd©¡ ya©­ayan kahinl©¡r©¡ v©¡ Levilil©¡r©¡ x©¡b©¡r g&ouml;nd©¡r©¡k ki, bizim yan&yacute;m&yacute;za toplans&yacute;nlar.
+1CH 13:03 Sonra Allah&yacute;m&yacute;z&yacute;n sand&yacute;©£&yacute;n&yacute; yan&yacute;m&yacute;za qaytaraq, ax&yacute; ¨­aulun d&ouml;vr&uuml;nd©¡ biz ona m©¡h©¡l qoymurduq".
+1CH 13:04 B&uuml;t&uuml;n camaat "bel©¡ ed©¡k" dedi, &ccedil;&uuml;nki b&uuml;t&uuml;n xalq&yacute;n n©¡z©¡rind©¡ bu i©­ do©£ru idi.
+1CH 13:05 Davud Allah&yacute;n sand&yacute;©£&yacute;n&yacute; Qiryat-Yearimd©¡n g©¡tirm©¡k &uuml;&ccedil;&uuml;n Misird©¡ki ¨­ixor &ccedil;ay&yacute;ndan Xamat ke&ccedil;idin©¡ q©¡d©¡r uzanan torpaqda ya©­ayan b&uuml;t&uuml;n &Yacute;sraillil©¡ri toplad&yacute;.
+1CH 13:06 Davud b&uuml;t&uuml;n &Yacute;sraillil©¡rl©¡ birg©¡ "keruvlar &uuml;z©¡rind©¡ taxt quran R©¡bb" &ccedil;a©£&yacute;r&yacute;lan Allah&yacute;n sand&yacute;©£&yacute;n&yacute; Y©¡hudaya m©¡xsus olan Baalatdan, y©¡'ni Qiryat-Yearimd©¡n &ccedil;&yacute;xartmaq &uuml;&ccedil;&uuml;n oraya getdi.
+1CH 13:07 Allah&yacute;n sand&yacute;©£&yacute;n&yacute; bir t©¡z©¡ arabaya qoyub Avinadav&yacute;n evind©¡n apard&yacute;lar. Araban&yacute; Uzza v©¡ Axyo s&uuml;r&uuml;rd&uuml;.
+1CH 13:08 Davud v©¡ b&uuml;t&uuml;n &Yacute;sraillil©¡r Allah&yacute;n &ouml;n&uuml;nd©¡ h©¡v©¡sl©¡ ilahil©¡r oxuyaraq liralarla, &ccedil;©¡ngl©¡rl©¡, d©¡fl©¡rl©¡, sincl©¡rl©¡ v©¡ k©¡r©¡naylarla &ccedil;al&yacute;b oynay&yacute;rd&yacute;lar.
+1CH 13:09 Kidonun x&yacute;rman yerind©¡n ke&ccedil;©¡nd©¡ &ouml;k&uuml;zl©¡r b&uuml;dr©¡di. Buna g&ouml;r©¡ d©¡ Uzza ©¡l uzad&yacute;b sand&yacute;©£&yacute; tutdu.
+1CH 13:10 Uzza ©¡lini uzadaraq sand&yacute;©£a toxundu©£u &uuml;&ccedil;&uuml;n R©¡bb q©¡z©¡bl©¡nib onu vurdu. Bel©¡c©¡ Uzza orada Allah&yacute;n &ouml;n&uuml;nd©¡ &ouml;ld&uuml;.
+1CH 13:11 R©¡bb Uzzan&yacute; c©¡zaland&yacute;rd&yacute;©£&yacute; &uuml;&ccedil;&uuml;n Davud dilxor oldu, o yer©¡ bu g&uuml;n©¡ q©¡d©¡r Peres-Uzza deyilir.
+1CH 13:12 H©¡min g&uuml;n Davud Allahdan qorxub dedi: "Allah&yacute;n sand&yacute;©£&yacute;n&yacute; nec©¡ yan&yacute;ma g©¡tir©¡ bil©¡r©¡m?"
+1CH 13:13 Buna g&ouml;r©¡ d©¡ Davud sand&yacute;©£&yacute; yan&yacute;na, Davudun ©­©¡h©¡rin©¡ g©¡tirm©¡di, onu yolundan d&ouml;nd©¡rib Qatl&yacute; Oved-Edomun evin©¡ qoydu.
+1CH 13:14 Allah&yacute;n sand&yacute;©£&yacute; &uuml;&ccedil; ay Oved-Edomun ail©¡sind©¡ onun evind©¡kil©¡rl©¡ birg©¡ qald&yacute;. R©¡bb Oved-Edomun ail©¡sin©¡ v©¡ ona m©¡xsus h©¡r ©­ey©¡ b©¡r©¡k©¡t verdi.
+1CH 14:01 Sur pad©­ah&yacute; Xiram Davudun yan&yacute;na qasidl©¡r v©¡ ona saray tikm©¡k &uuml;&ccedil;&uuml;n sidr a©£aclar&yacute;, b©¡nnalar v©¡ d&uuml;lg©¡rl©¡r g&ouml;nd©¡rdi.
+1CH 14:02 Onda Davud ba©­a d&uuml;©­d&uuml; ki, R©¡bb onu &Yacute;srail &uuml;z©¡rind©¡ pad©­ah kimi m&ouml;hk©¡ml©¡ndirmi©­ v©¡ xalq&yacute; &Yacute;srailin xatirin©¡ onun pad©­ahl&yacute;©£&yacute;n&yacute; y&uuml;ks©¡ltmi©­di.
+1CH 14:03 Davud Yerus©¡limd©¡ ba©­qa arvadlar ald&yacute;, yen©¡ o©£ullar v©¡ q&yacute;zlar atas&yacute; oldu.
+1CH 14:04 Onun Yerus©¡limd©¡ do©£ulan o©£ullar&yacute;n&yacute;n adlar&yacute; bel©¡dir: ¨­ammua, ¨­ovav, Natan, S&uuml;leyman,
+1CH 14:05 &Yacute;vxar, Eli©­ua, Elpelet,
+1CH 14:06 Noqah, Nefeq, Yafia,
+1CH 14:07 Eli©­ama, Beelyada v©¡ Elifelet.
+1CH 14:08 Fili©­tlil©¡r e©­itdil©¡r ki, Davud b&uuml;t&uuml;n &Yacute;srail &uuml;z©¡rind©¡ pad©­ah olmaq &uuml;&ccedil;&uuml;n m©¡sh edilmi©­dir. Onda ham&yacute;s&yacute; Davudu axtarma©£a &ccedil;&yacute;xd&yacute;. Davud bunu e©­idib onlarla qar©­&yacute;la©­ma©£a &ccedil;&yacute;xd&yacute;.
+1CH 14:09 Fili©­tlil©¡r g©¡lib Refaim vadisini talay&yacute;rd&yacute;lar.
+1CH 14:10 Davud Allahdan soru©­du: "Fili©­tlil©¡rin qar©­&yacute;s&yacute;na &ccedil;&yacute;x&yacute;mm&yacute;? Onlar&yacute; m©¡n©¡ t©¡slim ed©¡c©¡ks©¡nmi?" R©¡bb ona cavab verdi: "&Ccedil;&yacute;x, onlar&yacute; s©¡n©¡ t©¡slim ed©¡c©¡y©¡m".
+1CH 14:11 Davudla adamlar&yacute; Baal-Perasim©¡ &ccedil;&yacute;xd&yacute;lar v©¡ Davud Fili©­tlil©¡ri orada q&yacute;rd&yacute;. Davud dedi: "Sell©¡r b©¡ndl©¡ri da©£&yacute;td&yacute;©£&yacute; kimi Allah da m©¡nim ©¡liml©¡ d&uuml;©­m©¡nl©¡rimi da©£&yacute;td&yacute;". Buna g&ouml;r©¡ d©¡ o yerin ad&yacute;n&yacute; Baal-Perasim qoydular.
+1CH 14:12 Fili©­tlil©¡r qa&ccedil;anda &ouml;z allahlar&yacute;n&yacute;n b&uuml;tl©¡rini orada qoydular. Davudun ©¡mri il©¡ bunlar odda yand&yacute;r&yacute;ld&yacute;.
+1CH 14:13 Fili©­tlil©¡r yen©¡ o vadini talad&yacute;lar.
+1CH 14:14 Davud yen©¡ Allahdan soru©­du v©¡ Allah ona dedi: "Onlar&yacute;n arxas&yacute;nca &ccedil;&yacute;xma, onlar&yacute;n ©¡traf&yacute;na dolan&yacute;b balzam a©£aclar&yacute; t©¡r©¡fd©¡n onlara qar©­&yacute; g©¡l.
+1CH 14:15 Balzam a©£aclar&yacute;n&yacute;n ba©­&yacute;ndan add&yacute;m s©¡sl©¡ri e©­id©¡nd©¡ d&ouml;y&uuml;©­©¡ &ccedil;&yacute;x, &ccedil;&uuml;nki o zaman Allah s©¡nin qar©­&yacute;nca Fili©­tlil©¡rin ordusunu m©¡©£lub etm©¡k &uuml;&ccedil;&uuml;n &ccedil;&yacute;xacaq".
+1CH 14:16 Davud Allah&yacute;n ona buyurdu©£u kimi etdi v©¡ onlar Giveondan Gezer©¡ q©¡d©¡r Fili©­tlil©¡rin ordusunu q&yacute;rd&yacute;lar.
+1CH 14:17 Davudun ©­&ouml;hr©¡ti b&uuml;t&uuml;n &ouml;lk©¡l©¡r©¡ yay&yacute;ld&yacute; v©¡ R©¡bb onun qorxusunu b&uuml;t&uuml;n mill©¡tl©¡rin &uuml;r©¡yin©¡ sald&yacute;.
+1CH 15:01 Davud &ouml;z&uuml; &uuml;&ccedil;&uuml;n Davudun ©­©¡h©¡rind©¡ evl©¡r tikdi v©¡ Allah&yacute;n sand&yacute;©£&yacute; &uuml;&ccedil;&uuml;n d©¡ yer haz&yacute;rlay&yacute;b &ccedil;ad&yacute;r qurdu.
+1CH 15:02 Onda Davud dedi: "Levilil©¡rd©¡n ba©­qa he&ccedil; k©¡s Allah&yacute;n sand&yacute;©£&yacute;n&yacute; da©­&yacute;ya bilm©¡z, &ccedil;&uuml;nki R©¡bbin sand&yacute;©£&yacute;n&yacute; da©­&yacute;maq v©¡ Ona ©¡b©¡di olaraq xidm©¡t etm©¡k &uuml;&ccedil;&uuml;n R©¡bb onlar&yacute; se&ccedil;di".
+1CH 15:03 Davud R©¡bbin sand&yacute;©£&yacute;n&yacute; onun &uuml;&ccedil;&uuml;n haz&yacute;rlad&yacute;©£&yacute; yer©¡ &ccedil;&yacute;xarmaq &uuml;&ccedil;&uuml;n b&uuml;t&uuml;n &Yacute;sraillil©¡ri Yerus©¡lim©¡ y&yacute;©£d&yacute;.
+1CH 15:04 Davud Harunun n©¡slind©¡n olan adamlar&yacute; v©¡ Levilil©¡ri toplad&yacute;:
+1CH 15:05 Qohat n©¡slind©¡n ba©­&ccedil;&yacute; Uriel v©¡ onun y&uuml;z iyirmi n©¡f©¡r qohumu;
+1CH 15:06 Merarinin n©¡slind©¡n ba©­&ccedil;&yacute; Asaya v©¡ onun iki y&uuml;z iyirmi n©¡f©¡r qohumu;
+1CH 15:07 Ger©­on n©¡slind©¡n ba©­&ccedil;&yacute; Yoel v©¡ onun y&uuml;z otuz n©¡f©¡r n©¡f©¡r qohumu;
+1CH 15:08 Elisafan n©¡slind©¡n ba©­&ccedil;&yacute; ¨­emaya v©¡ onun iki y&uuml;z n©¡f©¡r qohumu;
+1CH 15:09 Xevron n©¡slind©¡n ba©­&ccedil;&yacute; Eliel v©¡ onun s©¡ks©¡n n©¡f©¡r qohumu;
+1CH 15:10 Uzziel n©¡slind©¡n ba©­&ccedil;&yacute; Amminadav v©¡ onun y&uuml;z on iki n©¡f©¡r qohumu.
+1CH 15:11 Davud kahin olan Sadoqu v©¡ Evyatar&yacute;, Levili olan Urieli, Asayan&yacute;, Yoeli, ¨­emayan&yacute;, Elieli v©¡ Amminadav&yacute; &ccedil;a©£&yacute;r&yacute;b
+1CH 15:12 onlara dedi: "Siz Levilil©¡r aras&yacute;nda n©¡sil ba©­&ccedil;&yacute;lar&yacute;s&yacute;n&yacute;z. Siz v©¡ qohumlar&yacute;n&yacute;z &ouml;z&uuml;n&uuml;z&uuml; t©¡qdis edin v©¡ &Yacute;srailin Allah&yacute; R©¡bbin sand&yacute;©£&yacute;n&yacute; onun &uuml;&ccedil;&uuml;n haz&yacute;rlad&yacute;©£&yacute;m yer©¡ &ccedil;&yacute;xar&yacute;n.
+1CH 15:13 &Ccedil;&uuml;nki ke&ccedil;©¡n d©¡f©¡ siz onu da©­&yacute;mad&yacute;©£&yacute;n&yacute;za v©¡ laz&yacute;m oldu©£u kimi Allah&yacute;m&yacute;z R©¡bbi axtarmad&yacute;©£&yacute;m&yacute;za g&ouml;r©¡ O bizi c©¡zaland&yacute;rd&yacute;".
+1CH 15:14 &Yacute;srailin Allah&yacute; R©¡bbin sand&yacute;©£&yacute;n&yacute; &ccedil;&yacute;xarmaq &uuml;&ccedil;&uuml;n kahinl©¡rl©¡ Levilil©¡r &ouml;zl©¡rini t©¡qdis etdil©¡r.
+1CH 15:15 R©¡bbin s&ouml;z&uuml;n©¡ g&ouml;r©¡, Musan&yacute;n ©¡mr etdiyi kimi Levilil©¡r Allah&yacute;n sand&yacute;©£&yacute;n&yacute;n ©­&uuml;v&uuml;ll©¡rini &ccedil;iyinl©¡rin©¡ qoyub onu da©­&yacute;d&yacute;lar.
+1CH 15:16 Davud Levilil©¡rin ba©­&ccedil;&yacute;lar&yacute;na ©¡mr etdi ki, ©­adl&yacute;q etm©¡k &uuml;&ccedil;&uuml;n &ouml;z qohumlar&yacute; aras&yacute;ndan musiqi al©¡tl©¡rind©¡ -- &ccedil;©¡ngl©¡rd©¡, liralarda v©¡ sincl©¡rd©¡ &ccedil;al&yacute;b oxuyan ilahi&ccedil;il©¡r t©¡'yin etsinl©¡r.
+1CH 15:17 Levilil©¡r bu adamlar&yacute; t©¡'yin etdil©¡r: Yoel o©£lu Heman, onun qohumlar&yacute;ndan Berekya o©£lu As©¡f -- qohumlar&yacute; Merari n©¡slind©¡n Qu©­aya o©£lu Etan,
+1CH 15:18 onlar&yacute;n k&ouml;m©¡k&ccedil;isi olan Z©¡k©¡riyy©¡, Ben, Yaaziel, ¨­emiramot, Yexiel, Unni, Eliav, Benaya, Maaseya, Mattitya, Elifelehu, Miqneya, qap&yacute;&ccedil;&yacute;lar Oved-Edom v©¡ Yeiel.
+1CH 15:19 &Yacute;lahi&ccedil;il©¡r Heman, As©¡f v©¡ Etan y&uuml;ks©¡k s©¡sli tunc sincl©¡r,
+1CH 15:20 Z©¡k©¡riyy©¡, Aziel, ¨­emiramot, Yexiel, Unni, Eliav, Maaseya, Benaya Alamot ah©¡ngi &uuml;zr©¡ &ccedil;©¡ngl©¡r,
+1CH 15:21 Mattitya, Elifelehu, Miqneya, Oved-Edom, Yeiel v©¡ Azazya ¨­eminit ah©¡ngi &uuml;zr©¡ lira &ccedil;almal&yacute; idil©¡r.
+1CH 15:22 Levilil©¡rin r©¡hb©¡ri Kenanya musiqiy©¡ r©¡hb©¡rlik edirdi, &ccedil;&uuml;nki onun bu i©­d©¡ bacar&yacute;©£&yacute; var idi;
+1CH 15:23 Berekya v©¡ Elqana sand&yacute;©£&yacute;n yan&yacute;nda qap&yacute;&ccedil;&yacute; idil©¡r;
+1CH 15:24 kahinl©¡r ¨­evanya, Yeho©­afat, Netanel, Amasay, Z©¡k©¡riyy©¡, Benaya v©¡ Eliezer Allah&yacute;n sand&yacute;©£&yacute; &ouml;n&uuml;nd©¡ k©¡r©¡nay &ccedil;al&yacute;rd&yacute;lar; Oved-Edom v©¡ Yexiya sand&yacute;©£&yacute;n yan&yacute;nda qap&yacute;&ccedil;&yacute; idil©¡r.
+1CH 15:25 Davud, &Yacute;srail a©£saqqallar&yacute; v©¡ minba©­&yacute;lar ©­adl&yacute;q etm©¡kl©¡ R©¡bbin ¨¡hd sand&yacute;©£&yacute;n&yacute; Oved-Edomun evind©¡n g©¡tirm©¡y©¡ getdil©¡r.
+1CH 15:26 R©¡bbin ¨¡hd sand&yacute;©£&yacute;n&yacute; da©­&yacute;yan Levilil©¡r yeddi bu©£a v©¡ yeddi qo&ccedil; qurban k©¡sdil©¡r, &ccedil;&uuml;nki Allah onlara k&ouml;m©¡k edirdi.
+1CH 15:27 Davud inc©¡ k©¡tandan c&uuml;bb©¡ geyinmi©­di, sand&yacute;©£&yacute; da©­&yacute;yan b&uuml;t&uuml;n Levilil©¡r, ilahi&ccedil;il©¡r v©¡ ilahi&ccedil;il©¡rin r©¡hb©¡ri olan Kenanya da bel©¡ geyinmi©­di. Davudun ©¡ynind©¡ k©¡tan efod da var idi.
+1CH 15:28 B&uuml;t&uuml;n &Yacute;sraillil©¡r s©¡s-k&uuml;yl©¡ ©­eypur, k©¡r©¡nay, sinc &ccedil;alaraq &ccedil;©¡ngl©¡rin v©¡ liralar&yacute;n y&uuml;ks©¡k s©¡si alt&yacute;nda R©¡bbin ¨¡hd sand&yacute;©£&yacute;n&yacute; &ccedil;&yacute;xartd&yacute;lar.
+1CH 15:29 R©¡bbin ¨¡hd sand&yacute;©£&yacute; Davudun ©­©¡h©¡rin©¡ g©¡tiril©¡nd©¡ ¨­aulun q&yacute;z&yacute; Mikal p©¡nc©¡r©¡d©¡n baxd&yacute;, pad©­ah Davudu tullan&yacute;b r©¡qs ed©¡n g&ouml;rd&uuml; v©¡ &uuml;r©¡yind©¡ ona kinay©¡ etdi.
+1CH 16:01 Allah&yacute;n sand&yacute;©£&yacute;n&yacute; g©¡tirib onun &uuml;&ccedil;&uuml;n Davudun qurdu©£u &ccedil;ad&yacute;r&yacute;n ortas&yacute;na qoydular. Allah&yacute;n &ouml;n&uuml;nd©¡ yand&yacute;rma v©¡ &uuml;nsiyy©¡t qurbanlar&yacute; t©¡qdim etdil©¡r.
+1CH 16:02 Davud yand&yacute;rma v©¡ &uuml;nsiyy©¡t qurbanlar&yacute;n&yacute; t©¡qdim edib qurtarandan sonra R©¡bbin ad&yacute; il©¡ xalqa xeyir-dua verdi.
+1CH 16:03 O b&uuml;t&uuml;n &Yacute;sraillil©¡r©¡ -- ki©­il©¡rin v©¡ qad&yacute;nlar&yacute;n h©¡r birin©¡ bir k&ouml;mb©¡ &ccedil;&ouml;r©¡k, bir par&ccedil;a ©¡t v©¡ bir &uuml;z&uuml;m lava©­anas&yacute; paylad&yacute;.
+1CH 16:04 Davud &Yacute;srailin Allah&yacute; R©¡bbi &ccedil;a©£&yacute;r&yacute;b Ona ©­&uuml;k&uuml;r v©¡ h©¡md etm©¡k &uuml;&ccedil;&uuml;n Levilil©¡rd©¡n xidm©¡t ed©¡n bu adamlar&yacute; R©¡bbin sand&yacute;©£&yacute; &ouml;n&uuml;n©¡ qoydu.
+1CH 16:05 Ba©­&ccedil;&yacute; As©¡f, onun k&ouml;m©¡k&ccedil;isi Z©¡k©¡riyy©¡, &ccedil;©¡ng v©¡ lira &ccedil;alan Yeiel, ¨­emiramot, Yexiel, Mattitya, Eliav, Benaya, Oved-Edom v©¡ Yeiel, sincl©¡ri y&uuml;ks©¡k s©¡sl©¡ &ccedil;alan As©¡f;
+1CH 16:06 Allah&yacute;n ¨¡hd sand&yacute;©£&yacute; &ouml;n&uuml;nd©¡ h©¡mi©­©¡ k©¡r©¡naylar &ccedil;alan kahinl©¡r Benaya v©¡ Yaxaziel.
+1CH 16:07 O g&uuml;n Davud ilk d©¡f©¡ olaraq R©¡bb©¡ ©­&uuml;k&uuml;r etm©¡k i©­ini As©¡fl©¡ yolda©­lar&yacute;na tap©­&yacute;rd&yacute;.
+1CH 16:08 "R©¡bb©¡ ©­&uuml;k&uuml;r edin, ismini s©¡sl©¡yin, ¨¡m©¡ll©¡rini xalqlar aras&yacute;nda elan edin!
+1CH 16:09 Onu ilahil©¡rl©¡ t©¡r©¡nn&uuml;m edin, B&uuml;t&uuml;n xariq©¡l©¡rini b©¡yan edin!
+1CH 16:10 Onun m&uuml;q©¡dd©¡s ad&yacute; il©¡ f©¡xr edin, Ey R©¡bbi axtaranlar, &uuml;r©¡kl©¡riniz qoy sevinsin!
+1CH 16:11 R©¡bbi, Onun q&uuml;vv©¡tini aray&yacute;n, Daim h&uuml;zurunu axtar&yacute;n.
+1CH 16:12 Etdiyi xariq©¡l©¡ri, M&ouml;'c&uuml;z©¡l©¡ri, dilind©¡n &ccedil;&yacute;xan h&ouml;kml©¡ri xat&yacute;rlay&yacute;n,
+1CH 16:13 Ey Onun qulu &Yacute;srail n©¡sli, Ey Yaqub &ouml;vladlar&yacute;, ey Onun se&ccedil;dikl©¡ri!
+1CH 16:14 Allah&yacute;m&yacute;z R©¡bb Odur, H&ouml;km&uuml; b&uuml;t&uuml;n yer &uuml;z©¡rind©¡dir.
+1CH 16:15 ¨¡b©¡di olaraq -- min n©¡sl©¡ q©¡d©¡r ©¡hdini, ¨¡mr etdiyi s&ouml;z&uuml;,
+1CH 16:16 &Yacute;brahiml©¡ k©¡sdiyi ©¡hdini, &Yacute;shaqa and i&ccedil;©¡r©¡k verdiyi v©¡'dini unutmaz.
+1CH 16:17 Bunu qayda kimi Yaqub &uuml;&ccedil;&uuml;n t©¡sdiq etdi, Bu ©¡b©¡di ©¡hdi &Yacute;srail &uuml;&ccedil;&uuml;n etdi,
+1CH 16:18 Dedi: <<&Ouml;vladlar&yacute;n&yacute;n pay&yacute;na d&uuml;©­©¡n m&uuml;lk kimi K©¡n'an torpa©£&yacute;n&yacute; s©¡n©¡ ver©¡c©¡y©¡m>>.
+1CH 16:19 O zaman onlar sayca az idil©¡r, &Ouml;lk©¡d©¡ azsayl&yacute; q©¡rib idil©¡r.
+1CH 16:20 &Ouml;lk©¡d©¡n &ouml;lk©¡y©¡, M©¡ml©¡k©¡td©¡n m©¡ml©¡k©¡t©¡ k&ouml;&ccedil;©¡rdil©¡r.
+1CH 16:21 R©¡bb he&ccedil; kimi onlara ©¡zab verm©¡y©¡ qoymad&yacute;, Onlara g&ouml;r©¡ pad©­ahlar&yacute; t©¡nbeh etdi.
+1CH 16:22 Dedi: <<M©¡sh el©¡dikl©¡rim©¡ d©¡ym©¡yin, Pey©£©¡mb©¡rl©¡rim©¡ pislik etm©¡yin>>.
+1CH 16:23 Ey b&uuml;t&uuml;n d&uuml;nya, R©¡bb©¡ ilahi oxuyun, Xilaskar oldu©£unu g&uuml;nd©¡n-g&uuml;n©¡ m&uuml;jd©¡l©¡yin.
+1CH 16:24 Ehti©­am&yacute;n&yacute; mill©¡tl©¡r©¡ elan edin, Xariq©¡l©¡rini b&uuml;t&uuml;n xalqlara b©¡yan edin!
+1CH 16:25 Ax&yacute; R©¡bb ©¡z©¡m©¡tlidir, bol h©¡md©¡ layiqdir, O b&uuml;t&uuml;n allahlardan daha z©¡hmlidir.
+1CH 16:26 B&uuml;t&uuml;n &ouml;zg©¡ xalqlar&yacute;n allahlar&yacute; b&uuml;tl©¡rdir, Lakin g&ouml;yl©¡ri yaradan R©¡bdir.
+1CH 16:27 Ehti©­am v©¡ ©¡z©¡m©¡t h&uuml;zurunda olar, Sevincl©¡ q&uuml;dr©¡t Onun yerind©¡dir.
+1CH 16:28 Ey xalqlar&yacute;n tayfalar&yacute;, R©¡bb©¡ verin, &Yacute;zz©¡ti, q&uuml;dr©¡ti R©¡bb©¡ verin,
+1CH 16:29 Ad&yacute;na layiq izz©¡ti R©¡bb©¡ verin, H&uuml;zuruna girib t©¡qdiml©¡r verin. M&uuml;q©¡dd©¡slik zin©¡ti il©¡ R©¡bb©¡ s©¡cd©¡ edin.
+1CH 16:30 Ey b&uuml;t&uuml;n d&uuml;nya, Onun h&uuml;zurunda l©¡rz©¡y©¡ g©¡lin! O, d&uuml;nyan&yacute; sars&yacute;lmaz v©¡ m&ouml;hk©¡m qurub,
+1CH 16:31 G&ouml;yl©¡r sevinsin, yer &uuml;z&uuml; ©­ad olsun! Mill©¡tl©¡r©¡ bel©¡ e'lan edin: <<R©¡bb h&ouml;kmranl&yacute;q edir>>.
+1CH 16:32 D©¡nizin v©¡ d©¡nizd©¡ki canl&yacute;lar&yacute;n s©¡si ucals&yacute;n, &Ccedil;&ouml;ll©¡r v©¡ &ccedil;&ouml;ld©¡ ya©­ayanlar f©¡r©¡hl©¡nsin,
+1CH 16:33 Me©­©¡d©¡ki b&uuml;t&uuml;n a©£aclar m©¡dh s&ouml;yl©¡sin Qoy R©¡bbin h&uuml;zurunda! O, d&uuml;nyan&yacute;n h&ouml;km&uuml;n&uuml; verm©¡k &uuml;&ccedil;&uuml;n g©¡lir.
+1CH 16:34 ¨­&uuml;k&uuml;r edin R©¡bb©¡, O n©¡ q©¡d©¡r yax©­&yacute;d&yacute;r, &Ccedil;&uuml;nki m©¡h©¡bb©¡ti ©¡b©¡didir.
+1CH 16:35 Deyin: <<Ey qurtar&yacute;c&yacute;m&yacute;z Allah, bizi qurtar, Bizi mill©¡tl©¡rin aras&yacute;ndan topla v©¡ azad et. M&uuml;q©¡dd©¡s ismin©¡ ©­&uuml;k&uuml;r ed©¡k, Biz f©¡xrl©¡ S©¡n©¡ h©¡md s&ouml;yl©¡y©¡k>>.
+1CH 16:36 Alq&yacute;©­ olsun &Yacute;srailin Allah&yacute; R©¡bb©¡ ¨¡z©¡ld©¡n sonsuza q©¡d©¡r!"B&uuml;t&uuml;n xalq "Amin!" s&ouml;yl©¡di v©¡ R©¡bb©¡ h©¡md etdi.
+1CH 16:37 Davud orada -- R©¡bbin ¨¡hd sand&yacute;©£&yacute;n&yacute;n &ouml;n&uuml;nd©¡ bu adamlar&yacute; qoydu: h©¡r g&uuml;n&uuml;n i©­in©¡ g&ouml;r©¡ sand&yacute;©£&yacute;n &ouml;n&uuml;nd©¡ daim xidm©¡t ed©¡n As©¡f v©¡ onun yolda©­lar&yacute;,
+1CH 16:38 Oved-Edom v©¡ onun altm&yacute;©­ s©¡kkiz n©¡f©¡r yolda©­&yacute;, qap&yacute;&ccedil;&yacute;lar Yedutun o©£lu Oved-Edom v©¡ Xosa.
+1CH 16:39 O, Giveonda olan s©¡cd©¡gahda, R©¡bbin m©¡sk©¡ni &ouml;n&uuml;nd©¡, kahin Sadoqu v©¡ onun kahin yolda©­lar&yacute;n&yacute; qoydu ki,
+1CH 16:40 R©¡bbin &Yacute;srail©¡ ©¡mr etdiyi Qanunda yaz&yacute;lanlar&yacute;n ham&yacute;s&yacute;na g&ouml;r©¡ daim s©¡h©¡r v©¡ ax©­am R©¡bb©¡ yand&yacute;rma qurbanlar&yacute; &uuml;&ccedil;&uuml;n d&uuml;z©¡ldil©¡n qurbangahda Ona yand&yacute;rma qurbanlar&yacute; versinl©¡r.
+1CH 16:41 Onlarla birg©¡ Heman&yacute;, Yedutunu v©¡ adlar&yacute; &ccedil;©¡kil©¡n ba©­qa se&ccedil;ilmi©­ adamlar&yacute; t©¡'yin etdi ki, R©¡bb©¡ ©­&uuml;k&uuml;r etsinl©¡r, &ccedil;&uuml;nki Onun m©¡h©¡bb©¡ti ©¡b©¡didir.
+1CH 16:42 Heman, Yedutun v©¡ h©¡min adamlar&yacute;n ©¡lind©¡ Allaha y&uuml;ks©¡k s©¡sl©¡ musiqi &ccedil;almaq &uuml;&ccedil;&uuml;n k©¡r©¡naylar, sincl©¡r v©¡ ba©­qa al©¡tl©¡r var idi. Yedutunun o©£ullar&yacute; is©¡ qap&yacute;&ccedil;&yacute; oldular.
+1CH 16:43 B&uuml;t&uuml;n xalq -- h©¡r k©¡s evin©¡ getdi, Davud da &ouml;z evin©¡ xeyir-dua verm©¡k &uuml;&ccedil;&uuml;n geri qay&yacute;td&yacute;.
+1CH 17:01 Davud saray&yacute;nda ya©­ayan vaxt pey©£©¡mb©¡r Natana dedi: "M©¡n sidr a©£ac&yacute;ndan tikil©¡n bir sarayda ya©­ay&yacute;ram, R©¡bbin ¨¡hd sand&yacute;©£&yacute; is©¡ &ccedil;ad&yacute;r alt&yacute;ndad&yacute;r".
+1CH 17:02 Natan Davuda dedi: "&Uuml;r©¡yind©¡ki niyy©¡ti h©¡yata ke&ccedil;ir, &ccedil;&uuml;nki Allah s©¡ninl©¡dir".
+1CH 17:03 Lakin gec©¡ Natana Allah&yacute;n bu s&ouml;z&uuml; nazil oldu:
+1CH 17:04 "Get qulum Davuda s&ouml;yl©¡ ki, R©¡bb bel©¡ deyir: <<Ya©­amaq &uuml;&ccedil;&uuml;n M©¡n©¡ evi s©¡n tikm©¡y©¡c©¡ks©¡n,
+1CH 17:05 &ccedil;&uuml;nki &Yacute;sraili &ccedil;&yacute;xartd&yacute;©£&yacute;m g&uuml;nd©¡n bu g&uuml;n©¡ q©¡d©¡r he&ccedil; bir evd©¡ ya©­amad&yacute;m, yaln&yacute;z &ccedil;ad&yacute;rdan &ccedil;ad&yacute;ra, m©¡sk©¡nd©¡n m©¡sk©¡n©¡ g©¡zdim.
+1CH 17:06 B&uuml;t&uuml;n &Yacute;sraillil©¡rl©¡ birg©¡ g©¡zdiyim yerl©¡rd©¡ xalq&yacute;m&yacute;n qay©£&yacute;s&yacute;na qalma©£&yacute; buyurdu©£um &Yacute;srail hakiml©¡rind©¡n birin©¡ "<<Niy©¡ M©¡n©¡ sidr a©£ac&yacute;ndan bir ev tikm©¡diniz?">> dey©¡ bir s&ouml;z s&ouml;yl©¡mi©­©¡mmi?>>
+1CH 17:07 &Yacute;ndi qulum Davuda s&ouml;yl©¡ ki, Ordular&yacute;n R©¡bbi bel©¡ deyir: <<M©¡n s©¡ni otlaqlarda qoyun otarark©¡n g&ouml;t&uuml;r&uuml;b xalq&yacute;m &Yacute;srail©¡ h&ouml;kmdar etdim.
+1CH 17:08 Getdiyin h©¡r yerd©¡ s©¡ninl©¡ oldum, qar©­&yacute;ndan b&uuml;t&uuml;n d&uuml;©­m©¡nl©¡rini q&yacute;r&yacute;b atd&yacute;m. &Yacute;ndi is©¡ ad&yacute;n&yacute; d&uuml;nyadak&yacute; b&ouml;y&uuml;kl©¡rin ad&yacute; kimi m©¡©­hur ed©¡c©¡y©¡m.
+1CH 17:09 Xalq&yacute;m &Yacute;srail &uuml;&ccedil;&uuml;n bir yer t©¡¡¯yin ed©¡c©¡y©¡m; o k&ouml;k at&yacute;b bu yerd©¡ ya©­ayacaq v©¡ bir daha sars&yacute;lmayacaq. ¨­©¡r adamlar onu ©¡vv©¡ll©¡r oldu©£u kimi q&yacute;r&yacute;b &ccedil;atmayacaq,
+1CH 17:10 xalq&yacute;m &Yacute;srail &uuml;z©¡rind©¡ hakiml©¡r qoydu©£um d&ouml;vrd©¡n b©¡ri olan i©­l©¡r bir daha davam etm©¡y©¡c©¡k. B&uuml;t&uuml;n d&uuml;©­m©¡nl©¡rini ©¡z©¡c©¡y©¡m. S©¡n©¡ bildirir©¡m ki, R©¡bb s©¡n©¡ bir ev tik©¡c©¡k.
+1CH 17:11 &Ouml;mr&uuml;n ba©­a &ccedil;at&yacute;b atalar&yacute;n kimi d&uuml;nyadan getdiyin zaman s©¡nd©¡n sonra o©£ullar&yacute;ndan birini y&uuml;ks©¡ld©¡c©¡y©¡m v©¡ onun pad©­ahl&yacute;©£&yacute;n&yacute; m&ouml;hk©¡ml©¡ndir©¡c©¡y©¡m.
+1CH 17:12 O M©¡nim &uuml;&ccedil;&uuml;n ev tik©¡c©¡k v©¡ M©¡n onun taxt&yacute;n&yacute; ©¡b©¡di m&ouml;hk©¡ml©¡ndir©¡c©¡y©¡m.
+1CH 17:13 M©¡n ona Ata, o is©¡ M©¡n©¡ o©£ul olacaq. L&uuml;tf&uuml;m&uuml; s©¡nd©¡n ©¡vv©¡l olandan geri ald&yacute;©£&yacute;m kimi ondan geri almayaca©£am.
+1CH 17:14 Onu &Ouml;z evimin v©¡ pad©­ahl&yacute;©£&yacute;m&yacute;n &uuml;z©¡rin©¡ ©¡b©¡di olaraq qoyaca©£am, onun taxt&yacute; daim m&ouml;hk©¡m qalacaq".
+1CH 17:15 Natan Davuda b&uuml;t&uuml;n bu s&ouml;zl©¡ri v©¡ b&uuml;t&uuml;n bu v©¡hyi n©¡ql etdi.
+1CH 17:16 Pad©­ah Davud i&ccedil;©¡ri ke&ccedil;ib R©¡bbin &ouml;n&uuml;nd©¡ diz &ccedil;&ouml;k©¡r©¡k dedi: "Ya R©¡bb Allah, m©¡n kim©¡m v©¡ n©¡slim kimdir ki, S©¡n m©¡ni bu yer©¡ &ccedil;&yacute;xartd&yacute;n?
+1CH 17:17 S©¡nin g&ouml;z&uuml;nd©¡ bu da ki&ccedil;ik g&ouml;r&uuml;nd&uuml;, ey Allah, bu qulunun g©¡l©¡c©¡k n©¡sli bar©¡d©¡ x©¡b©¡r verdin. M©¡n©¡ y&uuml;ks©¡k bir adam kimi bax&yacute;rsan, ya R©¡bb Allah!
+1CH 17:18 Bu quluna izz©¡t verdiyin &uuml;&ccedil;&uuml;n Davud S©¡n©¡ daha n©¡ dey©¡ bil©¡r? S©¡n ki bu qulunu tan&yacute;y&yacute;rsan.
+1CH 17:19 Ya R©¡bb, qulundan &ouml;tr&uuml; v©¡ &Ouml;z ist©¡yin©¡ g&ouml;r©¡ bu b&ouml;y&uuml;k i©­l©¡rin ham&yacute;s&yacute;n&yacute; etdin ki, b&uuml;t&uuml;n ©¡z©¡m©¡tini g&ouml;st©¡r©¡s©¡n.
+1CH 17:20 Ya R©¡bb, S©¡nin kimisi yoxdur, S©¡nd©¡n ba©­qa Allah yoxdur. Bunu e©­itdikl©¡rimizin ham&yacute;s&yacute;na g&ouml;r©¡ bilirik.
+1CH 17:21 Yer &uuml;z&uuml;nd©¡ xalq&yacute;n &Yacute;srail kimi bir mill©¡t varm&yacute;? Ey Allah, S©¡n onu &Ouml;z&uuml;n©¡ xalq etm©¡k &uuml;&ccedil;&uuml;n sat&yacute;n alma©£a getmi©­din ki, Misird©¡n qurtard&yacute;©£&yacute;n xalq&yacute;n&yacute;n &ouml;n&uuml;nd©¡n mill©¡tl©¡ri qovaraq b&ouml;y&uuml;k v©¡ qorxunc i©­l©¡rl©¡ &Ouml;z&uuml;n©¡ ©­&ouml;hr©¡t qazanasan.
+1CH 17:22 ¨¡b©¡di olaraq xalq&yacute;n &Yacute;sraili &Ouml;z&uuml;n©¡ xalq etdin, S©¡n, ya R©¡bb, onlara Allah oldun.
+1CH 17:23 &Yacute;ndi is©¡, ya R©¡bb, bu qulun v©¡ onun n©¡sli haqq&yacute;nda s&ouml;yl©¡diyin s&ouml;z ©¡b©¡di olaraq yerin©¡ yetsin, dediyin©¡ ©¡m©¡l et.
+1CH 17:24 Qoy ad&yacute;n ©¡b©¡di olaraq qals&yacute;n v©¡ izz©¡tl©¡nsin, <<&Yacute;srailin Allah&yacute; Ordular R©¡bbi &Yacute;sraili saxlayan Allahd&yacute;r>> desinl©¡r. Qulun Davudun n©¡sli d©¡ S©¡nin &ouml;n&uuml;nd©¡ m&ouml;hk©¡m qals&yacute;n.
+1CH 17:25 &Ccedil;&uuml;nki, S©¡n ey Allah&yacute;m, <<s©¡n©¡ ev tik©¡c©¡y©¡m>> dey©¡r©¡k bunu quluna &ccedil;atd&yacute;rd&yacute;n v©¡ buna g&ouml;r©¡ qulun &ouml;n&uuml;nd©¡ dua etm©¡y©¡ c©¡sar©¡t tapd&yacute;.
+1CH 17:26 Ya R©¡bb, S©¡n Allahsan v©¡ indi d©¡ quluna bu yax©­&yacute; ©­eyi v©¡'d etdin.
+1CH 17:27 ¨¡b©¡di olaraq S©¡nin &ouml;n&uuml;nd©¡ olsun dey©¡ bu qulunun n©¡slin©¡ xeyir-dua verm©¡k S©¡n©¡ xo©­ g&ouml;r&uuml;nd&uuml;. S©¡n, ya R©¡bb, ona xeyir-dua verdiyin &uuml;&ccedil;&uuml;n o ©¡b©¡di olaraq xeyir-dua alm&yacute;©­d&yacute;r".
+1CH 18:01 Bundan sonra Davud Fili©­tlil©¡ri m©¡©£lub edib &ouml;z&uuml;n©¡ tabe etdi v©¡ Qat&yacute;, onun q©¡s©¡b©¡l©¡rini Fili©­tlil©¡rd©¡n ald&yacute;.
+1CH 18:02 O, Moavl&yacute;lar&yacute; da m©¡©£lub etdi v©¡ Moavl&yacute;lar Davuda tabe olub x©¡rac verdil©¡r.
+1CH 18:03 Sova pad©­ah&yacute; Hadadezer F©¡rat &ccedil;ay&yacute;n&yacute;n ©¡traf&yacute;ndak&yacute; yerl©¡rd©¡ hakimiyy©¡tini b©¡rpa etm©¡y©¡ ged©¡nd©¡ Davud Xamatda onu m©¡©£lub etdi.
+1CH 18:04 O, Hadadezerin min d&ouml;y&uuml;©­ arabas&yacute;n&yacute; ald&yacute; v©¡ yeddi min s&uuml;varisini, iyirmi min piyada ©¡sg©¡rini ©¡sir etdi. O b&uuml;t&uuml;n araba atlar&yacute;n&yacute; topal etdi, ancaq onlardan y&uuml;z araba &uuml;&ccedil;&uuml;n saxlad&yacute;.
+1CH 18:05 D©¡m©¡©­qd©¡ ya©­ayan Araml&yacute;lar Sova pad©­ah&yacute; Hadadezer©¡ k&ouml;m©¡k etm©¡y©¡ g©¡l©¡nd©¡ Davud onlardan iyirmi iki min n©¡f©¡ri q&yacute;rd&yacute;.
+1CH 18:06 Davud D©¡m©¡©­q Aram&yacute;na h©¡rbi d©¡st©¡l©¡r yerl©¡©­dirdi v©¡ Araml&yacute;lar ona tabe olub x©¡rac verdil©¡r. R©¡bb Davuda getdiyi h©¡r yerd©¡ z©¡f©¡r qazand&yacute;rd&yacute;.
+1CH 18:07 O, Hadadezerin zabitl©¡rinin g©¡zdirdiyi q&yacute;z&yacute;l qalxanlar&yacute; g&ouml;t&uuml;r&uuml;b Yerus©¡lim©¡ g©¡tirdi.
+1CH 18:08 Davud Hadadezerin ©­©¡h©¡rl©¡ri olan Tivxatdan v©¡ Kundan &ccedil;oxlu tunc ald&yacute;. Sonralar S&uuml;leyman ondan tunc hovuzu, s&uuml;tunlar&yacute; v©¡ tunc qablar&yacute; d&uuml;z©¡ltdi.
+1CH 18:09 Xamat pad©­ah&yacute; Tou e©­itdi ki, Davud Sova pad©­ah&yacute; Hadadezerin b&uuml;t&uuml;n ordusunu m©¡©£lub edib.
+1CH 18:10 O, o©£lu Hadoram&yacute; pad©­ah Davudun yan&yacute;na g&ouml;nd©¡rdi ki, Hadadezeri m©¡©£lub etm©¡si m&uuml;nasib©¡til©¡ Davudu salamlay&yacute;b t©¡brik etsin, &ccedil;&uuml;nki Hadadezer Tou il©¡ h©¡mi©­©¡ m&uuml;harib©¡ etmi©­di. Hadoram h©¡r c&uuml;r q&yacute;z&yacute;l, g&uuml;m&uuml;©­ v©¡ tunc ©¡©­yalar g©¡tirdi.
+1CH 18:11 Pad©­ah Davud b&uuml;t&uuml;n mill©¡tl©¡rd©¡n -- Edomlulardan, Moavl&yacute;lardan, Ammonlulardan, Fili©­tlil©¡rd©¡n v©¡ Amaleqlil©¡rd©¡n al&yacute;b g©¡tirdiyi q&yacute;z&yacute;l-g&uuml;m&uuml;©­l©¡ birg©¡ bunlar&yacute; da R©¡bb©¡ h©¡sr etdi.
+1CH 18:12 Seruya o©£lu Avi©­ay Duz vadisind©¡ Edomlulardan on s©¡kkiz min n©¡f©¡ri q&yacute;rd&yacute;.
+1CH 18:13 O, Edoma h©¡rbi d©¡st©¡l©¡r yerl©¡©­dirdi v©¡ b&uuml;t&uuml;n Edomlular Davuda tabe oldular. R©¡bb Davuda getdiyi h©¡r yerd©¡ z©¡f©¡r qazand&yacute;rd&yacute;.
+1CH 18:14 Davud b&uuml;t&uuml;n &Yacute;srailin pad©­ah&yacute; oldu. O b&uuml;t&uuml;n xalq&yacute;na ©¡dal©¡t v©¡ salehlikl©¡ h&ouml;kmranl&yacute;q edirdi.
+1CH 18:15 Seruya o©£lu Yoav ordu ba©­&ccedil;&yacute;s&yacute; idi; Axilud o©£lu Yeho©­afat salnam©¡&ccedil;i idi;
+1CH 18:16 Axituv o©£lu Sadoq v©¡ Evyatar o©£lu Avimelek kahin idil©¡r; ¨­av©­a mirz©¡ idi;
+1CH 18:17 Yehoyada o©£lu Benaya Keretlil©¡r v©¡ Peletlil©¡rin ba©­&ccedil;&yacute;s&yacute; idi; Davudun o©£ullar&yacute; pad©­ah&yacute;n ba©­ m©¡'murlar&yacute; idi.
+1CH 19:01 Bir m&uuml;dd©¡t sonra Ammonlular&yacute;n pad©­ah&yacute; Naxa©­ &ouml;ld&uuml; v©¡ yerin©¡ o©£lu pad©­ah oldu.
+1CH 19:02 Davud dedi: "Naxa©­&yacute;n o©£lu Xanuna yax©­&yacute;l&yacute;q ed©¡c©¡y©¡m, &ccedil;&uuml;nki atas&yacute; m©¡n©¡ yax©­&yacute;l&yacute;q etdi". Davud qasidl©¡r g&ouml;nd©¡rdi ki, atas&yacute;na g&ouml;r©¡ Xanuna ba©­sa©£l&yacute;©£&yacute; versin. Davudun adamlar&yacute; Ammonlular&yacute;n &ouml;lk©¡sin©¡, onun yan&yacute;na g©¡ldil©¡r.
+1CH 19:03 Ammonlular&yacute;n ba©­&ccedil;&yacute;lar&yacute; Xanuna dedil©¡r: "El©¡ bilirs©¡n ki, Davud atana h&ouml;rm©¡t etdiyi &uuml;&ccedil;&uuml;n s©¡nin yan&yacute;na ba©­sa©£l&yacute;©£&yacute; ver©¡nl©¡r g&ouml;nd©¡rib? B©¡lk©¡ onun adamlar&yacute; bu torpaqdan ke&ccedil;m©¡kl©¡ onu yoxlay&yacute;b &ouml;yr©¡nm©¡k, sonra da ©¡l©¡ ke&ccedil;irm©¡k &uuml;&ccedil;&uuml;n s©¡nin yan&yacute;na g©¡libl©¡r".
+1CH 19:04 Xanun Davudun adamlar&yacute;n&yacute; tutub saqqallar&yacute;n&yacute; q&yacute;rxd&yacute;raraq, paltarlar&yacute;n&yacute; oturacaq yerin©¡ q©¡d©¡r a©­a©£&yacute;dan k©¡sdirdi v©¡ onlar&yacute; geri g&ouml;nd©¡rdi.
+1CH 19:05 Bu adamlar bar©¡d©¡ Davuda x©¡b©¡r &ccedil;atd&yacute;. Davud onlar&yacute; qar©­&yacute;lamaq &uuml;&ccedil;&uuml;n qasidl©¡r g&ouml;nd©¡rdi, &ccedil;&uuml;nki bu adamlar &ccedil;ox utan&yacute;rd&yacute;. Pad©­ah dedi: "Saqqal&yacute;n&yacute;z &ccedil;&yacute;xana q©¡d©¡r Yerixoda qal&yacute;n, sonra qay&yacute;dars&yacute;n&yacute;z".
+1CH 19:06 Xanun v©¡ Ammonlular Davudun yan&yacute;nda nifr©¡t qazand&yacute;qlar&yacute;n&yacute; g&ouml;r©¡nd©¡ Aram-Naxarayimd©¡n, Aram-Maakadan, Sovadan &ouml;zl©¡rin©¡ muzdla d&ouml;y&uuml;©­ arabalar&yacute; v©¡ atl&yacute;lar tutmaq &uuml;&ccedil;&uuml;n min talant g&uuml;m&uuml;©­ g&ouml;nd©¡rdil©¡r.
+1CH 19:07 &Ouml;zl©¡ri &uuml;&ccedil;&uuml;n otuz iki min araba, Maaka pad©­ah&yacute;n&yacute; v©¡ onun qo©­unlar&yacute;n&yacute; muzdla tutdular, onlar da g©¡lib Medvan&yacute;n &ouml;n&uuml;nd©¡ ordugah qurdular. Ammonlular &ouml;z ©­©¡h©¡rl©¡rind©¡n y&yacute;©£&yacute;l&yacute;b d&ouml;y&uuml;©­©¡ g©¡ldil©¡r.
+1CH 19:08 Davud bunu e©­idib Yoavla b&uuml;t&uuml;n igidl©¡r ordusunu onlar&yacute;n &uuml;st&uuml;n©¡ g&ouml;nd©¡rdi.
+1CH 19:09 Ammonlular &ccedil;&yacute;x&yacute;b ©­©¡h©¡rin giri©­ind©¡, g©¡l©¡n pad©­ahlar is©¡ ayr&yacute;ca &ccedil;&ouml;ld©¡ d&ouml;y&uuml;©­ &uuml;&ccedil;&uuml;n d&uuml;z&uuml;ld&uuml;l©¡r.
+1CH 19:10 Yoav &ouml;nd©¡n v©¡ arxadan d&uuml;©­m©¡nl©¡rin ona qar©­&yacute; d&uuml;z&uuml;ld&uuml;kl©¡rini g&ouml;r©¡nd©¡ b&uuml;t&uuml;n &Yacute;srailin se&ccedil;m©¡ d&ouml;y&uuml;©­&ccedil;&uuml;l©¡rind©¡n b©¡'zil©¡rini ay&yacute;r&yacute;b Araml&yacute;lara qar©­&yacute; d&uuml;zd&uuml;.
+1CH 19:11 Xalq&yacute;n qalan hiss©¡sin©¡ is©¡ qarda©­&yacute; Avi©­ay&yacute; ba©­&ccedil;&yacute; qoydu v©¡ onlar&yacute; Ammonlular&yacute;n qar©­&yacute;s&yacute;nda d&uuml;zd&uuml;l©¡r.
+1CH 19:12 Yoav dedi: "¨¡g©¡r Araml&yacute;lar m©¡nd©¡n g&uuml;cl&uuml; &ccedil;&yacute;xarsa, s©¡n m©¡n©¡ k&ouml;m©¡k ed©¡rs©¡n, ©¡g©¡r Ammonlular s©¡nd©¡n g&uuml;cl&uuml; &ccedil;&yacute;xarsa, m©¡n s©¡n©¡ k&ouml;m©¡k ed©¡r©¡m.
+1CH 19:13 C©¡sar©¡tli ol, xalq&yacute;m&yacute;z namin©¡ v©¡ Allah&yacute;m&yacute;z&yacute;n ©­©¡h©¡rl©¡ri namin©¡ igidlik g&ouml;st©¡r©¡k. Qoy R©¡bb g&ouml;z&uuml;nd©¡ xo©­ olan&yacute; etsin".
+1CH 19:14 Yoav v©¡ yan&yacute;ndak&yacute; qo©­un vuru©­maq &uuml;&ccedil;&uuml;n Araml&yacute;lar&yacute;n qar©­&yacute;s&yacute;na yax&yacute;nla©­d&yacute;. Araml&yacute;lar Yoav&yacute;n &ouml;n&uuml;nd©¡n qa&ccedil;d&yacute;lar.
+1CH 19:15 Ammonlular da Araml&yacute;lar&yacute;n qa&ccedil;d&yacute;©£&yacute;n&yacute; g&ouml;r©¡nd©¡ Yoav&yacute;n qarda©­&yacute; Avi©­ay&yacute;n qaba©£&yacute;ndan qa&ccedil;&yacute;b ©­©¡h©¡r©¡ girdil©¡r. Sonra Yoav Yerus©¡lim©¡ g©¡ldi.
+1CH 19:16 Araml&yacute;lar &Yacute;sraillil©¡rin &ouml;n&uuml;nd©¡ m©¡©£lub olduqlar&yacute;n&yacute; g&ouml;r©¡nd©¡ qasidl©¡r g&ouml;nd©¡rib F©¡rat &ccedil;ay&yacute;n&yacute;n o tay&yacute;ndak&yacute; Araml&yacute;lar&yacute; d&ouml;y&uuml;©­©¡ &ccedil;&yacute;xartd&yacute;lar. Onlar&yacute;n ba©­&ccedil;&yacute;s&yacute; Hadadezerin ordu ba©­&ccedil;&yacute;s&yacute; ¨­ofak idi.
+1CH 19:17 Bunu Davuda x©¡b©¡r verdil©¡r. O b&uuml;t&uuml;n &Yacute;sraillil©¡ri toplay&yacute;b &Yacute;ordan &ccedil;ay&yacute;n&yacute; ke&ccedil;di v©¡ Araml&yacute;lar&yacute;n qar©­&yacute;s&yacute;na g©¡lib, qo©­ununu onlara qar©­&yacute; d&uuml;zd&uuml;. Davud &ouml;z qo©­ununu Araml&yacute;lar&yacute;n &ouml;n&uuml;n©¡ &ccedil;&yacute;xartd&yacute; v©¡ Araml&yacute;lar onunla vuru©­dular.
+1CH 19:18 Araml&yacute;lar &Yacute;sraillil©¡rin qaba©£&yacute;ndan qa&ccedil;d&yacute;lar. Davud Araml&yacute;lardan yeddi min araba d&ouml;y&uuml;©­&ccedil;&uuml;s&uuml;n&uuml; v©¡ q&yacute;rx min piyadan&yacute; q&yacute;rd&yacute;, ordu ba©­&ccedil;&yacute;s&yacute; ¨­ofak&yacute; da &ouml;ld&uuml;rd&uuml;.
+1CH 19:19 Hadadezerin adamlar&yacute; &Yacute;sraillil©¡rin &ouml;n&uuml;nd©¡ m©¡©£lub olduqlar&yacute;n&yacute; g&ouml;r©¡nd©¡ Davudla s&uuml;lh ba©£lad&yacute;lar v©¡ ona tabe oldular. Araml&yacute;lar bir daha Ammonlulara k&ouml;m©¡k etm©¡k ist©¡m©¡dil©¡r.
+1CH 20:01 Bahar g©¡l©¡nd©¡ pad©­ahlar m&uuml;harib©¡y©¡ &ccedil;&yacute;xan vaxt Yoav ordusunu s©¡f©¡r©¡ &ccedil;&yacute;xard&yacute;. O, Ammonlular&yacute;n &ouml;lk©¡sini viran etdi v©¡ g©¡lib Rabban&yacute; m&uuml;hasir©¡y©¡ ald&yacute;. Davud is©¡ Yerus©¡limd©¡ qald&yacute;. Yoav Rabban&yacute; vurub da©£&yacute;td&yacute;.
+1CH 20:02 Davud onlar&yacute;n pad©­ah&yacute;n&yacute;n ba©­&yacute;ndan tac&yacute;n&yacute; g&ouml;t&uuml;rd&uuml;. Tac q&yacute;z&yacute;ldan olub, &ccedil;©¡kisi bir talant idi. Onun &uuml;z©¡rind©¡ qiym©¡tli da©­ var idi. Bu tac Davudun ba©­&yacute;na qoyuldu. Davud bu ©­©¡h©¡rd©¡n &ccedil;oxlu q©¡nim©¡t apard&yacute;.
+1CH 20:03 O, ©­©¡h©¡rd©¡ olan xalq&yacute; k&ouml;&ccedil;&uuml;rd&uuml; v©¡ ©¡ll©¡rin©¡ mi©­ar, d©¡mir, k&uuml;l&uuml;ng v©¡ balta verib a©£&yacute;r i©­l©¡r©¡ qoydu. Davud Ammonlular&yacute;n b&uuml;t&uuml;n ©­©¡h©¡rl©¡rind©¡ bel©¡ ed©¡nd©¡n sonra b&uuml;t&uuml;n xalqla birg©¡ Yerus©¡lim©¡ qay&yacute;td&yacute;.
+1CH 20:04 Bundan sonra Gezerd©¡ Fili©­tlil©¡rl©¡ d&ouml;y&uuml;©­ oldu. O zaman Xu©­al&yacute; Sibbekay n©¡h©¡ngl©¡r n©¡slind©¡n olan Sippay adl&yacute; bir n©¡f©¡ri &ouml;ld&uuml;rd&uuml;. Bel©¡c©¡ Fili©­tlil©¡r tabe oldular.
+1CH 20:05 Fili©­tlil©¡rl©¡ daha bir d&ouml;y&uuml;©­d©¡ Yair o©£lu Elxanan Qatl&yacute; Qolyat&yacute;n qarda©­&yacute; Laxmini &ouml;ld&uuml;rd&uuml;. Onun ©¡lind©¡ki niz©¡nin sap&yacute; toxucu d©¡zgah&yacute;n&yacute;n ©¡ri©­ taxtas&yacute; boyda idi.
+1CH 20:06 Qatda olan daha bir d&ouml;y&uuml;©­d©¡ ucaboylu adam var idi. Onun h©¡r ©¡lind©¡ v©¡ aya©£&yacute;nda alt&yacute;-alt&yacute; olmaqla birlikd©¡ iyirmi d&ouml;rd barma©£&yacute; var idi. O da n©¡h©¡ngl©¡r n©¡slind©¡n idi.
+1CH 20:07 O, &Yacute;sraili t©¡hqir ed©¡nd©¡ Davudun qarda©­&yacute; ¨­iman&yacute;n o©£lu Yonatan onu &ouml;ld&uuml;rd&uuml;.
+1CH 20:08 Bunlar Qatda olan n©¡h©¡ngl©¡r n©¡slind©¡n idi. Onlar Davudun v©¡ onun adamlar&yacute;n&yacute;n ©¡li il©¡ h©¡lak oldular.
+1CH 21:01 ¨­eytan &Yacute;sraillil©¡r©¡ qar©­&yacute; qalxd&yacute; v©¡ Davudu &Yacute;sraillil©¡ri siyah&yacute;ya alma©£a t©¡hrik etdi.
+1CH 21:02 Davud Yoava v©¡ xalq&yacute;n ba©­&ccedil;&yacute;lar&yacute;na dedi: "Gedin Beer-¨­evadan Dana q©¡d©¡r &Yacute;sraillil©¡ri siyah&yacute;ya al&yacute;n v©¡ siyah&yacute;n&yacute; m©¡n©¡ g©¡tirin ki, onlar&yacute;n say&yacute;n&yacute; bilim".
+1CH 21:03 Yoav dedi: "R©¡bb xalq&yacute;n&yacute; olduqlar&yacute;ndan y&uuml;z qat art&yacute;rs&yacute;n. Ancaq, a©£am pad©­ah, onlar&yacute;n ham&yacute;s&yacute; a©£am&yacute;n qullar&yacute; deyilmi? N©¡ &uuml;&ccedil;&uuml;n a©£am bunu ist©¡yir? N©¡ &uuml;&ccedil;&uuml;n bu, &Yacute;srail©¡ c©¡za g©¡tirsin?"
+1CH 21:04 Lakin pad©­ah&yacute;n s&ouml;z&uuml; Yoava &uuml;st&uuml;n g©¡ldi. Yoav &ccedil;&yacute;x&yacute;b b&uuml;t&uuml;n &Yacute;sraili dola©­d&yacute; v©¡ sonra Yerus©¡lim©¡ g©¡ldi.
+1CH 21:05 O, xalq&yacute;n siyah&yacute;s&yacute;n&yacute; Davuda verdi. B&uuml;t&uuml;n &Yacute;sraild©¡ q&yacute;l&yacute;nc &ccedil;©¡k©¡n bir milyon y&uuml;z min n©¡f©¡r, Y©¡hudada is©¡ q&yacute;l&yacute;nc &ccedil;©¡k©¡n d&ouml;rd y&uuml;z yetmi©­ min n©¡f©¡r adam var idi.
+1CH 21:06 Ancaq Yoav onlar&yacute;n aras&yacute;nda Levilil©¡ri v©¡ Binyaminlil©¡ri siyah&yacute;ya almad&yacute;, &ccedil;&uuml;nki pad©­ah&yacute;n s&ouml;z&uuml;nd©¡n ac&yacute;©£&yacute; g©¡lmi©­di.
+1CH 21:07 Bu i©­ Allah&yacute;n g&ouml;z&uuml;nd©¡ pis oldu v©¡ O, &Yacute;srail©¡ c©¡za verdi.
+1CH 21:08 Davud Allaha dedi: "Bu i©­i g&ouml;rm©¡kl©¡ b&ouml;y&uuml;k g&uuml;nah etdim. &Yacute;ndi is©¡, yalvar&yacute;ram, bu qulunun t©¡qsirind©¡n ke&ccedil;, &ccedil;&uuml;nki &ccedil;ox a©£&yacute;ls&yacute;zl&yacute;q etmi©­©¡m".
+1CH 21:09 R©¡bb Davudun g&ouml;r&uuml;c&uuml;s&uuml; Qada dedi:
+1CH 21:10 "Get, Davuda s&ouml;yl©¡ ki, R©¡bb bel©¡ deyir: <<S©¡n©¡ &uuml;&ccedil; ©­ey t©¡klif edir©¡m, &ouml;z&uuml;n &uuml;&ccedil;&uuml;n bunlar&yacute;n birini se&ccedil; ki, s©¡n©¡ edim>> ".
+1CH 21:11 Qad Davudun yan&yacute;na g©¡lib ona dedi: "R©¡bb bel©¡ deyir: <<&Ouml;z&uuml;n &uuml;&ccedil;&uuml;n se&ccedil;:
+1CH 21:12 ya &uuml;&ccedil; il acl&yacute;q olacaq, ya &uuml;&ccedil; ay d&uuml;©­m©¡nl©¡rin s©¡ni t©¡'qib ed©¡c©¡k v©¡ onlar&yacute;n q&yacute;l&yacute;nc&yacute; s©¡ni vuracaq, ya da &uuml;&ccedil; g&uuml;n R©¡bbin q&yacute;l&yacute;nc&yacute; olan v©¡ba &ouml;lk©¡nin &uuml;z©¡rin©¡ g©¡l©¡c©¡k v©¡ R©¡bbin m©¡l©¡yi &Yacute;sraillil©¡ri h©¡r yerd©¡ q&yacute;racaq>>. &Yacute;ndi q©¡rar ver g&ouml;r©¡k m©¡ni g&ouml;nd©¡r©¡n©¡ n©¡ cavab verim?"
+1CH 21:13 Davud Qada dedi: "M©¡nim &uuml;&ccedil;&uuml;n &ccedil;ox &ccedil;©¡tindir. &Yacute;nsan ©¡lin©¡ d&uuml;©­&uuml;nc©¡ qoy R©¡bbin ©¡lin©¡ d&uuml;©­&uuml;m, &ccedil;&uuml;nki Onun r©¡hmi &ccedil;ox b&ouml;y&uuml;kd&uuml;r".
+1CH 21:14 Bel©¡c©¡ R©¡bb &Yacute;srail &uuml;z©¡rin©¡ v©¡ba g&ouml;nd©¡rdi v©¡ &Yacute;sraillil©¡rd©¡n yetmi©­ min n©¡f©¡r h©¡lak oldu.
+1CH 21:15 Allah Yerus©¡limin ©¡halisini h©¡lak etm©¡k &uuml;&ccedil;&uuml;n bir m©¡l©¡k g&ouml;nd©¡rdi. M©¡l©¡k onlar&yacute; h©¡lak ed©¡rk©¡n R©¡bb bunu g&ouml;r&uuml;b bu b©¡laya g&ouml;r©¡ t©¡©¡ss&uuml;fl©¡ndi v©¡ h©¡lak ed©¡n m©¡l©¡y©¡ dedi:"B©¡sdir ©¡l saxla!". R©¡bbin m©¡l©¡yi Yevuslu Ornan&yacute;n x&yacute;rman&yacute;n&yacute;n yan&yacute;nda dayand&yacute;.
+1CH 21:16 Davud ba©­&yacute;n&yacute; qald&yacute;r&yacute;b R©¡bbin m©¡l©¡yini g&ouml;rd&uuml;. M©¡l©¡k ©¡lind©¡ki siyrilmi©­ q&yacute;l&yacute;nc&yacute; Yerus©¡limin &uuml;z©¡rin©¡ uzadaraq yerl©¡ g&ouml;y&uuml;n aras&yacute;nda dayanm&yacute;©­d&yacute;. &Ccedil;ula b&uuml;r&uuml;n©¡n Davud v©¡ a©£saqqallar &uuml;z&uuml;st©¡ yer©¡ qapand&yacute;lar.
+1CH 21:17 Davud Allaha dedi: "Xalq&yacute; siyah&yacute;ya alma©£&yacute; ©¡mr ed©¡n m©¡n deyildimmi? M©¡n g&uuml;nah etdim v©¡ h©¡qiq©¡t©¡n, pis i©­ g&ouml;rd&uuml;m, b©¡s bu yaz&yacute;q xalq n©¡ edib? Ya R©¡bb Allah&yacute;m, qoy S©¡nin ©¡lin m©¡nim v©¡ ata n©¡slimin ©¡leyhin©¡ qalxs&yacute;n, amma &Ouml;z xalq&yacute;na v©¡ba g&ouml;nd©¡rm©¡".
+1CH 21:18 R©¡bbin m©¡l©¡yi Davuda s&ouml;yl©¡m©¡k &uuml;&ccedil;&uuml;n Qada dedi: "Qoy Davud &ccedil;&yacute;x&yacute;b Yevuslu Ornan&yacute;n x&yacute;rman&yacute;nda R©¡bb©¡ bir qurbangah d&uuml;z©¡ltsin".
+1CH 21:19 R©¡bbin ad&yacute; il©¡ Qad&yacute;n s&ouml;yl©¡diyi s&ouml;z©¡ g&ouml;r©¡ Davud &ccedil;&yacute;xd&yacute;.
+1CH 21:20 Ornan geri d&ouml;n&uuml;b m©¡l©¡yi g&ouml;rd&uuml;. Onunla birg©¡ olan d&ouml;rd o©£lu gizl©¡ndi, Ornan is©¡ yen©¡ d©¡ bu©£da d&ouml;y&uuml;rd&uuml;.
+1CH 21:21 Davud Ornan&yacute;n yan&yacute;na g©¡l©¡nd©¡ Ornan bax&yacute;b Davudu g&ouml;rd&uuml;, x&yacute;rmandan &ccedil;&yacute;xd&yacute; v©¡ ona yer©¡ q©¡d©¡r t©¡'zim etdi.
+1CH 21:22 Davud Ornana dedi: "Bu x&yacute;rman&yacute;n&yacute; m©¡n©¡ ver ki, burada R©¡bb &uuml;&ccedil;&uuml;n qurbangah tikim, onu m©¡n©¡ tam d©¡y©¡rin©¡ sat. Bel©¡c©¡ xalq&yacute;n &uuml;z©¡rin©¡ g©¡l©¡n v©¡ba dayans&yacute;n".
+1CH 21:23 Ornan Davuda dedi: "G&ouml;t&uuml;r, havay&yacute; s©¡nin olsun, a©£am pad©­ah g&ouml;z&uuml;nd©¡ xo©­ olan&yacute; etsin. M©¡n yand&yacute;rma qurban&yacute; olaraq &ouml;k&uuml;zl©¡ri, odun yerin©¡ v©¡ll©¡ri v©¡ tax&yacute;l t©¡qdimi kimi bu©£dan&yacute; verir©¡m, bunlar&yacute;n ham&yacute;s&yacute;n&yacute; verir©¡m".
+1CH 21:24 Pad©­ah Davud Ornana dedi: "Yox, m&uuml;tl©¡q tam d©¡y©¡rin©¡ sat&yacute;n alaca©£am, &ccedil;&uuml;nki s©¡nin mal&yacute;n&yacute; R©¡bb &uuml;&ccedil;&uuml;n g&ouml;t&uuml;rm©¡r©¡m, havay&yacute; mal&yacute; yand&yacute;rma qurban&yacute; verm©¡r©¡m".
+1CH 21:25 Buna g&ouml;r©¡ d©¡ Davud bu yer &uuml;&ccedil;&uuml;n Ornana &ccedil;©¡kisi alt&yacute; y&uuml;z ©­ekel q&yacute;z&yacute;l verdi.
+1CH 21:26 Davud orada R©¡bb©¡ bir qurbangah d&uuml;z©¡ldib yand&yacute;rma qurbanlar&yacute; v©¡ &uuml;nsiyy©¡t qurbanlar&yacute; t©¡qdim etdi. O, R©¡bbi &ccedil;a©£&yacute;rd&yacute;, R©¡bb d©¡ yand&yacute;rma qurbanlar&yacute;n&yacute;n g©¡tirildiyi qurbangaha g&ouml;yd©¡n od g&ouml;nd©¡rib, ona cavab verdi.
+1CH 21:27 R©¡bb m©¡l©¡y©¡ ©¡mr etdi, o da q&yacute;l&yacute;nc&yacute;n&yacute; q&yacute;n&yacute;na qoydu.
+1CH 21:28 Davud Yevuslu Ornan&yacute;n x&yacute;rman&yacute;nda R©¡bbin ona cavab verdiyini g&ouml;rd&uuml;kd©¡ orada qurban k©¡sdi.
+1CH 21:29 Musan&yacute;n s©¡hrada d&uuml;z©¡ltdiyi R©¡bbin m©¡sk©¡ni v©¡ yand&yacute;rma qurbanlar&yacute; &uuml;&ccedil;&uuml;n d&uuml;z©¡ldil©¡n qurbangah o vaxt Giveondak&yacute; s©¡cd©¡gahda idi.
+1CH 21:30 Ancaq Davud Allahdan soru©­maq &uuml;&ccedil;&uuml;n Onun h&uuml;zuruna ged©¡ bilm©¡di, &ccedil;&uuml;nki R©¡bbin m©¡l©¡yinin q&yacute;l&yacute;nc&yacute;ndan qorxurdu.
+1CH 22:01 Buna g&ouml;r©¡ d©¡ Davud dedi: "R©¡bb Allah&yacute;n evi burada olsun, burada &Yacute;srail &uuml;&ccedil;&uuml;n yand&yacute;rma qurbanlar&yacute; g©¡tiril©¡n qurbangah da olsun".
+1CH 22:02 Davud &Yacute;srail torpa©£&yacute;nda olan q©¡ribl©¡rin y&yacute;©£&yacute;lmas&yacute;n&yacute; ©¡mr etdi v©¡ Allah m©¡'b©¡dinin tikili©­in©¡ yonma da©­lar d&uuml;z©¡ltm©¡k &uuml;&ccedil;&uuml;n onlar&yacute;n aras&yacute;ndan da©­yonanlar t©¡'yin etdi.
+1CH 22:03 Davud qap&yacute; taylar&yacute;n&yacute;n m&yacute;xlar&yacute; v©¡ r©¡z©¡l©¡ri &uuml;&ccedil;&uuml;n &ccedil;oxlu d©¡mir haz&yacute;rlad&yacute;. H©¡m&ccedil;inin &ccedil;oxlu©£una g&ouml;r©¡ &ccedil;©¡kiy©¡ g©¡lm©¡z tunc haz&yacute;rlad&yacute;
+1CH 22:04 v©¡ says&yacute;z-hesabs&yacute;z sidr a©£aclar&yacute; da y&yacute;©£d&yacute;. &Ccedil;&uuml;nki Sidonlular v©¡ Surlular Davuda &ccedil;oxlu sidr a©£aclar&yacute; g©¡tirmi©­dil©¡r.
+1CH 22:05 Davud &ouml;z-&ouml;z&uuml;n©¡ dedi: "O©£lum S&uuml;leyman cavand&yacute;r, t©¡cr&uuml;b©¡si yoxdur, R©¡bb©¡ tikil©¡c©¡k m©¡'b©¡d is©¡ ©¡z©¡m©¡tli olmal&yacute;, ©­&ouml;hr©¡ti v©¡ izz©¡ti b&uuml;t&uuml;n &ouml;lk©¡l©¡r©¡ yay&yacute;lmal&yacute;d&yacute;r. Buna g&ouml;r©¡ onun &uuml;&ccedil;&uuml;n haz&yacute;rl&yacute;q g&ouml;rm©¡liy©¡m". Bel©¡likl©¡, Davud &ouml;l&uuml;m&uuml;nd©¡n ©¡vv©¡l &ccedil;oxlu haz&yacute;rl&yacute;q i©­l©¡ri g&ouml;rd&uuml;.
+1CH 22:06 Davud o©£lu S&uuml;leyman&yacute; &ccedil;a©£&yacute;rd&yacute; v©¡ &Yacute;srailin Allah&yacute; R©¡bb &uuml;&ccedil;&uuml;n m©¡'b©¡d tikm©¡yi ona v©¡siyy©¡t etdi.
+1CH 22:07 Davud S&uuml;leymana dedi: "Ey o©£lum, m©¡nim &uuml;r©¡yimd©¡ Allah&yacute;m R©¡bbin ad&yacute;na m©¡'b©¡d tikm©¡k ist©¡yi vard&yacute;.
+1CH 22:08 Ancaq m©¡n©¡ R©¡bbin bu s&ouml;z&uuml; nazil oldu: <<S©¡n &ccedil;oxlu qan t&ouml;kd&uuml;n v©¡ b&ouml;y&uuml;k m&uuml;harib©¡l©¡r etdin. S©¡n M©¡nim ad&yacute;ma m©¡'b©¡d tikm©¡y©¡c©¡ks©¡n, &ccedil;&uuml;nki &ouml;n&uuml;md©¡ yer©¡ &ccedil;oxlu qan t&ouml;km&uuml;s©¡n.
+1CH 22:09 S©¡nin bir o©£lun olacaq. O, dinc ya©­ayacaq, onu ©¡traf&yacute;ndak&yacute; b&uuml;t&uuml;n d&uuml;©­m©¡nl©¡rind©¡n qoruyaca©£am. Onun ad&yacute; S&uuml;leyman olacaq. Onun d&ouml;vr&uuml;nd©¡ &Yacute;srail©¡ s&uuml;lh v©¡ ©¡min-amanl&yacute;q ver©¡c©¡y©¡m.
+1CH 22:10 O M©¡nim ad&yacute;ma m©¡'b©¡d tik©¡c©¡k. O M©¡n©¡ o©£ul olacaq, M©¡n d©¡ ona ata olaca©£am. Onun pad©­ahl&yacute;q taxt&yacute;n&yacute; &Yacute;srail &uuml;z©¡rind©¡ ©¡b©¡di olaraq m&ouml;hk©¡ml©¡d©¡c©¡y©¡m>>.
+1CH 22:11 &Yacute;ndi, o©£lum, qoy R©¡bb s©¡n©¡ yar olsun, s©¡nin bar©¡nd©¡ s&ouml;yl©¡diyi kimi Allah&yacute;n R©¡bbin m©¡'b©¡dini u©£urla tik©¡s©¡n.
+1CH 22:12 Ancaq R©¡bb s©¡ni &Yacute;srail©¡ h&ouml;km etm©¡k &uuml;&ccedil;&uuml;n qoyanda s©¡n©¡ m&uuml;driklik v©¡ h©¡ssasl&yacute;q versin ki, Allah&yacute;n R©¡bbin verdiyi qanuna ©¡m©¡l ed©¡s©¡n.
+1CH 22:13 ¨¡g©¡r &Yacute;srail bar©¡d©¡ R©¡bbin Musaya ©¡mr etdiyi qaydalara v©¡ h&ouml;kml©¡r©¡ ©¡m©¡l ets©¡n, u©£ur qazanacaqsan. C©¡sar©¡tli v©¡ m&ouml;hk©¡m ol, qorxma v©¡ ruhdan d&uuml;©­m©¡.
+1CH 22:14 Bax b&ouml;y&uuml;k c©¡hdl©¡ R©¡bbin m©¡'b©¡di &uuml;&ccedil;&uuml;n y&uuml;z min talant q&yacute;z&yacute;l, bir milyon talant g&uuml;m&uuml;©­, &ccedil;ox oldu©£u &uuml;&ccedil;&uuml;n &ccedil;©¡kiy©¡ g©¡lm©¡z tunc v©¡ d©¡mir y&yacute;©£d&yacute;m, h©¡m&ccedil;inin a©£aclar v©¡ da©­lar haz&yacute;rlad&yacute;m. S©¡n d©¡ bunlar&yacute;n &uuml;st&uuml;n©¡ ©¡lav©¡ et.
+1CH 22:15 S©¡nin yan&yacute;nda &ccedil;oxlu i©­&ccedil;il©¡r -- da©­yonanlar, b©¡nnalar, d&uuml;lg©¡rl©¡r,
+1CH 22:16 h©¡r c&uuml;r q&yacute;z&yacute;l, g&uuml;m&uuml;©­, tunc v©¡ d©¡mir i©­ini bacaran ustalar var. Onlar&yacute;n say&yacute;-hesab&yacute; yoxdur. Buyur, i©­©¡ ba©­la, R©¡bb s©¡ninl©¡ olsun".
+1CH 22:17 Davud &Yacute;srailin b&uuml;t&uuml;n ba©­&ccedil;&yacute;lar&yacute;na o©£lu S&uuml;leymana k&ouml;m©¡k etm©¡yi v©¡siyy©¡t edib dedi:
+1CH 22:18 "Allah&yacute;n&yacute;z R©¡bb sizinl©¡ deyilmi? O, &ouml;lk©¡d©¡ ya©­ayanlar&yacute; m©¡nim ixtiyar&yacute;ma verm©¡kl©¡ siz©¡ h©¡r t©¡r©¡fd©¡n dinclik verm©¡dimi? &Ouml;lk©¡ R©¡bb©¡ v©¡ Onun xalq&yacute;na tabe edilmi©­dir.
+1CH 22:19 &Yacute;ndi &uuml;r©¡yinizi v©¡ can&yacute;n&yacute;z&yacute; Allah&yacute;n&yacute;z R©¡bbi axtarma©£a y&ouml;n©¡ldin. R©¡bb Allah&yacute;n m&uuml;q©¡dd©¡s m©¡kan&yacute;n&yacute; tikm©¡y©¡ ba©­lay&yacute;n ki, R©¡bbin ¨¡hd sand&yacute;©£&yacute;n&yacute; v©¡ Allah&yacute;n m&uuml;q©¡dd©¡s ©¡©­yalar&yacute;n&yacute; R©¡bbin ad&yacute;na tikilmi©­ m©¡'b©¡d©¡ g©¡tir©¡siniz".
+1CH 23:01 Davud qocal&yacute;b ya©­a dolanda o©£lu S&uuml;leyman&yacute; &Yacute;srail &uuml;z©¡rind©¡ pad©­ah etdi.
+1CH 23:02 Davud &Yacute;srailin b&uuml;t&uuml;n ba©­&ccedil;&yacute;lar&yacute;n&yacute;, kahinl©¡ri v©¡ Levilil©¡ri toplad&yacute;.
+1CH 23:03 Otuz ya©­&yacute;nda v©¡ bundan yuxar&yacute; ya©­da olan Levilil©¡r siyah&yacute;ya al&yacute;nd&yacute;; onlardan ki©­il©¡rin say&yacute; otuz s©¡kkiz min n©¡f©¡r idi.
+1CH 23:04 Bunlardan iyirmi d&ouml;rd min n©¡f©¡ri R©¡bbin m©¡'b©¡dind©¡ xidm©¡t &uuml;&ccedil;&uuml;n qoyuldu; alt&yacute; min m©¡'mur v©¡ hakim,
+1CH 23:05 d&ouml;rd mini is©¡ qap&yacute;&ccedil;&yacute; oldu; d&ouml;rd min n©¡f©¡r Davudun bu m©¡qs©¡dl©¡ d&uuml;z©¡ltdiyi musiqi al©¡tl©¡ri il©¡ R©¡bbi h©¡md etm©¡k &uuml;&ccedil;&uuml;n qoyuldu.
+1CH 23:06 Levinin Ger©­on, Qohat v©¡ Merari n©¡sill©¡rin©¡ g&ouml;r©¡ Davud onlar&yacute; b&ouml;lm©¡l©¡r©¡ ay&yacute;rd&yacute;.
+1CH 23:07 Ger©­onun n©¡slind©¡n: Ladan v©¡ ¨­imey.
+1CH 23:08 Ladan&yacute;n o©£ullar&yacute;: ilk o©£lu Yexiel, Zetam v©¡ Yoel -- &uuml;&ccedil; n©¡f©¡r;
+1CH 23:09 ¨­imeyin o©£ullar&yacute;: ¨­elomit, Xaziel v©¡ Haran -- &uuml;&ccedil; n©¡f©¡r; bunlar Ladan&yacute;n n©¡sil ba©­&ccedil;&yacute;lar&yacute; idi.
+1CH 23:10 ¨­imeyin o©£ullar&yacute;: Yaxat, Ziza, Yeu©­ v©¡ Beria; bu d&ouml;rd&uuml; ¨­imeyin o©£ullar&yacute; idi.
+1CH 23:11 Yaxat ilk o©£lu, Ziza is©¡ ikincisi idi. Ancaq Yeu©­un v©¡ Berian&yacute;n o©£ullar&yacute; &ccedil;ox deyildi; onlar birlikd©¡ bir n©¡sil kimi siyah&yacute;ya al&yacute;nd&yacute;.
+1CH 23:12 Qohat&yacute;n o©£ullar&yacute;: Amram, &Yacute;shar, Xevron v©¡ Uzziel - d&ouml;rd n©¡f©¡r.
+1CH 23:13 Amram&yacute;n o©£ullar&yacute;: Harun v©¡ Musa. Harun ©¡n m&uuml;q©¡dd©¡s ©­eyl©¡ri t©¡qdis etm©¡k &uuml;&ccedil;&uuml;n t©¡¡¯yin olundu; onun n©¡sli ©¡b©¡di olaraq R©¡bbin &ouml;n&uuml;nd©¡ buxur yand&yacute;rmaq, R©¡bb©¡ xidm©¡t etm©¡k v©¡ h©¡mi©­©¡ Onun ad&yacute; il©¡ xeyir-dua verm©¡k &uuml;&ccedil;&uuml;n t©¡¡¯yin olundu.
+1CH 23:14 Allah adam&yacute; Musaya g©¡linc©¡, onun n©¡sli Levi q©¡bil©¡si aras&yacute;nda siyah&yacute;ya al&yacute;nd&yacute;.
+1CH 23:15 Musan&yacute;n o©£ullar&yacute;: Ger©­om v©¡ Eliezer.
+1CH 23:16 Ger©­omun ilk o©£lu ¨­evuel.
+1CH 23:17 Eliezerin ilk o©£lu Rexavya; Eliezerin ba©­qa o©£lu yox idi, amma Rexavyan&yacute;n o©£ullar&yacute; olduqca &ccedil;ox idi.
+1CH 23:18 &Yacute;shar&yacute;n ilk o©£lu ¨­elomit.
+1CH 23:19 Xevronun o©£ullar&yacute;: ilk o©£lu Yeriya, ikincisi Amarya, &uuml;&ccedil;&uuml;nc&uuml;s&uuml; Yaxaziel v©¡ d&ouml;rd&uuml;nc&uuml;s&uuml; Yeqamam.
+1CH 23:20 Uzzielin o©£ullar&yacute;: ilk o©£lu Mikeya v©¡ ikincisi &Yacute;©­©­iya.
+1CH 23:21 Merarinin o©£ullar&yacute;: Maxli v©¡ Mu©­i. Maxlinin o©£ullar&yacute;: Eleazar v©¡ Qi©­;
+1CH 23:22 Eleazar &ouml;l©¡nd©¡ onun o©£lu yox idi, ancaq q&yacute;zlar&yacute; var idi v©¡ ©¡mil©¡ri Qi©­in o©£ullar&yacute; onlar&yacute; arvad ald&yacute;lar.
+1CH 23:23 Mu©­inin o©£ullar&yacute;: Maxli, Eder v©¡ Yeremot -- &uuml;&ccedil; n©¡f©¡r.
+1CH 23:24 Bunlar adlar&yacute; il©¡ siyah&yacute;ya d&uuml;©­©¡n Levilil©¡rin ail©¡ ba©­&ccedil;&yacute;lar&yacute;d&yacute;r. R©¡bbin m©¡'b©¡dinin xidm©¡t i©­ini g&ouml;r©¡n Levilil©¡r iyirmi ya©­&yacute;nda v©¡ bundan yuxar&yacute; ya©­da idil©¡r.
+1CH 23:25 Davud demi©­di: "&Yacute;srailin Allah&yacute; R©¡bb xalq&yacute;na dinclik vermi©­dir v©¡ ©¡b©¡di olaraq Yerus©¡limd©¡ m©¡sk©¡n salacaq.
+1CH 23:26 Levilil©¡r R©¡bbin m©¡sk©¡nini v©¡ onun b&uuml;t&uuml;n xidm©¡t ©¡©­yalar&yacute;n&yacute; daha da©­&yacute;mayacaqlar".
+1CH 23:27 Buna g&ouml;r©¡ d©¡ Davudun son s&ouml;zl©¡rin©¡ g&ouml;r©¡ iyirmi ya©­&yacute;nda v©¡ bundan yuxar&yacute; ya©­da olan Levilil©¡r siyah&yacute;ya al&yacute;nd&yacute;lar.
+1CH 23:28 Onlar&yacute;n v©¡zif©¡si R©¡bbin m©¡'b©¡dind©¡ Harunun n©¡slind©¡n olan kahinl©¡rin yan&yacute;nda dayan&yacute;b, bu xidm©¡t i©­l©¡rini g&ouml;rm©¡k idi: h©¡y©¡tl©¡r©¡ v©¡ otaqlara baxmaq; b&uuml;t&uuml;n m&uuml;q©¡dd©¡s ©¡©­yalar&yacute; t©¡mizl©¡m©¡k; Allah&yacute;n m©¡'b©¡dind©¡ xidm©¡t etm©¡k;
+1CH 23:29 t©¡qdim &ccedil;&ouml;r©¡kl©¡rin©¡, t©¡qdim &uuml;&ccedil;&uuml;n veril©¡n una, mayas&yacute;z qo©£allara, onlar&yacute;n yo©£urulmas&yacute;na v©¡ bi©­m©¡sin©¡, h©¡r c&uuml;r &ouml;l&ccedil;&uuml; qablar&yacute;na baxmaq;
+1CH 23:30 h©¡r s©¡h©¡r durub, R©¡bb©¡ ©­&uuml;k&uuml;r v©¡ h©¡md etm©¡k, h©¡r ax©­am da el©¡ etm©¡k;
+1CH 23:31 ¨­©¡nb©¡ g&uuml;nl©¡rind©¡, T©¡z©¡ ay m©¡rasiml©¡rind©¡, bayramlarda ©¡mr edil©¡n qaydalara g&ouml;r©¡, d&uuml;zg&uuml;n sayda daim R©¡bbin &ouml;n&uuml;nd©¡ yand&yacute;rma qurbanlar&yacute; t©¡qdim etm©¡k.
+1CH 23:32 Onlar h©¡m d©¡ R©¡bbin m©¡'b©¡dinin xidm©¡t i©­i &uuml;&ccedil;&uuml;n H&uuml;zur &ccedil;ad&yacute;r&yacute;n&yacute;n, M&uuml;q©¡dd©¡s yerin v©¡ qohumlar&yacute; Harun n©¡slind©¡n olan kahinl©¡r©¡ k&ouml;m©¡k etm©¡li idil©¡r.
+1CH 24:01 Harun n©¡slinin b&ouml;l&uuml;kl©¡ri bunlard&yacute;r. Harunun o©£ullar&yacute;: Nadav, Avihu, Eleazar v©¡ &Yacute;tamar.
+1CH 24:02 Ancaq Nadav v©¡ Avihu atalar&yacute;ndan ©¡vv©¡l &ouml;ld&uuml;l©¡r v©¡ o©£ullar&yacute; da yox idi; buna g&ouml;r©¡ d©¡ Eleazar v©¡ &Yacute;tamar kahin oldular.
+1CH 24:03 Davud, Eleazar n©¡slind©¡n Sadoq v©¡ &Yacute;tamar n©¡slind©¡n Aximelek onlar&yacute; xidm©¡t i©­l©¡rin©¡ g&ouml;r©¡ n&ouml;vb©¡l©¡r©¡ ay&yacute;rd&yacute;lar.
+1CH 24:04 Eleazar n©¡sli aras&yacute;nda &Yacute;tamar n©¡slind©¡n daha &ccedil;ox n©¡sil ba©­&ccedil;&yacute;s&yacute; tap&yacute;ld&yacute;. Onlar bel©¡ ayr&yacute;ld&yacute;lar: Eleazar n©¡slind©¡n n©¡sil ba©­&ccedil;&yacute;s&yacute; on alt&yacute; n©¡f©¡r, &Yacute;tamar n©¡slind©¡n n©¡sil ba©­&ccedil;&yacute;s&yacute; s©¡kkiz n©¡f©¡r.
+1CH 24:05 Bel©¡c©¡ onlar p&uuml;©­kl©¡ eyni qayda il©¡ ayr&yacute;ld&yacute;lar, &ccedil;&uuml;nki h©¡m Eleazar n©¡slind©¡n, h©¡m d©¡ &Yacute;tamar n©¡slind©¡n M&uuml;q©¡dd©¡s yerd©¡ v©¡ Allah&yacute;n &ouml;n&uuml;nd©¡ durmaq &uuml;&ccedil;&uuml;n ba©­&ccedil;&yacute;lar var idi.
+1CH 24:06 Pad©­ah&yacute;n, r©¡isl©¡rin, kahin Sadoqun, Evyatar o©£lu Aximelekin, kahinl©¡rin v©¡ Levilil©¡rin n©¡sil ba©­&ccedil;&yacute;lar&yacute;n&yacute;n &ouml;n&uuml;nd©¡ Levili mirz©¡ Netanel o©£lu ¨­emaya onlar&yacute; qeyd©¡ ald&yacute;; bir n©¡sil Eleazar &uuml;&ccedil;&uuml;n, o biri &Yacute;tamar &uuml;&ccedil;&uuml;n al&yacute;nd&yacute;.
+1CH 24:07 Birinci p&uuml;©­k Yehoyariv©¡, ikincisi Yedayaya,
+1CH 24:08 &uuml;&ccedil;&uuml;nc&uuml;s&uuml; Xarim©¡, d&ouml;rd&uuml;nc&uuml;s&uuml; Seorim©¡,
+1CH 24:09 be©­incisi Malkiyaya, alt&yacute;nc&yacute;s&yacute; Miyamin©¡,
+1CH 24:10 yeddincisi Haqqosa, s©¡kkizincisi Aviyaya,
+1CH 24:11 doqquzuncusu Ye©­uaya, onuncusu ¨­ekanyaya,
+1CH 24:12 on birincisi Elya©­iv©¡, on ikincisi Yaqim©¡,
+1CH 24:13 on &uuml;&ccedil;&uuml;nc&uuml;s&uuml; Xuppaya, on d&ouml;rd&uuml;nc&uuml;s&uuml; Ye©­evaya,
+1CH 24:14 on be©­incisi Bilqaya, on alt&yacute;nc&yacute;s&yacute; &Yacute;mmer©¡,
+1CH 24:15 on yeddincisi Xezir©¡, on s©¡kkizincisi Happisses©¡,
+1CH 24:16 on doqquzuncusu Petahyaya, iyirmincisi Yezekel©¡,
+1CH 24:17 iyirmi birincisi Yakin©¡, iyirmi ikincisi Qamula,
+1CH 24:18 iyirmi &uuml;&ccedil;&uuml;nc&uuml;s&uuml; Delayaya, iyirmi d&ouml;rd&uuml;nc&uuml;s&uuml; Maazyaya &ccedil;&yacute;xd&yacute;.
+1CH 24:19 &Yacute;srailin Allah&yacute; R©¡bbin ©¡mr etdiyi kimi, babalar&yacute; Harunun vasit©¡sil©¡ onlara veril©¡n qaydalar&yacute;na g&ouml;r©¡, R©¡bbin m©¡'b©¡din©¡ girm©¡k &uuml;&ccedil;&uuml;n xidm©¡t i©­in©¡ g&ouml;r©¡ n&ouml;vb©¡l©¡ri bel©¡ idi.
+1CH 24:20 Levilil©¡rin qalan b&ouml;lm©¡l©¡ri bunlard&yacute;r: Amram&yacute;n n©¡slind©¡n ¨­uvael; ¨­uvaelin n©¡slind©¡n Yexdeya.
+1CH 24:21 Rexavyan&yacute;n n©¡slind©¡n ilk o©£lu &Yacute;©­©­iya.
+1CH 24:22 &Yacute;shar&yacute;n n©¡slind©¡n ¨­elomot; ¨­elomotun n©¡slind©¡n Yaxat.
+1CH 24:23 Xevronun o©£ullar&yacute;: ilk o©£lu Yeriya, ikincisi Amarya, &uuml;&ccedil;&uuml;nc&uuml;s&uuml; Yaxaziel, d&ouml;rd&uuml;nc&uuml;s&uuml; Yeqameam.
+1CH 24:24 Uzzielin n©¡slind©¡n Mikeya; Mikeyan&yacute;n n©¡slind©¡n ¨­amir.
+1CH 24:25 Mikeyan&yacute;n qarda©­&yacute; &Yacute;©­©­iya; &Yacute;©­©­iyan&yacute;n n©¡slind©¡n Z©¡k©¡riyy©¡.
+1CH 24:26 Merarinin o©£ullar&yacute;: Maxli, Mu©­i; onun n©¡slind©¡n Yaaziya.
+1CH 24:27 Merari n©¡slind©¡n olan Yaaziyan&yacute;n o©£ullar&yacute;: ¨­oham, Zakkur v©¡ &Yacute;vri.
+1CH 24:28 Maxlinin n©¡slind©¡n Eleazar; onun o©£lu yox idi.
+1CH 24:29 Qi©­in n©¡slind©¡n Yeraxmeel.
+1CH 24:30 Mu©­inin o©£ullar&yacute;: Maxli, Eder v©¡ Yerimot. Bunlar n©¡sill©¡rin©¡ g&ouml;r©¡ Levilil©¡rin b&ouml;l&uuml;kl©¡ridir.
+1CH 24:31 Onlar da qohumlar&yacute; olan Harun n©¡sli kimi pad©­ah Davudun, Sadoqun, Aximelekin, kahinl©¡rin v©¡ Levilil©¡rin n©¡sil ba©­&ccedil;&yacute;lar&yacute;n&yacute;n &ouml;n&uuml;nd©¡ p&uuml;©­k atd&yacute;lar; b&ouml;y&uuml;k n©¡sil ba©­&ccedil;&yacute;lar&yacute; da, qohumlar&yacute; olan ki&ccedil;ik n©¡sil ba©­&ccedil;&yacute;lar&yacute; da eyni qayda il©¡ p&uuml;©­k atd&yacute;lar.
+1CH 25:01 Davud v©¡ ordu ba©­&ccedil;&yacute;lar&yacute;, As©¡fin, Heman&yacute;n v©¡ Yedutunun n©¡slind©¡n liralarla, &ccedil;©¡ngl©¡rl©¡ v©¡ sincl©¡rl©¡ pey©£©¡mb©¡rlik etsinl©¡r dey©¡ xidm©¡t &uuml;&ccedil;&uuml;n ay&yacute;rd&yacute;lar; bu xidm©¡t i©­ini g&ouml;r©¡nl©¡rin siyah&yacute;s&yacute; budur:
+1CH 25:02 As©¡fin n©¡slind©¡n: onun o©£ullar&yacute; Zakkur, Yusif, Netanya, Asarela; As©¡fin ba©­&ccedil;&yacute;l&yacute;©£&yacute; alt&yacute;nda olan o©£ullar&yacute; pad©­ah&yacute;n ©¡mrin©¡ g&ouml;r©¡ pey©£©¡mb©¡rlik edirdil©¡r.
+1CH 25:03 Yedutunun n©¡slind©¡n: onun o©£ullar&yacute; Gedalya, Seri, Ye©­aya, Xa©­avya, Mattitya; atalar&yacute; Yedutunun ba©­&ccedil;&yacute;l&yacute;©£&yacute; alt&yacute;nda olan bu alt&yacute; n©¡f©¡r R©¡bb©¡ ©­&uuml;k&uuml;r v©¡ h©¡md ed©¡r©¡k lira il©¡ pey©£©¡mb©¡rlik edirdi.
+1CH 25:04 Heman&yacute;n n©¡slind©¡n: onun o©£ullar&yacute; Buqqiya, Mattanya, Uzziel, ¨­evuel, Yerimot, Xananya, Xanani, Eliata, Giddalti, Romamti-Ezer, Yo©­beqa©­a, Malloti, Hotir v©¡ Maxaziot.
+1CH 25:05 Bunlar&yacute;n ham&yacute;s&yacute; pad©­ah&yacute;n g&ouml;r&uuml;c&uuml;s&uuml; Heman&yacute;n o©£ullar&yacute; idi, &ccedil;&uuml;nki Heman&yacute; y&uuml;ks©¡ltm©¡k bar©¡d©¡ Allah&yacute;n verdiyi s&ouml;z©¡ g&ouml;r©¡, Allah ona on d&ouml;rd o©£ul v©¡ &uuml;&ccedil; q&yacute;z vermi©­di.
+1CH 25:06 Onlar&yacute;n ham&yacute;s&yacute; R©¡bbin m©¡'b©¡dind©¡ atalar&yacute;n&yacute;n ba©­&ccedil;&yacute;l&yacute;©£&yacute; alt&yacute;nda Allah m©¡'b©¡dinin xidm©¡ti &uuml;&ccedil;&uuml;n sincl©¡r, &ccedil;©¡ngl©¡r v©¡ liralar &ccedil;al&yacute;b ilahi oxuyurdular; As©¡f, Yedutun v©¡ Heman is©¡ pad©­ah&yacute;n ba©­&ccedil;&yacute;l&yacute;©£&yacute; alt&yacute;nda idil©¡r.
+1CH 25:07 R©¡bb©¡ ilahi oxumaq &ouml;yr©¡dilmi©­ qohumlar&yacute; il©¡ birg©¡ b&uuml;t&uuml;n bunu bacaranlar iki y&uuml;z s©¡ks©¡n s©¡kkiz n©¡f©¡r idi.
+1CH 25:08 Ham&yacute;s&yacute; -- b&ouml;y&uuml;y&uuml; d©¡, ki&ccedil;iyi d©¡, m&uuml;©¡llimi d©¡, ©­agirdi d©¡ eyni qayda il©¡ v©¡zif©¡l©¡ri &uuml;&ccedil;&uuml;n p&uuml;©­k atd&yacute;lar.
+1CH 25:09 Birinci p&uuml;©­k As©¡fin n©¡slind©¡n olan Yusif©¡ &ccedil;&yacute;xd&yacute;. &Yacute;kincisi qohumlar&yacute; v©¡ o©£ullar&yacute; il©¡ birg©¡ Gedalyaya &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:10 &Uuml;&ccedil;&uuml;nc&uuml;s&uuml; o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Zakkura &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:11 D&ouml;rd&uuml;nc&uuml;s&uuml; o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ &Yacute;sriy©¡ &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:12 Be©­incisi o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Netanyaya &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:13 Alt&yacute;nc&yacute;s&yacute; o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Buqqiyaya &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:14 Yeddincisi o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Yesarelaya &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:15 S©¡kkizincisi o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Ye©­ayaya &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:16 Doqquzuncusu o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Mattanyaya &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:17 Onuncusu o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ ¨­imey©¡ &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:18 On birincisi o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Azarel©¡ &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:19 On ikincisi o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Xa©­avyaya &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:20 On &uuml;&ccedil;&uuml;nc&uuml;s&uuml; o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ ¨­uvael©¡ &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:21 On d&ouml;rd&uuml;nc&uuml;s&uuml; o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Mattityaya &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:22 On be©­incisi o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Yeremota &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:23 On alt&yacute;nc&yacute;s&yacute; o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Xananyaya &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:24 On yeddincisi o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Yo©­beqa©­aya &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:25 On s©¡kkizincisi o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Xananiy©¡ &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:26 On doqquzuncusu o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Mallotiy©¡ &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:27 &Yacute;yirmincisi o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Eliataya &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:28 &Yacute;yirmi be©­incisi o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Hotir©¡ &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:29 &Yacute;yirmi ikincisi o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Giddaltiy©¡ &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:30 &Yacute;yirmi &uuml;&ccedil;&uuml;nc&uuml;s&uuml; o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Maxaziota &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 25:31 &Yacute;yirmi d&ouml;rd&uuml;nc&uuml;s&uuml; o©£ullar&yacute; v©¡ qohumlar&yacute; il©¡ birg©¡ Romamti-Ezer©¡ &ccedil;&yacute;xd&yacute;; onlar on iki n©¡f©¡r idi.
+1CH 26:01 Qap&yacute;&ccedil;&yacute;lar&yacute;n b&ouml;l&uuml;kl©¡ri bel©¡dir: Qorah n©¡slind©¡n, As©¡fin &ouml;vladlar&yacute;ndan olan Qore o©£lu Me©­elemya.
+1CH 26:02 Me©­elemyan&yacute;n o©£ullar&yacute;: ilk o©£lu Z©¡k©¡riyy©¡, ikincisi Yediael, &uuml;&ccedil;&uuml;nc&uuml;s&uuml; Zevadya, d&ouml;rd&uuml;nc&uuml;s&uuml; Yatniel,
+1CH 26:03 be©­incisi Elam, alt&yacute;nc&yacute;s&yacute; Yehoxanan, yeddincisi Elyehoenay.
+1CH 26:04 Oved-Edomun o©£ullar&yacute;: ilk o©£lu ¨­emaya, ikincisi Yehozavad, &uuml;&ccedil;&uuml;nc&uuml;s&uuml; Yoah, d&ouml;rd&uuml;nc&uuml;s&uuml; Sakar, be©­incisi Netanel,
+1CH 26:05 alt&yacute;nc&yacute;s&yacute; Ammiel, yeddincisi &Yacute;ssakar, s©¡kkizincisi Peulletay; &ccedil;&uuml;nki Allah Oved-Edoma xeyir-dua vermi©­di.
+1CH 26:06 Onun o©£lu ¨­emayan&yacute;n da o©£ullar&yacute; oldu v©¡ onlar n©¡sil ba©­&ccedil;&yacute;lar&yacute; oldular, &ccedil;&uuml;nki igid adam idil©¡r.
+1CH 26:07 ¨­emayan&yacute;n o©£ullar&yacute;: Otni, Refael, Oved v©¡ Elzavad. Qohumlar&yacute; Elihu v©¡ Semakya da igid adamlar idi.
+1CH 26:08 Bunlar&yacute;n ham&yacute;s&yacute; Oved-Edomun n©¡slind©¡n idi. &Ouml;zl©¡ri, o©£ullar&yacute; v©¡ qohumlar&yacute; xidm©¡t i©­ind©¡ bacar&yacute;ql&yacute; v©¡ igid adamlar idi; ham&yacute;s&yacute; birlikd©¡ altm&yacute;©­ n©¡f©¡r idi. Onlar Oved-Edomdan idil©¡r.
+1CH 26:09 Me©­elemyan&yacute;n o©£ullar&yacute;ndan v©¡ qohumlar&yacute;ndan olan igid adamlar on s©¡kkiz n©¡f©¡r idi.
+1CH 26:10 Merari n©¡slind©¡n olan Xosan&yacute;n o©£ullar&yacute;: ilk o©£lu olmad&yacute;©£&yacute; halda atas&yacute;n&yacute;n b&ouml;y&uuml;k ba©­&ccedil;&yacute; qoydu©£u ¨­imri,
+1CH 26:11 ikincisi Xilqiya, &uuml;&ccedil;&uuml;nc&uuml;s&uuml; Tevalya, d&ouml;rd&uuml;nc&uuml;s&uuml; Z©¡k©¡riyy©¡; Xosan&yacute;n b&uuml;t&uuml;n o©£ullar&yacute; v©¡ qohumlar&yacute; on &uuml;&ccedil; n©¡f©¡r idi.
+1CH 26:12 Bu adamlar&yacute;n ba©­&ccedil;&yacute;l&yacute;q etdiyi qap&yacute;&ccedil;&yacute; b&ouml;l&uuml;kl©¡ri ba©­qa qohumlar&yacute; kimi R©¡bbin m©¡'b©¡dind©¡ xidm©¡t etm©¡k &uuml;&ccedil;&uuml;n v©¡zif©¡l©¡rin©¡ t©¡'yin olundular;
+1CH 26:13 b&ouml;y&uuml;y&uuml; d©¡, ki&ccedil;iyi d©¡ ata n©¡sill©¡rin©¡ g&ouml;r©¡ h©¡r qap&yacute; &uuml;&ccedil;&uuml;n p&uuml;©­k atd&yacute;.
+1CH 26:14 ¨­elemya &uuml;&ccedil;&uuml;n p&uuml;©­k ¨­©¡rq qap&yacute;s&yacute;na d&uuml;©­d&uuml;. Onun o©£lu a©£&yacute;ll&yacute; m©¡sl©¡h©¡t&ccedil;i olan Z©¡k©¡riyy©¡ &uuml;&ccedil;&uuml;n d©¡ p&uuml;©­k atd&yacute;lar; onun p&uuml;©­k&uuml; ¨­imal qap&yacute;s&yacute;na d&uuml;©­d&uuml;.
+1CH 26:15 Oved-Edom &uuml;&ccedil;&uuml;n p&uuml;©­k C©¡nub qap&yacute;s&yacute;na, o©£ullar&yacute; &uuml;&ccedil;&uuml;n is©¡ anbar evin©¡ d&uuml;©­d&uuml;.
+1CH 26:16 ¨­uppim v©¡ Xosa &uuml;&ccedil;&uuml;n p&uuml;©­k Q©¡rb qap&yacute;s&yacute;na v©¡ yuxar&yacute; qalxan yolda olan ¨­alleket qap&yacute;s&yacute;na d&uuml;©­d&uuml;. Bunlar&yacute;n ham&yacute;s&yacute; n&ouml;vb©¡ il©¡ bel©¡c©¡ ke©­ik &ccedil;©¡kirdil©¡r.
+1CH 26:17 ¨­©¡rq qap&yacute;s&yacute; &uuml;&ccedil;&uuml;n alt&yacute; Levili, ¨­imal qap&yacute;s&yacute; &uuml;&ccedil;&uuml;n g&uuml;nd©¡ d&ouml;rd Levili, C©¡nub qap&yacute;s&yacute; &uuml;&ccedil;&uuml;n g&uuml;nd©¡ d&ouml;rd Levili v©¡ h©¡r iki anbar &uuml;&ccedil;&uuml;n iki Levili.
+1CH 26:18 Q©¡rb t©¡r©¡fd©¡ olan h©¡y©¡t &uuml;&ccedil;&uuml;n is©¡ yolda d&ouml;rd&uuml;, h©¡y©¡td©¡ ikisi dururdu.
+1CH 26:19 Bunlar Qorah v©¡ Merari n©¡sill©¡rind©¡n olan qap&yacute;&ccedil;&yacute; b&ouml;lm©¡l©¡ridir.
+1CH 26:20 Allah m©¡'b©¡dinin x©¡zin©¡l©¡rin©¡ v©¡ t©¡qdis olunan ©­eyl©¡rin x©¡zin©¡l©¡rin©¡ n©¡zar©¡t ed©¡n Levilil©¡r -- onlar&yacute;n qohumlar&yacute; bunlard&yacute;r:
+1CH 26:21 Ger©­onlulardan olan Ladan&yacute;n n©¡slind©¡n Ladan&yacute;n n©¡sil ba©­&ccedil;&yacute;s&yacute; Ger©­onlu Yexieli,
+1CH 26:22 R©¡bbin m©¡'b©¡dinin x©¡zin©¡l©¡rin©¡ n©¡zar©¡t ed©¡n Yexielinin o©£ullar&yacute; Zetam v©¡ onun qarda©­&yacute; Yoel.
+1CH 26:23 Amram&yacute;n, &Yacute;shar&yacute;n, Xevronun v©¡ Uzzielin n©¡sill©¡rind©¡n
+1CH 26:24 Musa o©£lu Ger©­omun n©¡slind©¡n olan ¨­evuel x©¡zin©¡l©¡r &uuml;z©¡rind©¡ ba©­ n©¡zar©¡t&ccedil;i idi.
+1CH 26:25 Ger©­omun qarda©­&yacute; Eliezerin n©¡sli: onun o©£lu Rexavya, onun o©£lu Ye©­aya, onun o©£lu Yoram, onun o©£lu Zikri, onun o©£lu ¨­elomit.
+1CH 26:26 ¨­elomit v©¡ onun qohumlar&yacute; b&uuml;t&uuml;n t©¡qdis olunan ©­eyl©¡r x©¡zin©¡l©¡ri &uuml;z©¡rind©¡ n©¡zar©¡t&ccedil;i idil©¡r; bu ©­eyl©¡ri pad©­ah Davud, minba©­&yacute; v©¡ y&uuml;zba©­&yacute; olan n©¡sil v©¡ ordu ba©­&ccedil;&yacute;lar&yacute; t©¡qdis etmi©­dil©¡r.
+1CH 26:27 M&uuml;harib©¡l©¡rd©¡ ©¡l©¡ ke&ccedil;iril©¡n t©¡qdis olunmu©­ q©¡nim©¡tin bir hiss©¡sini R©¡bbin m©¡'b©¡dini t©¡'min etm©¡k &uuml;&ccedil;&uuml;n ay&yacute;rm&yacute;©­d&yacute;lar.
+1CH 26:28 H©¡r k©¡sin t©¡qdis etdiyi ©­eyl©¡r -- g&ouml;r&uuml;c&uuml; ¨­amuelin, Qi©­ o©£lu ¨­aulun, Ner o©£lu Avnerin v©¡ Seruya o©£lu Yoav&yacute;n t©¡qdis etdiyi ©­eyl©¡rin ham&yacute;s&yacute; ¨­elomitin v©¡ onun qohumlar&yacute;n&yacute;n n©¡zar©¡ti alt&yacute;nda idi.
+1CH 26:29 &Yacute;shar n©¡slind©¡n Kenanya v©¡ onun o©£ullar&yacute; &Yacute;srail &uuml;z©¡rind©¡ m©¡'mur v©¡ hakim olub m©¡'b©¡dd©¡n k©¡nardak&yacute; i©­l©¡r©¡ bax&yacute;rd&yacute;lar.
+1CH 26:30 Xevronun n©¡slind©¡n igid adamlar olan Xa©­avya v©¡ onun qarda©­lar&yacute; &#8211; min yeddi y&uuml;z n©¡f©¡r R©¡bb©¡ ibad©¡t i©­i v©¡ pad©­ah&yacute;n xidm©¡t i©­i &uuml;&ccedil;&uuml;n &Yacute;ordan &ccedil;ay&yacute;n&yacute;n q©¡rb tay&yacute;nda ya©­ayan &Yacute;sraillil©¡r &uuml;z©¡rind©¡ m©¡'mur idi.
+1CH 26:31 Xevronun n©¡slind©¡n olan Yeriya Xevronlular&yacute;n n©¡sil ba©­&ccedil;&yacute;s&yacute; idi. Davudun pad©­ahl&yacute;©£&yacute;n&yacute;n q&yacute;rx&yacute;nc&yacute; ilind©¡ onlar&yacute;n n©¡sil ©­©¡c©¡r©¡l©¡rin©¡ bax&yacute;ld&yacute; v©¡ Gilead&yacute;n Yazer ©­©¡h©¡rind©¡ onlar&yacute;n aras&yacute;nda igid adamlar tap&yacute;ld&yacute;.
+1CH 26:32 Yeriyan&yacute;n n©¡sil ba©­&ccedil;&yacute;lar&yacute; olan qohumlar&yacute; igid adamlar idi v©¡ saylar&yacute; iki min yeddi y&uuml;z n©¡f©¡r idi. Pad©­ah Davud Allah&yacute;n v©¡ pad©­ah&yacute;n xidm©¡t i©­i &uuml;&ccedil;&uuml;n Ruvenlil©¡r, Qadl&yacute;lar v©¡ Mena©­©­e q©¡bil©¡sinin yar&yacute;s&yacute; &uuml;z©¡rind©¡ onlar&yacute; m©¡'mur qoydu.
+1CH 27:01 &Yacute;lin h©¡r ay&yacute;nda bir b&ouml;lm©¡ n&ouml;vb©¡ &ccedil;©¡kirdi. H©¡r b&ouml;lm©¡d©¡ iyirmi d&ouml;rd min n©¡f©¡r var idi. Bu b&ouml;lm©¡l©¡rin b&uuml;t&uuml;n i©­l©¡rind©¡ pad©­aha xidm©¡t ed©¡n &Yacute;sraillil©¡rin n©¡sil ba©­&ccedil;&yacute;lar&yacute;n&yacute;n, minba©­&yacute;lar&yacute;n, y&uuml;zba©­&yacute;lar&yacute;n v©¡ m©¡'murlar&yacute;n siyah&yacute;s&yacute; budur:
+1CH 27:02 birinci ay &uuml;&ccedil;&uuml;n birinci b&ouml;lm©¡y©¡ Zavdiel o©£lu Ya©­ovam ba©­&ccedil;&yacute;l&yacute;q edirdi; onun b&ouml;lm©¡sind©¡ iyirmi d&ouml;rd min n©¡f©¡r var idi.
+1CH 27:03 O, Peres n©¡slind©¡n idi v©¡ birinci ay &uuml;&ccedil;&uuml;n b&uuml;t&uuml;n ordu ba©­&ccedil;&yacute;lar&yacute;n&yacute;n b&ouml;y&uuml;y&uuml; idi.
+1CH 27:04 &Yacute;kinci ay&yacute;n b&ouml;lm©¡sin©¡ Axoahl&yacute; Doday ba©­&ccedil;&yacute;l&yacute;q edirdi; Miqlot onun k&ouml;m©¡k&ccedil;isi idi v©¡ onun b&ouml;lm©¡sind©¡ iyirmi d&ouml;rd min n©¡f©¡r var idi.
+1CH 27:05 &Uuml;&ccedil;&uuml;nc&uuml; ay &uuml;&ccedil;&uuml;n &uuml;&ccedil;&uuml;nc&uuml; qo©­un ba©­&ccedil;&yacute;s&yacute; kahin Yehoyadan&yacute;n o©£lu Benaya idi; onun b&ouml;lm©¡sind©¡ iyirmi d&ouml;rd min n©¡f©¡r var idi.
+1CH 27:06 "Otuz igid"d©¡n biri v©¡ "otuz igid"in ba©­&ccedil;&yacute;s&yacute; olan Benaya budur; o©£lu Ammizavad onun k&ouml;m©¡k&ccedil;isi idi.
+1CH 27:07 D&ouml;rd&uuml;nc&uuml; ay &uuml;&ccedil;&uuml;n d&ouml;rd&uuml;nc&uuml; ba©­&ccedil;&yacute; Yoav&yacute;n qarda©­&yacute; Asahel idi, ondan sonra o©£lu Zevadya idi; onun b&ouml;lm©¡sind©¡ iyirmi d&ouml;rd min n©¡f©¡r var idi.
+1CH 27:08 Be©­inci ay &uuml;&ccedil;&uuml;n be©­inci ba©­&ccedil;&yacute; &Yacute;zrahl&yacute; ¨­amhut idi; onun b&ouml;lm©¡sind©¡ iyirmi d&ouml;rd min n©¡f©¡r var idi.
+1CH 27:09 Alt&yacute;nc&yacute; ay &uuml;&ccedil;&uuml;n alt&yacute;nc&yacute; ba©­&ccedil;&yacute; Teqoal&yacute; &Yacute;qqe©­in o©£lu &Yacute;ra idi; onun b&ouml;lm©¡sind©¡ iyirmi d&ouml;rd min n©¡f©¡r var idi.
+1CH 27:10 Yeddinci ay &uuml;&ccedil;&uuml;n yeddinci ba©­&ccedil;&yacute; Efrayimlil©¡rd©¡n Pelonlu Xeles idi; onun b&ouml;lm©¡sind©¡ iyirmi d&ouml;rd min n©¡f©¡r var idi.
+1CH 27:11 S©¡kkizinci ay &uuml;&ccedil;&uuml;n s©¡kkizinci ba©­&ccedil;&yacute; Zerah n©¡slind©¡n Xu©­al&yacute; Sibbekay idi; onun b&ouml;lm©¡sind©¡ iyirmi d&ouml;rd min n©¡f©¡r var idi.
+1CH 27:12 Doqquzuncu ay &uuml;&ccedil;&uuml;n doqquzuncu ba©­&ccedil;&yacute; Binyaminlil©¡rd©¡n Anatotlu Aviezer idi; onun b&ouml;lm©¡sind©¡ iyirmi d&ouml;rd min n©¡f©¡r var idi.
+1CH 27:13 Onuncu ay &uuml;&ccedil;&uuml;n onuncu ba©­&ccedil;&yacute; Zerah n©¡slind©¡n Netofal&yacute; Mahray idi; onun b&ouml;lm©¡sind©¡ iyirmi d&ouml;rd min n©¡f©¡r var idi.
+1CH 27:14 On birinci ay &uuml;&ccedil;&uuml;n on birinci ba©­&ccedil;&yacute; Efrayimlil©¡rd©¡n Piratonlu Benaya idi; onun b&ouml;lm©¡sind©¡ iyirmi d&ouml;rd min n©¡f©¡r var idi.
+1CH 27:15 On ikinci ay &uuml;&ccedil;&uuml;n on ikinci ba©­&ccedil;&yacute; Otnielin n©¡slind©¡n Netofal&yacute; Xelday idi; onun b&ouml;lm©¡sind©¡ iyirmi d&ouml;rd min n©¡f©¡r var idi.
+1CH 27:16 &Yacute;srail q©¡bil©¡l©¡ri &uuml;z©¡rind©¡ olan ba©­&ccedil;&yacute;lar bunlard&yacute;r: Ruvenlil©¡rin ba©­&ccedil;&yacute;s&yacute; Zikri o©£lu Eliezer; ¨­imeonlular&yacute;n ba©­&ccedil;&yacute;s&yacute; Maaka o©£lu ¨­efatya;
+1CH 27:17 Levilil©¡rin ba©­&ccedil;&yacute;s&yacute; Qemuel o©£lu Xa©­avya, Harun n©¡slinin ba©­&ccedil;&yacute;s&yacute; Sadoq;
+1CH 27:18 Y©¡hudal&yacute;lar&yacute;n ba©­&ccedil;&yacute;s&yacute; Davudun qarda©­lar&yacute;ndan biri Elihu; &Yacute;ssakarl&yacute;lar&yacute;n ba©­&ccedil;&yacute;s&yacute; Mikael o©£lu Omri;
+1CH 27:19 Zevulunlular&yacute;n ba©­&ccedil;&yacute;s&yacute; Avdiya o©£lu &Yacute;©­maya; Naftalilil©¡rin ba©­&ccedil;&yacute;s&yacute; Azriel o©£lu Yerimot;
+1CH 27:20 Efrayimlil©¡rin ba©­&ccedil;&yacute;s&yacute; Azazya o©£lu Hu©­©¡; Mena©­©­elil©¡rin yar&yacute;s&yacute;n&yacute;n ba©­&ccedil;&yacute;s&yacute; Pedaya o©£lu Yoel;
+1CH 27:21 Gileadda olan Mena©­©­elil©¡rin yar&yacute;s&yacute;n&yacute;n ba©­&ccedil;&yacute;s&yacute; Z©¡k©¡riyy©¡ o©£lu &Yacute;ddo; Binyaminlil©¡rin ba©­&ccedil;&yacute;s&yacute; Avner o©£lu Yaasiel;
+1CH 27:22 Danl&yacute;lar&yacute;n ba©­&ccedil;&yacute;s&yacute; Yeroxam o©£lu Azarel. Bunlar &Yacute;srail q©¡bil©¡l©¡rinin ba©­&ccedil;&yacute;lar&yacute;d&yacute;r.
+1CH 27:23 Davud iyirmi ya©­&yacute;nda v©¡ bundan a©­a©£&yacute; ya©­da olanlar&yacute; hesaba almad&yacute;, &ccedil;&uuml;nki R©¡bb &Yacute;sraili g&ouml;yl©¡rd©¡ki ulduzlar q©¡d©¡r &ccedil;oxaldaca©£&yacute;n&yacute; v©¡'d etmi©­di.
+1CH 27:24 Seruya o©£lu Yoav siyah&yacute;ya alma©£a ba©­lad&yacute;, ancaq bunu ba©­a &ccedil;atd&yacute;rmad&yacute;. Bu siyah&yacute;yaalmadan &ouml;tr&uuml; R©¡bbin q©¡z©¡bi &Yacute;srail &uuml;z©¡rin©¡ g©¡ldi v©¡ siyah&yacute;yaalma pad©­ah Davudun salnam©¡l©¡r kitab&yacute;na daxil olmad&yacute;.
+1CH 27:25 Pad©­ah&yacute;n anbarlar&yacute;na n©¡zar©¡t ed©¡n Adiel o©£lu Azmavet; tarlalarda, ©­©¡h©¡rl©¡rd©¡, k©¡ndl©¡rd©¡ v©¡ qalalarda olan anbarlara n©¡zar©¡t ed©¡n Uzziya o©£lu Yonatan;
+1CH 27:26 tarlada &ccedil;al&yacute;©­an ©¡kin&ccedil;il©¡rin &uuml;z©¡rind©¡ n©¡zar©¡t&ccedil;i Keluv o©£lu Ezri;
+1CH 27:27 &uuml;z&uuml;m ba©£lar&yacute;na n©¡zar©¡t ed©¡n Ramal&yacute; ¨­imey; &uuml;z&uuml;m ba©£lar&yacute;ndak&yacute; ©­©¡rab anbarlar&yacute;na y&yacute;©£&yacute;lan &uuml;z&uuml;m m©¡hsuluna n©¡zar©¡t ed©¡n ¨­ifemli Zavdi;
+1CH 27:28 yamacl&yacute;-d&uuml;z©¡nlikli b&ouml;lg©¡d©¡ olan zeytunluqlar v©¡ fir'on ©¡nciri a©£aclar&yacute;na n©¡zar©¡t ed©¡n Gederli Baal-Xanan; ya©£ anbarlar&yacute;na n©¡zar©¡t ed©¡n Yoa©­;
+1CH 27:29 ¨­aron d&uuml;z©¡nliyind©¡ otlayan mal-qaraya baxan ¨­aronlu ¨­itray; d©¡r©¡l©¡rd©¡ olan mal-qaraya baxan Adlay o©£lu ¨­afat;
+1CH 27:30 d©¡v©¡l©¡r©¡ baxan &Yacute;smailli Ovil; e©­©­©¡kl©¡r©¡ baxan Meronotlu Yexdeya;
+1CH 27:31 qoyun-ke&ccedil;iy©¡ baxan H©¡c©¡rli Yaziz; bunlar&yacute;n ham&yacute;s&yacute; pad©­ah Davudun m&uuml;lkl©¡rin©¡ baxan r©¡isl©¡r idi.
+1CH 27:32 Davudun ©¡misi Yonatan m©¡sl©¡h©¡t&ccedil;i idi; o, &ccedil;ox a©£&yacute;ll&yacute; v©¡ savadl&yacute; idi. Xakmoni o©£lu Yexiel pad©­ah o©£ullar&yacute;n&yacute;n t©¡rbiy©¡&ccedil;isi idi.
+1CH 27:33 Axitofel pad©­ah&yacute;n m©¡sl©¡h©¡t&ccedil;isi idi. Arkl&yacute; Xu©­ay pad©­ah&yacute;n h©¡ms&ouml;hb©¡ti idi.
+1CH 27:34 Axitofelin x©¡l©¡fi sonra Benaya o©£lu Yehoyada v©¡ Evyatar idi. Pad©­ah&yacute;n ordu ba©­&ccedil;&yacute;s&yacute; is©¡ Yoav idi.
+1CH 28:01 Davud &Yacute;srailin b&uuml;t&uuml;n ba©­&ccedil;&yacute;lar&yacute;n&yacute; -- q©¡bil©¡ ba©­&ccedil;&yacute;lar&yacute;n&yacute;, pad©­aha xidm©¡t ed©¡n b&ouml;lm©¡l©¡rin ba©­&ccedil;&yacute;lar&yacute;n&yacute;, minba©­&yacute;lar&yacute; v©¡ y&uuml;zba©­&yacute;lar&yacute;, pad©­ahla o©£ullar&yacute;n&yacute;n b&uuml;t&uuml;n m&uuml;lk&uuml;n©¡ v©¡ heyvanlar&yacute;na baxanlar&yacute;n ba©­&ccedil;&yacute;lar&yacute;n&yacute;, saray xidm©¡t&ccedil;il©¡rini, s©¡rk©¡rd©¡l©¡ri v©¡ b&uuml;t&uuml;n igid adamlar&yacute; Yerus©¡lim©¡ toplad&yacute;.
+1CH 28:02 Pad©­ah Davud aya©£a qalx&yacute;b dedi: "Ey qarda©­lar&yacute;m v©¡ xalq&yacute;m, m©¡ni dinl©¡yin! &Uuml;r©¡yimd©¡ Allah&yacute;m&yacute;z&yacute;n ayaq k&uuml;rs&uuml;s&uuml; v©¡ R©¡bbin ¨¡hd sand&yacute;©£&yacute; &uuml;&ccedil;&uuml;n bir rahatl&yacute;q evi tikm©¡k arzusu var idi v©¡ onu tikm©¡k &uuml;&ccedil;&uuml;n haz&yacute;rl&yacute;q g&ouml;rd&uuml;m.
+1CH 28:03 Ancaq Allah m©¡n©¡ dedi: "S©¡n M©¡nim ad&yacute;ma m©¡'b©¡d tikm©¡y©¡c©¡ks©¡n, &ccedil;&uuml;nki s©¡n h©¡rb adam&yacute;san v©¡ qan t&ouml;km&uuml;s©¡n.
+1CH 28:04 Lakin &Yacute;srailin Allah&yacute; R©¡bb &Yacute;srail &uuml;z©¡rind©¡ ©¡b©¡di olaraq pad©­ah olmaq &uuml;&ccedil;&uuml;n b&uuml;t&uuml;n n©¡slimd©¡n m©¡ni se&ccedil;di, &ccedil;&uuml;nki h&ouml;kmdar olmaq &uuml;&ccedil;&uuml;n O, Y©¡hudan&yacute; v©¡ Y©¡huda q©¡bil©¡sind©¡n m©¡nim n©¡slimi se&ccedil;di. B&uuml;t&uuml;n &Yacute;srail &uuml;z©¡rind©¡ pad©­ah etm©¡k &uuml;&ccedil;&uuml;n n©¡slimin aras&yacute;nda m©¡n xo©­una g©¡ldim.
+1CH 28:05 R©¡bbin m©¡n©¡ verdiyi &ccedil;oxlu o©£ul aras&yacute;ndan da &Yacute;srail &uuml;z©¡rind©¡ R©¡bbin pad©­ahl&yacute;q taxt&yacute;nda oturmaq &uuml;&ccedil;&uuml;n o©£lum S&uuml;leyman&yacute; se&ccedil;di.
+1CH 28:06 R©¡bb m©¡n©¡ dedi: <<O©£lun S&uuml;leyman da h©¡min adamd&yacute;r ki, M©¡nim m©¡'b©¡dimi v©¡ h©¡y©¡tl©¡rimi tik©¡c©¡k, &ccedil;&uuml;nki onu &Ouml;z&uuml;m©¡ o©£ul se&ccedil;dim v©¡ M©¡n ona ata olaca©£am.
+1CH 28:07 ¨¡g©¡r bu g&uuml;n oldu©£u kimi, ©¡mrl©¡rim©¡ v©¡ h&ouml;kml©¡rim©¡ ©¡m©¡l etm©¡kd©¡ m&ouml;hk©¡m olsa, onun pad©­ahl&yacute;©£&yacute;n&yacute; ©¡b©¡di olaraq m&ouml;hk©¡ml©¡ndir©¡c©¡y©¡m>>.
+1CH 28:08 &Yacute;ndi is©¡ b&uuml;t&uuml;n &Yacute;sraillil©¡rin, R©¡bbin camaat&yacute;n&yacute;n g&ouml;z&uuml; &ouml;n&uuml;nd©¡ v©¡ Allah&yacute;m&yacute;z e©­id©¡rk©¡n bel©¡ tap©­&yacute;r&yacute;ram: <<Allah&yacute;n&yacute;z R©¡bbin b&uuml;t&uuml;n ©¡mrl©¡rin©¡ ©¡m©¡l edin v©¡ onlar&yacute; &ouml;yr©¡nin ki, bu ne'm©¡tli torpaqda qalas&yacute;n&yacute;z v©¡ sizd©¡n sonra &ouml;vladlar&yacute;n&yacute;za onu ©¡b©¡di miras ver©¡siniz>>.
+1CH 28:09 S©¡n d©¡, o©£lum S&uuml;leyman, atan&yacute;n Allah&yacute;n&yacute; tan&yacute;, s©¡mimi q©¡lbd©¡n v©¡ h©¡v©¡sl©¡ Ona qulluq et, &ccedil;&uuml;nki R©¡bb b&uuml;t&uuml;n &uuml;r©¡kl©¡ri s&yacute;nay&yacute;r v©¡ a©£&yacute;llar&yacute;n b&uuml;t&uuml;n ist©¡kl©¡rini bilir. ¨¡g©¡r Onu axtarsan, s©¡n Onu tapacaqsan; ©¡g©¡r Onu t©¡rk ets©¡n, O da s©¡ni ©¡b©¡di olaraq atacaq.
+1CH 28:10 &Yacute;ndi bax R©¡bb s©¡ni m&uuml;q©¡dd©¡s m©¡kan olan bir ev tikm©¡k &uuml;&ccedil;&uuml;n se&ccedil;mi©­dir, s©¡n d©¡ c©¡sar©¡tli ol v©¡ bu i©­i g&ouml;r".
+1CH 28:11 Davud o©£lu S&uuml;leymana eyvan&yacute;n, onun evl©¡rinin, x©¡zin©¡l©¡rinin, yuxar&yacute; otaqlar&yacute;n, i&ccedil; otaqlar&yacute;n, K©¡ffar©¡ yerinin, fikrind©¡ olan b&uuml;t&uuml;n bunlar&yacute;n t©¡svirini v©¡
+1CH 28:12 Ruhun vasit©¡sil©¡ ona a©­kar olmu©­ b&uuml;t&uuml;n bunlar&yacute;n t©¡svirini verdi: R©¡bbin m©¡'b©¡dinin h©¡y©¡tl©¡ri, ©¡trafdak&yacute; b&uuml;t&uuml;n otaqlar, Allah m©¡'b©¡dinin x©¡zin©¡l©¡ri, t©¡qdis olunan ©­eyl©¡rin x©¡zin©¡l©¡ri,
+1CH 28:13 kahinl©¡rin v©¡ Levilil©¡rin b&ouml;l&uuml;kl©¡ri, R©¡bbin m©¡'b©¡dind©¡ h©¡r c&uuml;r xidm©¡t i©­i, R©¡bbin m©¡'b©¡dind©¡ olan b&uuml;t&uuml;n xidm©¡t ©¡©­yalar&yacute;,
+1CH 28:14 h©¡r c&uuml;r xidm©¡t &uuml;&ccedil;&uuml;n i©­l©¡dil©¡n b&uuml;t&uuml;n q&yacute;z&yacute;l&yacute;n &ccedil;©¡kisin©¡ g&ouml;r©¡ q&yacute;z&yacute;l ©¡©­yalar, h©¡r c&uuml;r xidm©¡t &uuml;&ccedil;&uuml;n i©­l©¡dil©¡n g&uuml;m&uuml;©­&uuml;n &ccedil;©¡kisin©¡ g&ouml;r©¡ g&uuml;m&uuml;©­ ©¡©­yalar,
+1CH 28:15 h©¡r &ccedil;&yacute;raqdan&yacute;n v©¡ onun &ccedil;&yacute;raqlar&yacute;n&yacute;n &ccedil;©¡kisin©¡ g&ouml;r©¡ q&yacute;z&yacute;l &ccedil;&yacute;raqdanlar v©¡ onlar&yacute;n q&yacute;z&yacute;l &ccedil;&yacute;raqlar&yacute;, h©¡r c&uuml;r xidm©¡t &uuml;&ccedil;&uuml;n &ccedil;©¡kisin©¡ g&ouml;r©¡ g&uuml;m&uuml;©­ &ccedil;&yacute;raqdanlar v©¡ onlar&yacute;n &ccedil;&yacute;raqlar&yacute;,
+1CH 28:16 t©¡qdis &ccedil;&ouml;r©¡kl©¡ri qoyulan masalar &uuml;&ccedil;&uuml;n h©¡r masan&yacute;n &ccedil;©¡kisin©¡ g&ouml;r©¡ q&yacute;z&yacute;l, h©¡r g&uuml;m&uuml;©­ masa &uuml;&ccedil;&uuml;n g&uuml;m&uuml;©­,
+1CH 28:17 xalis q&yacute;z&yacute;ldan olan &ccedil;©¡ng©¡ll©¡r, piyal©¡l©¡r v©¡ dol&ccedil;alar, h©¡r kasan&yacute;n &ccedil;©¡kisin©¡ g&ouml;r©¡ q&yacute;z&yacute;l kasalar, h©¡r kasan&yacute;n &ccedil;©¡kisin©¡ g&ouml;r©¡ g&uuml;m&uuml;©­ kasalar,
+1CH 28:18 &ccedil;©¡kisin©¡ g&ouml;r©¡ xalis q&yacute;z&yacute;ldan buxur qurbangah&yacute;. Davud h©¡m d©¡ qanadlar&yacute;n&yacute; a&ccedil;&yacute;b ¨¡hd sand&yacute;©£&yacute;n&yacute; &ouml;rt©¡n R©¡bbin arabas&yacute; olan q&yacute;z&yacute;l keruvlar&yacute;n t©¡svirini verdi.
+1CH 28:19 Davud dedi: "Bunlar&yacute;n ham&yacute;s&yacute;n&yacute;n t©¡sviri b&uuml;t&uuml;n t©¡fsilat&yacute; il©¡ yaz&yacute;l&yacute; ©­©¡kild©¡ R©¡bb t©¡r©¡find©¡n m©¡n©¡ a©­kar edildi".
+1CH 28:20 Davud o©£lu S&uuml;leymana dedi: "C©¡sar©¡tli v©¡ m&ouml;hk©¡m ol, bu i©­i g&ouml;r, qorxma v©¡ ruhdan d&uuml;©­m©¡, &ccedil;&uuml;nki R©¡bb Allah, m©¡nim Allah&yacute;m s©¡ninl©¡dir; O, R©¡bbin m©¡'b©¡dinin b&uuml;t&uuml;n xidm©¡t i©­i sona &ccedil;atmam&yacute;©­ s©¡ni atmaz v©¡ t©¡rk etm©¡z.
+1CH 28:21 Allah m©¡'b©¡dinin b&uuml;t&uuml;n xidm©¡ti &uuml;&ccedil;&uuml;n kahinl©¡rin v©¡ Levilil©¡rin b&ouml;l&uuml;kl©¡ri haz&yacute;r durmu©­lar. S©¡nin yan&yacute;nda b&uuml;t&uuml;n i©­l©¡r &uuml;&ccedil;&uuml;n h©¡r c&uuml;r xidm©¡ti bacaran k&ouml;n&uuml;ll&uuml; adamlar da var. R©¡isl©¡r v©¡ b&uuml;t&uuml;n xalq s©¡nin h©¡r ©¡mrini g&ouml;zl©¡yir".
+1CH 29:01 Pad©­ah Davud b&uuml;t&uuml;n camaata dedi: "Allah&yacute;n t©¡kc©¡ se&ccedil;diyi o©£lum S&uuml;leyman cavan v©¡ t©¡cr&uuml;b©¡sizdir, bu i©­ is©¡ b&ouml;y&uuml;kd&uuml;r, &ccedil;&uuml;nki bu bina insan &uuml;&ccedil;&uuml;n deyil, R©¡bb Allah &uuml;&ccedil;&uuml;n olacaq.
+1CH 29:02 B&uuml;t&uuml;n s©¡'yiml©¡ Allah&yacute;m&yacute;n m©¡'b©¡dind©¡n &ouml;tr&uuml;, q&yacute;z&yacute;l ©­eyl©¡r &uuml;&ccedil;&uuml;n q&yacute;z&yacute;l, g&uuml;m&uuml;©­ ©­eyl©¡r &uuml;&ccedil;&uuml;n g&uuml;m&uuml;©­, tunc ©­eyl©¡r &uuml;&ccedil;&uuml;n tunc, d©¡mir ©­eyl©¡r &uuml;&ccedil;&uuml;n d©¡mir, a©£ac ©­eyl©¡r &uuml;&ccedil;&uuml;n a©£ac, ©¡qiq da©­lar&yacute; v©¡ onlar&yacute;n sa©£anaqlar&yacute;, cilal&yacute; v©¡ c&uuml;rb©¡c&uuml;r r©¡ngli da©­lar, h©¡r c&uuml;r qiym©¡tli da©­lar v©¡ &ccedil;oxlu m©¡rm©¡r da©­lar haz&yacute;rlam&yacute;©­am.
+1CH 29:03 Bundan ba©­qa, Allah&yacute;m&yacute;n m©¡'b©¡dini tikm©¡y©¡ h©¡v©¡sim namin©¡ m&uuml;q©¡dd©¡s m©¡'b©¡d &uuml;&ccedil;&uuml;n haz&yacute;rlad&yacute;©£&yacute;m h©¡r ©­eyd©¡n ©¡lav©¡ n©¡ q©¡d©¡r q&yacute;z&yacute;l-g&uuml;m&uuml;©­ x©¡zin©¡m varsa, onu da Allah&yacute;m R©¡bbin m©¡'b©¡di &uuml;&ccedil;&uuml;n verir©¡m:
+1CH 29:04 Ofir q&yacute;z&yacute;l&yacute;ndan &uuml;&ccedil; min talant q&yacute;z&yacute;l&yacute;, yeddi min talant xalis g&uuml;m&uuml;©­&uuml; evl©¡rin divar&yacute;n&yacute; &ouml;rtm©¡k &uuml;&ccedil;&uuml;n,
+1CH 29:05 q&yacute;z&yacute;l ©­eyl©¡r &uuml;&ccedil;&uuml;n q&yacute;z&yacute;l&yacute;, g&uuml;m&uuml;©­ ©­eyl©¡r &uuml;&ccedil;&uuml;n g&uuml;m&uuml;©­&uuml; ustalar&yacute;n d&uuml;z©¡ld©¡c©¡yi b&uuml;t&uuml;n i©­l©¡r &uuml;&ccedil;&uuml;n verir©¡m. Kim bu g&uuml;n R©¡bb©¡ k&ouml;n&uuml;ll&uuml; n©¡zir t©¡qdim etm©¡k ist©¡yir?"
+1CH 29:06 N©¡sil ba©­&ccedil;&yacute;lar&yacute;, &Yacute;srail q©¡bil©¡l©¡rinin ba©­&ccedil;&yacute;lar&yacute;, minba©­&yacute;lar, y&uuml;zba©­&yacute;lar v©¡ pad©­ah&yacute;n i©­l©¡ri &uuml;z©¡rind©¡ olan r©¡isl©¡r k&ouml;n&uuml;ll&uuml; g©¡lib,
+1CH 29:07 Allah m©¡'b©¡dinin xidm©¡ti &uuml;&ccedil;&uuml;n be©­ min talant v©¡ on min darik q&yacute;z&yacute;l, on min talant g&uuml;m&uuml;©­, on s©¡kkiz min talant tunc v©¡ y&uuml;z min talant d©¡mir verdil©¡r.
+1CH 29:08 Kimd©¡ qiym©¡tli da©­lar var idis©¡, onlar&yacute; Ger©­on n©¡slind©¡n olan Yexielin n©¡zar©¡ti alt&yacute;nda olan R©¡bbin m©¡'b©¡dinin x©¡zin©¡sin©¡ verirdi.
+1CH 29:09 Xalq onlar&yacute;n k&ouml;n&uuml;ll&uuml; n©¡zir verm©¡sin©¡ sevindi, &ccedil;&uuml;nki b&uuml;t&uuml;n q©¡lbi il©¡ R©¡bb©¡ n©¡zir t©¡qdim etmi©­dil©¡r. Pad©­ah Davud da &ccedil;ox sevindi.
+1CH 29:10 Davud b&uuml;t&uuml;n camaat&yacute;n g&ouml;z&uuml; &ouml;n&uuml;nd©¡ R©¡bb©¡ alq&yacute;©­ edib dedi: "Ey atam&yacute;z &Yacute;srailin Allah&yacute; R©¡bb, ©¡z©¡ld©¡n sonsuza q©¡d©¡r S©¡n©¡ alq&yacute;©­ olsun!
+1CH 29:11 Ya R©¡bb, ©¡z©¡m©¡t, q&uuml;dr©¡t, c©¡lal, z©¡f©¡r v©¡ ©­&ouml;hr©¡t S©¡n©¡ m©¡xsusdur, &ccedil;&uuml;nki g&ouml;yd©¡ v©¡ yerd©¡ olan h©¡r ©­ey S©¡nindir. Ya R©¡bb, pad©­ahl&yacute;q S©¡nindir v©¡ h&ouml;kmdar olaraq h©¡r ©­eyd©¡n ucasan.
+1CH 29:12 Var-d&ouml;vl©¡tl©¡ ©­&ouml;hr©¡t S©¡nd©¡n g©¡lir v©¡ S©¡n h©¡r ©­ey©¡ h&ouml;kmranl&yacute;q edirs©¡n; h©¡r k©¡si y&uuml;ks©¡ltm©¡k v©¡ g&uuml;cl©¡ndirm©¡k &uuml;&ccedil;&uuml;n q&uuml;dr©¡t v©¡ g&uuml;c S©¡nin ©¡lind©¡dir.
+1CH 29:13 &Yacute;ndi, ey Allah&yacute;m&yacute;z, biz S©¡n©¡ ©­&uuml;k&uuml;r edirik v©¡ izz©¡tli ad&yacute;na h©¡md edirik.
+1CH 29:14 Ancaq m©¡n kim©¡m v©¡ xalq&yacute;m n©¡dir ki, bu c&uuml;r k&ouml;n&uuml;ll&uuml; n©¡zirl©¡r ver©¡ bil©¡k? &Ccedil;&uuml;nki h©¡r ©­ey S©¡nd©¡ndir v©¡ ©¡lind©¡n ald&yacute;©£&yacute;m&yacute;z&yacute; S©¡n©¡ verdik.
+1CH 29:15 Biz b&uuml;t&uuml;n atalar&yacute;m&yacute;z kimi S©¡nin &ouml;n&uuml;nd©¡ bir q©¡rib v©¡ qona©£&yacute;q; g&uuml;nl©¡rimiz yer &uuml;z&uuml;nd©¡ k&ouml;lg©¡ kimidir v©¡ he&ccedil; n©¡y©¡ &uuml;midimiz yoxdur.
+1CH 29:16 Ya R©¡bb Allah&yacute;m&yacute;z, S©¡nin m&uuml;q©¡dd©¡s ad&yacute;na m©¡'b©¡d tikm©¡k &uuml;&ccedil;&uuml;n haz&yacute;rlad&yacute;©£&yacute;m&yacute;z b&uuml;t&uuml;n bu var-d&ouml;vl©¡t S©¡nin ©¡linl©¡ verilib v©¡ bunlar&yacute;n ham&yacute;s&yacute; S©¡nindir.
+1CH 29:17 Bilir©¡m ki, ey Allah&yacute;m, S©¡n &uuml;r©¡yi s&yacute;nay&yacute;rsan v©¡ d&uuml;zl&uuml;y&uuml; sevirs©¡n; m©¡n b&uuml;t&uuml;n bu ©­eyl©¡ri &uuml;r©¡yimin d&uuml;zl&uuml;y&uuml; il©¡ k&ouml;n&uuml;ll&uuml; olaraq t©¡qdim etdim v©¡ indi burada olan xalq&yacute;n&yacute;n S©¡n©¡ k&ouml;n&uuml;ll&uuml; n©¡zir verdiyini sevincl©¡ g&ouml;rd&uuml;m.
+1CH 29:18 Ya R©¡bb, atalar&yacute;m&yacute;z &Yacute;brahimin, &Yacute;shaq&yacute;n v©¡ &Yacute;srailin Allah&yacute;! Xalq&yacute;n&yacute;n &uuml;r©¡yind©¡ki ist©¡kl©¡rind©¡ bunu ©¡b©¡di olaraq qoruyub saxla v©¡ onlar&yacute;n &uuml;r©¡yini &Ouml;z&uuml;n©¡ t©¡r©¡f y&ouml;n©¡lt.
+1CH 29:19 O©£lum S&uuml;leymana sadiq bir &uuml;r©¡k ver ki, S©¡nin ©¡mrl©¡rin©¡, f©¡rmanlar&yacute;na v©¡ qanunlar&yacute;na ©¡m©¡l etsin, b&uuml;t&uuml;n bu i©­l©¡ri g&ouml;rs&uuml;n v©¡ tikili©­in©¡ haz&yacute;rl&yacute;q g&ouml;rd&uuml;y&uuml;m bu binan&yacute; tiksin".
+1CH 29:20 Davud b&uuml;t&uuml;n camaata dedi: "&Yacute;ndi Allah&yacute;n&yacute;z R©¡bb©¡ h©¡md edin". B&uuml;t&uuml;n camaat atalar&yacute;n&yacute;n Allah&yacute; R©¡bb©¡ h©¡md etdi; onlar ©¡yilib R©¡bb©¡ s©¡cd©¡, pad©­aha is©¡ t©¡'zim etdil©¡r.
+1CH 29:21 Ert©¡si g&uuml;n R©¡bb©¡ qurbanlar k©¡sdil©¡r v©¡ R©¡bb©¡ yand&yacute;rma qurban&yacute; olaraq min ba©­ bu©£a, min ba©­ qo&ccedil;, min ba©­ quzu, onlar&yacute;n maye t©¡qdiml©¡rini v©¡ b&uuml;t&uuml;n &Yacute;srail &uuml;&ccedil;&uuml;n &ccedil;oxlu qurbanlar t©¡qdim etdil©¡r.
+1CH 29:22 O g&uuml;n onlar b&ouml;y&uuml;k sevincl©¡ R©¡bbin &ouml;n&uuml;nd©¡ yeyib-i&ccedil;dil©¡r. Sonra ikinci d©¡f©¡ Davud o©£lu S&uuml;leyman&yacute; pad©­ah etdil©¡r; R©¡bb &uuml;&ccedil;&uuml;n onu h&ouml;kmdar v©¡ Sadoqu kahin olaraq m©¡sh etdil©¡r.
+1CH 29:23 S&uuml;leyman atas&yacute; Davudun yerin©¡ pad©­ah olaraq R©¡bbin taxt&yacute;nda oturdu v©¡ u©£ur qazand&yacute;; b&uuml;t&uuml;n &Yacute;sraillil©¡r ona ita©¡t etdil©¡r.
+1CH 29:24 B&uuml;t&uuml;n r©¡isl©¡r, igid adamlar, h©¡m d©¡ Davudun b&uuml;t&uuml;n o©£ullar&yacute; pad©­ah S&uuml;leymana tabe oldular.
+1CH 29:25 R©¡bb S&uuml;leyman&yacute; b&uuml;t&uuml;n &Yacute;sraillil©¡rin g&ouml;z&uuml;nd©¡ &ccedil;ox ucaltd&yacute; v©¡ &ouml;z&uuml;nd©¡n ©¡vv©¡l &Yacute;sraild©¡ he&ccedil; bir pad©­ah&yacute;n malik olmad&yacute;©£&yacute; pad©­ahl&yacute;q ©¡z©¡m©¡tini ona verdi.
+1CH 29:26 Bel©¡likl©¡, Yessey o©£lu Davud b&uuml;t&uuml;n &Yacute;srail &uuml;z©¡rind©¡ pad©­ahl&yacute;q etdi.
+1CH 29:27 Onun &Yacute;srail &uuml;z©¡rind©¡ pad©­ahl&yacute;q etdiyi m&uuml;dd©¡t q&yacute;rx il idi; yeddi il Xevronda v©¡ otuz &uuml;&ccedil; il Yerus©¡limd©¡ pad©­ahl&yacute;q etdi.
+1CH 29:28 O, uzun &ouml;m&uuml;r s&uuml;r&uuml;b, s©¡rv©¡t v©¡ ©­&ouml;hr©¡td©¡n doymu©­ halda xo©­ bir qocal&yacute;q &ccedil;a©£&yacute;nda &ouml;ld&uuml; v©¡ yerin©¡ o©£lu S&uuml;leyman pad©­ah oldu.
+1CH 29:29 Pad©­ah Davudun ©¡vv©¡ld©¡n ax&yacute;ra q©¡d©¡r b&uuml;t&uuml;n i©­l©¡ri g&ouml;r&uuml;c&uuml; ¨­amuelin kitab&yacute;nda, pey©£©¡mb©¡r Natan&yacute;n kitab&yacute;nda v©¡ g&ouml;r&uuml;c&uuml; Qad&yacute;n kitab&yacute;nda yaz&yacute;lm&yacute;©­d&yacute;r.
+1CH 29:30 Bu kitablarda h©¡m Davudun pad©­ahl&yacute;©£&yacute; v©¡ q&uuml;dr©¡ti, onun, &Yacute;srailin v©¡ b&uuml;t&uuml;n d&uuml;nya pad©­ahl&yacute;qlar&yacute;n&yacute;n ba©­&yacute;na g©¡l©¡n ©¡hvalatlar bar©¡d©¡ yaz&yacute;lm&yacute;©­d&yacute;r.

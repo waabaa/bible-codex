@@ -1,0 +1,762 @@
+\id LAM LAMENTATION AZERBAIJANI 6 DRAFT 10.02.2003
+\mt M©¡rsiy©¡l©¡r
+\st Kitaby
+\ict Giri©­
+\ip <<M©¡rsiy©¡l©¡r Kitaby>> be©­ m©¡rsiy©¡d©¡n ibar©¡tdir. Miladdan ©¡vv©¡l 586-cy ild©¡ Yerus©¡limin da©£ydylyb ©¡halinin ©¡sir aparylmasyndan sonra bu m©¡rsiy©¡l©¡rin Yeremya pey©£©¡mb©¡r t©¡r©¡find©¡n yazyldy©£y ehtimal olunur. Yazdy©£y kitab 1-4-©¡ q©¡d©¡r m©¡rsiy©¡ akrostix ©­©¡klind©¡ yazylmy©­dyr, y©¡'ni ay©¡l©¡rin syrasy ibrani ©¡lifbasynyn h©¡rfl©¡ri il©¡ ba©­layyr. Yalnyz ucuncu f©¡sild©¡ uc ay©¡ eyni h©¡rfl©¡ ba©­layyr.
+\ip Bu kitab m©¡rsiy©¡ ruhunda yazylsa da, burada Allaha inam v©¡ g©¡l©¡c©¡y©¡ umid ©¡hval-ruhiyy©¡si d©¡ ozunu gost©¡rir. Butun bu d©¡h©­©¡tli hadis©¡l©¡r©¡ baxmayaraq Yeremya pey©£©¡mb©¡r Allaha sonsuz d©¡r©¡c©¡d©¡ e'tibar edib bel©¡ deyir:
+\q Amma bunlary yada salark©¡n
+\q M©¡nd©¡ umid yaranyr.
+\q R©¡bbin m©¡h©¡bb©¡tin©¡ gor©¡ m©¡hv olmadyq,
+\q Cunki m©¡rh©¡m©¡ti tuk©¡nm©¡zdir.
+\q H©¡r s©¡h©¡r bunlar t©¡z©¡l©¡nir,
+\q S©¡nin s©¡daq©¡tin boyukdur.
+\q Oz-ozum©¡ deyir©¡m: <<R©¡bb m©¡nim n©¡sibimdir>>,
+\q Ona gor©¡ R©¡bb©¡ umid b©¡sl©¡yir©¡m (3:21-24).
+\ip Miladdan ©¡vv©¡l 586-cy ild©¡ Ysraillil©¡rin ba©­yna g©¡l©¡n milli f©¡lak©¡tin xatirin©¡ Y©¡hudil©¡r h©¡r il tutduqlary oruc gunl©¡rind©¡ -- ibad©¡tl©¡rind©¡ <<M©¡rsiy©¡l©¡ri Kitaby>>ndan istifad©¡ edirl©¡r.
+\b
+\ich Kitabyn m©¡zmunu:
+\io2 Yerus©¡lim d©¡rdi 1:1-22
+\io2 Yerus©¡limin c©¡zasy 2:1-22
+\io2 C©¡za v©¡ umid 3:1-66
+\io2 Da©£ylmy©­ Yerus©¡lim 4:1-22
+\io2 M©¡rh©¡m©¡t duasy 5:1-22
+\ine 
+\c 1
+\s Yerus©¡lim d©¡rdi
+\p
+\v 1 Yerus©¡lim ©­©¡h©¡ri nec©¡ d©¡ bo©­ qalyb,
+\q Bir zaman insanlarla dolu idi,
+\q Yndi dul qadyna b©¡nz©¡yir --
+\q Mill©¡tl©¡r arasynda ulu sayylan,
+\q Ell©¡r arasynda m©¡l©¡k©¡ olan,
+\q Bu ©­©¡h©¡r muk©¡ll©¡fiyy©¡tcidir.
+\b
+\q
+\v 2 Gec©¡l©¡r acy-acy a©£lar,
+\q Goz ya©­lary il©¡ yana©£y islanar,
+\q M©¡'©­uqlarynyn arasyndan
+\q Onu ovudan yoxdur.
+\q Butun dostlary ona x©¡yan©¡t etdi, du©­m©¡n oldu.
+\b
+\q
+\v 3 Y©¡huda d©¡rd©¡, a©£yr zill©¡t©¡ du©­ub,
+\q Yndi ©¡sar©¡t©¡ gedir.
+\q O, mill©¡tl©¡r arasynda ya©­ayyr,
+\q O torpaqlarda rahatlyq tapmyr,
+\q Y©¡huda bu istiraba du©­©¡nd©¡,
+\q T©¡'qibcil©¡r ona catdylar.
+\b
+\q
+\v 4 Siona ged©¡n yollar yas tutur,
+\q Cunki bayramlaryna g©¡l©¡n yoxdur,
+\q Buranyn butun darvazalary kims©¡siz qalyb,
+\q Kahinl©¡ri ah-zar edir.
+\q Bu ©­©¡h©¡rin qyzlary ©¡zab-©¡ziyy©¡t c©¡kir
+\q Buranyn aqib©¡ti acydyr,
+\b
+\q
+\v 5 Yndi du©­m©¡nl©¡r bu ©­©¡h©¡rin ustund©¡ hokmrandyr,
+\q Bu ya©£ylar gor nec©¡ firavan ya©­ayyr.
+\q Cox asi olduqlaryna gor©¡
+\q R©¡bb onlary bu zulm©¡ saldy,
+\q Ovladlary du©­m©¡n onund©¡ ©¡sir aparyldy.
+\b
+\q
+\v 6 Sion qyzynyn cah-c©¡laly yox oldu,
+\q Onlaryn ba©­cylary otlaqsyz maral kimi oldu,
+\q Onlar t©¡'qib ed©¡nl©¡rin qar©­ysyndan
+\q Taq©¡tsiz qacyrlar.
+\b
+\q
+\v 7 Yerus©¡lim syxynty icind©¡ avara g©¡z©¡rk©¡n
+\q Ot©¡n gunl©¡rd©¡ olan butun s©¡rv©¡tini xatyrlayyr,
+\q Xalqy du©­m©¡nl©¡rin©¡ t©¡slim olanda kom©¡yin©¡ catan yoxdur.
+\q Du©­m©¡nl©¡ri ona baxyr,
+\q Yyxylma©£yna gulur.
+\b
+\q
+\v 8 Yerus©¡lim boyuk gunah i©­l©¡tdi,
+\q Ona gor©¡ ozunu murdar etdi.
+\q Yerus©¡lim©¡ horm©¡t ed©¡nl©¡rin h©¡r biri
+\q Yndi ona xor baxyr,
+\q Cunki onu cylpaq gorurl©¡r,
+\q O da uzunu yana cevirib inl©¡yir.
+\b
+\q
+\v 9 ¨¡t©¡yind©¡ l©¡k©¡l©¡r qaldy,
+\q Sonunu du©­unm©¡z oldu,
+\q Ona gor©¡ qorxunc sur©¡td©¡ yyxyldy,
+\q Ona t©¡s©¡lli ver©¡n yoxdur,
+\q Ya R©¡bb, gor bu ©¡zabymy,
+\q Cunki du©­m©¡n z©¡f©¡r caldy.
+\b
+\q
+\v 10 Butun s©¡rv©¡tini talamaq ucun
+\q Du©­m©¡n ©¡lini uzatdy.
+\q Goz onund©¡c©¡ mill©¡tl©¡r,
+\q Ycmana girm©¡sin©¡ qada©£an etdiyin umm©¡tl©¡r
+\q Onun muq©¡dd©¡s m©¡kanyna soxuldu.
+\q
+\v 11 Oranyn butun xalqy zaryyyr, cor©¡k axtaryr,
+\q Canlaryny taq©¡t©¡ g©¡tirm©¡k ucun
+\q S©¡rv©¡tl©¡rinin ©¡v©¡zin©¡ azuq©¡ alyr.
+\q <<Ya R©¡bb, indi bax, halymy gor,
+\q Bir s©¡fil©¡ donmu©­©¡m>>.
+\b
+\q
+\v 12 Ey butun yoldan kec©¡nl©¡r,
+\q Bu i©­ sizin ucun bo©­durmu?
+\q Baxyn d©¡rdim©¡, bunun kimisi varmy,
+\q M©¡nim ba©­yma g©¡tiril©¡n d©¡rd ba©­qasynda olarmy?
+\q R©¡bb q©¡z©¡bd©¡n alovlananda
+\q Bu d©¡rdi ba©­yma tokdu.
+\b
+\q
+\v 13 Yuxarydan od gond©¡rdi,
+\q Sumukl©¡rim©¡d©¡k bu odu yeritdi.
+\q Ayaqlarym ucun tor qurdu,
+\q M©¡ni geri qaytardy.
+\q Gun boyu m©¡ni yalqyz qoydu, taq©¡td©¡n saldy.
+\b
+\q
+\v 14 Xudav©¡nd gunahlarymy m©¡n©¡ boyunduruq etdi,
+\q ¨¡li il©¡ bir-birin©¡ hordu,
+\q Onlary boynuma kecirtdi,
+\q Taq©¡timi tuk©¡ndirdi.
+\q M©¡ni qar©­ysynda dura bilm©¡diyim
+\q Ynsanlara t©¡slim etdi.
+\b
+\q
+\v 15 M©¡ni mudafi©¡ ed©¡n c©¡ngav©¡rl©¡r vardy,
+\q Hamysy Xudav©¡nd t©¡r©¡find©¡n atyldy.
+\q M©¡n©¡ qar©­y bir ordu gond©¡rdi,
+\q Secm©¡ igidl©¡rimi qyryb tapdalatdy.
+\q Bakir©¡ Y©¡huda qyzyny uzum syxanda ©¡zdi.
+\b
+\q
+\v 16 Bunlar ucun a©£layyram,
+\q Gozl©¡rimd©¡n ya©­ axyr.
+\q T©¡s©¡lli ver©¡n m©¡nd©¡n uzaqdyr,
+\q M©¡ni dirc©¡ld©¡n uzaqdyr.
+\q Ovladlarym yalqyz qalyb,
+\q Cunki du©­m©¡n z©¡f©¡r calyb.
+\b
+\q
+\v 17 Sion ©¡l acyb,
+\q Amma ona t©¡s©¡lli ver©¡n yoxdur.
+\q R©¡bb Yaqub n©¡slin©¡ qar©­y bu ©¡mrini verib:
+\q <<Qoy qon©­ulary onun du©­m©¡ni olsun,
+\q Cunki Yerus©¡lim onlar ucun murdar ©¡skiy©¡ cevrilib>>.
+\b
+\q
+\v 18 R©¡bb adildir, m©¡n is©¡ ©¡mrin©¡ qar©­y cyxdym,
+\q Ey butun xalqlar, siz m©¡n©¡ qulaq asyn!
+\q M©¡nim c©¡kdiyim bu d©¡rd©¡ baxyn,
+\q Bakir©¡ qyzlarym, igidl©¡rim surgun©¡ gedibl©¡r.
+\b
+\q
+\v 19 Mutt©¡fiql©¡rimi ca©£yrdym,
+\q Lakin m©¡ni aldatdylar,
+\q Kahinl©¡rim, a©£saqqallarym cana g©¡lm©¡k ucun 
+\q Yem©¡k axtardylar ki, 
+\q Amma ©­©¡h©¡rin icind©¡c©¡ canlaryny tap©­yrdylar.
+\b
+\q
+\v 20 Ya R©¡bb, bax dara du©­mu©­©¡m,
+\q Canym ©¡zabdan yanyr.
+\q Cox asilik etmi©­©¡m,
+\q Buna gor©¡ ur©¡yim uzulur.
+\q Bayyrdaky qylync m©¡ni ovladsyz qoyur,
+\q Olum evimi ic©¡rid©¡n b©¡z©¡yir.
+\b
+\q
+\v 21 Nec©¡ ahu-zar c©¡kdiyimi e©­idibl©¡r,
+\q Amma m©¡n©¡ t©¡s©¡lli ver©¡n yoxdur,
+\q Du©­m©¡nl©¡rim bu ©¡ziyy©¡timd©¡n x©¡b©¡r tutdu,
+\q Onlar ba©­yma g©¡l©¡nl©¡r©¡ sevinir,
+\q Elan etdiyin gunu yetir!
+\q Qoy onlar m©¡nim v©¡ziyy©¡tim©¡ du©­sun.
+\b
+\q
+\v 22 Etdikl©¡ri pislikl©¡ri yada sal,
+\q Asiliyim©¡ gor©¡ m©¡n©¡ etdiyini onlara da et,
+\q Cox ah-nal©¡ c©¡kir©¡m,
+\q Ur©¡yim taq©¡td©¡n du©­ub.
+\b
+\c 2
+\s Yerus©¡limin c©¡zasy
+\q
+\v 1 Xudav©¡nd Sion qyzyna q©¡z©¡bl©¡n©¡rk©¡n
+\q Onu h©¡r t©¡r©¡fd©¡n qara bulud aldy.
+\q Ysrailin ©¡z©¡m©¡tini goyd©¡n yer©¡ tullady,
+\q Q©¡z©¡bl©¡ndiyi gun k©¡tilini|fn xatirind©¡n cyxardy.
+\f 2:1 Burada <<k©¡til>> ¨¡hd sandy©£y, ya da Sion da©£y m©¡'nasynda i©­l©¡nir.
+\b
+\q
+\v 2 Xudav©¡nd aman verm©¡d©¡n
+\q Yaqub n©¡slinin butun m©¡sk©¡nl©¡rini da©£ytdy,
+\q Q©¡z©¡bi il©¡ Y©¡huda qyzynyn qalalaryny yyxdy,
+\q S©¡lt©¡n©¡ti, ba©­cylary yerl©¡ yeksan etdi.
+\b
+\q
+\v 3 Qyz©£yn q©¡z©¡bi il©¡ Ysrailin quvv©¡sini kokund©¡n k©¡sdi,
+\q Du©­m©¡n onund©¡ onun ustund©¡n sa©£ ©¡lini goturdu.
+\q Sanki Yaqub n©¡slini h©¡r t©¡r©¡fd©¡n oda saldy
+\q Gond©¡rdiyi at©¡©­l©¡ yandyryb yaxdy.
+\b
+\q
+\v 4 Du©­m©¡n kimi kamanynyn yayyny dartdy,
+\q Ya©£y kimi sa©£ ©¡lini qaldyrdy,
+\q Goz©¡ xo©­ gorun©¡nl©¡ri tamamil©¡ oldurdu.
+\q Q©¡z©¡bini Sion qyzynyn cadyryna alov kimi tokdu.
+\b
+\q
+\v 5 Xudav©¡nd Ysraili uddu,
+\q Onunla du©­m©¡n kimi r©¡ftar etdi.
+\q Butun saraylaryny yerl©¡ yeksan etdi,
+\q Qalalaryny viran qoydu,
+\q Y©¡hudaya daha cox f©¡ryad qopartdy.
+\b
+\q
+\v 6 Carda©£yny viran©¡ ba©£lar t©¡k qyryb tokdu,
+\q Goru©­ yerl©¡rini xarabaly©£a cevirdi,
+\q R©¡bb Siona bayram v©¡ ©­©¡nb©¡ gunl©¡rini unutdurdu,
+\q Q©¡z©¡bi il©¡ pad©­ahyny, kahinini atdy.
+\b
+\q
+\v 7 Xudav©¡nd qurbangahyny r©¡dd etdi,
+\q Muq©¡dd©¡s m©¡kanyny t©¡rk etdi.
+\q Saraylarynyn s©¡dl©¡rini du©­m©¡n ©¡lin©¡ kecirtdi,
+\q Onlar bayram gunl©¡rind©¡ oldu©£u kimi 
+\q R©¡bbin m©¡'b©¡dind©¡ haray qopardylar .
+\b
+\q
+\v 8 R©¡bb niyy©¡t etdi ki,
+\q Sion qyzynyn divarlaryny da©£ytsyn.
+\q Olcu ipini dartyb, da©£ytmaq ucun ondan ©¡l c©¡km©¡y©¡c©¡k.
+\q Qala divaryny, s©¡ddini, mat©¡m©¡ buruyub,
+\q Hamysy quvv©¡l©¡rini itirib.
+\b
+\q
+\v 9 Onun darvazalaryny yer©¡ batyrdy,
+\q C©¡ft©¡l©¡rini qyryb atdy,
+\q Pad©­ahlaryny, ba©­cylaryny
+\q Yad mill©¡tl©¡rin arasyna saldy,
+\q Qanuna ©¡m©¡l edilmir,
+\q Artyq pey©£©¡mb©¡rl©¡rin©¡ R©¡bd©¡n goruntu g©¡lmir.
+\b
+\q
+\v 10 Sion qyzynyn a©£saqqallary susub-dinmir,
+\q Onlar toz-torpaq icind©¡ ©¡yl©¡©­ib,
+\q Ba©­laryna toz tokub, cul geyib,
+\q Yerus©¡limin bakir©¡ qyzlary ba©­laryny yer©¡ dikib.
+\b
+\q
+\v 11 A©£lamaqdan gozl©¡rimin nuru gedir,
+\q Canym ©¡zabdan yanyr.
+\q ¨¡ziz xalqym qyryldy©£yna gor©¡ ur©¡yimd©¡n qan axyr.
+\q Cunki ©­©¡h©¡r meydanlaryndaky
+\q Korp©¡l©¡rin, u©­aqlaryn hu©­u ba©­yndan cyxyr.
+\b
+\q
+\v 12 ¨­©¡h©¡r meydanlarynda yaralylar kimi hu©­unu itirirl©¡r,
+\q Ana quca©£ynda can verirl©¡r.
+\q Analaryndan soru©­urlar:
+\q <Hany cor©¡k, hany ©­©¡rab?>.
+\b
+\q
+\v 13 Ey Yerus©¡lim qyzy, s©¡n©¡ n©¡ deyim?
+\q S©¡ni kiml©¡ muqayis©¡ edim?
+\q Ey bakir©¡ Sion qyzy, s©¡ni kim©¡ b©¡nz©¡dim?
+\q Bununla m©¡n s©¡n©¡ t©¡s©¡lli ver©¡ bilim?
+\q Cunki yaran d©¡niz q©¡d©¡r d©¡rindir,
+\q S©¡n©¡ kim ©­©¡fa ver©¡ bil©¡r?
+\b
+\q
+\v 14 S©¡nin ucun gorul©¡n goruntul©¡r yalan oldu,
+\q Pey©£©¡mb©¡rl©¡rin s©¡ni aldatdy.
+\q Firavanly©£yny s©¡n©¡ qaytarmaq ucun
+\q T©¡qsirl©¡rini uz©¡ cyxartmadylar,
+\q Amma bu pey©£©¡mb©¡rl©¡r s©¡ni azdyrdy,
+\q S©¡nin ucun yalandan goruntul©¡r gordu.
+\b
+\q
+\v 15 Yoldan kec©¡n butun insanlar
+\q Qar©­ynda ©¡l calyrlar,
+\q Ba©­laryny yell©¡yib s©¡ni fit©¡ basyrlar.
+\q Yerus©¡lim qyzyna bel©¡ deyirl©¡r:
+\q <<Butun dunyanyn goz©¡llik v©¡ sevinc r©¡mzi olan ©­©¡h©¡r budurmu?>>
+\b
+\q
+\v 16 Butun du©­m©¡nl©¡rin s©¡ni ©¡l©¡ salyr,
+\q Fit©¡ basyr, di©­ qycydyr,
+\q Deyirl©¡r <<onu udduq,
+\q Bu gunun h©¡sr©¡tini c©¡kdik, axyr ki, bunu gorduk>>.
+\b
+\q
+\v 17 R©¡bb Oz irad©¡sini yerin©¡ yetirdi,
+\q Q©¡dim zamanlarda ©¡mr etdiyi sozu h©¡yata kecirtdi.
+\q S©¡ni viran qoydu, aman verm©¡di,
+\q Du©­m©¡nl©¡rini s©¡nin halyna sevindirdi,
+\q Ya©£ylaryny gucl©¡ndirdi.
+\b
+\q
+\v 18 Xalq Xudav©¡nd©¡ ur©¡kd©¡n f©¡ryad etdi,
+\q Ey Sion qyzynyn divary!
+\q Qoy gec©¡-gunduz s©¡n gozl©¡rind©¡n sel kimi ya©­ axsyn,
+\q Dinc©¡lm©¡, ac gozl©¡rini, yumulmasyn.
+\b
+\q
+\v 19 Qalx, gec©¡ f©¡ryad etm©¡y©¡,
+\q Gec©¡ novb©¡l©¡ri ba©­layark©¡n
+\q Xudav©¡ndin huzurunda q©¡lbini sular kimi acyb tok.
+\q ¨¡ll©¡rini Ona ac, ovladlarynyn sa©£ qalmasyny dil©¡,
+\q Onlar h©¡r tin ba©­ynda acyndan hu©­unu itirir.
+\b
+\q
+\v 20 Ya R©¡bb, indi bax, xalqynyn halyny gor!
+\q Kiminl©¡ bel©¡ r©¡ftar etmis©¡n?
+\q Analar u©­aqlaryny, ©¡ziz balalarynymy yesin?
+\q Kahinl©¡r, pey©£©¡mb©¡rl©¡r Xudav©¡ndin muq©¡dd©¡s m©¡kanyndamy q©¡tl©¡ yetirilsin?
+\b
+\q
+\v 21 G©¡ncl©¡r, qocalar toz-torpaqda, kuc©¡l©¡rd©¡ yatyr.
+\q Bakir©¡ qyzlarym, igidl©¡rim qylyncdan kecirilir.
+\q Q©¡z©¡bl©¡ndiyin gun onlary q©¡tl©¡ catdyrmysan,
+\q Aman verm©¡d©¡n qyrmysan.
+\b
+\q
+\v 22 Qorxduqlarymy h©¡r yandan ca©£yrmysan,
+\q El©¡ bil bayrama d©¡'v©¡t etmis©¡n.
+\q R©¡bbin q©¡z©¡b gunund©¡ qacyb-qurtulan olmady,
+\q Onlaryn arasyndan sa©£ qalan olmady,
+\q Sev©¡-sev©¡ ovlad boyutmu©­dum,
+\q Onlary du©­m©¡nim h©¡lak etdi.
+\b
+\c 3
+\s C©¡za v©¡ umid
+\q
+\v 1 Allahyn q©¡z©¡b d©¡y©¡n©¡yind©¡n
+\q M©¡n ©¡zab c©¡kir©¡m,
+\q
+\v 2 O m©¡ni apardy,
+\q Y©­yqda deyil, qaranlyqda g©¡zdirdi.
+\q
+\v 3 Butun gun -- d©¡f©¡l©¡rl©¡ qaldyrdy©£y ©¡li
+\q M©¡n©¡ qar©­ydyr.
+\b
+\q
+\v 4 ¨¡timi, d©¡rimi curutdu,
+\q Sumukl©¡rimi syndyrdy.
+\q
+\v 5 M©¡ni ©¡zabla, c©¡fa il©¡ sarydy,
+\q Muhasir©¡y©¡ saldy.
+\q
+\v 6 Coxdan olub ged©¡nl©¡r kimi
+\q M©¡ni zulm©¡td©¡ ya©­atdy.
+\q
+\v 7 ¨¡trafymy h©¡r t©¡r©¡fd©¡n hasara aldy,
+\q M©¡ni z©¡ncirl©¡yib, qaca bilmir©¡m.
+\q
+\v 8 F©¡ryad edib m©¡n imdad ist©¡y©¡rk©¡n
+\q O, duamyn qar©­ysyna s©¡dd c©¡kdi.
+\b
+\q
+\v 9 Yonma da©­larla yollarymy k©¡sdi,
+\q Onlary dola©­dyrdy.
+\b
+\q
+\v 10 M©¡n©¡ ayy kimi pusqu duz©¡ldir,
+\q Gizl©¡nib aslan kimi m©¡ni gudur.
+\q
+\v 11 Yoldan surukl©¡yib m©¡ni parcalady,
+\q Car©¡siz hala saldy.
+\q
+\v 12 Kamanynyn yayyny c©¡kdi,
+\q M©¡ni ozu ucun bir h©¡d©¡f etdi.
+\b
+\q
+\v 13 C©¡kib oxdanyndan ox atdy,
+\q Boyr©¡yim©¡ saplady.
+\q
+\v 14 Gun boyu xalqymyn gulu©­ h©¡d©¡fin©¡ dondum,
+\q M©¡zh©¡k©¡li n©¡©£m©¡ il©¡ m©¡ni ©¡l©¡ salyrlar.
+\q
+\v 15 O, acy otlardan m©¡n©¡ doyunca yedirtdi,
+\q Yov©­an suyunu icirtdi.
+\b
+\q
+\v 16 Di©­l©¡rimi cynqylla qyrdy,
+\q Kul icind©¡ m©¡ni diz cokdurtdu.
+\q
+\v 17 Salamatlyqdan canymy uzaq etdi,
+\q Yax©­yly©£y unutdum.
+\q
+\v 18 Dedim: <<Uz©¡rimd©¡n ©¡z©¡m©¡tim getdi,
+\q R©¡bd©¡n umidim k©¡sildi >>.
+\b
+\q
+\v 19 ¨¡zabymy v©¡ s©¡rg©¡rdanly©£ymy,
+\q Acy yov©­any v©¡ z©¡h©¡ri yada sal.
+\q
+\v 20 Daim onlary xatyrlayyram,
+\q Ona gor©¡ koksumd©¡n ur©¡yim uzulur.
+\q
+\v 21 Amma bunlary yada salark©¡n
+\q M©¡nd©¡ umid yaranyr.
+\b
+\q
+\v 22 R©¡bbin m©¡h©¡bb©¡tin©¡ gor©¡ m©¡hv olmadyq,
+\q Cunki m©¡rh©¡m©¡ti tuk©¡nm©¡zdir.
+\q
+\v 23 H©¡r s©¡h©¡r bunlar t©¡z©¡l©¡nir,
+\q S©¡nin s©¡daq©¡tin boyukdur.
+\q
+\v 24 Oz-ozum©¡ deyir©¡m: <<R©¡bb m©¡nim n©¡sibimdir>>,
+\q Ona gor©¡ R©¡bb©¡ umid b©¡sl©¡yir©¡m.
+\b
+\q
+\v 25 R©¡bb Ona guv©¡n©¡nl©¡r©¡,
+\q Onu axtaran konull©¡r©¡ xeyirxahdyr.
+\q
+\v 26 R©¡bb©¡ umid b©¡sl©¡m©¡k,
+\q Sakitc©¡ biz©¡ qurtulu©­ verm©¡sini gozl©¡m©¡k n©¡ yax©­ydyr.
+\q
+\v 27 Yax©­y olar ki, insan
+\q Boyunduru©£unu g©¡nc ya©­dan da©­ysyn.
+\b
+\q
+\v 28 Qoy susub t©¡nha otursun,
+\q Axy R©¡bb boynuna boyunduruq salyb.
+\q
+\v 29 Uzunu yer©¡ surtsun,
+\q B©¡lk©¡ h©¡l©¡ umid var.
+\q
+\v 30 Yzin versin, qoy sif©¡tin©¡ vursunlar,
+\q Qoy ona doyunca bohtan atsynlar.
+\b
+\q
+\v 31 Cunki Xudav©¡nd ©¡b©¡dilik 
+\q Bizi Ozund©¡n k©¡nar etm©¡z.
+\q
+\v 32 Q©¡m-quss©¡ vers©¡ bel©¡,
+\q Bol m©¡h©¡bb©¡tin©¡ gor©¡ r©¡hm©¡ g©¡l©¡r.
+\q
+\v 33 Cunki ur©¡kd©¡n ist©¡y©¡r©¡k b©¡©­©¡r ovladlaryna ©¡zab verm©¡z,
+\q Hec kimi k©¡d©¡rl©¡ndirm©¡z.
+\b
+\q
+\v 34 Dunyadaky butun ©¡sirl©¡rin ayaq altynda ©¡zilm©¡sini,
+\q
+\v 35 Haqq-Taalanyn huzurunda insanyn
+\q Oz haqlaryndan m©¡hrum olmasyny,
+\q
+\v 36 Ynsanyn ©¡dal©¡td©¡n m©¡hrum olmasyny
+\q Xudav©¡nd hec gormurmu?
+\b
+\q
+\v 37 Xudav©¡nd f©¡rman verm©¡s©¡,
+\q Kimin dediyi h©¡yata kec©¡r?
+\q
+\v 38 H©¡m xeyir, h©¡m d©¡ ©­©¡r,
+\q Haqq-Taalanyn ©¡mri il©¡ g©¡l©¡r.
+\q
+\v 39 Oz gunahynyn c©¡zasyndan
+\q Sa©£ qalan insan niy©¡ ©­ikay©¡tl©¡nir?
+\b
+\q
+\v 40 Qoy yollarymyza diqq©¡tl©¡ baxaq,
+\q R©¡bb©¡ yenid©¡n uz tutaq.
+\q
+\v 41 Goyl©¡rd©¡ki Allaha ©¡ll©¡rimizi,
+\q H©¡m d©¡ ur©¡kl©¡rimizi acaq.
+\q
+\v 42 Dey©¡k: <<Biz gunah, asilik etdik,
+\q Bunu biz©¡ ba©£y©­lamadyn>>.
+\b
+\q
+\v 43 Q©¡z©¡b©¡ burunmus©¡n, bizi t©¡'qib etmis©¡n,
+\q Aman verm©¡d©¡n oldurmus©¡n.
+\q
+\v 44 Ozun©¡ buludlardan ortuk c©¡kdin,
+\q Onlaryn arasyndan dua kecmir.
+\q
+\v 45 Xalqlar arasynda 
+\q Bizi zibil©¡, tullantyya cevirmis©¡n.
+\b
+\q
+\v 46 Butun du©­m©¡nl©¡rimizin biz©¡ qar©­y
+\q A©£yzlary acyldy.
+\q
+\v 47 D©¡h©­©¡t v©¡ cuxur,
+\q M©¡hv v©¡ qyr©£yn birlikd©¡ ba©­ymyza g©¡ldi.
+\q
+\v 48 Qyrylan ©¡ziz xalqyma gor©¡
+\q Gozl©¡rimd©¡n sel kimi ya©­ axdy.
+\b
+\q
+\v 49 Dinm©¡d©¡n, dayanmadan
+\q Gozl©¡rimd©¡n ya©­ axacaq,
+\q
+\v 50 R©¡bb goyl©¡rd©¡n a©­a©£yya baxana q©¡d©¡r,
+\q Olanlary gor©¡n©¡ q©¡d©¡r.
+\q
+\v 51 ¨­©¡h©¡rimd©¡ki h©¡r qyzyn taleyini gor©¡rk©¡n,
+\q Ur©¡yimi k©¡d©¡r buruyur.
+\b
+\q
+\v 52 Nahaq yer©¡ m©¡n©¡ du©­m©¡n olanlar
+\q M©¡ni qu©­ t©¡k ovladylar.
+\q
+\v 53 Quyuya salyb m©¡ni oldurm©¡k ist©¡dil©¡r,
+\q Da©­a qalaq etdil©¡r.
+\q
+\v 54 Sular ba©­ymdan a©­dy,
+\q Dedim: <<Omrum sona catdy>>.
+\b
+\q
+\v 55 Ya R©¡bb, ismini
+\q O quyunun dibind©¡n s©¡sl©¡dim.
+\q
+\v 56 <<Qula©£yny tyxama, f©¡ryadymy dinl©¡>> dey©¡rk©¡n
+\q S©¡simi e©­itdin.
+\q
+\v 57 S©¡ni ca©£yranda yanyma g©¡ldin,
+\q M©¡n©¡ <<qorxma>> soyl©¡din.
+\b
+\q
+\v 58 Ey Xudav©¡nd, m©¡nim ©¡m©¡lim©¡ baxdyn,
+\q M©¡ni qurtardyn.
+\q
+\v 59 Ya R©¡bb, ba©­yma g©¡tirdikl©¡ri ©­©¡ri gordun,
+\q Bu i©­ bar©¡d©¡ hokmunu ver.
+\q
+\v 60 M©¡n©¡ b©¡sl©¡dikl©¡ri kini,
+\q M©¡n©¡ qar©­y qurulan f©¡ndl©¡ri gordun.
+\b
+\q
+\v 61 Ya R©¡bb, m©¡n©¡ etdikl©¡ri h©¡qar©¡ti e©­itdin,
+\q ¨¡leyhim©¡ f©¡nd qururlar.
+\q
+\v 62 ¨¡leyhdarlarymyn pycyltylaryny,
+\q Gun boyu m©¡n©¡ qar©­y myryldadyqlaryny e©­itdin.
+\q
+\v 63 Onlaryn oturu©­una-duru©­una bax,
+\q Onlara m©¡zh©¡k©¡ n©¡©£m©¡si olmu©­am.
+\b
+\q
+\v 64 Ya R©¡bb, onlaryn ©¡ll©¡rinin ©¡m©¡ll©¡rin©¡ gor©¡
+\q ¨¡v©¡zini ver©¡c©¡ks©¡n.
+\q
+\v 65 Onlaryn q©¡lbini inadkar et,
+\q Qoy l©¡'n©¡tin onlaryn ustun©¡ g©¡lsin.
+\q
+\v 66 Ya R©¡bb, q©¡z©¡binl©¡ onlary qov,
+\q S©¡ma altyndan m©¡hv edib at!
+\b
+\c 4
+\s Da©£ylmy©­ Yerus©¡lim
+\q
+\v 1 Qyzyl nec©¡ d©¡ tutqunla©­dy,
+\q Saf qyzyl paryltydan du©­du.
+\q Muq©¡dd©¡s da©­lar
+\q H©¡r kuc©¡ ba©­yna da©£ylmy©­lar.
+\b
+\q
+\v 2 Sion ovladlary t©¡r©¡ziy©¡ qoyulanda,
+\q Saf qyzyldan da qiym©¡tli idi.
+\q Yndi is©¡ onlar saxsy qablara ox©­ayyrdylar,
+\q Duluscunun ©¡l i©­in©¡ b©¡rab©¡r olublar.
+\b
+\q
+\v 3 Caqqallar bel©¡, balalaryna ©¡mc©¡k verir,
+\q Onlary ©¡mizdirir.
+\q ¨¡ziz xalqym is©¡ insafy atyr,
+\q S©¡hra d©¡v©¡qu©­ularyna ox©­ayyr.
+\b
+\q
+\v 4 Sud©¡m©¡r korp©¡nin dili
+\q Susuzluqdan dama©£yna yapy©­yr.
+\q U©­aqlar yem©¡k ist©¡yir, ver©¡n yoxdur.
+\b
+\q
+\v 5 Onlar ©¡n l©¡ziz yem©¡kl©¡ri yeyirdi,
+\q Yndi onlar kuc©¡l©¡rd©¡ olur.
+\q Onlar al-qyrmyzy paltar geyib boyuy©¡rdil©¡r,
+\q Yndi is©¡ zibilliy©¡ burunurl©¡r.
+\b
+\q
+\v 6 Axy ©¡ziz xalqymyn t©¡qsiri
+\q Sodomun gunahyny kecdi,
+\q Bu ©­©¡h©¡r ©¡l toxunmadan
+\q Bir andaca yerl©¡ yeksan oldu.
+\b
+\q
+\v 7 Yerus©¡limin ba©­cylary qardan da t©¡miz idi,
+\q Sudd©¡n d©¡ b©¡yaz idi,
+\q Vucudlary qypqyrmyzy yaqut kimi idi,
+\q Zahir©¡n goy yaquta b©¡nz©¡yirdi.
+\b
+\q
+\v 8 Yndis©¡ uzl©¡ri komur kimi qaralyb,
+\q Kuc©¡l©¡rd©¡ hec birini tanymaq olmur,
+\q Onlar cylyzla©­araq bir sumuk, bir d©¡ d©¡ri, qalyb,
+\q A©£ac kimi quruyub.
+\b
+\q
+\v 9 Bu acly©£yn qurbanyndansa,
+\q Qylync qurbany olan b©¡xtiyardyr.
+\q Z©¡minin m©¡hsulundan m©¡hrum olmu©­dular,
+\q ¨¡riy©¡n canlarynda can qalmayyb.
+\b
+\q
+\v 10 H©¡tta ©¡n q©¡lbiyum©­aq qadynlar
+\q Oz ©¡ll©¡ri il©¡ balalaryny bi©­irirdi.
+\q ¨¡ziz xalqym qyrylark©¡n
+\q Balalarynyn ©¡tini yeyirdi.
+\b
+\q
+\v 11 R©¡bb hidd©¡tini bo©­altdy,
+\q Qyz©£yn q©¡z©¡bini ya©£dyrdy,
+\q Sionda alovunu aly©­dyrdy,
+\q Onu t©¡m©¡lin©¡d©¡k yandyryb-yaxdy.
+\b
+\q
+\v 12 Dunyada hec bir pad©­ah inanmazdy ki,
+\q Yerus©¡limin darvazalaryndan kecib
+\q Ya©£ylar v©¡ du©­m©¡nl©¡r
+\q Bu ©­©¡h©¡ri z©¡bt ed©¡r.
+\b
+\q
+\v 13 Bu i©­ ©­©¡h©¡rd©¡ salehl©¡rin qanynyn tokulm©¡si
+\q Pey©£©¡mb©¡rl©¡rin gunahlary, kahinl©¡rin t©¡qsirl©¡ri uzund©¡n oldu,
+\b
+\q
+\v 14 Kor kimi kuc©¡l©¡rd©¡ dolanyrdylar,
+\q Qanla murdar oldular,
+\q Onlaryn libaslaryna bel©¡,
+\q Kims©¡ toxuna bilm©¡z.
+\b
+\q
+\v 15 Ynsanlar onlara qy©­qyryrlar: <<Ey murdarlar, r©¡dd olun!>
+\q Ytilin buradan, biz©¡ d©¡ym©¡yin, r©¡dd olun!>>
+\q Onlar qacqyn, s©¡rg©¡rdan dolanark©¡n
+\q Ba©­qa mill©¡tl©¡r deyirl©¡r: <<Bunlar burada qalmasyn!>>
+\b
+\q
+\v 16 R©¡bb onlary p©¡r©¡n-p©¡r©¡n saldy,
+\q Onlara yenid©¡n baxmaz,
+\q O daha kahinl©¡r©¡ horm©¡t etmir,
+\q A©£saqqallara xeyirxahlyq gost©¡rmir.
+\b
+\q
+\v 17 H©¡r an bo©­ yer©¡ yardym gozl©¡m©¡kd©¡n
+\q Gozl©¡rimiz taq©¡td©¡n du©­du,
+\q Bizi qurtara bilm©¡y©¡n mill©¡ti
+\q Hey gozl©¡dik, g©¡lm©¡di.
+\b
+\q
+\v 18 Ardymyzca du©­m©¡n du©­ub,
+\q Kuc©¡l©¡rd©¡ g©¡z©¡ bilmirik.
+\q Sonumuz catdy, gunl©¡rimiz bitdi,
+\q Aqib©¡timiz sona yetdi.
+\b
+\q
+\v 19 Bizi t©¡'qib ed©¡nl©¡r
+\q Goyl©¡rd©¡ki qartallardan sur'©¡tlidirl©¡r,
+\q Da©£larda ardymyzca du©­dul©¡r,
+\q Pusqu qurub s©¡hrada gozl©¡dil©¡r.
+\b
+\q
+\v 20 R©¡bbin m©¡sh etdiyi, h©¡yatymyzyn n©¡f©¡si
+\q Onlaryn x©¡nd©¡kl©¡rind©¡ yaxalandy,
+\q Halbuki deyirdik: <<Onun kolg©¡sind©¡
+\q Mill©¡tl©¡rin icind©¡ ya©­ayaca©£yq>>.
+\b
+\q
+\v 21 Ey Us olk©¡sind©¡ ya©­ayan,
+\q Edom xalqy, sevin, f©¡r©¡hl©¡n!
+\q S©¡n d©¡ bu kasadan ic©¡c©¡ks©¡n,
+\q S©¡rxo©­ olub, cylpaq qalacaqsan.
+\b
+\q
+\v 22 Ey Sion qyzy, t©¡qsirinin c©¡zasy sona catdy,
+\q R©¡bb s©¡ni bir daha ©¡sir saxlamayacaq,
+\q Ey Edom xalqy, t©¡qsirini c©¡zasyna catdyracaq,
+\q Gunahlaryny meydana cyxaracaq.
+\b
+\c 5
+\s M©¡rh©¡m©¡t duasy
+\q
+\v 1 Ya R©¡bb, ba©­ymyza g©¡l©¡ni yada sal
+\q Gor bu x©¡cal©¡timizi, buna n©¡z©¡r sal.
+\q
+\v 2 Yrs torpa©£ymyz yadellil©¡rin ©¡lin©¡ kecib,
+\q Evl©¡rimiz ©¡cn©¡bil©¡r©¡ verilib.
+\q
+\v 3 Atalarymyz oldu, yetim qaldyq,
+\q Analarymyz dul qaldy.
+\q
+\v 4 Suyumuzu pulla alyb icirik,
+\q Pulla odun alma©£a m©¡cburuq.
+\q
+\v 5 Bizi qovub ba©­ymyzdan basyrlar,
+\q Yorulmu©­uq, bizi rahat qoymurlar.
+\q
+\v 6 Doyunca cor©¡k yem©¡k ucun
+\q Misir©¡, A©­©­ura ©¡l acmy©­yq.
+\q
+\v 7 Ata-babalarymyz gunah i©­l©¡d©¡r©¡k kecib-getdi,
+\q T©¡qsirl©¡rinin c©¡zasy ustumuz©¡ yukl©¡ndi.
+\q
+\v 8 Qullar biz©¡ hokmran olub,
+\q Bizi ©¡ll©¡rind©¡n qurtaran yoxdur.
+\q
+\v 9 Cold©¡ki qylynca gor©¡,
+\q Canymyz bahasyna cor©¡k qazanyryq.
+\q
+\v 10 Aclyq bizi yandyryb-yaxdy©£yna gor©¡
+\q D©¡rimiz qaralyb, kur©¡y©¡ b©¡nz©¡yir.
+\q
+\v 11 Sionda qadynlar,
+\q Y©¡huda ©­©¡h©¡rl©¡rind©¡ki bakir©¡ qyzlar zorlanyr.
+\q
+\v 12 Ba©­cylar ©¡ll©¡rind©¡n asylyb,
+\q A©£saqqallar horm©¡td©¡n du©­ub.
+\q
+\v 13 M©¡cburiyy©¡t qar©­ysynda cavanlar ©¡l d©¡yirmanyny c©¡kir,
+\q O©£lanlar odun yukl©¡ri altynda s©¡nd©¡l©¡yir.
+\q
+\v 14 ¨­©¡h©¡r darvazasynda a©£saqqallar oturmur,
+\q G©¡ncl©¡r cal©£y al©¡tl©¡rind©¡ calmyr.
+\q
+\v 15 Ur©¡yimizd©¡n ©­adlyq c©¡kilib,
+\q Oyunlarymyz yasa cevrilib.
+\q
+\v 16 Ba©­ymyzyn tacy du©­ub,
+\q Vay halymyza! Cunki gunah i©­l©¡tmi©­ik.
+\q
+\v 17 Buna gor©¡ ur©¡kl©¡rimiz c©¡kilib,
+\q Gozl©¡rimiz qaralyb,
+\q
+\v 18 Cunki Sion da©£y viran qalyb,
+\q Ustund©¡ tulkul©¡r g©¡zib-dolanyr.
+\b
+\q
+\v 19 S©¡n is©¡, ya R©¡bb, ©¡b©¡di hokmransan,
+\q N©¡sild©¡n-n©¡sl©¡ q©¡d©¡r taxtynda oturacaqsan.
+\b
+\q
+\v 20 Uzun zamandan b©¡ri, niy©¡ bizi bu q©¡d©¡r t©¡rk etmis©¡n?
+\q Niy©¡ bizi bu q©¡d©¡r uzun mudd©¡t©¡ t©¡rk etmis©¡n?
+\b
+\q
+\v 21 Ya R©¡bb, bizi Ozun©¡ qaytar,
+\q T©¡z©¡d©¡n ©¡vv©¡lki gunl©¡rimiz©¡ qayydaq!
+\b
+\q
+\v 22 Yoxsa huzurundan bizi tamamil©¡ atmysan,
+\q Biz©¡ qar©­y h©¡dsiz q©¡z©¡bl©¡nmis©¡n?
+\z
+20
+

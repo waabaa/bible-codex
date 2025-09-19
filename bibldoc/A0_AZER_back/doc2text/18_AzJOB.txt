@@ -1,0 +1,3508 @@
+\id JOB Job Azerbaijani 6 draft 10.02.2003
+\mt ¨¡yyub
+\st Kitaby
+\ict Giri©­
+\ip <<¨¡yyub Kitaby>> boyuk b©¡lalar c©¡k©¡n bir insanyn hekay©¡sidir. Kamil v©¡ ©¡m©¡lisaleh, Allahdan qorxan ¨¡yyub var-dovl©¡tini, butun ovladlaryny itirir v©¡ a©£yr x©¡st©¡liy©¡ ducar olur. Lakin bunlara baxmayaraq o, Allaha olan boyuk imanyny itirmir. Uc hiss©¡d©¡n ibar©¡t poetik dialoqlarda mu©¡llif ¨¡yyubun v©¡ onun dostlarynyn bu f©¡lak©¡tl©¡r©¡ munasib©¡tini gost©¡rir. Uzun muzakir©¡l©¡rd©¡n sonra Allah Ozu ¨¡yyuba cavab verir. ¨¡yyubun dostlary onun c©¡kdiyi iztirablaryn s©¡b©¡bini ©¡n'©¡n©¡vi dini anlayy©­larla izah edirl©¡r. Onlar bel©¡ bir n©¡tic©¡y©¡ g©¡lirl©¡r ki, yax©­y ©¡m©¡ll©¡ri mukafatlandyran v©¡ pisliyi c©¡zalandyran Allah bu iztirablary ¨¡yyuba c©¡zalandyrmaq ucun gond©¡rmi©­di. Amma ¨¡yyub du©­unur ki, o, cox xeyirxah v©¡ saleh adam oldu©£una gor©¡ bel©¡ a©£yr c©¡zaya layiq deyil.
+\ip ¨¡yyub ba©­a du©­©¡ bilmir ki, n©¡ ucun Allah onun ba©­yna bel©¡ i©­l©¡r g©¡tirdi v©¡ o, Allahla bilavasit©¡ unsiyy©¡t©¡ can atyr. ¨¡yyub oz imanyny itirmir, amma Allahyn onund©¡ b©¡ra©¡t qazanma©£a can atyr.
+\ip Allah ¨¡yyubun suallaryna birba©­a cavab vermir. O oz qudr©¡t v©¡ hikm©¡ti il©¡ t©¡bi©¡ti nec©¡ yaratmasyny poetik sur©¡td©¡ t©¡svir ed©¡r©¡k ¨¡yyubun imanyna gor©¡ cavab verir. Sonra ¨¡yyubun ur©¡yi yum©­alyr, Allahyn hikm©¡t v©¡ ©¡z©¡m©¡tini q©¡bul ed©¡r©¡k soyl©¡diyi hidd©¡tli, s©¡rt sozl©¡rd©¡n otru tovb©¡ edir. 
+\ip Kitabyn sonunda deyilir ki, ¨¡yyub daha boyuk s©¡rv©¡t©¡ catyb ©¡vv©¡lkind©¡n daha yax©­y v©¡ziyy©¡t©¡ qayydyr. Allah ¨¡yyubun c©¡kdiyi iztirablaryn s©¡b©¡bini ba©­a du©­m©¡y©¡n dostlaryny m©¡z©¡mm©¡t edir.
+\ip Cunki onlaryn arasynda ©¡n'©¡n©¡vi, dini anlayy©­laryn h©¡ddini a©­araq Allahyn boyukluyunu d©¡rk ed©¡n yalnyz ¨¡yyub idi.
+\b
+\ich Kitabyn m©¡zmunu:
+\io2 Proloq 1:1-2:13
+\io2 ¨¡yyub v©¡ onun dostlary 3:1-31:40
+\io3 ¨¡yyubun ©­ikay©¡ti 3:1-26
+\io3 Birinci sohb©¡t 4:1-14:22
+\io3 Ykinci sohb©¡t 15:1-21:34
+\io3 Ucuncu sohb©¡t 22:1-27:23
+\io3 Hikm©¡tin m©¡dhi 28:1-28
+\io3 ¨¡yyubun yekun sozu 29:1-31:40
+\io2 Elihunun nitqi 32:1-37:24
+\io2 R©¡bb ¨¡yyuba cavab verir 38:1-42:6
+\io2 Epiloq 42:7-17
+\ine
+\c 1
+\s ¨¡yyubun ©­©¡xsiyy©¡ti v©¡ dovl©¡ti
+\p
+\v 1 Uz olk©¡sind©¡ ¨¡yyub adly bir ©­©¡xs var idi. O, kamil v©¡ ©¡m©¡lisaleh, Allahdan qorxan, ozunu ©­©¡rd©¡n uzaq saxlayan bir adam idi.
+\v 2 Onun yeddi o©£lu, uc qyzy var idi.
+\v 3 O, yeddi min ba©­ qoyuna, uc min ba©­ d©¡v©¡y©¡, be©­ yuz ba©­ cut okuzun©¡, be©­ yuz ba©­ e©­©­©¡y©¡ v©¡ coxlu nok©¡rl©¡r©¡ sahib olub ©­©¡rqd©¡ ya©­ayanlar arasynda ©¡n varly adam sayylyrdy.
+\p
+\v 4 O©£lanlary novb©¡ il©¡ evl©¡rind©¡ ziyaf©¡t qurar v©¡ uc bacysyny da ca©£yrardy ki, birg©¡ yeyib-icsinl©¡r.
+\v 5 Ziyaf©¡t mudd©¡ti bit©¡nd©¡n sonra ¨¡yyub ovladlaryny ca©£yrtdyryb t©¡qdis ed©¡r v©¡ erk©¡n qalxyb butun ovladlarynyn onlaryn sayyna gor©¡ yandyrma qurbany t©¡qdim ed©¡rdi. ¨¡yyub <<b©¡lk©¡ ovladlarym gunaha bataraq ur©¡kl©¡rind©¡ Allaha l©¡'n©¡t edibl©¡r>> dey©¡ du©­unduyund©¡n h©¡mi©­©¡ bel©¡ ed©¡rdi.
+\s ¨¡yyubun ilk syna©£y
+\p
+\v 6 Bir gun ilahi varlyqlar|fn R©¡bbin huzuruna qalxmaq ucun g©¡l©¡nd©¡ ©­eytan da onlara qo©­ulub g©¡ldi.
+\f 1:6 Ylahi varlyqlar h©¡rfi t©¡rcum©¡d©¡ <<Allah o©£ullary>>.
+\v 7 R©¡bb ©­eytana dedi: <<Haradan g©¡lirs©¡n?>> ¨­eytan cavabynda <<dunyany g©¡zib dolanmaqdan>> dedi.
+\v 8 R©¡bb ona dedi: <<Qulum ¨¡yyuba yax©­y-yax©­y n©¡z©¡r sala bildinmi? Axy yer uz©¡rind©¡ onun kimisi yoxdur. O, kamil v©¡ ©¡m©¡lisaleh, Allahdan qorxan, ozunu ©­©¡rd©¡n uzaq saxlayan bir adamdyr>>.
+\v 9 ¨­eytan R©¡bb©¡ bel©¡ cavab verdi: <<¨¡yyub Allahdan bo©­ yer©¡mi qorxur?
+\v 10 Canyna, evin©¡, var-dovl©¡tin©¡ sip©¡r olub onu qoruyan S©¡n deyils©¡nmi? ¨¡linin butun ©¡m©¡yin©¡ b©¡r©¡k©¡t vermis©¡n, surul©¡ri butun olk©¡ni buruyub.
+\v 11 Yndi bir ©¡l uzadyb onun var-yoxunu ©¡lind©¡n al, o, gozunun qaba©£ynda mutl©¡q S©¡n©¡ l©¡'n©¡t ed©¡c©¡k>>.
+\p
+\v 12 R©¡bb ©­eytana dedi: <<Yax©­y, sahib oldu©£u h©¡r ©­eyi s©¡n©¡ t©¡slim edir©¡m, amma canyna toxunma>>. Bel©¡likl©¡, ©­eytan R©¡bbin huzurundan getdi.
+\p
+\v 13 Bir gun ¨¡yyubun o©£ullary il©¡ qyzlary boyuk qarda©­larynyn evind©¡ yem©¡k yeyib, ©­©¡rab ic©¡rk©¡n
+\v 14 bir nok©¡r g©¡lib ¨¡yyuba bel©¡ dedi: <<Okuzl©¡r cut surur, e©­©­©¡kl©¡r d©¡ onlaryn yanynda otlayyrdy.
+\v 15 Bu zaman S©¡balylar hucum edib onlary apardylar v©¡ nok©¡rl©¡ri qylyncdan kecirtdil©¡r. T©¡kc©¡ m©¡n sa©£ qalmy©­am ki, s©¡n©¡ x©¡b©¡r g©¡tirim>>.
+\v 16 O h©¡l©¡ sozunu qurtarmamy©­ ba©­qa nok©¡r g©¡lib dedi: <<Goyd©¡n Allahyn odu tokuldu. H©¡m qoyunlary, h©¡m d©¡ nok©¡rl©¡ri yandyryb kul©¡ cevirdi. T©¡kc©¡ m©¡n sa©£ qalmy©­am ki, s©¡n©¡ x©¡b©¡r g©¡tirim>>.
+\v 17 O, sozunu qurtarmamy©­ ba©­qa nok©¡r g©¡lib dedi: <<Xaldeylil©¡rd©¡n uc qo©­un hucum ed©¡r©¡k d©¡v©¡l©¡rini apardy v©¡ nok©¡rl©¡ri qylyncdan kecirtdi. T©¡kc©¡ m©¡n sa©£ qalmy©­am ki, s©¡n©¡ x©¡b©¡r g©¡tirim>>.
+\v 18 O h©¡l©¡ sozunu qurtarmamy©­ ba©­qa bir nok©¡r g©¡lib bel©¡ dedi: <<O©£ullarynla qyzlaryn boyuk qarda©­larynyn evind©¡ yem©¡k yeyib, ©­©¡rab ic©¡rk©¡n
+\v 19 q©¡fl©¡t©¡n cold©¡ guclu tufan qopdu v©¡ evin dord t©¡r©¡fini burudu. Ev ucub bu cavanlaryn ustun©¡ tokuldu, hamysy oldu. T©¡kc©¡ m©¡n sa©£ qalmy©­am ki, s©¡n©¡ x©¡b©¡r g©¡tirim>>.
+\p
+\v 20 Buna gor©¡ ¨¡yyub durub cubb©¡sini yyrtdy, sac-saqqalyny k©¡sdi, yer©¡ s©¡rilib s©¡cd©¡ etdi.
+\v 21 O bel©¡ dedi:
+\q <<Bu dunyaya cylpaq g©¡lmi©­©¡m,
+\q Cylpaq da ged©¡c©¡y©¡m.
+\q Ver©¡n d©¡ R©¡bdir, alan da R©¡bdir.
+\q R©¡bbin ismin©¡ alqy©­ olsun!>>
+\p
+\v 22 Butun bu hadis©¡l©¡r ba©­ ver©¡rk©¡n ¨¡yyub ozun©¡ gunah qazanmady v©¡ Allahy t©¡qsirl©¡ndirm©¡di.
+\c 2
+\s ¨¡yyubun ikinci syna©£y
+\p
+\v 1 Ba©­qa bir gun ilahi varlyqlar R©¡bbin huzuruna qalxmaq ucun g©¡l©¡nd©¡ ©­eytan da onlara qo©­ulub R©¡bbin huzurunda qalmaq ucun g©¡ldi.
+\v 2 R©¡bb ©­eytana dedi: <<Haradan g©¡lirs©¡n?>> ¨­eytan <<dunyany g©¡zib dola©­maqdan>> dey©¡ cavab verdi.
+\v 3 R©¡bb dedi: <<Qulum ¨¡yyuba yax©­y-yax©­y n©¡z©¡r sala bildinmi? Axy yer uz©¡rind©¡ onun kimisi yoxdur. O, kamil v©¡ ©¡m©¡lisaleh, Allahdan qorxan, ozunu ©­©¡rd©¡n uzaq saxlayan bir adamdyr. M©¡ni vadar etdin ki, bo©­ yer©¡ onu m©¡hv edim, amma o h©¡l©¡ kamil olaraq qalyb>>.
+\v 4 ¨­eytan R©¡bb©¡ bel©¡ cavab verdi: <<D©¡ri ©¡v©¡zin©¡ d©¡ri! Ynsan canyna gor©¡ h©¡r ©­eyini ver©¡r.
+\v 5 ¨¡lini uzadyb onun ©¡tin©¡ v©¡ sumuyun©¡ toxun, o, gozunun qaba©£ynda mutl©¡q S©¡n©¡ l©¡'n©¡t ed©¡c©¡k>>.
+\p
+\v 6 R©¡bb ©­eytana dedi: <<Yax©­y, onu s©¡n©¡ t©¡slim edir©¡m. Yalnyz canyny alma>>.
+\v 7 Bel©¡likl©¡, ©­eytan R©¡bbin huzurundan getdi v©¡ sonra ¨¡yyubun b©¡d©¡nin©¡ ba©­dan aya©£ad©¡k a©£ryly cibanlar cyxartdy.
+\v 8 ¨¡yyub cibanlaryny qa©­ymaq ucun bir saxsy parcasy goturdu v©¡ kul icind©¡ oturdu.
+\v 9 Arvady ona dedi: <<Yen©¡ d©¡ kamil olaraq qalacaqsan? L©¡'n©¡t et Allaha, ol qurtar!>>
+\v 10 ¨¡yyub cavab verdi: <<Lap nadan arvadlar kimi dany©­yrsan. N©¡ oldu, Allahdan yax©­yly©£y q©¡bul ed©¡k, pisliyi q©¡bul etm©¡y©¡k?>> Butun bu hadis©¡l©¡r ba©­ ver©¡rk©¡n ¨¡yyub ozun©¡ gunah qazandyran bir k©¡lm©¡ d©¡ dem©¡di.
+\s ¨¡yyubun uc dostu
+\p
+\v 11 ¨¡yyubun uc dostu Temanly Elifaz, ¨­uahly Bildad v©¡ Naamatly Sofar onun ba©­yna g©¡l©¡n butun b©¡lalary e©­id©¡rk©¡n ucu d©¡ ya©­adyqlary yerd©¡n cyxyb bir yerd©¡ goru©­dul©¡r. Onun d©¡rdin©¡ ©­©¡rik olmaq v©¡ onu ovutmaq ucun yanyna g©¡ldil©¡r.
+\v 12 ¨¡yyubu uzaqdan gor©¡rk©¡n tanyya bilm©¡dil©¡r, honkurub a©£layaraq oz cubb©¡l©¡rini cyryb-da©£ytdylar v©¡ yerd©¡ki torpa©£y goturub ba©­laryna tokdul©¡r.
+\v 13 Yeddi gun-yeddi gec©¡ onunla birlikd©¡ quru yerd©¡ oturdular. Kims©¡ a©£zyny acmady, cunki ¨¡yyubun d©¡rdinin n©¡ q©¡d©¡r boyuk oldu©£unu gordul©¡r.
+\c 3
+\s ¨¡yyubun gileyi
+\p
+\v 1 Bundan sonra ¨¡yyub a©£zyny acyb oz do©£uldu©£u gun©¡ l©¡'n©¡t etdi.
+\v 2 Dil©¡ g©¡lib bel©¡ dedi:
+\b
+\q
+\v 3 <<Ka©­ ki m©¡n do©£ulan gun yox olaydy,
+\q <O©£lun oldu!> deyil©¡n gec©¡ yox olaydy.
+\q
+\v 4 O gun qara g©¡l©¡ydi,
+\q Allah goyd©¡n o gunun qeydin©¡ qalmayaydy,
+\q O gun ucun sabah acylmayaydy.
+\q
+\v 5 O gunu zulm©¡t, qaty qaranlyq buruy©¡ydi,
+\q Uzunu bulud tutaydy,
+\q Nurunu qaranlyq batyraydy.
+\q
+\v 6 O gec©¡ni zil qaranlyq udub yey©¡ydi,
+\q Ylin gunl©¡ri arasynda f©¡r©¡h tapmayaydy
+\q Ayyn gunl©¡ri syrasyna girm©¡y©¡ydi.
+\q
+\v 7 Ka©­ o gec©¡ qysyr olaydy,
+\q Sevincsiz, s©¡ssiz qalaydy!
+\q
+\v 8 Gunl©¡r©¡ l©¡'n©¡t oxuyanlar,
+\q Livyatany|fn oyatma©£a mahir olanlar
+\q Qoy o gun©¡ l©¡'n©¡t ya©£dyrsynlar.
+\f 3:8 Livyatan - bu gun biz©¡ m©¡'lum olmayan n©¡h©¡ng su heyvany.
+\q
+\v 9 Dan ulduzlary son©¡ydi,
+\q Y©­y©£a olan umidl©¡ri bo©­a cyxaydy,
+\q Subhun nuru gorunm©¡y©¡ydi.
+\q
+\v 10 ¨¡fsus ki anamyn b©¡tninin qapylaryny ba©£lamady,
+\q Gozl©¡rimi ©¡zabsyz saxlamady.
+\b
+\q
+\v 11 Niy©¡ do©£ulanda m©¡n olm©¡dim,
+\q B©¡tnd©¡n cyxark©¡n n©¡f©¡sim k©¡silm©¡di?
+\q
+\v 12 Niy©¡ m©¡ni dizl©¡rin arasyndan aldylar,
+\q ¨¡mizdirm©¡k ucun a©£zyma do©­ saldylar?
+\q
+\v 13 Bel©¡ olmasaydy indi rahat uzanardym,
+\q Yatyb dinc©¡l©¡rdim:
+\q
+\v 14 Ozl©¡ri ucun viran©¡ ©­©¡h©¡rl©¡ri tik©¡n
+\q Dunya pad©­ahlary il©¡ mu©­avirl©¡rl©¡,
+\q
+\v 15 Evl©¡rini gumu©­©¡ q©¡rq ed©¡n
+\q Qyzyl x©¡zin©¡si olan r©¡hb©¡rl©¡rl©¡.
+\q
+\v 16 Niy©¡ b©¡tnd©¡n yarymcyq u©­aq t©¡k du©­m©¡dim?
+\q Niy©¡ i©­yq uzu gorm©¡y©¡n korp©¡ kimi basdyrylmadym?
+\q
+\v 17 Orada pis adamlar bel©¡, kini atyr,
+\q Yor©£unlar rahatlyq tapyr,
+\q
+\v 18 M©¡hbuslar dinc ya©­ayyr,
+\q N©¡zar©¡tcinin s©¡si cyxmyr,
+\q
+\v 19 Orada kicik d©¡, boyuk d©¡ vardyr,
+\q Qul a©£asyndan da azaddyr.
+\b
+\q
+\v 20 Niy©¡ ©¡zab c©¡k©¡nl©¡r i©­yq uzu gorur,
+\q ¨¡ziyy©¡t icind©¡ olanlar h©¡yata g©¡lir?
+\q
+\v 21 Olum tapmyrlar, onu arzulayyrlar,
+\q Onu x©¡zin©¡ axtaranlar kimi axtaryrlar,
+\q
+\v 22 Onlar ozun©¡ m©¡zar taparsa,
+\q F©¡r©¡hl©¡n©¡r, ©­adlanaraq sevin©¡r.
+\q
+\v 23 Hara getdiyi bilinm©¡y©¡n insana,
+\q ¨¡trafyna Allah s©¡dd c©¡kdiyi adama niy©¡ omur verilir?
+\q
+\v 24 Cor©¡kd©¡n ©¡vv©¡l ah-zar g©¡lir,
+\q Nal©¡l©¡rim sular kimi tokulur.
+\q
+\v 25 C©¡kindiyim ©­eyl©¡r uz©¡rim©¡ tokulur,
+\q Qorxdu©£um ©­eyl©¡r ba©­yma g©¡lir.
+\q
+\v 26 Rahatly©£ym, sakitliyim, dincliyim yoxdur,
+\q Ancaq syxyntym vardyr>>.
+\b
+\c 4
+\s Elifaz
+\p
+\v 1 Temanly Elifaz bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<Kims©¡ s©¡n©¡ bir soz des©¡ inciy©¡rs©¡nmi?
+\q Dany©­masyn dey©¡ kim ozunu saxlaya bil©¡r?
+\q
+\v 3 B©¡li, coxlaryna d©¡rs verdin,
+\q Onlary ©¡ll©¡ri taq©¡td©¡n du©­©¡rk©¡n gucl©¡ndirdin.
+\q
+\v 4 Yyxylanlary sozl©¡rinl©¡ qaldyrdyn,
+\q Dizl©¡ri ©¡s©¡nl©¡r©¡ guc verdin.
+\q
+\v 5 Yndi bu i©­ ba©­yna g©¡l©¡rk©¡n
+\q Ozun taq©¡td©¡n du©­dun,
+\q B©¡la s©¡n©¡ d©¡y©¡nd©¡ ozunu itirdin.
+\q
+\v 6 S©¡n Allah xofuna e'tibar etmirdinmi?
+\q Kamil h©¡yatyna umid ed©¡n s©¡n deyildinmi?
+\q
+\v 7 Kimdir gunahsyz m©¡hv olan? Yndi yada sal.
+\q ¨¡m©¡lisalehl©¡rin h©¡lak oldu©£unu harada gormus©¡n?
+\q
+\v 8 M©¡nim gorduyum©¡ gor©¡ ©­©¡r sah©¡sini bell©¡y©¡nl©¡r,
+\q ¨¡zab toxumu s©¡p©¡nl©¡r, ©¡kdikl©¡rini bic©¡rl©¡r.
+\q
+\v 9 Onlar Allahyn n©¡f©¡si il©¡ yox olar,
+\q Q©¡z©¡binin kul©¡yi onlary udar.
+\q
+\v 10 Aslanlaryn n©¡f©¡si, qyzmy©­ ©­irl©¡rin s©¡si k©¡sildi,
+\q G©¡nc aslanlaryn di©­l©¡ri qyryldy.
+\q
+\v 11 ¨­ikary olmady©£y ucun guclu aslan h©¡lak olar,
+\q Di©­i aslanlaryn balalary p©¡r©¡n-p©¡r©¡n qalar.
+\b
+\q
+\v 12 M©¡n©¡ gizli bir soz catdy,
+\q Qula©£ym bir pycylty e©­itdi,
+\q
+\v 13 Gec©¡ ro'yalardan do©£an du©­unc©¡l©¡r icind©¡ olanda,
+\q Ynsanlaryn d©¡rin yuxuya getdiyi zamanda,
+\q
+\v 14 Bir qorxu, bir titr©¡tm©¡ ustum©¡ g©¡ldi,
+\q Butun sumukl©¡rimi l©¡rz©¡y©¡ saldy.
+\q
+\v 15 Qar©­ymdan bir ruh kecdi,
+\q Butun tukl©¡rimi urp©¡tdi.
+\q
+\v 16 Ruh dayandy, bunun n©¡ oldu©£unu bilm©¡dim.
+\q Gozl©¡rimin onund©¡ bir sur©¡t dururdu,
+\q Sukun©¡tin icind©¡n bir s©¡s e©­itdim:
+\q
+\v 17 <Ynsan Allah qar©­ysynda saleh olarmy?
+\q Yaradanyn qa©­ysynda t©¡miz adam varmy?
+\q
+\v 18 Allah b©¡nd©¡l©¡rin©¡ guv©¡nmir,
+\q M©¡l©¡kl©¡rind©¡ bel©¡, s©¡hv gorur.
+\q
+\v 19 Palcyq evl©¡rd©¡ ya©­ayanlara,
+\q Mayasy torpaqdan olanlara,
+\q Guv©¡d©¡n tez ©¡zil©¡nl©¡r©¡ O guv©¡n©¡rmi?
+\q
+\v 20 Omurl©¡ri s©¡h©¡rd©¡n ax©­ama catmyr,
+\q F©¡rqi yoxdur hamy ©¡b©¡di yox olur.
+\q
+\v 21 Ya©­adyqlary cadyryn ipl©¡ri c©¡kil©¡nd©¡
+\q Hec n©¡ anlamazlar, olub ged©¡rl©¡r>.
+\b
+\c 5
+\q
+\v 1 Ca©£yr gor©¡k s©¡n©¡ cavab ver©¡n varmy?
+\q Muq©¡dd©¡sl©¡rin hansy birin©¡ uz tutacaqsan?
+\q
+\v 2 S©¡fehi q©¡z©¡b oldur©¡r,
+\q Nadany h©¡s©¡d m©¡hv ed©¡r.
+\q
+\v 3 S©¡fehin kok saldy©£yny gor©¡rk©¡n
+\q D©¡rhal yurduna l©¡'n©¡t etmi©­©¡m.
+\q
+\v 4 Ovladlary ©¡min-amanlyqdan uzaqdyr,
+\q M©¡hk©¡m©¡ qapylarynda tapdalanyr,
+\q Onlara havadar yoxdur.
+\q
+\v 5 M©¡hsullaryny aclar yeyir,
+\q Tikanlar arasynda olanlaryny bel©¡, yy©£yrlar,
+\q Susayanlar s©¡rv©¡tini udmaq ist©¡yir.
+\q
+\v 6 Axy torpaqdan b©¡la g©¡lm©¡z,
+\q ¨¡zab yerd©¡n bitm©¡z.
+\q
+\v 7 Sanki havaya atylan qy©£ylcymdyr,
+\q Ynsan ©¡zab c©¡km©¡k ucun do©£ulur.
+\b
+\q
+\v 8 M©¡n olsaydym, Allaha uz tutardym,
+\q Mu©­kul i©­l©¡rimi Ona tap©­yrardym.
+\q
+\v 9 Cunki O, d©¡rk etm©¡diyimiz boyuk i©­l©¡ri gorur,
+\q Saysyz xariq©¡l©¡r gost©¡rir.
+\q
+\v 10 Yer uz©¡rin©¡ ya©£y©­ ya©£dyryr,
+\q Coll©¡r©¡ sular axydyr.
+\q
+\v 11 Alcaldylanlary ucaldyr,
+\q Yaslylary ©¡min-amanly©£a cyxaryr.
+\q
+\v 12 ¨¡ll©¡ri qur©£u qurma©£y oyr©¡nm©¡sin dey©¡
+\q Hiyl©¡g©¡rl©¡rin f©¡ndini pozur.
+\q
+\v 13 Coxbilmi©­i hiyl©¡ qurark©¡n yaxalayyr,
+\q F©¡ndgirl©¡rin oyununa son qoyur.
+\q
+\v 14 Gunduzl©¡ri qaranly©£a donur,
+\q Gunorta onlara gec©¡ kimi gorunur,
+\q Onlar kor kimi ©¡l surt©¡-surt©¡ g©¡zir.
+\q
+\v 15 Yoxsullary is©¡ onlaryn a©£yzlaryndaky qylyncdan qurtaryr,
+\q Zorakynyn ©¡lind©¡n alyr.
+\q
+\v 16 Kasyblar umid tapyr,
+\q Haqsyzlyq a©£zyny yumur.
+\b
+\q
+\v 17 Allahyn t©¡rbiy©¡ etdiyi insan n©¡ b©¡xtiyardyr!
+\q S©¡n Kulli-Yxtiyaryn t©¡rbiy©¡sin©¡ xor baxma.
+\q
+\v 18 Cunki O yaralayar, sonra is©¡ saryyar,
+\q A©£ry ver©¡r, ©¡ll©¡ri il©¡ sa©£aldar.
+\q
+\v 19 O, alty d©¡f©¡ dara du©­s©¡n bel©¡, qurtarar,
+\q Yeddinci d©¡f©¡ s©¡n©¡ ziyan d©¡ym©¡z.
+\q
+\v 20 O s©¡ni aclyqdan m©¡hv olmaqdan,
+\q Doyu©­d©¡ki qylyncdan qurtarar.
+\q
+\v 21 K©¡skin dill©¡rd©¡n uzaq olarsan,
+\q Qyr©£yn g©¡l©¡rk©¡n qorxmazsan.
+\q
+\v 22 Qyr©£yna, acly©£a gul©¡rs©¡n,
+\q V©¡h©­i heyvanlardan qoxmazsan.
+\q
+\v 23 Cunki cold©¡ki da©­larla bel©¡, ©¡hd k©¡s©¡rs©¡n,
+\q V©¡h©­i heyvanlarla bel©¡, bary©­arsan.
+\q
+\v 24 Cadyrynyn salamat qalaca©£yny bil©¡rs©¡n,
+\q Mulkun©¡ baxanda hec bir ©¡skiklik tapmazsan.
+\q
+\v 25 Ovladlarynyn nec©¡ artdy©£yny gor©¡rs©¡n,
+\q N©¡slin ot kimi bitib qalxar.
+\q
+\v 26 Vaxtynda yy©£ylan taxyl d©¡rzl©¡ri kimi
+\q Kama catyb m©¡zaryna ged©¡rs©¡n.
+\q
+\v 27 Bunu ara©­dyrmy©­yq, bu h©¡qiq©¡td©¡n agahyq.
+\q Onun ucun bunu dinl©¡ v©¡ anla>>.
+\b
+\c 6
+\s ¨¡yyub
+\p
+\v 1 ¨¡yyub bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<Ka©­ bu d©¡rdim c©¡kil©¡ydi,
+\q Butun a©£rylarym t©¡r©¡ziy©¡ qoyulaydy.
+\q
+\v 3 Onda d©¡nizl©¡rin qumundan a©£yr g©¡l©¡rdi,
+\q Ona gor©¡ tez bu sozl©¡ri dedim.
+\q
+\v 4 H©¡qiq©¡t©¡n, Kulli-Yxtiyaryn oxlary koksumd©¡dir,
+\q Ruhum onlaryn z©¡h©¡rl©¡rini icir.
+\q Allahyn d©¡h©­©¡tl©¡ri m©¡n©¡ hucum c©¡kir.
+\q
+\v 5 Ot olanda v©¡h©­i e©­©­©¡k anqyrarmy?
+\q Yem tapanda okuz hec boyur©¡rmi?
+\q
+\v 6 Duzsuz, ©­it yem©¡yi yem©¡k olarmy?
+\q Yumurta a©£ynyn dady varmy?
+\q
+\v 7 Bel©¡ yem©¡kl©¡r©¡ ©¡l vurmaq ist©¡mir©¡m
+\q Onlardan iyr©¡nir©¡m.
+\b
+\q
+\v 8 Ka©­ arzuma cataydym,
+\q Allah m©¡n©¡ h©¡sr©¡tind©¡ oldu©£umu ver©¡ydi,
+\q
+\v 9 Lutf edib m©¡ni ©¡zs©¡ bel©¡,
+\q ¨¡ld©¡n c©¡ld olub h©¡yatymyn ba©£yny k©¡ss©¡ bel©¡,
+\q
+\v 10 M©¡n yen©¡ ovunardym,
+\q Bu amansyz d©¡rdim©¡ baxmayaraq
+\q Muq©¡dd©¡s Olanyn sozl©¡rini inkar etm©¡diyim©¡ gor©¡ sevin©¡rdim.
+\b
+\q
+\v 11 N©¡ gucum var ki, gozl©¡yim?
+\q Sonum n©¡ q©¡d©¡rdir ki, s©¡br edim?
+\q
+\v 12 Da©­ q©¡d©¡r gucluy©¡mmi?
+\q ¨¡tim tuncdurmu?
+\q
+\v 13 ¨¡lacsyz qalanda,
+\q Ozum©¡ kom©¡k etm©¡y©¡ gucum catarmy?
+\b
+\q
+\v 14 Ynsan Kulli-Yxtiyaryn qorxusundan vaz kecs©¡ bel©¡, 
+\q Car©¡siz qalanda ona dostun s©¡daq©¡ti g©¡r©¡kdir.
+\b
+\q
+\v 15 Qarda©­larym m©¡n©¡ bir vadi kimi x©¡yan©¡t etdi,
+\q Caylar kimi axyb getdi.
+\q
+\v 16 Bu vadil©¡r buzlar ©¡riy©¡nd©¡ da©­ar,
+\q Qar sulary il©¡ dolar.
+\q
+\v 17 Bu vadil©¡r quraq vaxty quruyar,
+\q Ystid©¡ yataqlaryndan yox olar.
+\q
+\v 18 Bu vadil©¡r©¡ gor©¡ karvanlar yolunu azar,
+\q S©¡hraya cyxanda h©¡lak olar.
+\q
+\v 19 Temanyn karvanlary su axtarar,
+\q S©¡badan g©¡l©¡n s©¡yyahlar ora umid ba©£lar.
+\q
+\v 20 Amma ora catanda umid ba©£ladyqlaryna pe©­man olar,
+\q Mat-m©¡©¡tt©¡l qalar.
+\q
+\v 21 Yndi siz d©¡ m©¡nim ucun bir hec olmusunuz,
+\q Bu d©¡h©­©¡t©¡ baxyb qorxursunuz.
+\q
+\v 22 M©¡n demi©­©¡mmi <M©¡n©¡ n©¡yis©¡ verin,
+\q Var-dovl©¡tinizd©¡n m©¡n©¡ ru©­v©¡t gond©¡rin?
+\q
+\v 23 Yaxud da m©¡ni du©­m©¡n ©¡lind©¡n qurtaryn
+\q Zalymlaryn ©¡lind©¡n azad edin?>
+\b
+\q
+\v 24 M©¡n susum, siz m©¡n©¡ oyr©¡din,
+\q N©¡ s©¡hv etmi©­©¡ms©¡, m©¡n©¡ gost©¡rin.
+\q
+\v 25 Do©£ru soz k©¡s©¡rli olar,
+\q Sizin bu iradynyz b©¡s n©¡yi subut edir?
+\q
+\v 26 Niy©¡ sozl©¡rimi qynamaq ist©¡yirsiniz?
+\q Niy©¡ m©¡n bicar©¡nin dediyini bo©­bo©£azlyq sanyrsynyz?
+\q
+\v 27 Yetim ucun bel©¡, pu©­k atyrsynyz,
+\q Dostunuzu satyrsynyz.
+\q
+\v 28 Yndi lutf edib m©¡n©¡ baxyn,
+\q Bax m©¡n uzunuz©¡ a©£ yalan dem©¡r©¡m.
+\q
+\v 29 Atyn haqsyzly©£y, haqsyzlyq etm©¡yin,
+\q Du©­unun ki, bu davada m©¡n haqlyyam.
+\q
+\v 30 Dilimd©¡n haqsyz soz cyxyrmy?
+\q Pis ©­eyl©¡ri a©£zyma alyrammy?
+\b
+\c 7
+\q
+\v 1 <<Ynsanyn yer uzund©¡ki h©¡yaty a©£yr xidm©¡t deyilmi?
+\q Kecirdiyi gunl©¡rin muzdur omrund©¡n f©¡rqi n©¡dir?
+\q
+\v 2 Kolg©¡y©¡ h©¡sr©¡t qalan kol©¡ kimidir,
+\q Muzdunu gozl©¡y©¡n f©¡hl©¡ kimidir,
+\q
+\v 3 B©¡li, irs olaraq m©¡n©¡ bo©­ aylar verildi,
+\q Qism©¡tim©¡ syxyntyly gec©¡l©¡r du©­du.
+\q
+\v 4 Yatanda du©­unur©¡m: <Gor©¡s©¡n hacan qalxaca©£am?>
+\q Gec©¡l©¡r uzanyr,
+\q M©¡n gun do©£ana q©¡d©¡r yerimd©¡ qurcalanyram.
+\q
+\v 5 B©¡d©¡nim©¡ qurd du©­ub, qabyqlanyr,
+\q Catlayan d©¡rimd©¡n irin axyr.
+\q
+\v 6 Gunl©¡rim toxucunun m©¡kiyind©¡n d©¡ sur'©¡tli gedir,
+\q Umidsiz sona catyr.
+\b
+\q
+\v 7 Ey Allah, yada sal, h©¡yatym bir n©¡f©¡sdir,
+\q Gozum yenid©¡n yax©­ylyq gorm©¡y©¡c©¡k.
+\q
+\v 8 Bu anda m©¡n©¡ baxan gozl©¡r m©¡ni t©¡z©¡d©¡n gorm©¡y©¡c©¡k,
+\q S©¡nin gozl©¡rin uz©¡rimd©¡ olacaq, amma m©¡n olmayaca©£am.
+\q
+\v 9 Bulud da©£ylyb getdiyi kimi
+\q Olul©¡r diyaryna en©¡n bir daha cyxmaz.
+\q
+\v 10 Bir daha evin©¡ qayytmaz,
+\q Oldu©£u yer artyq onu tanymaz.
+\b
+\q
+\v 11 Ona gor©¡ sakitl©¡©­m©¡y©¡c©¡y©¡m,
+\q Ruhumun syxyntysyny dil©¡ g©¡tir©¡c©¡y©¡m,
+\q Canymyn a©£rysyndan ©­ikay©¡t ed©¡c©¡y©¡m.
+\q
+\v 12 D©¡niz©¡mmi, d©¡niz ©¡jdahasyyammy?
+\q Niy©¡ uz©¡rimd©¡ n©¡zar©¡tci qoyursan?
+\q
+\v 13 Du©­undum ki, b©¡lk©¡ yata©£ym m©¡ni rahatlar,
+\q Do©­©¡yim ©­ikay©¡timi azaldar.
+\q
+\v 14 M©¡ni yuxularla qorxudursan,
+\q Ro'yalarla canyma v©¡lv©¡l©¡ salyrsan.
+\q
+\v 15 Canym bo©£ulub-olm©¡yi ya©­amaqdan ustun tutur,
+\q Quru c©¡s©¡dd©¡ qalmaqdansa, olum m©¡n©¡ xo©­dur.
+\q
+\v 16 H©¡yatymdan bezmi©­©¡m,
+\q Uzun omur ist©¡mir©¡m.
+\q M©¡nd©¡n ©¡lini c©¡k,
+\q Omrumun m©¡'nasy getdi.
+\q
+\v 17 Ynsan n©¡dir ki, onu bu q©¡d©¡r boyudurs©¡n,
+\q Qay©£ysyny c©¡kirs©¡n.
+\q
+\v 18 Ona h©¡r s©¡h©¡r ba©­ c©¡kirs©¡n,
+\q H©¡r an onu synayyrsan.
+\q
+\v 19 N©¡ vaxtad©¡k n©¡z©¡rini uz©¡rimd©¡n c©¡km©¡y©¡c©¡ks©¡n?
+\q M©¡n©¡ udqunma©£a imkan verm©¡y©¡c©¡ks©¡n?
+\q
+\v 20 Ey insan n©¡zar©¡tcisi, n©¡dir gunahym?
+\q M©¡n S©¡n©¡ n©¡ etmi©­©¡m? M©¡ni niy©¡ Ozun©¡ h©¡d©¡f etdin?
+\q Yndi oz yukumu c©¡k©¡ bilmir©¡m.
+\q
+\v 21 Niy©¡ asiliyimi ©¡fv etmirs©¡n,
+\q T©¡qsirimi ba©£y©­lamyrsan?
+\q Bir azdan torpaq altda yataca©£am,
+\q Axtarsan da, m©¡ni tapmayacaqsan>>.
+\b
+\c 8
+\s Bildad
+\p
+\v 1 ¨­uahly Bildad bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<Bunlary n©¡ vaxta q©¡d©¡r dey©¡c©¡ks©¡n?
+\q Sozl©¡rin s©¡rt kul©¡y©¡ b©¡nz©¡r.
+\q
+\v 3 Allah ©¡dal©¡ti azdyrarmy?
+\q Kulli-Yxtiyar salehi ©¡yri ed©¡rmi?
+\q
+\v 4 B©¡lk©¡ o©£ullaryn Ona qar©­y gunah edib,
+\q O da asilikl©¡rinin c©¡zasyny verib.
+\q
+\v 5 ¨¡g©¡r c©¡hd gost©¡rib Allahy axtarsaydyn,
+\q Kulli-Yxtiyara yalvarsaydyn,
+\q
+\v 6 ¨¡g©¡r t©¡miz, do©£ru olsaydyn,
+\q O s©¡nin ucun h©¡qiq©¡t©¡n qalxardy,
+\q S©¡n©¡ layiqinc©¡ bir m©¡sk©¡n ver©¡rdi.
+\q
+\v 7 Ba©­lan©£ycyn kicik olsa da,
+\q Sonun boyuk olacaq.
+\b
+\q
+\v 8 G©¡l indi ©¡vv©¡lki n©¡sill©¡rd©¡n soru©­,
+\q Ata-babalaryn syna©£yndan kec©¡nl©¡r©¡ yax©­y n©¡z©¡r sal.
+\q
+\v 9 Dun©¡nki ovladlaryq, hec n©¡ bilmirik.
+\q Bu dunyada omrumuz sad©¡c©¡ bir kolg©¡dir.
+\q
+\v 10 Onlar izah edib s©¡n©¡ oyr©¡tm©¡zl©¡rmi?
+\q Koksund©¡ki sozl©¡ri dil©¡ g©¡tirm©¡zl©¡rmi?
+\b
+\q
+\v 11 Bataqlyq olmayan yerd©¡ qar©£y bit©¡rmi?
+\q Su olmayan yerd©¡ qamy©­ cyxarmy?
+\q
+\v 12 H©¡l©¡ ya©­yl ik©¡n qyrylmadan,
+\q H©¡r otdan ©¡vv©¡l onlar quruyar.
+\q
+\v 13 Allahy unudan h©¡r k©¡s axyrda bel©¡ qalar,
+\q Allahsyz insanyn umidi bel©¡c©¡ yox olar.
+\q
+\v 14 Onun e'tibar etdiyi ©­eyl©¡r qyrylar,
+\q Bel ba©£lady©£y sanki horumc©¡k toru olar.
+\q
+\v 15 Evin©¡ soyk©¡n©¡rk©¡n evi ucar,
+\q Evind©¡n tutark©¡n da©£ylar.
+\q
+\v 16 Sanki bu allahsyzlar gun©¡©­©¡ baxar, ya©­ylla©­ar,
+\q Pohr©¡l©¡ri ba©£canyn h©¡r t©¡r©¡fin©¡ yayylar.
+\q
+\v 17 Ri©­©¡l©¡ri da©­ qala©£yna dola©­ar,
+\q Cynqyllaryn arasynda yer axtarar.
+\q
+\v 18 Amma yerind©¡n qoparylark©¡n,
+\q Yer inkar ed©¡r©¡k dey©¡r: <S©¡ni gorm©¡mi©­©¡m>.
+\q
+\v 19 Bax bel©¡ sevincin©¡ son qoyular,
+\q Onun yerind©¡ ba©­qa bitkil©¡r bit©¡r.
+\b
+\q
+\v 20 Allah kamil insany Ozund©¡n k©¡nar etm©¡z,
+\q Pislik ed©¡nl©¡rins©¡, ©¡lind©¡n tutmaz.
+\q
+\v 21 O s©¡nin a©£zyny yen©¡ gulu©­l©¡,
+\q Dodaqlaryny sevinc nidalary il©¡ doldurar.
+\q
+\v 22 Du©­m©¡nl©¡rini rusvaycylyq buruy©¡c©¡k,
+\q Pisl©¡rin cadyry m©¡hv edil©¡c©¡k>>.
+\b
+\c 9
+\s ¨¡yyub
+\p
+\v 1 ¨¡yyub bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<Bel©¡ oldu©£unu, h©¡qiq©¡t©¡n, bilir©¡m,
+\q Amma Allah qar©­ysynda insan nec©¡ haqly cyxa bil©¡r?
+\q
+\v 3 ¨¡g©¡r Onunla kims©¡ mubahis©¡ etm©¡k ist©¡s©¡,
+\q Onun min sualyna bir cavab tapa bilm©¡z.
+\q
+\v 4 Hikm©¡ti d©¡rin, gucu tuk©¡nm©¡y©¡n Odur,
+\q Ona qar©­y duranlardan kim sa©£ qalyb?
+\q
+\v 5 Allah da©£lary yerind©¡n oynadar,
+\q Da©£lar hec bilm©¡z,
+\q Q©¡z©¡bi il©¡ onlary alt-ust ed©¡r.
+\q
+\v 6 Dunyany yerind©¡n oynadar,
+\q Dir©¡kl©¡rini l©¡rz©¡y©¡ salar.
+\q
+\v 7 ¨¡mr ets©¡, gun©¡©­ do©£maz,
+\q Ulduzlaryn i©­y©£yny ortub mohurl©¡r.
+\q
+\v 8 Odur t©¡kba©­yna goyl©¡ri s©¡r©¡n,
+\q D©¡niz dal©£alarynyn ustund©¡ g©¡z©¡n.
+\q
+\v 9 Odur Boyuk Ayy, Orion, Ulk©¡r burcl©¡rini,
+\q C©¡nub burcl©¡rini yaradan.
+\q
+\v 10 Odur d©¡rk etm©¡diyimizd©¡n d©¡ boyuk i©­l©¡r gor©¡n,
+\q Saysyz xariq©¡l©¡r gost©¡r©¡n.
+\q
+\v 11 Bax yanymdan el©¡ kec©¡r ki, Onu gor©¡ bilm©¡r©¡m,
+\q El©¡ kecib ged©¡rki, hec hiss el©¡m©¡r©¡m.
+\q
+\v 12 N©¡ is©¡ tutub apararsa, kim Ona mane ola bil©¡r?
+\q Kim Ona <N©¡ edirs©¡n?> dey©¡ bil©¡r?
+\q
+\v 13 Allah q©¡z©¡bini geri dond©¡rm©¡z,
+\q Rahavyn|fn kom©¡kcil©¡ri bel©¡, aya©£y altda qalar.
+\f 9:13 Rahav -- xaos v©¡ ©­©¡r quvv©¡l©¡rin r©¡mzi olan d©¡niz ©¡jdahasy.
+\b
+\q
+\v 14 Bel©¡ is©¡ Ona nec©¡ cavab ver©¡ bil©¡r©¡m?
+\q Huzurunda nec©¡ soz tapa bil©¡r©¡m?
+\q
+\v 15 Gunahsyz olsam bel©¡, Ona cavab ver©¡ bilm©¡r©¡m,
+\q R©¡hm etsin dey©¡, hokmdaryma yalvarmalyyam.
+\q
+\v 16 Onu ca©£yranda, O m©¡n©¡ cavab vers©¡ bel©¡,
+\q Yen©¡ inanmyram ki, O, s©¡simi e©­idir.
+\q
+\v 17 Cunki tufanla m©¡ni ©¡zir,
+\q Nahaq yer©¡ yaralarymy coxaldyr,
+\q
+\v 18 M©¡ni n©¡f©¡s alma©£a qoymur,
+\q Acylyqdan m©¡ni cana doydurur,
+\q
+\v 19 Y©­ quvv©¡d©¡dirs©¡, O quvv©¡lidir,
+\q Y©­ ©¡dal©¡td©¡dirs©¡, kim Onu hakimin qar©­ysyna apara bil©¡r?
+\q
+\v 20 M©¡n gunahsyz olsam bel©¡, dilim m©¡ni ittiham ed©¡r,
+\q Kamil olsam bel©¡, m©¡ni t©¡qsirkar cyxarar.
+\q
+\v 21 Kamil olsam da bir ©­ey deyil©¡m,
+\q Oz h©¡yatyma xor baxyram.
+\q
+\v 22 Hamysy birdir, ona gor©¡ deyir©¡m:
+\q <O h©¡m kamili, h©¡m d©¡ gunahkary yox edir>.
+\q
+\v 23 ¨¡g©¡r q©¡fil olum g©¡ls©¡,
+\q Gunahsyzlaryn ©¡zabyna gulur.
+\q
+\v 24 Dunya pisl©¡rin ©¡lin©¡ verilib,
+\q Dunya hakiml©¡rinin gozunu ba©£layan Odur,
+\q O deyils©¡, b©¡s kimdir?
+\b
+\q
+\v 25 Gunl©¡rim sur'©¡tl©¡ qacyr, capardan sur'©¡tlidir,
+\q Bir xeyir tapmadan qacyrlar.
+\q
+\v 26 Qamy©­ qayyq kimi kecib gedirl©¡r
+\q Ovunun ustun©¡ ©­y©£yyan qartal kimidirl©¡r.
+\q
+\v 27 Bu ©­ikay©¡timi unutmaq ist©¡s©¡m,
+\q Sif©¡timin ifad©¡sini d©¡yi©­ib ur©¡yimin acylmasyny ist©¡s©¡m,
+\q
+\v 28 Bu ©¡ziyy©¡td©¡n yen©¡ vahim©¡l©¡n©¡r©¡m,
+\q M©¡ni gunahsyz saymayaca©£yny bil©¡r©¡m.
+\q
+\v 29 Madam ki yen©¡ gunahkar cyxaca©£am,
+\q Bo©­ yer©¡ niy©¡ bel©¡ z©¡hm©¡t c©¡kim?
+\q
+\v 30 ¨¡g©¡r qar suyu il©¡ yuyunsam,
+\q ¨¡ll©¡rimi gilaby il©¡ yusam,
+\q
+\v 31 Yen©¡ d©¡ m©¡ni cirkaba batyrarsan,
+\q Paltarlarym bel©¡, m©¡nd©¡n iyr©¡nir.
+\b
+\q
+\v 32 O m©¡nim kimi insan olmady©£yna gor©¡,
+\q Ona cavab ver©¡ bilmir©¡m, m©¡hk©¡m©¡y©¡ birg©¡ ged©¡ bilmir©¡m.
+\q
+\v 33 Ka©­ aramyzda bir hakim olaydy,
+\q ¨¡lini ikimizin d©¡ uz©¡rin©¡ qoyaydy,
+\q
+\v 34 Allah d©¡y©¡n©¡yini ustumd©¡n gotur©¡ydi,
+\q D©¡h©­©¡ti il©¡ m©¡ni vahim©¡l©¡ndirm©¡y©¡ydi.
+\q
+\v 35 O zaman Ondan qorxmadan dany©­ardym,
+\q Amma bu v©¡ziyy©¡td©¡ hec n©¡ ed©¡ bilmir©¡m.
+\b
+\c 10
+\q
+\v 1 Canym h©¡yatymdan bezib.
+\q ¨­ikay©¡tim©¡ m©¡hdudiyy©¡t qoymayaca©£am,
+\q Acy h©¡yatymdan dany©­aca©£am.
+\q
+\v 2 Qoy Allaha deyim: <M©¡ni gunahlandyrma,
+\q Bir m©¡n©¡ soyl©¡ niy©¡ m©¡niml©¡ c©¡ki©­irs©¡n?
+\q
+\v 3 M©¡ni incitm©¡k,
+\q ¨¡ll©¡rinin i©­ini xor gorm©¡k,
+\q Pisl©¡rin niyy©¡tl©¡rin©¡ i©­yq verm©¡k S©¡n©¡ xo©­durmu?
+\q
+\v 4 S©¡nd©¡ insan gozumu var?
+\q Ynsan nec©¡ gorurs©¡, S©¡n d©¡ el©¡ gorurs©¡nmi?
+\q
+\v 5 Gunl©¡rin insan omru kimidirmi?
+\q Yll©¡rin insanyn ya©­ady©£y ill©¡r kimidirmi?
+\q
+\v 6 Cunki m©¡nd©¡ t©¡qsir axtaryrsan,
+\q Gunahlarymy ara©­dyryrsan.
+\q
+\v 7 Ozun d©¡ bilirs©¡n m©¡n ©­©¡r adam deyil©¡m,
+\q M©¡ni S©¡nin ©¡lind©¡n qurtaran yoxdur.
+\b
+\q
+\v 8 ¨¡ll©¡rin m©¡n©¡ qurulu©­ verdi, m©¡ni yaratdy,
+\q Yndi donub m©¡ni yox ed©¡c©¡ks©¡nmi?
+\q
+\v 9 M©¡ni palcyqdan duz©¡ltdin, bunu xatyrla,
+\q Yenid©¡n m©¡ni torpa©£a cevir©¡c©¡ks©¡nmi?
+\q
+\v 10 M©¡ni sud kimi tokm©¡dinmi,
+\q Pendir kimi b©¡rkitm©¡dinmi?
+\q
+\v 11 ¨¡t v©¡ d©¡rini ©¡ynim©¡ geyindirdin,
+\q M©¡ni sumuk v©¡ v©¡t©¡rl©¡rl©¡ hordun,
+\q
+\v 12 M©¡n©¡ h©¡yat verdin, sevgi gost©¡rdin,
+\q Qay©£yma qalma©£ynla ruhumu hifz etdin.
+\q
+\v 13 Amma bunlary q©¡lbind©¡ gizl©¡tdin.
+\q M©¡n is©¡ bilir©¡m, fikrind©¡ bu ©­eyl©¡r var:
+\q
+\v 14 Gunah i©­l©¡ts©¡ydim, m©¡n©¡ n©¡zar©¡t ed©¡rdin,
+\q T©¡qsirl©¡rimi c©¡zasyz qoymazdyn.
+\q
+\v 15 ¨¡g©¡r gunahkar olsaydym vay halyma!
+\q ¨¡g©¡r gunahsyz olsam, yen©¡ ba©­ymy qaldyra bilmir©¡m,
+\q Cunki x©¡cal©¡t icind©¡y©¡m, nec©¡ d©¡ bicar©¡y©¡m.
+\q
+\v 16 ¨¡g©¡r ba©­ymy qaldyrsam, m©¡ni aslan kimi ovlarsan,
+\q Yen©¡ heyr©¡tamiz quvv©¡ni m©¡n©¡ gost©¡r©¡rs©¡n.
+\q
+\v 17 ¨¡leyhim©¡ yeni ©­ahidl©¡r cyxararsan,
+\q M©¡n©¡ qar©­y q©¡z©¡bini artyrarsan,
+\q Ordularyn ustum©¡ dayanmadan hucum c©¡k©¡r.
+\b
+\q
+\v 18 Niy©¡ m©¡ni do©£ulma©£a qoydun?
+\q Kims©¡nin gozu m©¡ni gorm©¡d©¡n ka©­ ol©¡ydim.
+\q
+\v 19 Ka©­ ki hec yaranmayaydym,
+\q B©¡tnd©¡n m©¡zara du©­©¡ydim.
+\q
+\v 20 M©¡g©¡r omrum©¡ bir nec©¡ gun qalmayybmy?
+\q M©¡n©¡ bir q©¡d©¡r s©¡rb©¡stlik ver ki, bir az ur©¡yim acylsyn;
+\q
+\v 21 Ged©¡r-g©¡lm©¡z yer©¡,
+\q Zulm©¡t v©¡ olum kolg©¡si diyaryna,
+\q
+\v 22 Qaty qaranlyq diyaryna,
+\q Olum kolg©¡si, qary©­yqlyq diyaryna,
+\q Y©­y©£y qaranlyq olan diyara getm©¡zd©¡n ©¡vv©¡l> >>.
+\b
+\c 11
+\s Sofar
+\p
+\v 1 Naamatly Sofar bel©¡ cavab verdi:
+\q
+\v 2 <<Bu q©¡d©¡r soz cavabsyz qalsynmy?
+\q Cox dany©­an haqly sayylsynmy?
+\q
+\v 3 Ynsanlar bo©­bo©£azlyqlarynyn qar©­ysynda sussunmu?
+\q S©¡n ri©­x©¡nd ed©¡nd©¡ s©¡ni saxlamasynlar?
+\q
+\v 4 Allaha deyirs©¡n: <Ymanda safam,
+\q Gozun gorur ki, pakam>.
+\q
+\v 5 Ka©­ ki Allah dany©­aydy,
+\q S©¡n©¡ qar©­y a©£zyny acaydy.
+\q
+\v 6 S©¡ni hikm©¡tin sirl©¡rind©¡n agah ets©¡ydi,
+\q Hikm©¡tin cox ©­ax©¡l©¡ri uz©¡ cyxardy.
+\q Bil ki, Allah gunahlarynyn nec©¡sind©¡n kecib.
+\q
+\v 7 Allahyn d©¡rin sirl©¡rini d©¡rk ed©¡ bil©¡rs©¡nmi?
+\q Kulli-Yxtiyaryn s©¡rh©¡dl©¡rin©¡ cata bil©¡rs©¡nmi?
+\q
+\v 8 Onlar goyl©¡r q©¡d©¡r ucadyr, axy n©¡ ed©¡ bil©¡rs©¡n?
+\q Olul©¡r diyaryndan d©¡rindir, n©¡yi d©¡rk ed©¡ bil©¡rs©¡n?
+\q
+\v 9 Me'yary al©¡md©¡n uzundur,
+\q D©¡nizl©¡rd©¡n geni©­dir.
+\b
+\q
+\v 10 ¨¡g©¡r g©¡lib s©¡ni zindana salarsa, m©¡hkum ed©¡rs©¡,
+\q Kim Onun qar©­ysyny ala bil©¡r?
+\q
+\v 11 O yalancylary tanyyyr,
+\q Pisliyi gor©¡nd©¡ onu d©¡rk edir.
+\q
+\v 12 ¨¡g©¡r col e©­©­©¡yi insan do©£arsa,
+\q O zaman axmaq da a©£la g©¡l©¡r.
+\b
+\q
+\v 13 ¨¡g©¡r ur©¡yini t©¡qdis ets©¡n,
+\q ¨¡ll©¡rini Ona t©¡r©¡f uzadarsan,
+\q
+\v 14 Gunahyn varsa, ondan ©¡l c©¡k,
+\q Qoyma pislik cadyrynda sakin olsun.
+\q
+\v 15 Onda ba©­yny utanmadan dik tutarsan,
+\q Sa©£-salamat, qorxusuz ya©­ayarsan.
+\q
+\v 16 S©¡n dar gununu unudub,
+\q Onu axyb-qurtaran bir su kimi yad edirs©¡n.
+\q
+\v 17 H©¡yatyn gunduzun gun©¡©­ind©¡n d©¡ parlaq olar,
+\q Qaranly©£yn s©¡h©¡r kimi i©­yqlanar.
+\q
+\v 18 Cunki umidin var, s©¡n arxayynsan,
+\q Muhafiz©¡ olunaraq rahat yatarsan.
+\q
+\v 19 Yatanda bel©¡, s©¡ni qorxudan yoxdur,
+\q S©¡nin lutfunu coxlary arzular.
+\q
+\v 20 Amma pis adamlaryn gozl©¡rinin nuru son©¡c©¡k,
+\q Onlaryn p©¡nah yeri olmayacaq,
+\q Yegan©¡ umidl©¡ri son n©¡f©¡sl©¡rini verm©¡k olacaq>>.
+\b
+\c 12
+\s ¨¡yyub
+\p
+\v 1 ¨¡yyub bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<Y©¡qin ki siz ozunuzu xalq icind©¡ mudrik sanyrsynyz,
+\q Siz ol©¡nd©¡ hikm©¡t d©¡ ol©¡c©¡k.
+\q
+\v 3 Sizin q©¡d©¡r m©¡nim d©¡ a©£lym var,
+\q Sizd©¡n geri qalmyram,
+\q Bu cur ©­eyl©¡ri kim bilmir?
+\q
+\v 4 M©¡n dostlarymyn gulu©­ h©¡d©¡fi olmu©­am,
+\q Vaxtil©¡ m©¡n d©¡ Allaha yalvaranda cavab almy©­am,
+\q Amma indi bir saleh, bir kamil insan gulunc olub.
+\q
+\v 5 D©¡rdsizl©¡r b©¡lany bo©­ bir ©­ey sanyr,
+\q Budr©¡y©¡nl©¡r ucun b©¡la hazyr dayanyr.
+\q
+\v 6 Soy©£uncularyn cadyrlarynda rahatlyq var;
+\q Allahy q©¡z©¡bl©¡ndir©¡nl©¡r ©¡min-amanlyqdadyrlar,
+\q Axy onlar Allaha yox, oz qollaryna arxalanyr.
+\b
+\q
+\v 7 G©¡l heyvanlardan soru©­, qoy s©¡n©¡ bildirsinl©¡r,
+\q Qoy goyd©¡ki qu©­lar s©¡n©¡ desinl©¡r,
+\q
+\v 8 Torpa©£a de, qoy o s©¡n©¡ bildirsin,
+\q D©¡nizd©¡ki balyqlardan soru©­, s©¡n©¡ m©¡'lumat versin.
+\q
+\v 9 Bunlardan hansy biri bilmir ki,
+\q Bunu R©¡bbin ©¡li edib?
+\q
+\v 10 H©¡r yaratdy©£ynyn cany Onun ©¡lind©¡dir,
+\q Butun insanlaryn n©¡f©¡si Onun ©¡lind©¡dir.
+\q
+\v 11 Yem©¡yin dadyny damaq hiss etdiyi kimi,
+\q Qulaq da sozl©¡ri synaqdan kecirm©¡zmi?
+\q
+\v 12 A©£saqqallaryn hikm©¡ti var,
+\q Uzunomurlul©¡r dunyagormu©­ olar.
+\b
+\q
+\v 13 Hikm©¡t v©¡ qudr©¡t Allahdandyr,
+\q O, n©¡sih©¡t v©¡ d©¡rrak©¡ verir.
+\q
+\v 14 Onun yyxdy©£y b©¡rpa olunmaz,
+\q Onun h©¡bs etdiyi insan azad olmaz.
+\q
+\v 15 Sulary k©¡s©¡rs©¡, quraqlyq olar,
+\q Sulary buraxsa, dunyany sel aparar.
+\q
+\v 16 Qudr©¡t v©¡ hikm©¡t Onundur,
+\q Aldanan, aldadan Onundur.
+\q
+\v 17 M©¡sl©¡h©¡tcil©¡ri soyulmu©­ qoyar,
+\q Hakiml©¡ri axmaqla©­dyrar.
+\q
+\v 18 Pad©­ahlaryn ba©£lady©£y ba©£y acar,
+\q Bell©¡rin©¡ qur©­aq salar.
+\q
+\v 19 Kahinl©¡ri talan etdir©¡r,
+\q Sabit qalanlary da devir©¡r.
+\q
+\v 20 E'tibarly m©¡sl©¡h©¡tcil©¡ri susdurar,
+\q A©£saqqallaryn a©£lyny alar.
+\q
+\v 21 ¨¡silzad©¡l©¡rin ustun©¡ rusvaycylyq ya©£dyrar,
+\q Guclul©¡rin qur©­aqlaryny cyxarar.
+\q
+\v 22 Qaranly©£yn d©¡rin sirl©¡rini acar,
+\q Olum kolg©¡sini aydynly©£a cyxarar.
+\q
+\v 23 Mill©¡tl©¡ri coxaldar, mill©¡tl©¡ri yox ed©¡r,
+\q Mill©¡tl©¡ri artyrar, mill©¡tl©¡ri surgun ed©¡r.
+\q
+\v 24 Dunyanyn ba©­cylarynyn a©£lyny ba©­yndan alar,
+\q Yolu-izi m©¡'lum olmayan coll©¡rd©¡ dolandyrar.
+\q
+\v 25 Qaranlyqda ©¡l surt©¡-surt©¡ yeriy©¡rl©¡r,
+\q Onlary s©¡rxo©­ kimi a©­a-a©­a g©¡zdir©¡r.
+\b
+\c 13
+\q
+\v 1 Bax gozl©¡rim h©¡r ©­eyi gordu,
+\q Qulaqlarym bunu e©­idib d©¡rk etdi.
+\q
+\v 2 Sizin bildiyinizi m©¡n d©¡ anlayyram,
+\q Sizd©¡n geri qalmyram.
+\q
+\v 3 Amma ist©¡yir©¡m Kulli-Yxtiyarla dany©­ym,
+\q Allahla mubariz©¡ aparym.
+\q
+\v 4 Sizl©¡rs©¡ yalandan mala c©¡kirsiniz,
+\q Hamynyz d©¡y©¡rsiz h©¡kiml©¡rsiniz.
+\q
+\v 5 Ka©­ hamynyz s©¡sinizi k©¡s©¡ydiniz,
+\q Onda hikm©¡tli gorun©¡rdiniz.
+\q
+\v 6 Yndi nec©¡ b©¡hs©¡ girdiyimi e©­idin,
+\q Dilimin iddiasyny yax©­y dinl©¡yin.
+\q
+\v 7 M©¡g©¡r Allah ucun haqsyz sozl©¡r soyl©¡y©¡c©¡ksiniz?
+\q Onun adyna yalanmy soyl©¡y©¡c©¡ksiniz?
+\q
+\v 8 Sizmi Onun t©¡r©¡fini tutacaqsynyz?
+\q Sizmi Onun mudafi©¡sin©¡ qalxacaqsynyz?
+\q
+\v 9 O sizi istintaq ed©¡rs©¡, yax©­y olarmy?
+\q Ynsanlary aldatdy©£ynyz kimi Onu da aldadacaqsynyzmy?
+\q
+\v 10 ¨¡g©¡r Onun t©¡r©¡fini gizli tutsanyz,
+\q ¨­ubh©¡siz ki, siz©¡ d©¡ m©¡z©¡mm©¡t ed©¡r.
+\q
+\v 11 Onun ©¡z©¡m©¡ti sizi vahim©¡l©¡ndirm©¡zmi?
+\q Xofu ustunuz©¡ du©­m©¡zmi?
+\q
+\v 12 Fikrinizd©¡ki sozl©¡r, m©¡s©¡ll©¡r kul©¡ d©¡ym©¡z,
+\q Mudafi©¡niz lil©¡ d©¡ym©¡z.
+\q
+\v 13 Susun, qoyun dany©­ym,
+\q Qoy ba©­yma g©¡l©¡n g©¡lsin.
+\q
+\v 14 H©¡yatym t©¡hluk©¡y©¡ du©­urs©¡, du©­sun.
+\q Canym b©¡laya du©­urs©¡, du©­sun.
+\q
+\v 15 M©¡ni oldurs©¡ d©¡, Ona e'tibar ed©¡c©¡y©¡m,
+\q Amma yolumun mudafi©¡si ucun huzuruna cyxaca©£am.
+\q
+\v 16 ¨¡slind©¡ bu m©¡ni qurtaracaq,
+\q Cunki Allahyn huzuruna Ona inanmayan g©¡l©¡ bilm©¡z.
+\q
+\v 17 Diqq©¡tl©¡ sozl©¡rim©¡ qulaq asyn,
+\q Qoy elan etdikl©¡rim qulaqlarynyzda qalsyn.
+\q
+\v 18 Baxyn muhakim©¡y©¡ hazyrla©­my©­am,
+\q Haqly cyxaca©£ymy bilir©¡m.
+\q
+\v 19 Kim m©¡ni ittiham ed©¡c©¡k?
+\q El©¡si varsa, son n©¡f©¡simi verib susaram.
+\b
+\q
+\v 20 Ey Allah, m©¡nim ucun bu iki ©­eyi et ki,
+\q S©¡nd©¡n gizl©¡nm©¡yim:
+\q
+\v 21 ¨¡lini uz©¡rimd©¡n gotur,
+\q M©¡ni d©¡h©­©¡tinl©¡ qorxutma.
+\q
+\v 22 Sonra da m©¡ni s©¡sl©¡, qoy S©¡n©¡ cavab verim,
+\q Yaxud da qoy m©¡n dany©­ym, S©¡n cavab soyl©¡.
+\q
+\v 23 T©¡qsirl©¡rim, gunahlarym n©¡ q©¡d©¡rdir?
+\q M©¡n©¡ asiliyimi v©¡ gunahlarymy bildir.
+\q
+\v 24 Niy©¡ uzunu gizl©¡dirs©¡n,
+\q M©¡ni du©­m©¡n hesab edirs©¡n?
+\q
+\v 25 M©¡g©¡r yelin qopardy©£y yarpa©£y qorxudacaqsan?
+\q M©¡g©¡r quru saman copunu qovacaqsan?
+\q
+\v 26 Cunki ©¡leyhim©¡ acy ©­eyl©¡r yazyrsan,
+\q G©¡nclikd©¡ etdiyim gunahlary m©¡n©¡ irs olaraq verirs©¡n.
+\q
+\v 27 Ayaqlarymy buxovlayyrsan,
+\q Butun yollaryma goz qoyursan,
+\q H©¡r addymymy yoxlayyrsan.
+\q
+\v 28 Ona gor©¡ curuk ©­ey t©¡k m©¡hv oluram.
+\q Guv©¡ yemi©­ paltar kimiy©¡m.
+\b
+\c 14
+\q
+\v 1 Qadyndan do©£ulan insanyn omru azdyr,
+\q H©¡yaty syxynty il©¡ doludur.
+\q
+\v 2 Cic©¡k kimi acar, solar,
+\q Kolg©¡ kimi kecib ged©¡r.
+\q
+\v 3 Gozl©¡rini bel©¡sin©¡mi dikirs©¡n?
+\q Muhakim©¡ etm©¡k ucunmu m©¡ni huzuruna g©¡tirirs©¡n?
+\q
+\v 4 Kim cirkab icind©¡n t©¡miz bir ©­ey tapar?
+\q Hec kim!
+\q
+\v 5 Ynsana omur gunl©¡ri mu©¡yy©¡n edilib,
+\q Aylarynyn sayyny S©¡n bilirs©¡n,
+\q Omru ucun mu©¡yy©¡n h©¡dd qoymusan,
+\q Bu h©¡ddi kec©¡n yoxdur.
+\q
+\v 6 S©¡n ondan gucunu c©¡k,
+\q Y©­ gununu bitir©¡n z©¡hm©¡tke©­ kimi
+\q Bir az dinc©¡lsin.
+\b
+\q
+\v 7 Bir a©£ac ucun umid var,
+\q K©¡sils©¡ bel©¡, yen©¡ pohr©¡sini ver©¡r,
+\q ¨­ax©¡l©¡ri ©¡skilm©¡z.
+\q
+\v 8 Koku yerd©¡ qocalsa da,
+\q Kotuyu torpaqda m©¡hv olsa da,
+\q
+\v 9 Suyun iyini duyanda cic©¡kl©¡n©¡r,
+\q Cavan a©£ac kimi ©­ax©¡l©¡n©¡r.
+\q
+\v 10 Amma insan ol©¡r, d©¡fn olunar,
+\q Son n©¡f©¡sini ver©¡r, yox olar.
+\q
+\v 11 D©¡niz sulary c©¡kilib getdiyi kimi,
+\q Caylar azalyb qurdu©£u kimi,
+\q
+\v 12 Ynsan da, yatar bir daha qalxmaz,
+\q Goyl©¡r yox olanad©¡k oyadylmaz,
+\q Yuxularyndan ayylmaz.
+\b
+\q
+\v 13 Ka©­ ki m©¡ni olul©¡r diyarynda gizl©¡d©¡ydin,
+\q Q©¡z©¡bin kec©¡n©¡d©¡k saxlayaydyn,
+\q M©¡n©¡ mohl©¡t ver©¡ydin,
+\q Sonra m©¡ni yada salaydyn.
+\q
+\v 14 Ynsan ols©¡, diril©¡rmi?
+\q Novb©¡m catanacan
+\q Bu ©¡zabdan qurtulmaq ucun h©¡r gun gozl©¡y©¡c©¡y©¡m.
+\q
+\v 15 S©¡n ca©£yranda cavab ver©¡c©¡y©¡m,
+\q ¨¡ll©¡rinin bu i©­inin h©¡sr©¡tini c©¡k©¡c©¡ks©¡n.
+\q
+\v 16 O zaman addymlarymy sayacaqsan,
+\q Gunahymy n©¡z©¡r©¡ almayacaqsan.
+\q
+\v 17 Asiliyim torbaya salynyb mohurl©¡n©¡c©¡k,
+\q Gunahymyn ustunu ort©¡c©¡ks©¡n.
+\b
+\q
+\v 18 Amma da©£yn ucub da©£ylmasy kimi,
+\q Qayanyn yerind©¡n qopmasy kimi,
+\q
+\v 19 Su da©­lary yuvarlady©£y kimi,
+\q Sell©¡r torpa©£y yuyub apardy©£y kimi,
+\q S©¡n d©¡ insanyn umidini yox edirs©¡n.
+\q
+\v 20 Onu ©¡b©¡di m©¡©£lub edirs©¡n, o kocub gedir.
+\q Gork©¡mini d©¡yi©­dirib yola salyrsan.
+\q
+\v 21 Ovladlary ©­©¡r©¡fl©¡n©¡nd©¡ d©¡ onun x©¡b©¡ri olmaz,
+\q Du©­kun hala du©­©¡nd©¡ d©¡ hec n©¡yi ba©­a du©­m©¡z.
+\q
+\v 22 Hamy oz canynyn a©£rysyny duyur,
+\q Yalnyz ozu ucun yas tutur>>.
+\b
+\c 15
+\s Elifaz
+\p
+\v 1 Temanly Elifaz bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<Mudrik insan bo©­ sozl©¡rl©¡ cavab ver©¡rmi?
+\q Koksunu ©­©¡rq kul©¡yi il©¡ doldurarmy?
+\q
+\v 3 Faydasyz sozl©¡rl©¡, d©¡y©¡rsiz nitql©¡rl©¡,
+\q Mubahis©¡ etm©¡k olarmy?
+\q
+\v 4 Amma s©¡n Allah qorxusunu bir k©¡nara qoyursan,
+\q Allah huzurunda du©­unm©¡y©¡ mane olursan.
+\q
+\v 5 Cunki s©¡nin a©£zyn gunahdan d©¡rs alyb,
+\q Hiyl©¡g©¡rl©¡rin dili il©¡ dany©­yrsan.
+\q
+\v 6 S©¡ni m©¡hkum ed©¡n m©¡n deyil©¡m, oz dilindir.
+\q Dodaqlaryn oz ©¡leyhin©¡ ©­©¡had©¡t edir.
+\b
+\q
+\v 7 S©¡ns©¡nmi ilk do©£ulan insan?
+\q Yoxsa da©£lardan da ©¡vv©¡l s©¡n var olmusan?
+\q
+\v 8 Allahyn sirrin©¡mi qulaq asmysan?
+\q T©¡kc©¡ ozunumu mudrik sayyrsan?
+\q
+\v 9 S©¡n n©¡yi bilirs©¡n ki, biz onu bilmirik?
+\q S©¡nin d©¡rk etdiyin n©¡dir ki, biz onu d©¡rk etmirik?
+\q
+\v 10 Bizd©¡ a©£ sacly da, ya©­ly da var,
+\q Onlar atandan da ya©­ly olar.
+\q
+\v 11 S©¡n©¡ Allahyn t©¡s©¡llisi,
+\q Soyl©¡diyi xo©­ sozl©¡r kifay©¡t deyilmi?
+\q
+\v 12 Niy©¡ q©¡lbin s©¡ni bel©¡ ca©­dyryr,
+\q Gozl©¡rind©¡n od cyxyr?
+\q
+\v 13 Niy©¡ Allaha q©¡z©¡bini gost©¡rirs©¡n,
+\q Dilind©¡n bel©¡ sozl©¡r cyxyr?
+\b
+\q
+\v 14 Ynsan h©¡qiq©¡t©¡n t©¡miz ola bil©¡rmi?
+\q Qadyndan do©£ulan insan saleh ola bil©¡rmi?
+\q
+\v 15 Allah muq©¡dd©¡sl©¡rin©¡ bel©¡, e'tibar etmirs©¡,
+\q Goyl©¡r bel©¡, Onun gozund©¡ t©¡miz deyils©¡,
+\q
+\v 16 Haqsyzly©£y su kimi ic©¡n
+\q Yyr©¡nc, korlanmy©­ insana O e'tibar ed©¡rmi?
+\b
+\q
+\v 17 Dinl©¡ m©¡ni, s©¡n©¡ deyim,
+\q Gorduyumu b©¡yan edim,
+\q
+\v 18 Hikm©¡tli adamlaryn dedikl©¡rini,
+\q Atalaryndan alyb gizl©¡tm©¡diyi ©­eyl©¡ri.
+\q
+\v 19 O atalar ki, olk©¡ yalnyz onlara verilmi©­di,
+\q Aralaryna yadelli girm©¡mi©­di.
+\q
+\v 20 Pis insan h©¡yaty boyu ©¡zab c©¡kir,
+\q Zorakyya ayrylan ill©¡r sayy bilinir.
+\q
+\v 21 Qula©£yndan d©¡h©­©¡tli s©¡sl©¡r ©¡skilmir,
+\q Dinc oturanda soy©£uncular ona hucum edir.
+\q
+\v 22 Ynana bilm©¡z ki, qaranlyqdan qurtara bil©¡r,
+\q Onu qylync gozl©¡r.
+\q
+\v 23 <<Haradadyr?>> deyib cor©¡k ucun avara g©¡z©¡r,
+\q Qara gunl©¡rinin yanynda oldu©£unu bil©¡r.
+\q
+\v 24 A©£ry v©¡ syxynty onu qorxudar,
+\q Muz©¡ff©¡r pad©­ah kimi onu m©¡©£lubiyy©¡t©¡ u©£radar.
+\q
+\v 25 Cunki Allaha bel©¡, ©¡l uzadyb,
+\q Kulli-Yxtiyara meydan oxuyub.
+\q
+\v 26 Dikba©­lyq edib, d©¡yirmi sip©¡rini tutub,
+\q Allahyn ustun©¡ hucum c©¡kir.
+\b
+\q
+\v 27 Onun uzu tosqunluqdan ©­i©­©¡r,
+\q Qarny n©¡ q©¡d©¡r piyl©¡©­©¡r,
+\q
+\v 28 O da©£ylmy©­ ©­©¡h©¡rl©¡rd©¡,
+\q Kims©¡siz, yerl©¡ yeksan olan viran©¡l©¡rd©¡,
+\q Aqib©¡ti da©£ylmaq olan evl©¡rd©¡ ya©­ayacaq.
+\q
+\v 29 Varly olmayacaq, s©¡rv©¡tl©¡ri tuk©¡n©¡c©¡k,
+\q Mallary olk©¡ni burum©¡y©¡c©¡k.
+\q
+\v 30 Qaranlyqdan qacmayacaq,
+\q Pohr©¡l©¡rini alov tutacaq,
+\q Allahyn a©£zynyn n©¡f©¡si il©¡ yox olacaq.
+\q
+\v 31 Qoy bo©­ ©­ey©¡ guv©¡n©¡r©¡k ozunu aldatmasyn,
+\q Cunki ©¡v©¡zind©¡ bo©­luq n©¡sibi olacaq.
+\q
+\v 32 Y©­i vaxtsyz bit©¡c©¡k,
+\q Buda©£y goy©¡rm©¡y©¡c©¡k.
+\q
+\v 33 Qorasy tokul©¡n uzum a©£acy kimi,
+\q Cic©¡yi tokul©¡n zeytun a©£acy kimi olacaq.
+\q
+\v 34 Axy allahsyz camaat qysyr olar,
+\q Ru©­v©¡txorlaryn cadyry od tutub yanar.
+\q
+\v 35 Onlar b©¡laya hamil©¡ olub ©­©¡r do©£ar,
+\q B©¡tnl©¡ri hiyl©¡ il©¡ dolar>>.
+\c 16
+\s ¨¡yyub
+\p
+\v 1 ¨¡yyub bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<Bu cur sozl©¡r cox e©­itmi©­©¡m,
+\q Hamynyz m©¡ni incid©¡n t©¡s©¡lli verirsiniz.
+\q
+\v 3 Bu bo©­ sohb©¡tl©¡riniz qurtaracaqmy?
+\q Sizi n©¡ vadar edir, bel©¡ dany©­yrsynyz?
+\q
+\v 4 Siz m©¡nim yerimd©¡ olsaydynyz, m©¡n d©¡ bel©¡ dey©¡rdim.
+\q ¨¡leyhiniz©¡ yax©­y-yax©­y sozl©¡r duzub ba©­ymy yell©¡y©¡rdim.
+\q
+\v 5 A©£zym ur©¡kl©¡ndirici sozl©¡r dey©¡rdi,
+\q Dilimd©¡n t©¡s©¡lliverici sozl©¡r cyxarardym,
+\q M©¡n sizi ovudardym.
+\b
+\q
+\v 6 Dany©­ma©£ymla d©¡rdim azalmyr,
+\q Susuram, n©¡ d©¡yi©­ir?
+\q
+\v 7 Ay Allah, m©¡ni taq©¡td©¡n saldyn,
+\q Butun kulf©¡timi darmada©£yn etdin.
+\q
+\v 8 Syxylyb ©¡zilm©¡yim buna ©­ahiddir,
+\q Taq©¡tsizliyim ©¡leyhim©¡ cyxyb ©­ahidlik edir.
+\b
+\q
+\v 9 Allah m©¡ni q©¡z©¡bi il©¡ parcalayyr,
+\q M©¡n©¡ nifr©¡t edir di©­l©¡rini qycydyr,
+\q Du©­m©¡nim gozl©¡rini m©¡n©¡ dikir.
+\q
+\v 10 M©¡n©¡ qar©­y insanlar dodaq buzur 
+\q H©¡qar©¡tl©¡ uzum©¡ sill©¡ vurur,
+\q M©¡n©¡ qar©­y ©¡lbir olur.
+\q
+\v 11 Allah m©¡ni haqsyzlara t©¡slim etdi,
+\q Pisl©¡rin ©¡lin©¡ verdi.
+\q
+\v 12 Rahat ya©­ayyrdym, Allah m©¡ni p©¡r©¡n-p©¡r©¡n saldy,
+\q Boynumdan tutub yer©¡ vurdu, m©¡ni Ozun©¡ h©¡d©¡f etdi.
+\q
+\v 13 Onun oxculary ©¡trafymy aldy;
+\q Aman verm©¡d©¡n boyr©¡kl©¡rimi de©­dil©¡r,
+\q Odumu yer©¡ tokdul©¡r.
+\q
+\v 14 B©¡d©¡nim©¡ yara ustund©¡n yara vurulur,
+\q C©¡ngav©¡r t©¡k uz©¡rim©¡ yuyururl©¡r.
+\b
+\q
+\v 15 ¨¡ynim©¡ cul tikmi©­©¡m,
+\q ¨¡zilm©¡kd©¡n ba©­ym yer©¡ girib.
+\q
+\v 16 A©£lamaqdan uzum qyzardy,
+\q Kirpikl©¡rimin alty-ustu kolg©¡ saldy.
+\q
+\v 17 Yen©¡ d©¡ zalymlyq ©¡limd©¡n g©¡lmir,
+\q S©¡n©¡ s©¡mimiyy©¡tl©¡ dua edir©¡m m©¡n.
+\b
+\q
+\v 18 Ey torpaq, qanymyn ustunu ortm©¡,
+\q Qoy hec n©¡ m©¡nim nal©¡mi saxlamasyn.
+\q
+\v 19 Lap indid©¡n ©­ahidim goyl©¡rd©¡dir,
+\q Himay©¡darym yuks©¡kl©¡rd©¡dir.
+\q
+\v 20 Dostlarym m©¡ni ©¡l©¡ salyr,
+\q Gozl©¡rim Allaha baxyb a©£layyr.
+\q
+\v 21 B©¡©­©¡r o©£lu qon©­usu ucun yalvardy©£y kimi
+\q Biri d©¡ m©¡n insandan otru qoy Allaha yalvarsyn.
+\q
+\v 22 Cunki bir nec©¡ il kec©¡nd©¡n sonra,
+\q Ged©¡r-g©¡lm©¡z yola ged©¡c©¡y©¡m.
+\b
+\c 17
+\p
+\v 1 Taq©¡tim k©¡silir, gunl©¡rim batyr,
+\q M©¡ni m©¡zar gozl©¡yir.
+\q
+\v 2 H©¡qiq©¡t©¡n, ©¡trafyma ri©­x©¡ndcil©¡r yy©£ylyr,
+\q Gozum onlaryn du©­m©¡nciliyini gorur.
+\q
+\v 3 Ey Allah, Oz huzurunda m©¡n©¡ z©¡man©¡t ver,
+\q Ba©­qa kim var ki, m©¡n©¡ zamin dursun?
+\q
+\v 4 Cunki onlaryn q©¡lbini anlayy©­ ucun ba©£ladyn,
+\q Ona gor©¡ onlara z©¡f©¡r qazandyrmayacaqsan.
+\q
+\v 5 Pul ucun dostlaryny satanyn
+\q Ovladlarynyn i©­y©£y son©¡c©¡k.
+\b
+\q
+\v 6 Allah m©¡ni insanlaryn dilin©¡ saldy,
+\q Uzum©¡ tupurdul©¡r.
+\q
+\v 7 Gozumun nuru k©¡d©¡rd©¡n qaraldy,
+\q Butun ©¡zalarym kolg©¡ kimi qaldy.
+\q
+\v 8 Buna ©¡m©¡lisaleh insanlar mat qalyb,
+\q Gunahsyzlar Allahsyzlara qar©­y cyxyr.
+\q
+\v 9 Saleh insanlar oz yolunu tutur,
+\q ¨¡lit©¡miz olanlar getdikc©¡ gucl©¡nir.
+\b
+\q
+\v 10 Amma hamynyz qayydyb g©¡ls©¡niz,
+\q Aranyzdan bir hikm©¡tli insan tapmaram.
+\q
+\v 11 Gunl©¡rim otu©­du,
+\q Fikirl©¡rim, arzularym p©¡r©¡n-p©¡r©¡n du©­du.
+\q
+\v 12 Onlar gec©¡ni gunduz©¡ cevirir,
+\q <Zulm©¡t©¡ i©­yq yaxyndyr> deyir.
+\q
+\v 13 ¨¡g©¡r olul©¡r diyaryny evimdir dey©¡ gozl©¡s©¡m,
+\q Yata©£ymy qaranlyqda s©¡rs©¡m,
+\q
+\v 14 Q©¡bir©¡ <atamsan s©¡n>,
+\q Qurda <anam-bacym s©¡ns©¡n> des©¡m,
+\q
+\v 15 Umidim hara ged©¡r?
+\q M©¡nim umidimi kim gor©¡r?
+\q
+\v 16 Umid m©¡niml©¡ olul©¡r diyarynamy du©­©¡r?
+\q M©¡niml©¡ birg©¡ torpaq altynamy gir©¡r?>>
+\b
+\c 18
+\s Bildad
+\p
+\v 1 ¨­uahly Bildad bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<Bu sozl©¡r n©¡ vaxt qurtaracaq?
+\q ¨¡g©¡r d©¡rrak©¡li olsanyz, dany©­aryq.
+\q
+\v 3 Niy©¡ heyvana b©¡nz©¡y©¡k?
+\q Gozl©¡riniz©¡ axmaq kimi gorun©¡k?
+\q
+\v 4 Ozunu hirsind©¡n didib-da©£ydyrsan,
+\q S©¡n©¡ gor©¡ bu al©¡md©¡n vaz kec©¡kmi?
+\q Yoxsa sal qayalar yerind©¡n cyxsyn?
+\b
+\q
+\v 5 B©¡li, ©­©¡r insanyn i©­y©£y son©¡c©¡k,
+\q Odu-alovu parlamayacaq.
+\q
+\v 6 Cadyrynda nur qaranly©£a don©¡c©¡k,
+\q Yanyndaky cyraq son©¡c©¡k.
+\q
+\v 7 Addymlary gucd©¡n du©­©¡c©¡k,
+\q Oz i©­l©¡tdiyi f©¡ndd©¡n yyxylacaq.
+\q
+\v 8 Ayaqlary onu t©¡l©¡y©¡ aparacaq,
+\q Oz aya©£y il©¡ tora du©­©¡c©¡k.
+\q
+\v 9 K©¡m©¡nd topu©£undan tutacaq,
+\q T©¡l©¡ acylyb onu qapacaq.
+\q
+\v 10 Torpaq ust©¡ onun ucun gizli k©¡m©¡nd s©¡ril©¡c©¡k,
+\q Yolu ust©¡ onu t©¡l©¡ gozl©¡y©¡c©¡k.
+\q
+\v 11 D©¡h©­©¡t onu h©¡r t©¡r©¡fd©¡n buruy©¡c©¡k,
+\q H©¡r addymda onu t©¡'qib ed©¡c©¡k.
+\q
+\v 12 Aclyq taq©¡tini yeyib qurtaracaq,
+\q Yanynda f©¡lak©¡t hazyr dayanacaq.
+\q
+\v 13 D©¡risini azar yey©¡c©¡k,
+\q Olumun ilk ovlady ©¡zalaryny yeyib i©­ini bitir©¡c©¡k.
+\q
+\v 14 ¨¡min-amanlyq cadyryndan atylacaq,
+\q D©¡h©­©¡tl©¡r pad©­ahynyn yanyna aparylacaq.
+\q
+\v 15 Cadyrynda ona aid hec n©¡ olmayacaq,
+\q Yurduna kukurd ya©£acaq.
+\q
+\v 16 A©­a©£yda ri©­©¡l©¡ri quruyacaq,
+\q Yuxaryda budaqlary solacaq.
+\q
+\v 17 Onun ady yer uzund©¡ unudulacaq,
+\q M©¡h©¡ll©¡-kuc©¡l©¡rd©¡ ady yaddan cyxacaq.
+\q
+\v 18 Y©­yqdan zulm©¡t©¡ aparylacaq,
+\q Dunyadan qovulacaq.
+\q
+\v 19 N©¡ ovlady, n©¡ n©¡v©¡si xalqy arasynda olmayacaq,
+\q M©¡sk©¡nind©¡ bir kims©¡si qalmayacaq.
+\q
+\v 20 Q©¡rbd©¡kil©¡r halyna heyr©¡tl©¡n©¡c©¡k,
+\q ¨­©¡rqd©¡kil©¡r onu gorub d©¡h©­©¡t©¡ g©¡l©¡c©¡k.
+\q
+\v 21 B©¡li, pisl©¡rin h©¡yatynyn aqib©¡ti budur,
+\q Allahy tanymayanlaryn m©¡sk©¡ni budur>>.
+\b
+\c 19
+\s ¨¡yyub
+\p
+\v 1 ¨¡yyub bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<N©¡ vaxtad©¡k m©¡ni uz©¡c©¡ksiniz,
+\q M©¡ni sozl©¡ ©¡z©¡c©¡ksiniz,
+\q
+\v 3 On d©¡f©¡dir ki, m©¡ni t©¡hqir edirsiniz,
+\q Utanmadan m©¡n©¡ k©¡skin sozl©¡r soyl©¡yirsiniz.
+\q
+\v 4 H©¡qiq©¡t©¡n, azyb yanly©­ yola du©­mu©­©¡ms©¡,
+\q S©¡hvim oz ustumd©¡ qalyr.
+\q
+\v 5 Ozunuzu h©¡qiq©¡t©¡n m©¡nd©¡n ustun tutursunuz,
+\q Eybimi uzum©¡ vurursunuz.
+\q
+\v 6 Amma bilin ki, Allah m©¡n©¡ haqsyzlyq etdi,
+\q H©¡r t©¡r©¡fd©¡n m©¡ni toruna saldy.
+\b
+\q
+\v 7 Budur, <Zorakylyqdyr!> dey©¡ ba©£yryram,
+\q Bir cavab ver©¡n yoxdur,
+\q Kom©¡k ucun nal©¡ c©¡kir©¡m, ©¡dal©¡t yoxdur.
+\q
+\v 8 Kec©¡ bilmir©¡m, yollaryma s©¡dd c©¡kilib,
+\q Yollarymy qaranly©£a salyb.
+\q
+\v 9 ¨­©¡r©¡fimi ©¡ynimd©¡n soyundurub,
+\q Ba©­ymdan tacy goturub.
+\q
+\v 10 O m©¡ni h©¡r t©¡r©¡fd©¡n yyxdy, ©¡ld©¡n gedir©¡m,
+\q Umidimi a©£ac kimi kokund©¡n qopartdy.
+\q
+\v 11 M©¡n©¡ qar©­y q©¡z©¡bi od tutub yandy,
+\q M©¡ni ozun©¡ du©­m©¡n saydy.
+\q
+\v 12 Ordulary ustum©¡ g©¡lir,
+\q M©¡n©¡ qar©­y torpaq qala©£y duz©¡ldir,
+\q Cadyrymyn ©¡trafynda ordugah qurur.
+\b
+\q
+\v 13 Qarda©­larymy m©¡nd©¡n uzaqla©­dyrdy,
+\q Tany©­larym m©¡n©¡ yad oldu.
+\q
+\v 14 Qohumlarym m©¡ni t©¡rk el©¡yibl©¡r,
+\q Yaxyn dostlarym m©¡ni unudublar.
+\q
+\v 15 Evimin sakinl©¡ri v©¡ k©¡nizl©¡r
+\q M©¡ni ozg©¡ sayyrlar,
+\q Onlaryn gozund©¡ yad olmu©­am.
+\q
+\v 16 Qulumu ca©£yryram,
+\q A©£yz acyb yalvarsam bel©¡, cavab almyram.
+\q
+\v 17 N©¡f©¡simd©¡n arvadymyn da z©¡hl©¡si gedir,
+\q Qarda©­larym m©¡nd©¡n iyr©¡nir.
+\q
+\v 18 M©¡n©¡ h©¡tta kicik u©­aqlar xor baxyr,
+\q Aya©£a duranda m©¡ni ©¡l©¡ salyrlar.
+\q
+\v 19 Butun s©¡mimi dostlarym bel©¡, m©¡n©¡ ikrah edirl©¡r,
+\q ¨¡zizl©¡rim bel©¡, ©¡leyhim©¡ cyxyrlar.
+\q
+\v 20 Bir d©¡ri, bir sumuk qalmy©­am,
+\q Olum kandaryna catmy©­am.
+\q
+\v 21 Aman, ey dostlarym, aman,
+\q Allahyn ©¡li m©¡ni vurdu!
+\q
+\v 22 Niy©¡ m©¡ni Allah kimi qovursunuz?
+\q Niy©¡ m©¡nim ©¡timd©¡n doymursunuz?
+\b
+\q
+\v 23 Ka©­ ki sozl©¡rim yazylaydy,
+\q Kitaba kocurul©¡ydi,
+\q
+\v 24 D©¡mir q©¡l©¡ml©¡, qur©£u©­unla,
+\q ¨¡b©¡di qalmaq ucun bir qayaya h©¡kk olaydy.
+\q
+\v 25 Amma bir Satynalanym ya©­ar, m©¡n bilir©¡m,
+\q Axyrda O, yer uz©¡rind©¡ dayanacaq.
+\q
+\v 26 D©¡rim yox olandan sonra
+\q B©¡d©¡n alyb Allahy gor©¡c©¡y©¡m.
+\q
+\v 27 M©¡n Ona baxaca©£am,
+\q Ba©­qasy yox, m©¡n oz gozl©¡riml©¡ gor©¡c©¡y©¡m.
+\q Budur, ur©¡yim h©¡sr©¡td©¡n uzulur!
+\q
+\v 28 M©¡nim ucun <B©¡s onu nec©¡ qovaq?
+\q B©¡db©¡xtliyin koku ondadyr> des©¡niz,
+\q
+\v 29 Qylyncdan qorxmalysynyz,
+\q Cunki qylync c©¡zasy q©¡z©¡bl©¡ g©¡lir.
+\q Onda ©¡dal©¡tin var oldu©£unu gor©¡c©¡ksiniz>>.
+\b
+\c 20
+\s Sofar
+\p
+\v 1 Naamatly Sofar bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<Du©­unc©¡l©¡rim©¡ gor©¡ cavab verm©¡y©¡ m©¡cburam,
+\q Cunki daxil©¡n narahatam.
+\q
+\v 3 M©¡ni utandyran bir giley e©­idir©¡m,
+\q Ruhum d©¡rrak©¡si il©¡ m©¡ni cavab verm©¡y©¡ sovq edir.
+\q
+\v 4 Bilirs©¡n ki, ©¡z©¡ld©¡n b©¡ri,
+\q Ynsanyn dunyaya g©¡li©­ind©¡n b©¡ri,
+\q
+\v 5 Pisin q©¡l©¡b©¡ calmasy qysa c©¡k©¡r,
+\q Allahsyzyn sevinci bir an sur©¡r.
+\q
+\v 6 Boyu goyl©¡r©¡ catsa da,
+\q Ba©­y buludlara d©¡ys©¡ d©¡,
+\q
+\v 7 Oz n©¡cisi kimi ©¡b©¡dilik yox edil©¡c©¡k,
+\q Onu gor©¡nl©¡r <O haradadyr?> dey©¡c©¡k.
+\q
+\v 8 Yuxu kimi ucacaq, bir daha tapylmayacaq,
+\q B©¡li, gec©¡ ro'yasy kimi yox olacaq.
+\q
+\v 9 Onu gor©¡n gozl©¡r bir daha gorm©¡y©¡c©¡k,
+\q Ya©­ady©£y yerd©¡ gorunm©¡y©¡c©¡k.
+\q
+\v 10 Ovladlary f©¡qirl©¡rd©¡n m©¡rh©¡m©¡t dil©¡y©¡c©¡k,
+\q S©¡rv©¡tl©¡ri ©¡ll©¡rind©¡n ged©¡c©¡k.
+\q
+\v 11 Ynsanyn sumukl©¡ri g©¡nclik alovu il©¡ dolar,
+\q Amma insanla birlikd©¡ torpaq altynda yatacaq.
+\b
+\q
+\v 12 Pislik a©£zyna ©­irin g©¡ls©¡ d©¡,
+\q Dilinin altynda gizl©¡ns©¡ d©¡,
+\q
+\v 13 Ynsan pisliyi tutub buraxmasa da,
+\q Dama©£ynyn altynda saxlasa da,
+\q
+\v 14 Yediyi yem©¡k m©¡'d©¡sind©¡ qycqyracaq,
+\q Daxilind©¡ ilan z©¡h©¡rin©¡ don©¡c©¡k.
+\q
+\v 15 Yediyi s©¡rv©¡tl©¡ri qusacaq,
+\q Qarnyndakylary Allah bayyra cyxaracaq.
+\q
+\v 16 Ba©­qa yerd©¡ ©¡f'i ilan z©¡h©¡rini ©¡m©¡c©¡k,
+\q Gurz©¡nin di©­ind©¡n ol©¡c©¡k.
+\q
+\v 17 Axar sularyn, bal v©¡ qaymaq axan d©¡r©¡l©¡rin,
+\q S©¡fasyny gorm©¡y©¡c©¡k.
+\q
+\v 18 Z©¡hm©¡tl©¡ qazandy©£yny yem©¡yib geri qaytaracaq,
+\q Ticar©¡td©¡n qazandy©£y s©¡rv©¡td©¡n l©¡zz©¡t almayacaq.
+\q
+\v 19 Cunki f©¡qirl©¡ri ©¡zib, uzuqoyulu qoymu©­du,
+\q Ozu tikm©¡diyi evi zorla almy©­dy.
+\b
+\q
+\v 20 Konlu rahatlyq n©¡dir bilm©¡z,
+\q Zovq aldy©£y ©­eyl©¡r onu xilas etm©¡z.
+\q
+\v 21 Yem©¡yind©¡n artyq qalmayacaq,
+\q Ona gor©¡ firavanly©£y uzun surm©¡y©¡c©¡k.
+\q
+\v 22 Bolluq icind©¡ ©¡zaba du©­©¡c©¡k,
+\q F©¡lak©¡t ona qar©­y ©¡l qaldyracaq.
+\q
+\v 23 Qarnyny dolduranda
+\q Allah ©­idd©¡tli q©¡z©¡bini onun uz©¡rin©¡ gond©¡r©¡c©¡k,
+\q Onun ustun©¡ tok©¡c©¡k.
+\q
+\v 24 D©¡mir silahdan qaca bils©¡ d©¡,
+\q Tunc ox onu d©¡lib-de©­©¡c©¡k,
+\q
+\v 25 Ox onu d©¡lib-kec©¡c©¡k,
+\q Onun kur©¡yind©¡n cyxacaq,
+\q Parlaq ucu odunu da©£ydyb tok©¡c©¡k.
+\q Ustun©¡ d©¡h©­©¡t g©¡l©¡c©¡k.
+\q
+\v 26 X©¡zin©¡l©¡rinin aqib©¡ti qaranlyq olacaq,
+\q Ufurulm©¡mi©­ od onu yeyib qurtaracaq,
+\q Cadyrynda qalanlary da yandyryb-yaxacaq.
+\q
+\v 27 Goyl©¡r ©­©¡r i©­l©¡rinin ustunu acacaq,
+\q Dunya onun ©¡leyhin©¡ qalxacaq.
+\q
+\v 28 Allahyn q©¡z©¡b gunund©¡,
+\q Az©£yn sell©¡r s©¡rv©¡tini aparacaq.
+\q
+\v 29 Pis insan Allahdan bel©¡ pay alacaq,
+\q Allahyn ona verdiyi irs budur>>.
+\b
+\c 21
+\s ¨¡yyub
+\p
+\v 1 ¨¡yyub bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<Sozl©¡rim©¡ diqq©¡tl©¡ qulaq asyn,
+\q Siz bununla m©¡n©¡ t©¡s©¡lli verin.
+\q
+\v 3 Qoyun m©¡n d©¡ bir ©­ey deyim,
+\q M©¡n dany©­andan sonra la©£ edin.
+\b
+\q
+\v 4 ¨­ikay©¡tim insana qar©­ydyrmy?
+\q M©¡n nec©¡ s©¡br el©¡yim?
+\q
+\v 5 M©¡n©¡ baxyb mat qalyn,
+\q ¨¡linizi a©£zynyzyn ustun©¡ qoyun.
+\q
+\v 6 Bunu du©­un©¡nd©¡ koksumu d©¡h©­©¡t buruyur,
+\q B©¡d©¡nim©¡ titr©¡tm©¡ du©­ur.
+\b
+\q
+\v 7 Pisl©¡r n©¡ ucun ya©­ayyr?
+\q Ya©­landyqca niy©¡ gucl©¡ri artyr?
+\q
+\v 8 Ovladlary ©¡trafynda,
+\q N©¡sill©¡ri gozl©¡rinin qar©­ysynda sapsa©£lamdyr.
+\q
+\v 9 Evl©¡rind©¡ ©¡min-amanlyqdyr, qorxudan uzaqdyr,
+\q Allahyn d©¡y©¡n©¡yi onlara d©¡ymir.
+\q
+\v 10 Okuzl©¡ri cutl©¡©­ir, qarynlary bo©­ qalmyr,
+\q Do©£ar in©¡kl©¡ri var, bala salmaz.
+\q
+\v 11 Ovladlaryny suru t©¡k yola salyr,
+\q U©­aqlary oyna©­yr.
+\q
+\v 12 D©¡f v©¡ lira calaraq n©¡©£m©¡ deyirl©¡r,
+\q Tut©¡k s©¡si il©¡ ©­©¡nl©¡nirl©¡r.
+\q
+\v 13 Omurl©¡rini firavan kecirirl©¡r,
+\q Olul©¡r diyaryna rahat gedirl©¡r.
+\q
+\v 14 Allaha bel©¡ deyirl©¡r: <Bizd©¡n uzaq ol,
+\q Yolunu tanymaq ist©¡mirik.
+\q
+\v 15 Kimdir Kulli-Yxtiyar, biz Ona qulluq ed©¡k?
+\q ¨¡g©¡r Ona dua ets©¡k, biz©¡ n©¡ fayda ver©¡r?>
+\q
+\v 16 Gorurs©¡n ki, xo©­b©¡xtlikl©¡ri oz ©¡ll©¡rind©¡ deyil,
+\q Pisl©¡rin n©¡sih©¡ti qoy m©¡nd©¡n uzaq olsun!
+\b
+\q
+\v 17 Nec©¡ d©¡f©¡ pisl©¡rin cyra©£y sondu,
+\q Ba©­laryna b©¡la g©¡ldi,
+\q Allah q©¡z©¡bl©¡n©¡nd©¡ onlara k©¡d©¡ri pay verdimi?
+\q
+\v 18 Nec©¡ d©¡f©¡ yel sovuran saman kimi,
+\q Tufanyn ucurdu©£u saman copu kimi oldular?
+\q
+\v 19 Deyirsiniz ki, Allah
+\q Atanyn c©¡zasyny ovladyna c©¡kdirir.
+\q Bunun n©¡ oldu©£unu bilsin dey©¡ ozun©¡ c©¡kdirsin.
+\q
+\v 20 Qoy oz h©¡lakyny gozl©¡ri gorsun,
+\q Kulli-Yxtiyaryn q©¡z©¡bini su kimi icsin.
+\q
+\v 21 Cunki ili, ayy qurtaranda,
+\q Arxada qalan kulf©¡tind©¡n n©¡ zovq ala bil©¡r?
+\b
+\q
+\v 22 Yuks©¡k m©¡ns©¡b sahibl©¡rin©¡ hokm ed©¡n Allaha
+\q Kim bilik ver©¡ bil©¡r?
+\q
+\v 23 Biri tamam guclu,
+\q Tamam rahat v©¡ qay©£ysyz,
+\q
+\v 24 B©¡d©¡ni ©¡tli-canly,
+\q Sumukl©¡ri ilikli olur.
+\q
+\v 25 O biri is©¡ d©¡rd icind©¡,
+\q H©¡yatdan kam almamy©­ olur.
+\q
+\v 26 Ykisi d©¡ torpaqda yatyr,
+\q Ykisinin d©¡ b©¡d©¡nini qurd basyr.
+\b
+\q
+\v 27 Bilir©¡m n©¡ fikird©¡siniz,
+\q Q©¡sdiniz m©¡n©¡ qar©­y olmaqdyr.
+\q
+\v 28 Deyirsiniz: <¨¡silzad©¡l©¡rin evi haradadyr?
+\q Pisl©¡rin ya©­ady©£y cadyr haradadyr?>
+\q
+\v 29 Yoldan kec©¡nl©¡rd©¡n soru©­madynyzmy?
+\q Sohb©¡tl©¡rin©¡ qulaq asmadynyzmy?
+\q
+\v 30 Pis insan f©¡lak©¡t gunund©¡ sa©£ qalyr,
+\q Q©¡z©¡b gunu yol gost©¡ril©¡r©¡k qurtulur.
+\q
+\v 31 Kim davrany©­yny onun uzun©¡ vurur?
+\q Kim etdikl©¡rin©¡ gor©¡ onu c©¡zalandyryr?
+\q
+\v 32 Q©¡biristana aparylark©¡n
+\q M©¡zary ust©¡ qarovul c©¡kilir.
+\q
+\v 33 Vadinin torpa©£y ona ©­irin g©¡lir,
+\q Hamy ardynca du©­ur.
+\q Qar©­ysynda ged©¡nl©¡rs©¡, saysyzdyr.
+\q
+\v 34 M©¡ni nec©¡ bo©­ sozl©¡rl©¡ ovuda bil©¡rsiniz?
+\q Cavablarynyz axyrad©¡k yalandyr>>.
+\b
+\c 22
+\s Elifaz
+\p
+\v 1 Temanly Elifaz bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<Ynsan Allaha fayda ver©¡ bil©¡rmi?
+\q Mudrik adam Ona fayda ver©¡rmi?
+\q
+\v 3 S©¡nin salehliyind©¡n Kulli-Yxtiyar n©¡ l©¡zz©¡t alyr?
+\q S©¡nin duz h©¡yat t©¡rzinin Ona n©¡ faydasy var?
+\q
+\v 4 S©¡ni t©¡nbeh etm©¡si, mubariz©¡ aparmasy
+\q Ondan qorxdu©£un ucundurmu?
+\q
+\v 5 Pisliyin boyuk deyilmi,
+\q T©¡qsirin h©¡dsiz deyilmi?
+\q
+\v 6 Cunki qarda©­laryndan s©¡b©¡bsiz girov aldyn,
+\q Onlary lut qoydun.
+\q
+\v 7 Yor©£una bir icim su verm©¡din,
+\q Ac olandan cor©¡yini ©¡sirg©¡din.
+\q
+\v 8 Qol gucunl©¡ olk©¡y©¡ sahib oldun,
+\q Horm©¡tli insan kimi orada ya©­adyn.
+\q
+\v 9 Dul qadynlary ©¡libo©­ qaytardyn,
+\q Yetiml©¡rin qol-qanadyny qyrdyn.
+\q
+\v 10 Ona gor©¡ h©¡r yanyny t©¡l©¡l©¡r buruyub,
+\q Q©¡fil qorxu s©¡ni d©¡h©­©¡tl©¡ndirib.
+\q
+\v 11 H©¡r ©­ey©¡ qara vurub gormurs©¡n,
+\q Sell©¡rd©¡ bo©£ulursan.
+\b
+\q
+\v 12 Allah goyl©¡rd©¡-ucalarda deyilmi?
+\q ¨¡n uzaq ulduzlara bir n©¡z©¡r sal,
+\q Gor n©¡ q©¡d©¡r ucalarda yerl©¡©­ib!
+\q
+\v 13 Amma deyirs©¡n <Allah n©¡ bilir?
+\q Qaty qaranlyq icind©¡n hokm ver©¡ bil©¡rmi?
+\q
+\v 14 Gor©¡ bilmir, qara buludlar Ona mane olur,
+\q Goy qubb©¡sinin uz©¡rind©¡ dola©­yr>.
+\q
+\v 15 Pis adamlaryn g©¡zdiyi
+\q Kohn©¡ yolumu tutacaqsan?
+\q
+\v 16 Onlar vaxty catmamy©­ c©¡kilib getdil©¡r,
+\q T©¡m©¡ll©¡rini sell©¡r basdy.
+\q
+\v 17 Allaha dedil©¡r: <Bizd©¡n uzaq ol!
+\q Biz©¡ Kulli-Yxtiyar n©¡ ed©¡ bil©¡r?>
+\q
+\v 18 Amma evl©¡rini b©¡r©¡k©¡tl©¡ dolduran Allah idi,
+\q Ona gor©¡ pisl©¡rin n©¡sih©¡ti qoy m©¡nd©¡n uzaq olsun.
+\q
+\v 19 Salehl©¡r pisl©¡rin h©¡lak oldu©£unu gorub sevinirl©¡r,
+\q Gunahsyzlar onlara bel©¡ istehza edirl©¡r:
+\q
+\v 20 <Du©­m©¡nl©¡rimiz yox oldu,
+\q Onlardan n©¡ qaldysa, yanyb kul oldu>.
+\b
+\q
+\v 21 Allahla bary©­yb dost olsan,
+\q Xeyir taparsan.
+\q
+\v 22 Onun a©£zyndan cyxan t©¡'limi q©¡bul et, 
+\q Onun sozl©¡rini q©¡lbind©¡ saxla.
+\q
+\v 23 Kulli-Yxtiyara t©¡r©¡f dons©¡n,
+\q ¨¡vv©¡lki halyna du©­©¡rs©¡n.
+\q Cadyryn ©­©¡rd©¡n uzaq olsa,
+\q
+\v 24 Qyzylyny torpa©£a,
+\q Ofir qyzylyny d©¡r©¡d©¡ki cynqylly©£a atsan,
+\q
+\v 25 Kulli-Yxtiyar s©¡nin qyzylyn olar,
+\q Qiym©¡tli gumu©­un olar.
+\q
+\v 26 Onda Kulli-Yxtiyardan zovq alarsan,
+\q Allaha uz tutarsan.
+\q
+\v 27 Ona yalvarsan, s©¡ni e©­id©¡r,
+\q Etdiyin n©¡zirl©¡ri yerin©¡ yetir©¡rs©¡n.
+\q
+\v 28 O da dediyin sozu yerin©¡ yetir©¡r,
+\q Yollaryna nur s©¡pil©¡r.
+\q
+\v 29 Ynsanlar s©¡ni alcaldanda
+\q <Ba©­ ucaly©£yna gor©¡dir> dey©¡rs©¡n,
+\q Cunki Allah t©¡vazokarlary xilas ed©¡r.
+\q
+\v 30 O, gunahsyz olmayany bel©¡ qurtarar,
+\q S©¡nin ©¡ll©¡rinin t©¡mizliyin©¡ gor©¡ gunahkar xilas olar>>.
+\b
+\c 23
+\s ¨¡yyub
+\p
+\v 1 ¨¡yyub bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<Bu gun d©¡ acy-acy ©­ikay©¡t ed©¡c©¡y©¡m,
+\q Nal©¡m©¡ baxmayaraq ustumd©¡ Allahyn ©¡li a©£yrdyr.
+\q
+\v 3 Ka©­ bil©¡ydim Onu harada tapmaq olar,
+\q M©¡sk©¡nin©¡ catmaq olar.
+\q
+\v 4 Onda davamy huzurunda dil©¡ g©¡tir©¡rdim,
+\q D©¡lill©¡rimi dalbadal duz©¡rdim.
+\q
+\v 5 M©¡n©¡ ver©¡c©¡yi cavaby oyr©¡n©¡rdim,
+\q Dediyini d©¡rk ed©¡rdim.
+\q
+\v 6 ¨¡z©¡m©¡ti, qudr©¡ti il©¡ ©¡leyhim©¡ cyxardymy?
+\q Xeyr, y©¡'qin sozum©¡ qulaq asardy.
+\q
+\v 7 Huzurunda bir haqly insan mubahis©¡ ets©¡ydi,
+\q M©¡n hakimimin yanynda haqq qazanardym.
+\b
+\q
+\v 8 ¨­©¡rq©¡ gets©¡m, Allah orada deyil,
+\q Q©¡rb©¡ gets©¡m, Onu tapa bilmir©¡m.
+\q
+\v 9 O, ©­imalda i©­l©¡s©¡, gozum secm©¡z,
+\q C©¡nuba dons©¡, Onu gor©¡ bilm©¡r©¡m.
+\q
+\v 10 Amma tutdu©£um yolu O tanyyyr,
+\q M©¡ni synayan zaman qyzyl kimi cyxaram.
+\q
+\v 11 H©¡r addymyny yaxyndan izl©¡dim,
+\q Azmadan yoluna ba©£ly qaldym.
+\q
+\v 12 A©£zyndan cyxan ©¡mrl©¡rd©¡n ayrylmadym,
+\q Gund©¡lik cor©¡kd©¡n cox a©£zyndan cyxan sozl©¡ri qiym©¡tl©¡ndirdim.
+\b
+\q
+\v 13 O, t©¡kba©­yna dayanyb, kim Onu dond©¡r©¡ bil©¡r?
+\q Konlu n©¡ ist©¡s©¡, onu ed©¡r.
+\q
+\v 14 M©¡niml©¡ ba©£ly q©¡raryny yerin©¡ yetir©¡c©¡k,
+\q Bel©¡ fikirl©¡ri coxdur.
+\q
+\v 15 Ona gor©¡ huzurunda d©¡h©­©¡t©¡ g©¡lir©¡m,
+\q Bunlary du©­un©¡nd©¡ Ondan vahim©¡l©¡nir©¡m.
+\q
+\v 16 Allah q©¡lbimin c©¡sar©¡tini qyrdy,
+\q Kulli-Yxtiyar m©¡ni qorxuya saldy.
+\q
+\v 17 Sif©¡timi qaty qaranlyq burus©¡ bel©¡,
+\q M©¡ni zulm©¡t susdura bilm©¡z. 
+\b
+\c 24
+\q
+\v 1 <<Niy©¡ Kulli-Yxtiyar hokm ucun zaman t©¡'yin etmir?
+\q Niy©¡ Onu tanyyanlar hokm gunl©¡rini gormur?
+\q
+\v 2 Ynsanlar s©¡rh©¡d da©­laryny qaldyryr,
+\q Surul©¡ri o©£urlayyb otaryr.
+\q
+\v 3 Yetiml©¡rin e©­©­©¡yini ©¡lind©¡n alyr,
+\q Dul qadynyn okuzunu girov goturur.
+\q
+\v 4 Yoxsullary yoldan cyxaryr,
+\q Olk©¡d©¡ki f©¡qirl©¡rin hamysy gizl©¡nm©¡y©¡ m©¡cbur olur.
+\b
+\q
+\v 5 Baxyn, kasyblar col e©­©­©¡kl©¡ri kimi
+\q Yem©¡k tapmaq ucun ert©¡d©¡n i©­©¡ cyxyrlar,
+\q Ovladlary ucun cold©¡ cor©¡k axtaryrlar.
+\q
+\v 6 Z©¡mil©¡rd©¡n yem yy©£yrlar,
+\q Pisl©¡rin uzum ba©£yndan uzum qalyqlaryny toplayyrlar.
+\q
+\v 7 Gec©¡ paltarsyz, cylpaq qalyrlar,
+\q Soyuqda ustl©¡rini ortm©¡y©¡ bir ©­ey tapmyrlar.
+\q
+\v 8 Da©£lara ya©£an ya©£y©­dan islanyrlar,
+\q Daldalanacaqlary olmady©£y ucun qayalara qysylyrlar,
+\q
+\v 9 Yetim u©­a©£y do©­d©¡n ayyryrlar,
+\q F©¡qirin korp©¡sini girov alyrlar.
+\q
+\v 10 Bu yazyqlar paltarsyz, cylpaq dolanyrlar,
+\q Qarynlary acdyr, amma taxyl d©¡rzl©¡ri da©­yyyrlar.
+\q
+\v 11 Pisl©¡rin c©¡p©¡rl©¡ri arasynda ya©£ ucun zeytun syxyrlar,
+\q ¨­©¡rab ucun uzum syxyrlar,
+\q Amma ozl©¡ri susuzluqdan yanyrlar.
+\q
+\v 12 ¨­©¡h©¡rl©¡rd©¡n insan nal©¡l©¡ri ucalyr,
+\q Cany yaraly olanlar f©¡ryad qoparyr,
+\q Amma Allah dualaryny n©¡z©¡r©¡ almyr.
+\b
+\q
+\v 13 Ynsanlar var ki, i©­y©£a asi olur,
+\q Nurlu yolu tanymyr,
+\q Onun dalynca getmir.
+\q
+\v 14 Qatil gun batanda qalxyr,
+\q F©¡qiri, yoxsulu oldurur,
+\q Gec©¡ o©£rusuna b©¡nz©¡yir.
+\q
+\v 15 Zinakaryn gozu alaqaranlyqdadyr,
+\q <Kims©¡ m©¡ni gorm©¡z> dey©¡ du©­unur,
+\q Uz-gozunu gizl©¡dir.
+\q
+\v 16 O©£rular evl©¡ri qaranlyqda d©¡lir,
+\q Gunduz gizl©¡nir, i©­yq n©¡dir bilmir.
+\q
+\v 17 Cunki onlaryn sabahy qaty qaranlyqdyr,
+\q Zulm©¡tin d©¡h©­©¡ti onlaryn a©­nasydyr.
+\b
+\q
+\v 18 Amma onlar su uz©¡rind©¡ kopuy©¡ b©¡nz©¡r,
+\q Torpaqdan l©¡'n©¡t payy alar,
+\q Uzum ba©£laryna qayytmazlar.
+\q
+\v 19 Nec©¡ ki quraqlyq v©¡ istilik qary ©¡ridib udar,
+\q Olul©¡r diyary da gunahkarlary el©¡ goturub aparar.
+\q
+\v 20 Onlary ana b©¡tni unudar,
+\q Qurdlar ucun l©¡ziz yem olar,
+\q Bir d©¡ onlary hec kim yada salmaz,
+\q Haqsyzlyq bir a©£ac kimi synar.
+\q
+\v 21 Cunki sonsuz qadynlara yamanlyq ed©¡rl©¡r,
+\q Dul qadynlara yax©­ylyq etm©¡zl©¡r.
+\q
+\v 22 Allah is©¡ qudr©¡ti il©¡ bu guclul©¡ri dartyb yer©¡ vurar,
+\q Onlar qalxsa bel©¡, h©¡yatlaryndan ©¡min olmazlar.
+\q
+\v 23 Allah onlara izin ver©¡r ki, ©¡min-amanlyqda ya©­asynlar,
+\q Amma onlar ged©¡n yollara goz qoyar.
+\q
+\v 24 Qysa mudd©¡t©¡ ucalar, sonra da yox olarlar.
+\q Yyxylarlar, lap ©¡vv©¡lkil©¡r kimi goturulub aparylarlar,
+\q Sunbul kimi d©¡rilib yy©£ylarlar.
+\q
+\v 25 ¨¡g©¡r bel©¡ deyils©¡,
+\q Yalancy oldu©£umu kim subut ed©¡ bil©¡r?
+\q Sozl©¡rimin d©¡y©¡rsiz oldu©£unu kim dey©¡ bil©¡r?>>
+\b
+\c 25
+\s Bildad
+\q
+\v 1 ¨­uahly Bildad bel©¡ cavab verdi:
+\b
+\q
+\v 2 <S©¡lt©¡n©¡t v©¡ z©¡hm Allaha m©¡xsusdur,
+\q Uca goyl©¡rd©¡ nizam quran Odur.
+\q
+\v 3 Ordulary saya g©¡l©¡rmi?
+\q Y©­y©£y kimin uzun©¡ do©£maz?
+\q
+\v 4 Fani insan Allah qar©­ysynda nec©¡ saleh ola bil©¡r?
+\q Qadyndan do©£ulan nec©¡ t©¡miz ola bil©¡r?
+\q
+\v 5 Bax Onun gozund©¡ ay bel©¡, parlaq deyils©¡,
+\q Ulduzlar bel©¡, pak deyils©¡,
+\q
+\v 6 Torpaq qurduna b©¡nz©¡r fani insan nec©¡ ola bil©¡r?
+\q Axy b©¡©­©¡r o©£lu bir cucuy©¡ b©¡nz©¡r.
+\b
+\c 26
+\s ¨¡yyub
+\p
+\v 1 ¨¡yyub bel©¡ cavab verdi:
+\b
+\q
+\v 2 <Bicar©¡y©¡ nec©¡ d©¡ kom©¡k etdin!
+\q Taq©¡td©¡n du©­©¡n qolu nec©¡ onu xilas etdin!
+\q
+\v 3 Hikm©¡tsiz adama nec©¡ m©¡sl©¡h©¡t verdin!
+\q Ona bol-bol mudriklik oyr©¡tdin!
+\q
+\v 4 Axy bu sozl©¡ri kim©¡ soyl©¡yirs©¡n?
+\q S©¡nin a©£zynla kimin ruhu dany©­yr?
+\b
+\q
+\v 5 Olul©¡r titr©¡yir,
+\q Su altynda m©¡sk©¡n salanlar l©¡rz©¡y©¡ g©¡lir.
+\q
+\v 6 Allahyn huzurunda olul©¡r diyary cylpaqdyr,
+\q H©¡lak yerinin ortuyu yoxdur.
+\q
+\v 7 ¨­imaly bo©­ f©¡zanyn ustun©¡ yayyr,
+\q Dunyany hecliyin ustund©¡n asyr.
+\q
+\v 8 Buludlaryn icin©¡ sularyny bukub yy©£yr,
+\q Onlaryn a©£yrly©£yndan buludlar yyrtylmyr.
+\q
+\v 9 B©¡dirl©¡nmi©­ ayyn uzunu ortur,
+\q Buludlary ustun©¡ c©¡kir.
+\q
+\v 10 Sularyn ustun©¡ bir s©¡rh©¡d c©¡kir,
+\q Y©­yqla qaranly©£y bolur.
+\q
+\v 11 O q©¡z©¡bl©¡n©¡nd©¡ goyun dir©¡kl©¡ri sarsylyr,
+\q Ca©­yb qalyr.
+\q
+\v 12 D©¡nizi gucu il©¡ calxalayyr,
+\q Mudrikliyi il©¡ Rahavy|fn vurur.
+\f 26:12 Rahav -- 9:13-d©¡ olan qeyd©¡ bax.
+\q
+\v 13 Goyl©¡ri n©¡f©¡si il©¡ acyr,
+\q Qacan ilany ©¡li il©¡ parcalayyr.
+\q
+\v 14 Bunlar yalnyz Onun etdikl©¡rinin bir z©¡rr©¡sidir,
+\q Ondan e©­itdiyimiz cox z©¡if bir pycyltydyr.
+\q Axy qudr©¡tli gurultusunu kim d©¡rk ed©¡ bil©¡r?>
+\b
+\c 27
+\p
+\v 1 ¨¡yyub misal c©¡k©¡r©¡k dedi:
+\b
+\q
+\v 2 <Haqqymy ©¡limd©¡n alan var olan Allaha and olsun,
+\q Canymy d©¡rd©¡ salan Kulli-Yxtiyara and olsun,
+\q
+\v 3 N©¡ q©¡d©¡r canymda can,
+\q Burnumda Allahyn n©¡f©¡si varsa,
+\q
+\v 4 A©£zymdan pis soz cyxmayacaq,
+\q Dilim yalan dany©­mayacaq!
+\q
+\v 5 Sizin sozl©¡rinizi ©¡sla t©¡sdiq etm©¡y©¡c©¡y©¡m,
+\q Son n©¡f©¡sim©¡ q©¡d©¡r kamilliyimd©¡n ©¡l c©¡km©¡y©¡c©¡y©¡m.
+\q
+\v 6 Salehliyimd©¡n b©¡rk yapy©­my©­am,
+\q Onu buraxmaram,
+\q El©¡ gun kecirm©¡mi©­©¡m ki, ur©¡yim t©¡r©¡find©¡n ittiham olunum.
+\b
+\q 
+\v 7 Qoy du©­m©¡n pis adamlaryn gunun©¡ du©­sun,
+\q Haqsyz adamlara n©¡ edilirs©¡, ©¡leyhdarlaryma da el©¡ edilsin.
+\q
+\v 8 Allahsyz insany Allah k©¡sib atanda,
+\q Canyny alanda umidi olarmy?
+\q
+\v 9 Dara du©­©¡nd©¡ f©¡ryadyny
+\q Allah e©­id©¡c©¡kmi?
+\q
+\v 10 O, Kulli-Yxtiyardan zovq alyrmy?
+\q O h©¡r zaman Allaha yalvaryrmy?
+\q
+\v 11 Allahyn qolu haqqynda siz©¡ bilik ver©¡c©¡y©¡m,
+\q Kulli-Yxtiyaryn niyy©¡tini sizd©¡n gizl©¡tm©¡y©¡c©¡y©¡m.
+\q
+\v 12 ¨¡slind©¡ hamynyz bunu gormusunuz,
+\q B©¡s niy©¡ bo©­ sozl©¡r soyl©¡yirsiniz?
+\b
+\q
+\v 13 Pis adam Allahdan bel©¡ pay alar,
+\q Kulli-Yxtiyardan zorakylara bu n©¡sib olar:
+\q
+\v 14 N©¡ olsun, ovladlary coxalyr,
+\q Hamysy qylyncdan keciril©¡c©¡k,
+\q N©¡slind©¡ doyunca cor©¡k tapan olmayacaq.
+\q
+\v 15 N©¡slind©¡n sa©£ qalanlar x©¡st©¡likd©¡n ol©¡r©¡k d©¡fn edil©¡c©¡k,
+\q Dul arvadlary a©£laya bilm©¡y©¡c©¡k.
+\q
+\v 16 Pis insan qum q©¡d©¡r gumu©­ yy©£sa da,
+\q Torpaq z©¡rr©¡l©¡ri q©¡d©¡r paltar yy©£sa da,
+\q
+\v 17 Onun yy©£dy©£yny saleh gey©¡c©¡k,
+\q Gumu©­unu gunahsyzlar bol©¡c©¡k.
+\q
+\v 18 Guv©¡ cana©£y kimi,
+\q Qarovulcu carda©£y kimi ev tikir,
+\q
+\v 19 Varly olaraq yatyr, amma sona q©¡d©¡r bel©¡ qalmaz,
+\q Gozl©¡rini acanda hamysy yox olub ged©¡c©¡k.
+\q
+\v 20 D©¡h©­©¡t onu sel t©¡k basacaq,
+\q Tufan gec©¡ onu qapyb aparacaq.
+\q
+\v 21 ¨­©¡rq kul©¡yi onu qaldyryb sovuracaq,
+\q Onu oz yerind©¡n supurub aparacaq.
+\q
+\v 22 Ona qar©­y amansyz kul©¡kl©¡r ©¡s©¡c©¡k,
+\q O is©¡ var gucu il©¡ yelin ©¡lind©¡n qacma©£a c©¡hd ed©¡c©¡k.
+\q
+\v 23 Kul©¡k onu ©¡l©¡ salaraq ©¡l calacaq,
+\q Oz yerind©¡n onun ucun vyyyldayacaq.
+\b
+\c 28
+\s Hikm©¡t bar©¡d©¡
+\p
+\v 1 <<Gumu©­un m©¡'d©¡ni,
+\q Qyzylyn t©¡mizl©¡nm©¡ yeri var.
+\q
+\v 2 D©¡mir torpaqdan cyxarylyr,
+\q Mis da©­lardan ©¡ridil©¡r©¡k alynyr.
+\q
+\v 3 Ynsan qaranly©£a son qoyur,
+\q Sonacan qaty qaranlyqda, zulm©¡td©¡ filiz axtaryr.
+\q
+\v 4 Ynsan m©¡sk©¡nl©¡rind©¡n uzaq bir cuxur acyr,
+\q Ynsan aya©£y d©¡ym©¡y©¡n yerl©¡rd©¡,
+\q Ynsanlardan uzaqlarda ili©­ib yell©¡n©¡-yell©¡n©¡ qalyr.
+\q
+\v 5 Torpaqdan cor©¡k cyxyr,
+\q Torpa©£yn alty is©¡ fyrlanyr, el©¡ bil odlar yanyr.
+\q
+\v 6 Qayalaryndan goy yaqut cyxyr,
+\q Orada qyzyl tozu da var.
+\q
+\v 7 Oranyn yolunu yyrtycy qu©­lar bilmir,
+\q ¨­ahinin gozu orany gorm©¡mi©­dir.
+\q
+\v 8 Ora m©¡©£rur heyvanlaryn aya©£y d©¡ym©¡mi©­dir,
+\q Yyrtycy aslanlar oradan kecm©¡mi©­dir.
+\q
+\v 9 M©¡'d©¡nci ©¡lini caxmaq da©­yna uzadyr,
+\q Da©£lary dibind©¡n oynadyr.
+\q
+\v 10 Qayalardan yeralty kecidl©¡r acyr,
+\q Gozl©¡ri muxt©¡lif qiym©¡tli ©­eyl©¡r©¡ baxyr.
+\q
+\v 11 Caylaryn m©¡nb©¡l©¡rini ba©£layyr,
+\q Gizlini a©­kara cyxaryr.
+\b
+\q
+\v 12 Amma hikm©¡ti haradan tapmaq olar?
+\q Mudrikliyin yeri hany?
+\q
+\v 13 Ynsan onun qiym©¡tini bilm©¡z,
+\q Diril©¡r arasynda ona rast g©¡lm©¡z.
+\q
+\v 14 D©¡rinlikl©¡r dey©¡r: <M©¡nd©¡ yoxdur>,
+\q D©¡niz dey©¡r: <Yanymda yoxdur>.
+\q
+\v 15 Saf qyzyl onu ©¡v©¡z ed©¡ bilm©¡z,
+\q Qiym©¡ti gumu©­l©¡ olculm©¡z.
+\q
+\v 16 Onu Ofir qyzyly il©¡ qiym©¡tl©¡ndirm©¡k olmaz,
+\q Onu qiym©¡tli damarly ©¡qiql©¡, goy yaqutla d©¡y©¡rl©¡ndirm©¡k olmaz.
+\q
+\v 17 N©¡ qyzyl, n©¡ d©¡ goz©¡l cam ona tay deyil,
+\q Hikm©¡t saf qyzyl qablarla ©¡v©¡z edilmir.
+\q
+\v 18 Yanynda m©¡rcanyn, billurun ady c©¡kilm©¡z,
+\q Hikm©¡tin qiym©¡ti yaqutdan artyqdyr.
+\q
+\v 19 Ku©­ topazy onun tayy deyil,
+\q Onun d©¡y©¡ri saf qyzylla olculm©¡z.
+\b
+\q
+\v 20 B©¡s hikm©¡t haradan g©¡lir?
+\q Mudrikliyin yeri hany?
+\q
+\v 21 O butun canlylaryn gozund©¡n uzaqdyr,
+\q Goyd©¡ ucan qu©­lardan bel©¡, gizli qalyr.
+\q
+\v 22 H©¡lak yeri il©¡ olum bel©¡ deyir:
+\q <Qulaqlarymyz yalnyz sora©£yny e©­idir>.
+\q
+\v 23 Onun yolunu Allah d©¡rk edir,
+\q Yerini yalnyz O bilir.
+\q
+\v 24 Cunki yer uzunun ucqarlaryna q©¡d©¡r baxyr,
+\q Goyl©¡rin altyndaky h©¡r ©­eyi gorur.
+\q
+\v 25 Kul©¡yin gucunu t©¡'yin ed©¡nd©¡,
+\q Sulary olc©¡nd©¡,
+\q
+\v 26 Ya©£y©­a qanun qoyanda,
+\q ¨­im©­©¡y©¡ yol acanda,
+\q
+\v 27 Hikm©¡t©¡ baxyb qiym©¡t qoydu,
+\q Onu b©¡rq©¡rar edib ara©­dyrdy.
+\q
+\v 28 Ynsana dedi: <R©¡bb qorxusu hikm©¡tdir,
+\q Pislikd©¡n c©¡kinm©¡k mudriklikdir> >>.
+\b
+\c 29
+\s ¨¡yyub
+\p
+\v 1 ¨¡yyub yen©¡ misal c©¡k©¡r©¡k dedi:
+\b
+\q
+\v 2 <<Ka©­ ki ot©¡n aylar geri don©¡ydi --
+\q Allahyn m©¡ni qorudu©£u,
+\q
+\v 3 Cyra©£ynyn ba©­ym ust©¡ i©­yq sacdy©£y,
+\q Nuru il©¡ qaranlyqda g©¡zdiyim gunl©¡r.
+\q
+\v 4 Ka©­ ki h©¡yatymyn cic©¡kli gunl©¡ri geri don©¡ydi --
+\q M©¡n©¡ yar olan Allahyn cadyrymy qorudu©£u,
+\q
+\v 5 Kulli-Yxtiyaryn h©¡r vaxt m©¡niml©¡ oldu©£u,
+\q Ovladlarymyn ©¡trafymda dolandy©£y,
+\q
+\v 6 Yollarymyn sudl©¡ yuyuldu©£u,
+\q Yanymdaky qayadan zeytun ya©£y axdy©£y gunl©¡r.
+\q
+\v 7 ¨­©¡h©¡r darvazasyna ged©¡rk©¡n,
+\q Kursumu meydanyn ba©­yna qoyark©¡n,
+\q
+\v 8 G©¡ncl©¡r m©¡ni gorub gizl©¡n©¡rdi,
+\q Ya©­lylar aya©£a qalxyb horm©¡t gost©¡r©¡rdi.
+\q
+\v 9 Ba©­cylar sohb©¡tini dayandyrardy,
+\q ¨¡ll©¡ri il©¡ a©£yzlaryny tutardy.
+\q
+\v 10 ¨¡silzad©¡l©¡rin s©¡si cyxmazdy,
+\q Dill©¡ri damaqlaryna yapy©­ardy.
+\q
+\v 11 Qulaq m©¡ni e©­id©¡nd©¡ alqy©­layardy,
+\q Goz m©¡ni gor©¡nd©¡ t©¡'rifl©¡y©¡rdi.
+\q
+\v 12 Cunki imdad dil©¡y©¡n f©¡qiri,
+\q Kom©¡ksiz yetimi qurtarardym.
+\q
+\v 13 Son anlaryny ya©­ayanlar m©¡n©¡ xeyir-dua ver©¡rdi,
+\q Dul qadynyn q©¡lbin©¡ ©­©¡n n©¡©£m©¡l©¡r ver©¡rdim.
+\q
+\v 14 Libas kimi salehliyi geyinmi©­dim,
+\q Sanki ©¡dal©¡tim m©¡n©¡ cubb©¡ v©¡ tac idi.
+\q
+\v 15 Korlara goz idim,
+\q Topallara ayaq idim,
+\q
+\v 16 Yoxsullaryn atasy idim,
+\q Q©¡ribl©¡rin mu©­kull©¡rinin qay©£ysyna qalyrdym,
+\q
+\v 17 Haqsyzyn c©¡n©¡sini qyryrdym,
+\q Ovunu di©­l©¡rind©¡n qoparyrdym.
+\b
+\q
+\v 18 Du©­unurdum: <Son n©¡f©¡simi yuvamdaca ver©¡c©¡y©¡m,
+\q Omrumun gunl©¡rini qum q©¡d©¡r coxaldaca©£am.
+\q
+\v 19 Kokum sulara t©¡r©¡f ri©­©¡l©¡n©¡c©¡k,
+\q Budaqlaryma ©­eh du©­©¡c©¡k.
+\q
+\v 20 Qazandy©£ym ©­©¡r©¡f t©¡z©¡l©¡n©¡c©¡k,
+\q ¨¡lim©¡ yeni ox-kaman g©¡l©¡c©¡k>.
+\b
+\q
+\v 21 Ynsanlar ehtiramla m©¡ni dinl©¡rdi,
+\q S©¡ssizc©¡ m©¡sl©¡h©¡timi gozl©¡rdi.
+\q
+\v 22 Hec kim sozumun ustund©¡n soz dem©¡zdi,
+\q Sozl©¡rim uz©¡rl©¡rin©¡ tokul©¡rdi.
+\q
+\v 23 M©¡ni ya©£y©­ kimi gozl©¡yirdil©¡r,
+\q Yaz ya©£y©­y t©¡k sozl©¡rimi icirdil©¡r,
+\q
+\v 24 Uzl©¡rin©¡ gulums©¡y©¡nd©¡ gozl©¡rin©¡ inanmazdylar,
+\q Gul©¡r uzumd©¡n ruhlanardylar.
+\q
+\v 25 Onlara yol gost©¡r©¡rdim, ba©­cy kimi ©¡yl©¡©­©¡rdim,
+\q ¨¡sg©¡rl©¡rin arasynda pad©­ah kimi omur sur©¡rdim,
+\q Yaslylara t©¡s©¡lli ver©¡n©¡ b©¡nz©¡y©¡rdim.
+\b
+\c 30
+\p
+\v 1 Amma indi ya©­ca m©¡nd©¡n kicikl©¡r
+\q M©¡n©¡ la©£ edirl©¡r.
+\q Vaxtil©¡ atalaryny hec bir i©­©¡ layiq gorm©¡zdim,
+\q Surumun itl©¡rinin yanyna bel©¡, qoymazdym.
+\q
+\v 2 Cunki taq©¡td©¡n du©­mu©­dul©¡r,
+\q Bil©¡kl©¡rinin gucu getmi©­di,
+\q Hec biri i©­im©¡ yaramyrdylar.
+\q
+\v 3 Onlar yoxsulluqdan, aclyqdan z©¡ifl©¡mi©­dil©¡r,
+\q Gec©¡l©¡r col-biyabanda bitki koku g©¡mirirdil©¡r.
+\q
+\v 4 Kollardan duzlu bitkil©¡r toplayyrdylar,
+\q Supurg©¡ kollarynyn kokl©¡rini yeyirdil©¡r.
+\q
+\v 5 Xalq arasyndan qovulurdular,
+\q Ustl©¡rin©¡ el©¡ cy©£yryrdylar,
+\q El©¡ bil ki o©£rudurlar.
+\q
+\v 6 Vadi yataqlarynda, yerin d©¡likl©¡rind©¡,
+\q Qaya ovuqlarynda ya©­ayyrdylar.
+\q
+\v 7 Kollar arasynda ba©£yryrdylar,
+\q Qara tikan kolu altynda daldalanyrdylar.
+\q
+\v 8 Axmaqlaryn, adsyz-sansyz insanlaryn ovladlarydyrlar,
+\q Olk©¡d©¡n qovulmu©­dular.
+\b
+\q
+\v 9 Yndis©¡ dill©¡rind©¡ dastan olmu©­am,
+\q A©£yzlarynda m©¡s©¡l olmu©­am.
+\q
+\v 10 Ykrah ed©¡r©¡k m©¡nd©¡n gen dayanyrlar,
+\q H©¡tta uzum©¡ tupurm©¡kd©¡n c©¡kinmirl©¡r.
+\q
+\v 11 Cunki Allah kamanymyn ipini bo©­altdy,
+\q M©¡ni z©¡lil el©¡di.
+\q Ona gor©¡ onlar gozumun qaba©£yndaca
+\q Cilovlaryny cyxaryb atdylar.
+\q
+\v 12 Bu avara g©¡ncl©¡r sa©£ t©¡r©¡fimd©¡n cyxyr,
+\q Ayaqlarymy budr©¡dir,
+\q M©¡n©¡ qar©­y torpaq qala©£y duz©¡ldir.
+\q
+\v 13 Yolumu b©¡rbad etdil©¡r,
+\q Onlara d©¡st©¡k ver©¡n olmasa da, 
+\q M©¡ni yox etm©¡y©¡ caly©­yrlar.
+\q
+\v 14 Sanki geni©­ d©¡likl©¡rd©¡n kecib,
+\q Viran©¡likd©¡n ustum©¡ yuvarlanyrlar.
+\q
+\v 15 D©¡h©­©¡tl©¡r ustum©¡ doldu,
+\q ¨­©¡r©¡fimi yel t©¡k sovurdu,
+\q Xo©­b©¡xtliyim bulud kimi kecib getdi.
+\b
+\q
+\v 16 Yndi canym taq©¡td©¡n du©­du,
+\q Dar gunl©¡r m©¡nd©¡n b©¡rk yapy©­dy.
+\q
+\v 17 Gec©¡l©¡r sumukl©¡rim syzyldayyr,
+\q Canymy g©¡mir©¡n a©£rylar dayanmyr.
+\q
+\v 18 Allah paltary zorla ©¡ynimd©¡n cyxaryr,
+\q M©¡nd©¡n cubb©¡min yaxasy kimi yapy©­yr.
+\q
+\v 19 M©¡ni lil©¡ batyryr,
+\q Toza, kul©¡ donmu©­©¡m.
+\b
+\q
+\v 20 S©¡n©¡ yalvaryram, cavab vermirs©¡n,
+\q Aya©£a qalxma©£yma goz qoyursan.
+\q
+\v 21 M©¡n©¡ qar©­y r©¡hmsizs©¡n,
+\q Guclu ©¡ll©¡rinl©¡ m©¡ni ©¡zirs©¡n.
+\q
+\v 22 M©¡ni qaldyryb yel ustun©¡ mindirirs©¡n,
+\q Fyrtyna icin©¡ salyb m©¡ni darmada©£yn edirs©¡n.
+\q
+\v 23 Bilir©¡m, m©¡n©¡ olum©¡,
+\q Butun omur sur©¡nl©¡r ucun t©¡'yin olunan son m©¡nzil©¡ aparacaqsan.
+\q
+\v 24 Yyxylana ©¡l qaldyrmaq olmaz,
+\q B©¡laya du©­©¡nin harayyna catan yoxdur.
+\q
+\v 25 M©¡g©¡r dara du©­©¡nl©¡r ucun a©£lamyrdymmy?
+\q Yoxsullaryn halyna yanmyrdymmy?
+\q
+\v 26 M©¡n yax©­ylyq gozl©¡dim, yamanlyq g©¡ldi,
+\q M©¡n i©­yq umark©¡n qaranlyq g©¡ldi.
+\q
+\v 27 Ur©¡yim cyrpynyr, rahatly©£y yoxdur,
+\q A©£yr gunl©¡r qar©­ymy k©¡sdi.
+\q
+\v 28 Yoxdur bir i©­yq ucu, qarala-qarala g©¡zir©¡m,
+\q Camaat arasynda durub f©¡ryad edir©¡m.
+\q
+\v 29 Caqqallara qarda©­ oldum,
+\q Bayqu©­lara yolda©­ oldum.
+\q
+\v 30 Qaralan d©¡rim soyulur,
+\q Qyzdyrmadan sumukl©¡rim yanyr.
+\q
+\v 31 Liram yas tutub nal©¡ c©¡kir,
+\q Tut©¡yim zar-zar inl©¡yir.
+\b
+\c 31
+\q
+\v 1 Gozl©¡rim ucun ©¡hd etmi©­©¡m,
+\q Gozum bir qyza baxarmy?
+\q
+\v 2 Ynsan yuxarydan - Allahdan n©¡ pay alyr?
+\q Ynsana ucalardan -- Kulli-Yxtiyardan n©¡ irs qalyr?
+\q
+\v 3 M©¡g©¡r haqsyzlaryn ba©­yna f©¡lak©¡t g©¡lmir?
+\q M©¡g©¡r fitn©¡karlaryn ba©­yna b©¡la g©¡lmir?
+\q
+\v 4 M©¡g©¡r O, yollaryma baxmyr?
+\q M©¡g©¡r O h©¡r addymymy saymyr?
+\b
+\q
+\v 5 ¨¡g©¡r yalancy olaraq g©¡zmi©­©¡ms©¡,
+\q Aya©£ym fyryldaq ucun qacybsa,
+\q
+\v 6 Qoy Allah m©¡ni haqq t©¡r©¡zisind©¡ c©¡ksin,
+\q Kamil oldu©£umu gorsun.
+\q
+\v 7 Yolumda ©¡yri addym atmy©­amsa,
+\q Gozl©¡rimin ardynca q©¡lbimi surukl©¡mi©­©¡ms©¡,
+\q ¨¡ll©¡rimi l©¡k©¡l©¡mi©­©¡ms©¡,
+\q
+\v 8 ¨¡kdiyimi yadlar yesin,
+\q Qoy ©¡kinim kokund©¡n cyxarylsyn.
+\b
+\q
+\v 9 ¨¡g©¡r q©¡lbim ba©­qa bir qadyna meyl edibs©¡,
+\q Qon©­umun qapysyny pusmu©­amsa,
+\q
+\v 10 Qoy arvadym ba©­qasynyn taxylyny uyutsun,
+\q Qoy onunla ba©­qa ki©­il©¡r yatsyn.
+\q
+\v 11 Axy bu bir x©¡cal©¡t olardy,
+\q M©¡hk©¡m©¡y©¡ veril©¡si bir gunah sayylardy.
+\q
+\v 12 Cunki bu H©¡lak yerin©¡d©¡k yandyryb-yaxan bir alovdur.
+\q Bu butun barymy kokund©¡n cyxarardy.
+\b
+\q
+\v 13 ¨¡g©¡r m©¡niml©¡ c©¡ki©­©¡nd©¡
+\q Nok©¡rl©¡rimin v©¡ k©¡nizl©¡rimin
+\q Haqqyny yemi©­©¡ms©¡,
+\q
+\v 14 Allah aya©£a qalxanda
+\q M©¡n n©¡ ed©¡ bil©¡r©¡m?
+\q M©¡ni yoxlayanda n©¡ cavab ver©¡r©¡m?
+\q
+\v 15 Anamyn b©¡tnind©¡ m©¡ni yaradan
+\q Onu yaratmayybmy?
+\q B©¡tnd©¡n biz©¡ qurulu©­ ver©¡n O olmayybmy?
+\b
+\q
+\v 16 ¨¡g©¡r yoxsullaryn ist©¡dikl©¡rini bir k©¡nara qoymu©­amsa,
+\q Dul qadynyn umidini qyrmy©­amsa,
+\q
+\v 17 Bir tik©¡mi ozum yeyib,
+\q Yetim©¡ verm©¡mi©­©¡ms©¡,
+\q
+\v 18 G©¡ncliyimd©¡n b©¡ri yetiml©¡r©¡ atalyq etm©¡mi©­©¡ms©¡,
+\q Do©£ulandan b©¡ri dul qadyna yol gost©¡rm©¡mi©­©¡ms©¡,
+\q
+\v 19 Paltary olmady©£y ucun cany a©£ryyan,
+\q Ya ortuy©¡ mohtac qalan yoxsullary gor©¡nd©¡
+\q
+\v 20 Qoyunlarymyn yunu il©¡ onlary isitm©¡mi©­©¡ms©¡,
+\q Onlar da m©¡n©¡ ur©¡kd©¡n alqy©­ etm©¡yibl©¡rs©¡,
+\q
+\v 21 M©¡hk©¡m©¡d©¡ sozu kec©¡n oldu©£um ucun
+\q Yetim©¡ ©¡l qaldyrmy©­amsa,
+\q
+\v 22 Qollarym qyrylyb ciyinl©¡rimd©¡n du©­sun,
+\q Qoy qolum lul©¡sind©¡n synsyn.
+\q
+\v 23 Cunki Allahyn b©¡lasyndan qorxuram,
+\q ¨¡z©¡m©¡ti qar©­ysynda dayana bilm©¡r©¡m.
+\b
+\q
+\v 24 ¨¡g©¡r qyzyla umid ba©£lamy©­amsa,
+\q Saf qyzyla <umidim s©¡ns©¡n> demi©­©¡ms©¡,
+\q
+\v 25 ¨¡g©¡r bol s©¡rv©¡tim©¡ gor©¡,
+\q ¨¡limin g©¡lirinin coxlu©£una gor©¡ sevinmi©­©¡ms©¡,
+\q
+\v 26 ¨¡g©¡r parlayan gun©¡©­©¡,
+\q Y©­yq sacaraq dovran ed©¡n aya baxyb,
+\q
+\v 27 Konlumun meylini gizlic©¡ azdyryb,
+\q Sitayi©­ etm©¡k ucun ©¡liml©¡ onlara
+\q Opu©­ yollamy©­amsa,
+\q
+\v 28 Bu da m©¡ni ittiham ed©¡n gunah sayylardy,
+\q Cunki ucalarda olan Allahy danmy©­ olardym.
+\b
+\q
+\v 29 ¨¡g©¡r du©­m©¡nl©¡rimin b©¡db©¡xtliyin©¡ sevinmi©­©¡ms©¡,
+\q Ba©­yna b©¡la g©¡ldi dey©¡ f©¡r©¡hl©¡nmi©­©¡ms©¡,
+\q
+\v 30 Kimins©¡ canyna qar©£y©­ ya©£dyraraq
+\q Dilim©¡ gunah i©­l©¡tm©¡y©¡ yol vermi©­©¡ms©¡,
+\q
+\v 31 Evimd©¡ki insanlar <¨¡yyubun verdiyi ©¡tl©¡
+\q Qarnyny doyurmayan varmy?> dey©¡ soru©­mayyblarsa,
+\q
+\v 32 -- Hec bir yadelli gec©¡ni kuc©¡d©¡ kecirm©¡zdi,
+\q Qapym h©¡mi©­©¡ yoldan kec©¡nl©¡rin uzun©¡ acyq idi -
+\q
+\v 33 ¨¡g©¡r t©¡qsirimi gizl©¡tmi©­©¡ms©¡,
+\q Ad©¡m kimi asiliyimi ort-basdyr etmi©­©¡ms©¡,
+\q
+\v 34 Camaatdan qorxdu©£um ucun,
+\q El qyna©£yndan d©¡h©­©¡t©¡ g©¡ldiyim ucun,
+\q Dinm©¡zc©¡ bayyra cyxmamy©­amsa...
+\b
+\q
+\v 35 Ka©­ m©¡ni bir e©­id©¡n olaydy!
+\q Bu sozumu t©¡sdiq edir©¡m,
+\q Qoy Kulli-Yxtiyar m©¡n©¡ bir cavab versin!
+\q ¨¡leyhdarym bunu tumara yazyb ©¡lim©¡ versin.
+\q
+\v 36 ¨­ubh©¡siz bu tumary ciynimd©¡ g©¡zdir©¡rdim,
+\q Ba©­yma tac ed©¡rdim.
+\q
+\v 37 Onda atdy©£ym h©¡r addymy Allaha bildir©¡rdim,
+\q M©¡n bir ©­ahzad©¡ kimi Onun yanyna ged©¡rdim.
+\b
+\q
+\v 38 Torpa©£ym da m©¡nd©¡n f©¡ryad edirs©¡,
+\q Kotanyn acdy©£y yaryqlar ©¡limd©¡n bir a©£yzdan a©£layyrsa,
+\q
+\v 39 Pulunu verm©¡d©¡n m©¡hsulu yemi©­©¡ms©¡,
+\q Buranyn sakinl©¡rinin ur©¡yini qyrmy©­amsa,
+\q
+\v 40 Qoy sah©¡md©¡ bu©£da yerin©¡ tikan,
+\q Arpa yerin©¡ alaq bitsin>>.
+\b
+\q ¨¡yyubun sohb©¡ti sona yetdi.
+\b
+\c 32
+\s Elihu
+\p
+\v 1 Bel©¡likl©¡, bu uc ki©­i artyq ¨¡yyuba cavab verm©¡yi dayandyrdy, cunki ¨¡yyub oz gozund©¡ saleh idi.
+\v 2 Amma ¨¡yyub ozunu Allahdan da saleh saydy©£y ucun Ram n©¡slind©¡n Buzlu Barakelin o©£lu Elihu ona qar©­y q©¡z©¡bd©¡n alovlandy.
+\v 3 Elihu ¨¡yyubun uc dostuna gor©¡ d©¡ hirsind©¡n aly©­yb yandy, cunki duzgun cavab tapmayyb ¨¡yyubu gunahkar cyxartdylar.
+\v 4 Elihu ¨¡yyubla dany©­maq ucun novb©¡sini gozl©¡yirdi, cunki ©¡vv©¡lkil©¡r ya©­ca ondan boyuk idi.
+\v 5 Bu uc n©¡f©¡rin daha sozu qalmady©£yny gor©¡nd©¡ o, hirsind©¡n aly©­yb yandy.
+\p
+\v 6 Buzlu Barakelin o©£lu Elihu bel©¡ dedi:
+\b
+\q <<M©¡n ya©­ca kiciy©¡m, sizs©¡ ya©­lysynyz.
+\q Ona gor©¡ c©¡kindim,
+\q Bildiyimi siz©¡ soyl©¡m©¡y©¡ qorxdum.
+\q
+\v 7 Dedim <qoy dany©­syn cox uzun omur sur©¡nl©¡r,
+\q Qoy hikm©¡t oyr©¡tsin cox ill©¡rin ©­ahidl©¡ri>.
+\q
+\v 8 H©¡qiq©¡t©¡n insanda olan ruh,
+\q Kulli-Yxtiyaryn n©¡f©¡si insana a©£yl verir.
+\q
+\v 9 Hikm©¡t ya©­da olmaz,
+\q ¨¡dal©¡ti d©¡rk etm©¡k ya©­a baxmaz.
+\q
+\v 10 Ona gor©¡ deyir©¡m ki, <m©¡ni dinl©¡yin,
+\q Qoy m©¡n d©¡ bildiyimi soyl©¡yim.
+\q
+\v 11 Siz dany©­ark©¡n m©¡n gozl©¡dim,
+\q Siz sozl©¡ri ara©­dyrark©¡n fikirl©¡rinizi dinl©¡dim.
+\q
+\v 12 Butun diqq©¡timi siz©¡ t©¡r©¡f cevirdim,
+\q Amma hec biriniz ¨¡yyuba haqsyzly©£yny subut etm©¡diniz,
+\q Onun dedikl©¡rin©¡ cavab verm©¡diniz.
+\q
+\v 13 ¨¡sla dem©¡yin ki, hikm©¡t tapmy©­yq,
+\q Haqsyzly©£yny insan yox, Allah ona subut etsin.
+\q
+\v 14 Amma ¨¡yyubun sozl©¡rinin h©¡d©¡fi m©¡n deyil©¡m,
+\q Sizin sozl©¡rinizl©¡ ona cavab verm©¡y©¡c©¡y©¡m.
+\b
+\q
+\v 15 Onlar m©¡©¡tt©¡l qaldylar.
+\q Artyq cavab tapmadylar.
+\q Dem©¡y©¡ sozl©¡ri qalmady.
+\q
+\v 16 Onlar dany©­myrlar, dayanyblar,
+\q Cavab vermirl©¡r dey©¡
+\q M©¡n gozl©¡m©¡liy©¡mmi?
+\q
+\v 17 Amma dem©¡y©¡ sozum var,
+\q M©¡n d©¡ bildiyimi soyl©¡yim.
+\q
+\v 18 Cunki sin©¡m sozl©¡ doludur,
+\q Koksumd©¡ki ruh m©¡ni syxyr,
+\q
+\v 19 Az qalyr acylmamy©­ ©­©¡rab kimi,
+\q T©¡z©¡ tuluqlar kimi ba©£rym catlasyn.
+\q
+\v 20 Qoy dany©­ym, rahatca n©¡f©¡s alaram,
+\q Dil acyb cavab verim.
+\q
+\v 21 Hec kimin t©¡r©¡fini saxlamayaca©£am,
+\q Hec kim©¡ yaltaqlyq etm©¡y©¡c©¡y©¡m.
+\q
+\v 22 Cunki yaltaqlyq n©¡dir bilm©¡r©¡m,
+\q Yoxsa Yaradanym m©¡ni yox ed©¡r.
+\b
+\c 33
+\q
+\v 1 ¨¡yyub, indis©¡ m©¡nim sozum©¡ dinl©¡,
+\q Qulaq as h©¡r k©¡lm©¡m©¡.
+\q
+\v 2 Bax a©£zymy acyram,
+\q Dilim bu sozl©¡ri deyir.
+\q
+\v 3 Sozl©¡rim s©¡mimi ur©¡kd©¡n g©¡lir,
+\q Dodaqlarym biliyi do©£ru soyl©¡yir.
+\q
+\v 4 M©¡ni Allahyn Ruhu yaratdy,
+\q Kulli-Yxtiyaryn n©¡f©¡si m©¡n©¡ h©¡yat verdi.
+\q
+\v 5 ¨¡g©¡r ©¡lind©¡n g©¡lirs©¡, m©¡n©¡ cavab ver, 
+\q Syraya duz sozl©¡rini, qar©­ymda dayan.
+\q
+\v 6 M©¡n d©¡ Allahyn n©¡z©¡rind©¡ s©¡nin kimiy©¡m,
+\q M©¡n d©¡ palcyqdan duz©¡ldilmi©­©¡m.
+\q
+\v 7 D©¡h©­©¡timd©¡n vahim©¡y©¡ du©­m©¡,
+\q Bu hucumum s©¡n©¡ a©£yr g©¡lm©¡sin.
+\q
+\v 8 H©¡qiq©¡t©¡n s©¡sin h©¡l©¡ qulaqlarymdadyr,
+\q Bel©¡ demi©­din:
+\q
+\v 9 <Pakam, gunahsyzam,
+\q T©¡miz©¡m, t©¡qsirsiz©¡m.
+\q
+\v 10 Yen©¡ d©¡ Allah m©¡n©¡ qar©­y b©¡han©¡ axtaryr,
+\q M©¡ni ozun©¡ du©­m©¡n sayyr.
+\q
+\v 11 Ayaqlarymy buxovlayyr,
+\q Butun yollaryma goz qoyur>.
+\b
+\q
+\v 12 Amma qoy bunu s©¡n©¡ soyl©¡yim ki,
+\q S©¡n bu bar©¡d©¡ haqsyzsan,
+\q Cunki Allah insandan boyukdur.
+\q
+\v 13 Ynsanyn hec bir sozun©¡ cavab vermir dey©¡
+\q Niy©¡ Onunla c©¡ki©­irs©¡n?
+\q
+\v 14 Cunki insan anlamasa da,
+\q Allah bu v©¡ ya dig©¡r yolla dany©­yr.
+\q
+\v 15 Yuxuda, gec©¡ ro'yalarynda,
+\q Ynsanlar d©¡rin yuxuya q©¡rq olanda,
+\q Yataqda yatanda
+\q
+\v 16 Ynsanyn qula©£yny acyr,
+\q X©¡b©¡rdarlyq ed©¡r©¡k onu qorxudur ki,
+\q
+\v 17 Ynsan ©­©¡r etm©¡kd©¡n donsun,
+\q T©¡k©¡bburd©¡n uzaq olsun.
+\q
+\v 18 Ynsanyn canyny quyudan,
+\q H©¡yatyny qylyncla h©¡lak olmaqdan qurtaryr,
+\q
+\v 19 Ynsany yata©£ynda a©£rylarla,
+\q Sumukl©¡rini k©¡silm©¡y©¡n syzyltylarla yola g©¡tirir.
+\q
+\v 20 Bel©¡ ki konlund©¡n yem©¡k kecmir,
+\q ¨¡n l©¡ziz yem©¡kd©¡n iyr©¡nir.
+\q
+\v 21 ¨¡ti tokulur, gorunm©¡z hala du©­ur.
+\q Gorunm©¡y©¡n sumukl©¡ri uz©¡ cyxyr.
+\q
+\v 22 Cany quyuya,
+\q H©¡yaty olum m©¡l©¡kl©¡rin©¡ yaxynla©­yr.
+\b
+\q
+\v 23 Ynsana ©¡m©¡lisalehliyini b©¡yan etm©¡k ucun,
+\q Min m©¡l©¡yin icind©¡n bir m©¡l©¡k, bir vasit©¡ci olsa,
+\q
+\v 24 O zaman Allah ona r©¡hm edib dey©¡r:
+\q <Onu quyuya du©­m©¡kd©¡n qurtar,
+\q Onun ucun k©¡ffar©¡ tapmy©­am>.
+\q
+\v 25 Onda b©¡d©¡ni u©­aq b©¡d©¡ni kimi t©¡z©¡ olar,
+\q Yeniyetm©¡lik dovrun©¡ qayydar.
+\q
+\v 26 Dua ed©¡nd©¡ Allah ondan razy qalar,
+\q Sevin©¡r©¡k Allahyn uzunu gor©¡r,
+\q Allah onun v©¡ziyy©¡tini duz©¡ld©¡r.
+\q
+\v 27 Sonra insanlaryn onund©¡ n©¡©£m©¡ soyl©¡y©¡r:
+\q <Gunah i©­l©¡dib do©£ru yoldan azmy©­dym,
+\q Allah m©¡n©¡ layiq oldu©£um c©¡zany verm©¡di.
+\q
+\v 28 Canymy quyuya du©­m©¡kd©¡n qurtardy,
+\q H©¡yatym nur gor©¡c©¡k>.
+\q
+\v 29 Bax Allah butun bunlary insanlara
+\q Ya iki d©¡f©¡, ya da uc d©¡f©¡ ed©¡r ki,
+\q
+\v 30 Onlaryn canyny quyudan xilas etsin,
+\q Onlar h©¡yatyn nurunu gorsun.
+\b
+\q
+\v 31 Yax©­y dinl©¡, ¨¡yyub, bir qulaq as,
+\q Sakit ol, qoy dany©­ym.
+\q
+\v 32 ¨¡g©¡r dem©¡y©¡ sozun varsa, m©¡n©¡ cavab ver,
+\q Dany©­, cunki s©¡ni haqly cyxarmaq ist©¡yir©¡m.
+\q
+\v 33 Sozun yoxsa, m©¡n©¡ qulaq as,
+\q Sakit ol, qoy s©¡n©¡ hikm©¡t oyr©¡dim>>.
+\b
+\c 34
+\q
+\v 1 Elihu sohb©¡tini bel©¡ davam etdirdi:
+\b
+\q
+\v 2 <<Ey hikm©¡tlil©¡r, sozl©¡rimi dinl©¡yin,
+\q Ey coxbil©¡nl©¡r, m©¡ni e©­idin.
+\q
+\v 3 Cunki damaq yem©¡yin dadyny bildiyi kimi
+\q Qulaq da sozl©¡ri mu©¡yy©¡n edir.
+\q
+\v 4 G©¡lin do©£runu sec©¡k,
+\q Birlikd©¡ yax©­yny oyr©¡n©¡k.
+\q
+\v 5 Cunki ¨¡yyub deyir: <M©¡n gunahsyzam,
+\q Allah is©¡ ©¡limd©¡n haqqymy aldy.
+\q
+\v 6 Haqly oldu©£um halda yalancy sayylyram,
+\q Bir t©¡qsirim yox ik©¡n oxundan sa©£almaz yara aldym>.
+\q
+\v 7 ¨¡yyub kimi ©­©¡xsiyy©¡t varmy?
+\q O, kinay©¡ni su kimi icir.
+\q
+\v 8 Pislik ed©¡nl©¡rl©¡ yolda©­lyq edib g©¡zir,
+\q Pis adamlarla yol gedir.
+\q
+\v 9 Cunki <caly©­yb Allahy razy salmaq
+\q Ynsana xeyir g©¡tirm©¡z> deyir.
+\b
+\q
+\v 10 Buna gor©¡, ey d©¡rrak©¡li insanlar, m©¡ni dinl©¡yin!
+\q M©¡g©¡r Allah pislik ed©¡rmi?
+\q M©¡g©¡r Kulli-Yxtiyar haqsyzlyq ed©¡rmi?
+\q
+\v 11 Cunki O hamyya ©¡m©¡ll©¡rinin ©¡v©¡zini verir,
+\q Qazandy©£yny ba©­yna g©¡tirir.
+\q
+\v 12 M©¡g©¡r Allah pislik edir?
+\q M©¡g©¡r Kulli-Yxtiyar haqsyzlyq edir?
+\q
+\v 13 Ona butun dunyany kim t©¡slim etdi?
+\q Kim Onu yer uz©¡rind©¡ t©¡'yin etdi?
+\q
+\v 14 ¨¡g©¡r q©¡sdin©¡ durub,
+\q Ruhunu, n©¡f©¡sini geri c©¡k©¡rs©¡,
+\q
+\v 15 Bir anda butun b©¡©­©¡r yox olar,
+\q Ynsan torpa©£a qayydar.
+\b
+\q
+\v 16 ¨¡g©¡r du©­unc©¡n varsa, bunlary dinl©¡,
+\q Sozl©¡rimi e©­it.
+\q
+\v 17 Haqqa nifr©¡t ed©¡n s©¡lt©¡n©¡t sur©¡ bil©¡rmi?
+\q Adil v©¡ qudr©¡ti Olanymy m©¡hkum ed©¡c©¡ks©¡n?
+\q
+\v 18 Pad©­ahlara <yaramazsynyz>,
+\q ¨¡silzad©¡l©¡r©¡ <©­©¡rsiniz> dey©¡n,
+\q
+\v 19 Ba©­cylar arasynda t©¡r©¡fke©­lik etm©¡y©¡n,
+\q Varlyny yoxsuldan ustun saymayan
+\q O deyilmi?
+\q Cunki hamyny Onun ©¡ll©¡ri yaratdy,
+\q
+\v 20 Hamy bir an icind©¡, bir gec©¡ yarysy olub gedir,
+\q Xalq l©¡rz©¡y©¡ g©¡lib olur.
+\q Guclul©¡r bel©¡, ©¡l d©¡ym©¡mi©­ aradan goturulur.
+\b
+\q
+\v 21 Allah gozl©¡rini insanlaryn yolundan c©¡kmir,
+\q Atdyqlary h©¡r addymy gorur.
+\q
+\v 22 ¨­©¡r i©­ gor©¡nl©¡rin gizl©¡n©¡c©¡yi
+\q N©¡ qaranlyq, n©¡ d©¡ zulm©¡t yeri var.
+\q
+\v 23 Hokm ucun huzuruna g©¡lsinl©¡r dey©¡
+\q Allah insana n©¡zar©¡t etm©¡k ucun ehtiyac duymur.
+\q
+\v 24 Ystintaq etm©¡d©¡n guclu insanlary qyryr,
+\q Onlaryn yerin©¡ ba©­qalaryny qoyur.
+\q
+\v 25 Cunki onlaryn i©­l©¡rini bilir,
+\q Bir gec©¡ onlary alt-ust edir, onlar ©¡zilir.
+\q
+\v 26 Hamynyn gozu onund©¡
+\q Pislikl©¡ri uzund©¡n onlara c©¡za verir.
+\q
+\v 27 Cunki Onun ardynca getm©¡dil©¡r,
+\q Yollarynyn hec birin©¡ fikir verm©¡dil©¡r.
+\q
+\v 28 Ona gor©¡ yoxsullaryn f©¡ryady Onun huzuruna yetdi,
+\q O, f©¡qirl©¡rin f©¡ryadyny e©­itdi.
+\q
+\v 29 Amma Allah s©¡ssiz dursa, kim Onu ittiham ed©¡ bil©¡r?
+\q Uzunu gizl©¡d©¡rs©¡, kim Onu gor©¡ bil©¡r?
+\q H©¡r mill©¡t, h©¡r insan ucun O eynidir ki,
+\q
+\v 30 Allahsyz insan hokmranlyq etm©¡sin,
+\q Xalqa t©¡l©¡ qurmasyn.
+\b
+\q
+\v 31 Allaha dey©¡n olubmu:
+\q <Gunahkaram, bir d©¡ pis i©­ gorm©¡y©¡c©¡y©¡m?
+\q
+\v 32 Gorm©¡diyimi m©¡n©¡ gost©¡r,
+\q Haqsyzlyq etmi©­©¡ms©¡, bir d©¡ etm©¡r©¡m>.
+\q
+\v 33 Onu atdy©£yn halda s©¡n©¡
+\q Kefin ist©¡y©¡n ©¡v©¡z verm©¡lidirmi?
+\q Q©¡rar ver©¡n s©¡ns©¡n, m©¡n deyil©¡m,
+\q Yndi bildiyini m©¡n©¡ soyl©¡.
+\b
+\q
+\v 34 D©¡rrak©¡li insanlar,
+\q M©¡ni dinl©¡y©¡n mudrik adamlar dey©¡c©¡kl©¡r:
+\q
+\v 35 <¨¡yyub avam-avam dany©­yr,
+\q Sozl©¡rinin m©¡'nasy yoxdur>.
+\q
+\v 36 Bir ©­©¡r adam kimi cavab verdiyi ucun
+\q Qoy ¨¡yyub axyrad©¡k synaqda olsun!
+\q
+\v 37 Cunki gunahyna asilik d©¡ artyryr,
+\q Qar©­ymyzda el©¡ bil ri©­x©¡nd ed©¡r©¡k ©¡l calyr,
+\q Allaha qar©­y dany©­dyqca dany©­yr>>.
+\b
+\c 35
+\q
+\v 1 Elihu sozunu bel©¡ davam etdirdi:
+\b
+\q
+\v 2 <<Allah onund©¡ haqly oldu©£unu deyirs©¡n.
+\q Bunun do©£ru oldu©£unumu du©­unurs©¡n?
+\q
+\v 3 B©¡s niy©¡ soru©­ursan ki, <©¡g©¡r gunah i©­l©¡tm©¡s©¡m,
+\q Bundan xeyrim, qazancym n©¡ ola bil©¡r?>
+\q
+\v 4 H©¡m s©¡n©¡, h©¡m d©¡ dostlaryna
+\q Bel©¡ cavab ver©¡c©¡y©¡m.
+\q
+\v 5 Bir bax s©¡maya,
+\q N©¡z©¡r sal ba©­ynyn ustund©¡ki buludlara.
+\q
+\v 6 Gunah i©­l©¡ts©¡n, bunun Allaha n©¡ ziyany d©¡y©¡r?
+\q N©¡ q©¡d©¡r asi olsan da, Ona bir ©­ey olarmy?
+\q
+\v 7 S©¡nin salehliyin Ona n©¡ verir?
+\q Yaxud da O, ©¡lind©¡n n©¡yi alyb goturur?
+\q
+\v 8 Pisliyin ozun kimisin©¡ ziyan vurur,
+\q Salehliyin is©¡ b©¡©­©¡r o©£lu ucundur.
+\b
+\q
+\v 9 Ynsanlar a©£yr t©¡zyiq altynda f©¡ryad edir,
+\q Guclul©¡r©¡ qar©­y yardym ist©¡yir.
+\q
+\v 10 Amma dey©¡n yoxdur: <Hany m©¡ni yaradan Allah?
+\q Hany biz©¡ gec©¡l©¡r ilahil©¡r oxutduran Allah?
+\q
+\v 11 O bizi yer uzunun heyvanlaryndan cox oyr©¡dib,
+\q Biz©¡ goyd©¡ki qu©­lardan daha cox hikm©¡t verib>.
+\q
+\v 12 Orada pisl©¡rin qururu uzund©¡n
+\q Ynsanlar f©¡ryad edir,
+\q Amma Allah cavab vermir.
+\q
+\v 13 ¨¡slind©¡ Allah bo©­ f©¡ryady dinl©¡mir,
+\q Kulli-Yxtiyar buna ©¡h©¡miyy©¡t vermir.
+\q
+\v 14 S©¡n onu gorm©¡diyini soyl©¡diyin anda bel©¡,
+\q Mubahis©¡n onund©¡dir, Onu gozl©¡.
+\q
+\v 15 Yndi q©¡z©¡bl©¡nib c©¡zalandyrmyrsa,
+\q T©¡qsirin coxlu©£una baxmyr.
+\q
+\v 16 Ona gor©¡ ¨¡yyub bo©­ yer©¡ a©£zyny yorur,
+\q Avam-avam dany©­dyqca dany©­yr>>.
+\b
+\c 36
+\q
+\v 1 Elihu sozunu bel©¡ davam etdirdi:
+\b
+\q
+\v 2 <<Bir az s©¡br el©¡, s©¡n©¡ izah ed©¡c©¡y©¡m,
+\q Cunki Allah bar©¡d©¡ deyil©¡c©¡k cox sozum var.
+\q
+\v 3 Geni©­ m©¡'lumat toplayaca©£am,
+\q Yaradanyma haqq ver©¡c©¡y©¡m.
+\q
+\v 4 Dediyimin hec biri ©­ubh©¡siz yalan deyil,
+\q Qar©­ynda dayanan kamil bilicidir.
+\b
+\q
+\v 5 Allah gucludur, kims©¡y©¡ xor baxmaz,
+\q Gucludur, d©¡rin ©­uura malikdir.
+\q
+\v 6 Pis adamlary ya©­atmaz,
+\q F©¡qirl©¡rin haqqyny ver©¡r.
+\q
+\v 7 Salehd©¡n gozunu c©¡km©¡z,
+\q Onu pad©­ahlarla birg©¡ taxtda oturar,
+\q ¨¡b©¡dilik ucalar.
+\q
+\v 8 Amma ©¡g©¡r insanlar z©¡ncirl©¡nib
+\q T©¡zyiq altynda saxlanarsa,
+\q
+\v 9 Onlara ©¡m©¡ll©¡rini, gunahlaryny gost©¡r©¡r,
+\q T©¡k©¡bburlu r©¡ftar etdikl©¡rini bildir©¡r.
+\q
+\v 10 Oyudl©¡rini e©­itdir©¡r,
+\q Pislikd©¡n donm©¡l©¡rini ©¡mr ed©¡r.
+\q
+\v 11 ¨¡g©¡r Ona qulaq asyb qulluq ed©¡rl©¡rs©¡,
+\q Qalan gunl©¡rini bolluq icind©¡ ya©­arlar,
+\q Qalan ill©¡rini ©¡min-amanlyqda ya©­arlar.
+\q
+\v 12 Qulaq asmazlarsa, qylyncdan keciril©¡rl©¡r,
+\q C©¡hal©¡t icind©¡ canlary cyxar.
+\b
+\q
+\v 13 Allahsyzlar ur©¡kl©¡rind©¡ kin saxlayyrlar,
+\q Allah onlary qandallayanda bel©¡, Onu ca©£yrmyrlar.
+\q
+\v 14 Vaxtsyz olub ged©¡rl©¡r,
+\q ¨­©¡r©¡fsiz omur sur©¡rl©¡r.
+\q
+\v 15 Amma Allah ©¡zabke©­l©¡ri ©¡zablaryndan xilas ed©¡r,
+\q Dara du©­©¡nd©¡ onlara s©¡sini e©­itdir©¡r.
+\q
+\v 16 B©¡li, O s©¡ni c©¡tinlikd©¡n
+\q Darysqal olmayan geni©­ yer©¡,
+\q Ya©£ly yem©¡kl©¡rl©¡ b©¡z©¡nmi©­ sufr©¡y©¡ cyxarar.
+\q
+\v 17 Amma ©­©¡rin hokmu vucuduna dolar,
+\q Haqq-©¡dal©¡t is©¡ yaxandan tutar.
+\q
+\v 18 Ehtiyatly ol, qoy pul s©¡ni ba©­dan cyxarmasyn,
+\q Ru©­v©¡tin boyukluyunu gorub azmayasan.
+\q
+\v 19 S©¡ni dardan qurtarma©£a,
+\q Varynyn, yoxsa qudr©¡tinin gucu catarmy?
+\q
+\v 20 Xalqlaryn oz yerl©¡rind©¡n
+\q Yox edildiyi gec©¡nin h©¡sr©¡tini c©¡km©¡.
+\q
+\v 21 Ehtiyatly ol ki, ©­©¡r©¡ t©¡r©¡f donm©¡y©¡s©¡n,
+\q Cunki z©¡lil olmaqdan cox bunu secmis©¡n.
+\b
+\q
+\v 22 Budur Allah ©¡z©¡m©¡ti il©¡ ucalyr,
+\q Onun kimi mu©¡llim haradadyr?
+\q
+\v 23 Kim Ona n©¡ etm©¡sinin lazym oldu©£unu soyl©¡y©¡ bil©¡r?
+\q Kim Ona <haqsyzsan> dey©¡ bil©¡r?
+\q
+\v 24 Onun i©­l©¡rini yada sal,
+\q Ynsanlaryn ilahil©¡rl©¡ t©¡r©¡nnum etdiyi i©­l©¡ri m©¡dh etm©¡lis©¡n.
+\q
+\v 25 Butun insanlar bunu gorur,
+\q Hamy bu i©­l©¡ri uzaqdan seyr edir.
+\q
+\v 26 B©¡li, Allah cox boyukdur, Onu tanyya bilmirik,
+\q Yll©¡rinin sayyny ara©­dyran yoxdur.
+\q
+\v 27 Su damcylaryny yuxary qaldyryr,
+\q Buxarlandyrar, ya©£y©­ ya©£dyryr.
+\q
+\v 28 Bu ya©£y©­lar buludlardan tokulu©¡r,
+\q Ynsanlaryn ustun©¡ bol ya©£y©­lar s©¡pilir.
+\q
+\v 29 Buludlaryn nec©¡ yayylmasyny,
+\q Goyl©¡rin cadyrynda guruldamasyny
+\q Kim d©¡rk ed©¡ bil©¡r?
+\q
+\v 30 Baxyn ©¡trafynda ©­im©­©¡kl©¡ri caxdyryr,
+\q D©¡nizin d©¡rinlikl©¡rini doldurur.
+\q
+\v 31 Allah xalqlara r©¡hb©¡rlik edir,
+\q Onlary bol ©¡rzaqla t©¡'min edir.
+\q
+\v 32 ¨­im©­©¡yi ©¡ll©¡ri il©¡ tutur,
+\q H©¡d©¡f©¡ vurmasyny buyurur.
+\q
+\v 33 Gurultusu qasyr©£adan x©¡b©¡r verir,
+\q Qasyr©£anyn qopaca©£yny okuzl©¡r©¡ bel©¡, bildirir.
+\b
+\c 37
+\q
+\v 1 Bundan q©¡lbim cyrpynyb yerind©¡n oynayyr,
+\q
+\v 2 Dinl©¡yin! Gurlayan s©¡sini dinl©¡yin,
+\q A©£zyndan cyxan harayyny e©­idin!
+\q
+\v 3 Goy altynda, h©¡r yanda s©¡s salyr,
+\q Yer uzunun dord buca©£ynda ©­im©­©¡yini caxdyryr.
+\q
+\v 4 Ardynca n©¡'r©¡ vurur,
+\q ¨¡z©¡m©¡tli s©¡si il©¡ gurlayyr,
+\q H©¡niri e©­idilir, dayanmadan ©­im©­©¡k caxyr.
+\q
+\v 5 Allahyn s©¡si heyr©¡tamiz ©­©¡kild©¡ gurlayyr,
+\q O biz©¡ m©¡'lum olmayan boyuk i©­l©¡r gorur.
+\q
+\v 6 Cunki <yer©¡ ya©£> dey©¡ qara ©¡mr edir,
+\q Leysana <©­idd©¡tl©¡ tokul> deyir.
+\q
+\v 7 Yaratdy©£y butun insanlar Onun i©­l©¡rini bilsinl©¡r dey©¡
+\q H©¡r k©¡sin ©¡lini i©­d©¡n saxlayyr.
+\q
+\v 8 Heyvanlar yuvalaryna c©¡kilir,
+\q Oz yerl©¡rind©¡ qalyr.
+\q
+\v 9 Tufan ota©£yndan cyxyr,
+\q Soyuq ©­imal yell©¡rind©¡n g©¡lir.
+\q
+\v 10 Allahyn n©¡f©¡si sulary dondurur,
+\q Umman sular buz ba©£layyr.
+\q
+\v 11 Buludlara n©¡m c©¡kdir©¡r©¡k yukl©¡yir,
+\q Buludlar icind©¡n ©­im©­©¡k s©¡p©¡l©¡yir.
+\q
+\v 12 Buludlar yer uzund©¡ ©¡mrini yerin©¡ yetirm©¡k ucun
+\q Onun ist©¡yi istiqam©¡tind©¡ donub fyrlanyr.
+\q
+\v 13 B©¡'z©¡n insanlary c©¡zalandyrmaq ucun,
+\q B©¡'z©¡n torpa©£y suvarmaq ucun,
+\q B©¡'z©¡n d©¡ sevgisini gost©¡rm©¡k ucun ya©£y©­ gond©¡rir.
+\b
+\q
+\v 14 ¨¡yyub, bunu dinl©¡,
+\q Bir dayan, Allahyn heyratamiz i©­l©¡rind©¡n du©­un.
+\q
+\v 15 Allahyn buludlar ucun nec©¡ nizam qurdu©£unu bilirs©¡nmi?
+\q Buludlaryndaky ©­im©­©¡kd©¡n nec©¡ od cyxyr?
+\q
+\v 16 Buludlaryn tarazly©£yny,
+\q Kamil biliy©¡ malik olanyn heyr©¡tamiz i©­l©¡rini bilirs©¡nmi?
+\q
+\v 17 S©¡mum kul©¡yi dunyanyn n©¡f©¡sini k©¡s©¡rk©¡n
+\q Paltaryn ic©¡risind©¡ istid©¡n hu©­unu itirirs©¡n.
+\q
+\v 18 Tokm©¡ burunc ayna kimi mohk©¡m olan goy qubb©¡sini
+\q Allahla birlikd©¡ s©¡r©¡ bilirs©¡nmi?
+\q
+\v 19 Ona n©¡ dey©¡c©¡yimizi biz©¡ oyr©¡t,
+\q Cunki c©¡hal©¡timiz uzund©¡n sozl©¡rimiz nizamsyzdyr.
+\q
+\v 20 Onunla dany©­maq ist©¡r©¡m, bu Ona x©¡b©¡r veril©¡rmi?
+\q Kims©¡ udulmasyny ist©¡rmi?
+\b
+\q
+\v 21 Kul©¡k qurtaranda, goyu t©¡mizl©¡y©¡nd©¡
+\q Goyd©¡ parlayan i©­y©£a kims©¡ baxmaz.
+\q
+\v 22 ¨­imaldan qyzyly parylty gorunur,
+\q Allah qudr©¡tli ©¡z©¡m©¡tind©¡ g©¡lir.
+\q
+\v 23 Biz Kulli-Yxtiyary tapa bilm©¡rik,
+\q Quvv©¡ti moht©¡©­©¡mdir.
+\q Salehliyi misilsiz, ©¡dal©¡tlidir
+\q Hec haqsyzlyq etmir.
+\q
+\v 24 Buna gor©¡ insanlar Ondan qorxar,
+\q O ozunu hikm©¡tli sayanlara baxmaz>>.
+\b
+\c 38
+\s Allah dany©­yr
+\q
+\v 1 O zaman R©¡bb qasyr©£anyn icind©¡n ¨¡yyuba bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<M©¡sl©¡h©¡ti savadsyz sozl©¡rl©¡ qaranly©£a salan bu kimdir?
+\q
+\v 3 Yndi ki©­i kimi belin©¡ qur©­aq ba©£la,
+\q Sual ver©¡c©¡y©¡m, M©¡n©¡ cavab ver.
+\b
+\q
+\v 4 M©¡n yerin t©¡m©¡lini qoyark©¡n haradaydyn?
+\q Anlayy©­yn varsa soyl©¡.
+\q
+\v 5 Yndi ki bilirs©¡n,
+\q De gorum, yerin olcusunu kim qoydu,
+\q Yaxud yer ustund©¡ olcu x©¡ttini kim c©¡kdi?
+\q
+\v 6 N©¡yin ustund©¡ onun t©¡m©¡ll©¡ri quruldu?
+\q Kim onun gu©­©¡da©­yny qoydu?
+\q
+\v 7 Onda dan ulduzlary birg©¡ n©¡©£m©¡ oxuyurdu,
+\q Butun ilahi varlyqlar sevincd©¡n haray salyrdy.
+\b
+\q
+\v 8 D©¡niz b©¡tind©¡n cyxyb fy©­qyrark©¡n
+\q Onu qapylar arasynda kim ba©£lady?
+\q
+\v 9 Ona buludlary libas,
+\q Qaty qaranlyqlary qundaq etdim.
+\q
+\v 10 Onun s©¡rh©¡dini c©¡kdim,
+\q Qapy v©¡ c©¡ft©¡l©¡rini qoydum.
+\q
+\v 11 O vaxt dedim: <Buraya q©¡d©¡r g©¡lib o t©¡r©¡f©¡ cyxmayacaqsan,
+\q Qururlu dal©£alaryn burada dursun>.
+\b
+\q
+\v 12 S©¡n omrund©¡ s©¡h©¡r©¡ buyruq verdinmi?
+\q ¨­©¡f©¡q©¡ yerini gost©¡rdinmi?
+\q
+\v 13 Bel©¡ ki yer uzunun ucqarlaryny tutsun,
+\q Ustund©¡n pisl©¡ri cyrpyb atsyn.
+\q
+\v 14 Torpa©£yn qurulu©­u d©¡yi©­ir,
+\q Mohur vurulanda palcyqda ©¡ksi qalan kimi,
+\q Libasdaky qyry©­lar kimi goz©¡ gorunur.
+\q
+\v 15 Pisl©¡rin nuru batyrylar,
+\q Qaldyrdyqlary qollary qyrylar.
+\b
+\q
+\v 16 D©¡nizin m©¡nb©¡l©¡rin©¡ getmis©¡nmi?
+\q D©¡rinliyin dibind©¡ g©¡zmis©¡nmi?
+\q
+\v 17 Olum d©¡rgahy s©¡n©¡ gost©¡rilibmi?
+\q Olum kolg©¡sinin qapylaryny gormus©¡nmi?
+\q
+\v 18 Dunyanyn h©¡cmini d©¡rk ed©¡ bilirs©¡nmi?
+\q De gorum, bunlaryn hamysyny bilirs©¡nmi?
+\b
+\q
+\v 19 Y©­yq m©¡sk©¡nin©¡ ged©¡n yol haradadyr?
+\q Qaranly©£yn yeri haradadyr?
+\q
+\v 20 Onlary yerl©¡rin©¡ apara bil©¡rs©¡nmi?
+\q Evl©¡rinin yolunu bilirs©¡nmi?
+\q
+\v 21 ¨¡lb©¡tt©¡, hec n©¡ anlamyrsan,
+\q Cunki onlarla eyni vaxtda do©£ulmusan!
+\q Ya©­yn bu q©¡d©¡rdir.
+\b
+\q
+\v 22 Qar anbarlaryna girmis©¡nmi?
+\q Dolu anbarlaryny gormus©¡nmi?
+\q
+\v 23 M©¡n onlary dar gun ucun,
+\q Doyu©­ v©¡ muharib©¡ gunl©¡ri ucun saxlayyram.
+\q
+\v 24 Hansy yolla i©­yq yayylar,
+\q Yer uzund©¡ ©­©¡rq kul©¡yi qopar.
+\b
+\q
+\v 25 Kim sell©¡r ucun arx,
+\q Yldyrym ucun yol acdy ki,
+\q
+\v 26 Kims©¡siz yerl©¡ri,
+\q Ynsan ya©­amayan coll©¡ri sulasyn,
+\q
+\v 27 S©¡hralar -- biyabanlar doyunca su icsin,
+\q Ya©­yl ot bitsin?
+\b
+\q
+\v 28 Ya©£y©­yn atasy varmy?
+\q ¨­eh damlalaryny kim yaratdy?
+\q
+\v 29 Buz kimin b©¡tnind©¡n cyxdy?
+\q Goyl©¡rd©¡n du©­©¡n ©­axtany kim do©£du?
+\q
+\v 30 Sular n©¡ zaman da©­ kimi b©¡rkiyir,
+\q D©¡rinlikl©¡rin s©¡thi donur?
+\b
+\q
+\v 31 Ulk©¡r ulduzlaryny ba©£laya bil©¡rs©¡nmi?
+\q Orionun ba©£laryny aca bil©¡rs©¡nmi?
+\q
+\v 32 H©¡r burcu oz vaxtynda cyxara bil©¡rs©¡nmi?
+\q Boyuk, Kicik Ayy burcun©¡ yol gost©¡r©¡ bil©¡rs©¡nmi?
+\q
+\v 33 Goyl©¡rin qanunlaryny bilirs©¡nmi?
+\q Allahyn hakimiyy©¡tini yer uz©¡rind©¡ qura bil©¡rs©¡nmi?
+\b
+\q
+\v 34 Ba©­yna bol ya©£y©­ ya©£syn dey©¡
+\q Buludlary s©¡sl©¡y©¡ bil©¡rs©¡nmi?
+\q
+\v 35 ¨­im©­©¡kl©¡ri gond©¡r©¡ bil©¡rs©¡nmi ki, getsinl©¡r,
+\q S©¡n©¡ d©¡ <bax buradayyq> desinl©¡r?
+\q
+\v 36 Kim ur©¡y©¡ hikm©¡t qoydu,
+\q D©¡rk etm©¡k ucun ©­uur verdi?
+\q
+\v 37 Kim buludlary a©£ylla saya bil©¡r?
+\q Goyun tuluqlaryny kim bo©­alda bil©¡r?
+\q
+\v 38 Onda toz yatyb yer b©¡rkiy©¡r,
+\q K©¡s©¡kl©¡r bir-birin©¡ yapy©­ar.
+\b
+\q
+\v 39 Di©­i aslanlar ucun ov ovlaya bil©¡rs©¡nmi,
+\q G©¡nc aslanlaryn qarnyny doyura bil©¡rs©¡nmi
+\q
+\v 40 Yuvalaryna gir©¡nd©¡,
+\q Kolluqda pusqu quranda?
+\q
+\v 41 Kim qar©£aya yem ver©¡ bil©¡r
+\q Balalary Allaha f©¡ryad ed©¡nd©¡,
+\q Acyndan vurnuxanda?
+\b
+\c 39
+\q
+\v 1 Da©£ kecil©¡rinin n©¡ vaxt do©£du©£unu bilirs©¡nmi?
+\q Marallaryn balalamasynyn vaxtyny s©¡n gozl©¡yirs©¡nmi?
+\q
+\v 2 Onlar bo©£az olanda ayyny-gununu s©¡n sayyrsanmy?
+\q N©¡ vaxt do©£acaqlaryny bilirs©¡nmi?
+\q
+\v 3 Diz cokub balalaryny do©£ar,
+\q A©£rylardan qurtarar.
+\q
+\v 4 Balalary cold©¡ boyuyub guc alar,
+\q Ged©¡r, geri qayytmaz.
+\b
+\q
+\v 5 Kim col e©­©­©¡yini azad buraxdy?
+\q Kim onun ipl©¡rini acdy?
+\q
+\v 6 Ona coll©¡ri m©¡sk©¡n verdim,
+\q ¨­oran duzl©¡ri ona yurd etdim.
+\q
+\v 7 O, ©­©¡h©¡rd©¡ki izdihama gul©¡r,
+\q Sahibinin hay-kuyunu e©­itm©¡z.
+\q
+\v 8 T©¡p©¡l©¡ri dola©­yb otlar,
+\q Ya©­ylly©£y axtarar.
+\b
+\q
+\v 9 Col okuzunun s©¡nin ucun i©­l©¡m©¡sini ist©¡yirs©¡nmi?
+\q Gec©¡ni s©¡nin axurunda kecirirmi?
+\q
+\v 10 Kotan sursun dey©¡, onu boyunduru©£a sala bil©¡rs©¡nmi?
+\q Ardynca d©¡r©¡l©¡rd©¡ ©­yrym aca bil©¡rmi?
+\q
+\v 11 Onun h©¡dsiz gucun©¡ bel ba©£laya bil©¡rs©¡nmi?
+\q Ona a©£yr i©­ gordur©¡ bil©¡rs©¡nmi?
+\q
+\v 12 Col okuzun©¡ e'tibar ed©¡ bil©¡rs©¡n ki,
+\q ¨¡kininin m©¡hsulunu da©­ysyn,
+\q Onu xyrmanyna yy©£syn.
+\b
+\q
+\v 13 D©¡v©¡qu©­u qanadyny sevincl©¡ cyrpar,
+\q Amma onun qanady n©¡ leyl©¡yin qanadlary il©¡, n©¡ d©¡ ki p©¡rl©¡ri il©¡ muqayis©¡ olunur.
+\q
+\v 14 Yerd©¡ yumurtalayyr,
+\q Onlary toz-torpaq ustund©¡ qyzdyryr.
+\q
+\v 15 Yadyndan cyxaryr ki, yumurtalar ayaq altynda synyr,
+\q Col heyvanlarynyn aya©£y altynda qalyr.
+\q
+\v 16 Balalary il©¡ el©¡ s©¡rt r©¡ftar edir ki,
+\q El©¡ bil ozununku deyil,
+\q C©¡kdiyi z©¡hm©¡tin bo©­a getm©¡sind©¡n narahat olmaz.
+\q
+\v 17 Cunki Allah ona mudriklik verm©¡yib,
+\q Ona d©¡rrak©¡ b©¡x©­ etm©¡yib.
+\q
+\v 18 Qacmaq ucun yen©¡ qanad acanda
+\q Ata v©¡ atlyya gul©¡r.
+\b
+\q
+\v 19 Ata guc ver©¡n s©¡ns©¡nmi?
+\q Boynuna yaly qoyan s©¡ns©¡nmi?
+\q
+\v 20 Onu c©¡yirtk©¡ kimi tullandyran s©¡ns©¡nmi?
+\q Onun t©¡mt©¡raqly ki©­n©¡m©¡si xof salyr.
+\q
+\v 21 D©¡r©¡l©¡r©¡ aya©£yny b©¡rk vurur,
+\q Oz quvv©¡si il©¡ sevinib co©­ur,
+\q Silahlylaryn qaba©£yna cyxyr.
+\q
+\v 22 Qorxuya gul©¡r, hec bir ©­eyd©¡n c©¡kinm©¡z,
+\q Qylync qar©­ysynda aya©£yny geri c©¡km©¡z.
+\q
+\v 23 Onun ustund©¡ oxdan cingild©¡yir,
+\q Parlaq niz©¡ v©¡ mizraq ©­im©­©¡k t©¡k kecir.
+\q
+\v 24 Co©­anda q©¡z©¡bl©¡nib yeri-yurdu qapyr,
+\q ¨­eypur calynan kimi yerind©¡n dik atylyr.
+\q
+\v 25 ¨­eypur calynanda <hiaaa!> deyib ki©­n©¡yir,
+\q Doyu©­ qoxusunu, s©¡rk©¡rd©¡l©¡rin gurlayan s©¡sini,
+\q Doyu©­un n©¡'r©¡sini uzaqdan hiss edir.
+\b
+\q
+\v 26 M©¡g©¡r qyr©£y s©¡nin d©¡rrak©¡nl©¡mi ucur,
+\q C©¡nuba t©¡r©¡f qanad acyr?
+\q
+\v 27 M©¡g©¡r qartal s©¡nin ©¡mrinl©¡mi goy©¡ qalxyr,
+\q Uca yerl©¡rd©¡ ozun©¡ yuva qurur?
+\q
+\v 28 Syldyrym qayalarda ya©­ayyr,
+\q ¨­i©­ uclu qayalarda m©¡sk©¡n salyr.
+\q
+\v 29 Oradan ©­ikaryny axtaryr,
+\q Gozl©¡ri onlary uzaqdan gorur.
+\q
+\v 30 Onun balalary qanla qidalanyr,
+\q Harada le©­ olsa, o da oradadyr>>.
+\b
+\c 40
+\q
+\v 1 R©¡bb ¨¡yyuba bel©¡ dedi:
+\b
+\q
+\v 2 <<Kim ki t©¡nbeh©¡ layiq gorulur,
+\q O, Kulli-Yxtiyarla mubahis©¡ ed©¡ bil©¡rmi?
+\q Qoy buna Allahy ittiham ed©¡n cavab versin>>.
+\b
+\q
+\v 3 Onda ¨¡yyub R©¡bb©¡ bel©¡ cavab verdi:
+\b
+\q
+\v 4 <<M©¡nim g©¡r©¡ksizliyim©¡ bax,
+\q S©¡n©¡ nec©¡ cavab verim,
+\q A©£zymy ©¡liml©¡ tutmu©­am.
+\q
+\v 5 Bir d©¡f©¡ dany©­dym, daha cavabym yoxdur,
+\q Artyq ikinci d©¡f©¡ n©¡ dany©­ym>>.
+\b
+\q
+\v 6 R©¡bb qasyr©£anyn icind©¡n ¨¡yyuba cavab verdi:
+\b
+\q
+\v 7 <<Yndi ki©­i kimi belin©¡ qur©­aq ba©£la,
+\q Sual ver©¡c©¡y©¡m, m©¡n©¡ cavab ver.
+\q
+\v 8 S©¡nmi ©¡dal©¡timi bo©­a cyxaracaqsan?
+\q Ozun©¡ haqq qazandyrmaq ucun s©¡nmi M©¡ni gunahlandyracaqsan?
+\q
+\v 9 Allahyn qolu kimi qolun varmy?
+\q S©¡sin Onunku kimi gurlayarmy?
+\q
+\v 10 ¨¡g©¡r bel©¡dirs©¡, ©­©¡r©¡f©¡, ©­ana burun,
+\q Ehti©­amy, ©¡z©¡m©¡ti geyin.
+\q
+\v 11 Qoy q©¡z©¡binin alovu sacsyn,
+\q H©¡r qururluya baxyb onlary alcalt.
+\q
+\v 12 Qururlaryn hamysyna baxyb, a©­a©£y endir,
+\q Pisl©¡ri yerind©¡c©¡ t©¡piyinin altyna sal.
+\q
+\v 13 Hamysyny birlikd©¡ torpaq altynda basdyr,
+\q M©¡zarda uzl©¡ri k©¡f©¡n©¡ burunsun.
+\q
+\v 14 O zaman M©¡n d©¡ bunu q©¡bul ed©¡r©¡m,
+\q Bel©¡ ki sa©£ qolun s©¡ni qurtaryr.
+\b
+\q
+\v 15 Behemota|fn bax, okuz kimi ot yeyir,
+\q S©¡ni yaratdy©£ym kimi onu da m©¡n yaratmy©­am,
+\f 40:15 <<Behemot>> bu gun biz©¡ m©¡'lum olmayan n©¡h©¡ng su heyvany.
+\q
+\v 16 Gor belind©¡ n©¡ q©¡d©¡r guc var,
+\q Qaryn ©¡z©¡l©¡l©¡ri nec©¡ mohk©¡mdir.
+\q
+\v 17 Sallanan quyru©£u sidr a©£acyna b©¡nz©¡yir,
+\q Budlaryndaky v©¡t©¡rl©¡r bir-birin©¡ horulub.
+\q
+\v 18 Sumukl©¡ri sanki tunc borudur,
+\q Qabyr©£alary el©¡ bil d©¡mir cubuqdur.
+\q
+\v 19 Allahyn i©­l©¡ri arasynda ©­ah ©¡s©¡rdir,
+\q Yalnyz Yaradan ona qylyncla yaxynla©­a bilir.
+\q
+\v 20 T©¡p©¡l©¡r m©¡hsullaryny ona verir,
+\q Butun col heyvanlary yanynda oyna©­yr.
+\q
+\v 21 Niluf©¡rl©¡rin altynda,
+\q Qamy©­la ortulu bataqlyqlarda yatyr.
+\q
+\v 22 Niluf©¡rl©¡r ustun©¡ kolg©¡ salyr,
+\q D©¡r©¡nin soyudl©¡ri onu ©¡hat©¡y©¡ alyr.
+\q
+\v 23 Co©­qun caylardan qorxmur,
+\q Sell©¡r bo©£azyna catsa da arxayyndyr.
+\q
+\v 24 Gozl©¡ri acyq ik©¡n kim onu tuta bil©¡r?
+\q Kim qyra il©¡ onun burnunu de©­©¡r?
+\b
+\c 41
+\q
+\v 1 M©¡g©¡r s©¡n Livyatany|fn qarmaqla c©¡k©¡ bil©¡rs©¡nmi?
+\q Dilin©¡ qaytan vura bil©¡rs©¡nmi?
+\f 41:1 Livyatan - bu gun biz©¡ m©¡'lum olmayan n©¡h©¡ng su heyvany.
+\q
+\v 2 Burnuna ip taxa bil©¡rs©¡nmi?
+\q Qyra il©¡ c©¡n©¡sini de©­©¡ bil©¡rs©¡nmi?
+\q
+\v 3 S©¡n©¡ yalvaryb-yaxararmy,
+\q S©¡ninl©¡ ©­irin-©­irin dany©­army?
+\q
+\v 4 ¨¡b©¡di qulun olmaq ucun
+\q S©¡ninl©¡ ©¡hd k©¡s©¡rmi?
+\q
+\v 5 Qu©­la oynady©£yn kimi onunla oynaya bil©¡rs©¡nmi?
+\q Boynuna ip ba©£layyb onu qyzlaryn ucun apara bil©¡rs©¡nmi?
+\q
+\v 6 M©¡g©¡r tacirl©¡r onu alyb-satyrlarmy?
+\q Aralarynda bol©¡ bil©¡rl©¡rmi?
+\q
+\v 7 Yabalarla d©¡risini,
+\q Balyqcy ne©­t©¡rl©¡ri il©¡ ba©­yny doldura bil©¡rs©¡nmi?
+\q
+\v 8 ¨¡lini onun ustun©¡ qoy, n©¡ c©¡nc©¡l©¡ du©­©¡c©¡yini t©¡s©¡vvur et,
+\q Onda bu i©­i bir daha gorm©¡zs©¡n.
+\q
+\v 9 Onu tutmaq umidin bo©­ ist©¡kdir,
+\q Onun gork©¡mi adamy yyxmyrmy?
+\q
+\v 10 Onu oyatmaq ucun hec kimd©¡ c©¡sar©¡t yoxdur,
+\q B©¡s m©¡nim qar©­ymda kim dayana bil©¡r?
+\q
+\v 11 Kim m©¡n©¡ bir ©­ey verib ki, ona geri qaytarym?
+\q Bax goyl©¡r altynda h©¡r ©­ey m©¡nimdir.
+\b
+\q
+\v 12 Sozumu k©¡sm©¡yib onun ©¡zalaryndan,
+\q Mohk©¡m gucund©¡n v©¡ goz©¡l gorunu©­und©¡n dey©¡c©¡y©¡m.
+\q
+\v 13 Ustund©¡ki paltary kim cyxara bil©¡r?
+\q Qo©­a cilovla kim ona yaxynla©­a bil©¡r?
+\q
+\v 14 A©£zynyn qapylaryny kim aca bil©¡r?
+\q Cunki dama©£yndaky di©­l©¡r d©¡h©­©¡tlidir.
+\q
+\v 15 Kur©¡yi nizamla duzulmu©­ qalxanlara ox©­ayyr,
+\q Bir-birin©¡ mohk©¡m ba©£lanyb.
+\q
+\v 16 Bir-birl©¡rin©¡ el©¡ ba©£lanyblar ki,
+\q Arasyndan hava kecm©¡z.
+\q
+\v 17 Bir-birl©¡rin©¡ el©¡ yapy©­yblar ki,
+\q Birdirl©¡r, ayrylmazlar.
+\q
+\v 18 Asqyranda od sycrayyr,
+\q Gozl©¡ri s©¡h©¡r i©­y©£y t©¡k par-par yanyr.
+\q
+\v 19 A©£zyndan alovlu m©¡©­'©¡ll©¡r cyxyr,
+\q Qy©£ylcymlar sacylyr.
+\q
+\v 20 Burnunun de©­ikl©¡rind©¡n tustu cyxyr,
+\q El©¡ bil qazan qaynayar, qamy©­ yanyr.
+\q
+\v 21 N©¡f©¡sind©¡n komurl©¡r koz©¡rir,
+\q A©£zyndan alov cyxyr.
+\q
+\v 22 Boynunda quvv©¡t ya©­ayyr,
+\q Qaba©£ynda d©¡h©­©¡t oynayyr.
+\q
+\v 23 ¨¡tinin qatlary bir-birin©¡ biti©­ib,
+\q Oradan t©¡rp©¡n©¡ bilm©¡z, ustun©¡ b©¡rk yapy©­yb.
+\q
+\v 24 Ur©¡yi da©­ kimi mohk©¡mdir,
+\q D©¡yirmanyn alt da©­y kimi b©¡rkdir.
+\q
+\v 25 Qalxanda guclul©¡r l©¡rz©¡y©¡ g©¡lir,
+\q Qorxub ur©¡kl©¡ri gedir.
+\q
+\v 26 Ustun©¡ qylync c©¡km©¡yin faydasyzdyr,
+\q Niz©¡, tir, mizraqdan kar a©­myr.
+\q
+\v 27 D©¡miri saman copu,
+\q Tuncu curuk odun sayyr.
+\q
+\v 28 O, oxlardan qacmyr,
+\q Sapanddan da©­ atsan, el©¡ bil©¡r ki, copdur.
+\q
+\v 29 D©¡y©¡n©¡kl©¡ri kul©¡©­ qyryntysy sanyr,
+\q Mizraqyn vyyyltysyna gulur.
+\q
+\v 30 Qarnynyn alty s©¡rt saxsyya ox©­ayyr,
+\q Palcyq ust©¡ v©¡l kimi iz qoyur.
+\q
+\v 31 D©¡rin sulary bir qazan kimi qaynadyr,
+\q D©¡nizi ©¡tir kupun©¡ dond©¡rir,
+\q
+\v 32 Arxasynca parlaq bir iz buraxyr,
+\q D©¡rinliyi insan a©£aran saca ox©­adyr.
+\q
+\v 33 Yer uzund©¡ misli-b©¡rab©¡ri yoxdur,
+\q Qorxu bilm©¡y©¡n m©¡xluqdur.
+\q
+\v 34 H©¡r lov©£alanana xor baxyr,
+\q Butun m©¡©£rur heyvanlaryn hakimidir>>.
+\b
+\c 42
+\q
+\v 1 O vaxt ¨¡yyub R©¡bb©¡ bel©¡ cavab verdi:
+\b
+\q
+\v 2 <<Bilir©¡m, S©¡n h©¡r ©­ey©¡ qadirs©¡n,
+\q S©¡nin ist©¡yinin qar©­ysy alynmaz.
+\q
+\v 3 Soru©­dun: <M©¡sl©¡h©¡ti savadsyzcasyna ort-basdyr ed©¡n bu kimdir?
+\q Do©£rudan da, bilm©¡diyim ©­eyl©¡rd©¡n,
+\q ¨¡lim catmady©£y heyr©¡tamiz i©­l©¡rd©¡n dany©­dym.
+\b
+\q
+\v 4 Dedin: <Yndi qulaq as, M©¡n dany©­aca©£am,
+\q Sual ver©¡c©¡y©¡m, M©¡n©¡ cavab ver>.
+\q
+\v 5 Qulaqlaryma sora©£yn catmy©­dy,
+\q Yndis©¡ S©¡ni gozl©¡riml©¡ gorur©¡m.
+\q
+\v 6 Ona gor©¡ ozumd©¡n z©¡hl©¡m gedir,
+\q Torpa©£yn, kulun icind©¡ tovb©¡ edir©¡m>>.
+\s N©¡tic©¡
+\p
+\v 7 R©¡bb ¨¡yyuba bu sozl©¡ri dey©¡nd©¡n sonra Temanly Elifaza dedi: <<S©¡n©¡ v©¡ iki dostuna qar©­y q©¡z©¡bd©¡n aly©­yb yandym. Cunki siz qulum ¨¡yyub kimi m©¡nim haqqymda do©£ru olany dem©¡diniz.
+\v 8 Yndi ozunuz ucun yeddi bu©£a v©¡ yeddi qoc alyb qulum ¨¡yyubun yanyna gedin v©¡ ozunuz ucun yandyrma qurbany t©¡qdim edin. Qulum ¨¡yyub sizin ucun dua etsin. M©¡n d©¡ onun duasyny q©¡bul edib sizinl©¡ axmaqly©£ynyza gor©¡ r©¡ftar etm©¡y©¡c©¡y©¡m, cunki siz qulum ¨¡yyub kimi m©¡nim haqqymda do©£ru olany dem©¡diniz>>.
+\v 9 Bel©¡c©¡ Temanly Elifaz, ¨­uahly Bildad v©¡ Naamatly Sofar gedib R©¡bbin onlara dedikl©¡rin©¡ ©¡m©¡l etdil©¡r. R©¡bb d©¡ ¨¡yyubun duasyny q©¡bul etdi.
+\p
+\v 10 ¨¡yyub dostlary ucun dua ed©¡nd©¡n sonra R©¡bb ondan alynanlary geri qaytardy. O, ¨¡yyuba butun qabaqky malyndan da ikiqat artyq var-dovl©¡t verdi.
+\v 11 ¨¡yyubun butun qarda©­lary, bacylary v©¡ butun ©¡vv©¡lki dost-tany©­lary yanyna g©¡lib evind©¡ onunla cor©¡k yedil©¡r v©¡ d©¡rdin©¡ ©­©¡rik oldular. R©¡bbin onun ba©­yna g©¡tirdiyi butun b©¡lalara gor©¡ ona t©¡s©¡lli verdil©¡r. H©¡r biri ona bir parca gumu©­ v©¡ bir qyzyl halqa verdi.
+\p
+\v 12 R©¡bb ¨¡yyubun axyr gunl©¡rini ©¡vv©¡lki gunl©¡rind©¡n daha cox b©¡r©¡k©¡tli etdi. Onun on dord min qoyunu, alty min d©¡v©¡si, min cut okuzu v©¡ min e©­©­©¡yi var idi.
+\v 13 ¨¡yyubun yeddi o©£lu, uc qyzy oldu.
+\v 14 Ylk qyzynyn adyny Yemima, ikincisinin adyny Qesia, ucuncusunun adyny Qeren-Happuk qoydu.
+\v 15 Olk©¡nin hec bir yerind©¡ ¨¡yyubun qyzlary kimi goz©¡l qyzlar yox idi. ¨¡yyub onlara da qarda©­lary il©¡ yana©­y miras verdi.
+\p
+\v 16 Bundan sonra ¨¡yyub yuz qyrx il ya©­ady v©¡ dord n©¡sil ovladlaryny gordu.
+\v 17 O qocalyb ya©­a dolaraq oldu.
+\z
+

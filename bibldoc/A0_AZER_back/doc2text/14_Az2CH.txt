@@ -1,0 +1,1187 @@
+\id 2CH 2 Chronicles Azerbaijani 6 draft 10.02.2003
+\mt 2 Salnam©¡l©¡r 
+\st Kitaby
+\ict Giri©­
+\ip Bu kitab <<1 Salnam©¡l©¡r Kitaby>>nyn davamydyr. Mu©¡llif Davud o©£lu Suleymanyn hokmdarlyq dovrunu t©¡svir etm©¡kl©¡ ba©­layyr v©¡ Suleymanyn o©£lu v©¡ varisi Rexavama qar©­y Yarovamyn ba©­cylyq etdiyi ©­imal q©¡bil©¡l©¡rinin qiyamyny n©¡ql ed©¡nd©¡n sonra, yalnyz c©¡nub pad©­ahly©£y Y©¡hudanyn tarixinind©¡n dany©­yr. Kitab miladdan ©¡vv©¡l 586-cy ild©¡ Yerus©¡limin suqutunun t©¡sviri il©¡ Y©¡huda pad©­ahly©£ynyn tarixi tamamlanyr.
+\b
+\ich Kitabyn m©¡zmunu: 
+\io2 Suleymanyn hakimiyy©¡ti 1:1-9:31
+\io3 Erk©¡n ill©¡r 1:1-17
+\io3 M©¡'b©¡din tikilm©¡si 2:1-7:10
+\io3 Sonraky ill©¡r 7:11-9:31
+\io2 ¨­imal q©¡bil©¡l©¡rinin qiyamy 10:1-19
+\io2 Y©¡huda pad©­ahlary 11:1-36:12
+\io2 Yerus©¡limin suqutu 36:13-23 
+\c 1
+\s Suleyman Allahdan hikm©¡t ist©¡yir
+\r (1 Pad. 3:1-15)
+\p
+\v 1 Davud o©£lu Suleyman oz pad©­ahly©£yny mohk©¡ml©¡ndirdi, Allahy R©¡bb onunla idi v©¡ onu cox yuks©¡ltdi.
+\v 2 Suleyman butun Ysraillil©¡ri, minba©­ylary, yuzba©­ylary, hakiml©¡ri, butun Ysraild©¡ h©¡r bir r©¡hb©¡ri v©¡ n©¡sil ba©­cylaryny ca©£yrdy.
+\v 3 Suleyman v©¡ onunla b©¡rab©¡r butun camaat Giveonda olan s©¡cd©¡gaha getdil©¡r; cunki R©¡bbin qulu Musanyn cold©¡ qurdu©£u Allahyn Huzur cadyry orada idi.
+\v 4 Ancaq Davud Allahyn sandy©£yny Qiryat-Yearimd©¡n onun ucun hazyrlady©£y yer©¡ g©¡tirmi©­di, cunki Davud onun ucun Yerus©¡limd©¡ bir cadyr qurmu©­du.
+\v 5 Xur o©£lu Uri o©£lu Besalelin duz©¡ltdiyi tunc qurbangah Giveonda, R©¡bbin m©¡sk©¡ni onund©¡ idi v©¡ Suleymanla camaat oraya R©¡bd©¡n soz soru©­ma©£a getdil©¡r.
+\v 6 Suleyman oraya, R©¡bbin onund©¡, Huzur cadyrynyn qar©­ysyndaky tunc qurbangaha qalxdy v©¡ onun uz©¡rind©¡ min ba©­ yandyrma qurbany t©¡qdim etdi.
+\p
+\v 7 H©¡min gec©¡ Allah Suleymana gorunub, ona dedi: <<N©¡ ist©¡yirs©¡n, s©¡n©¡ verim?>>
+\v 8 Suleyman Allaha dedi: <<S©¡n atam Davuda boyuk xeyirxahlyq gost©¡rdin v©¡ onun yerin©¡ m©¡ni pad©­ah etdin.
+\v 9 Yndi, ya R©¡bb Allah, atam Davuda olan v©¡'din yerin©¡ yetsin, cunki s©¡n m©¡ni yerin tozu q©¡d©¡r cox olan bir xalq uz©¡rind©¡ pad©­ah etdin.
+\v 10 Yndi m©¡n©¡ hikm©¡t v©¡ bilik ver ki, bu xalqa n©¡ edib-etm©¡y©¡c©¡yimi bilim; cunki bu q©¡d©¡r boyuk olan bu xalqyna kim hokm ed©¡ bil©¡r?>>
+\v 11 Allah Suleymana dedi: <<Yndi ki ur©¡yind©¡ bu ist©¡k var v©¡ s©¡n var-dovl©¡t, ©¡mlak, izz©¡t, h©¡tta s©¡n©¡ nifr©¡t ed©¡nl©¡rin canyny v©¡ ozun©¡ uzun omur ist©¡m©¡din, ancaq s©¡ni uz©¡rind©¡ pad©­ah etdiyim xalqyma hokm ed©¡s©¡n dey©¡, ozun ucun hikm©¡t v©¡ bilik ist©¡din,
+\v 12 M©¡n s©¡n©¡ n©¡inki hikm©¡t v©¡ bilik, h©¡m d©¡ var-dovl©¡t, ©¡mlak v©¡ izz©¡t ver©¡c©¡y©¡m ki, n©¡ s©¡nd©¡n ©¡vv©¡l olan pad©­ahlarda olmu©­dur, n©¡ d©¡ s©¡nd©¡n sonrakylarda olacaqdyr>>.
+\v 13 Suleyman Giveonda olan s©¡cd©¡gahdan Huzur cadyrynyn onund©¡n Yerus©¡lim©¡ g©¡ldi v©¡ Ysrail uz©¡rind©¡ pad©­ahlyq etdi.
+\s Suleymanyn var-dovl©¡ti
+\r (1 Pad. 10:26-29)
+\p
+\v 14 Suleyman doyu©­ arabalary il©¡ suvaril©¡r toplady; onun 1400 yuz doyu©­ arabasy, 12000 suvarisi vardy. Onlary araba ©­©¡h©¡rl©¡rind©¡ v©¡ Yerus©¡limd©¡, pad©­ahyn yanynda yerl©¡©­dirdi.
+\v 15 Pad©­ah Yerus©¡limd©¡ coxlu©£una gor©¡ qyzyly v©¡ gumu©­u da©­lara, sidr a©£aclaryny is©¡ yamacly-duz©¡nlikli bolg©¡d©¡ bit©¡n fir'on ©¡nciri a©£aclaryna b©¡rab©¡r etdi.
+\v 16 Suleymanyn atlary Misird©¡n v©¡ Quved©¡n g©¡tirilirdi, pad©­ahyn tacirl©¡ri onlary Quved©¡n satyn alyrdylar.
+\v 17 H©¡r bir doyu©­ arabasy alty yuz ©­ekel, h©¡r bir at is©¡ yuz ©¡lli ©­ekel gumu©­©¡ ba©­a g©¡lib, Misird©¡n g©¡tirilirdi. Butun Xet v©¡ Aram pad©­ahlary da bunlary Suleymanyn tacirl©¡rinin vasit©¡sil©¡ alyrdylar.
+\c 2
+\s M©¡'b©¡din tikilm©¡sin©¡ hazyrlyq
+\r (1 Pad. 5:1-18)
+\p
+\v 1 Suleyman R©¡bbin adyna bir m©¡'b©¡d v©¡ ozu ucun bir saray tikm©¡yi niyy©¡t etdi.
+\v 2 Suleyman yuk da©­yyan yetmi©­ min n©¡f©¡r, da©£larda da©­ yonan s©¡ks©¡n min n©¡f©¡r, onlaryn uz©¡rind©¡ n©¡zar©¡tci olan uc min alty yuz adam sayyb ayyrdy.
+\v 3 Suleyman Sur pad©­ahy Xirama x©¡b©¡r gond©¡rib dedi: <<Ya©­amaq ucun ozun©¡ saray tiksin dey©¡, atam Davuda sidr a©£aclary gond©¡rdiyin kimi m©¡n©¡ d©¡ gond©¡r.
+\v 4 M©¡n Allahym R©¡bb©¡ t©¡qdis etm©¡k ucun Onun adyna bir m©¡'b©¡d tikir©¡m ki, Onun onund©¡ xo©­ ©¡tirli buxur yandyrmaq ucun, daimi t©¡qdis cor©¡kl©¡ri ucun, s©¡h©¡r-ax©­am, ©­©¡nb©¡ gunl©¡rind©¡, T©¡z©¡ ay m©¡rasiml©¡rind©¡ v©¡ Allahymyz R©¡bbin bayramlarynda yandyrma qurbanlar ucun olsun. Bunlar Ysrail ucun ©¡b©¡di qaydadyr.
+\v 5 Tik©¡c©¡yim m©¡'b©¡d boyukdur, cunki Allahymyz butun allahlardan boyukdur.
+\v 6 Kim Ona ev tikm©¡y©¡ qadirdir? O, goy©¡ v©¡ goyl©¡rin goyun©¡ sy©£maz v©¡ m©¡n kim©¡m ki, ona bir ev tik©¡m? Onun onund©¡ yalnyz buxur yandyrmaq ucun bir yer tik©¡ bil©¡r©¡m.
+\v 7 Atam Davudun hazyrlady©£y, Y©¡hudada v©¡ Yerus©¡limd©¡ m©¡nim yanymda olan ustalarla birg©¡ i©­l©¡m©¡k ucun m©¡n©¡ bir adam gond©¡r ki, qyzyl, gumu©­, tunc, d©¡mir i©­l©¡rini, tund qyrmyzy, al qyrmyzy v©¡ b©¡nov©­©¡yi parca i©­l©¡rini bacarsyn, h©¡r cur oyma i©­i gorsun.
+\v 8 Livandan m©¡n©¡ sidr, ©­am v©¡ ardyc a©£aclary gond©¡r, cunki bilir©¡m ki, s©¡nin adamlaryn Livanda a©£ac k©¡sm©¡yi bacaryrlar.
+\v 9 Yndi m©¡n©¡ bol taxta-©­alban hazyrlasynlar dey©¡, m©¡nim adamlarym s©¡nin adamlarynla birg©¡ olacaqlar; cunki tik©¡c©¡yim m©¡'b©¡d boyuk v©¡ mo'cuz©¡li bir ©­ey olacaqdyr.
+\v 10 M©¡n is©¡ s©¡nin adamlaryna -- a©£ac k©¡s©¡nl©¡r©¡ iyirmi min kor doyulmu©­ bu©£da, iyirmi min kor arpa, iyirmi min bat ©­©¡rab v©¡ iyirmi min bat zeytun ya©£y verir©¡m>>.
+\p
+\v 11 Sur pad©­ahy Xiram gond©¡rdiyi m©¡ktubla Suleymana cavab verdi: <<R©¡bb xalqyny sevdiyi ucun s©¡ni onlaryn uz©¡rind©¡ pad©­ah etdi>>.
+\v 12 Xiram bel©¡ davam etdi: <<Goyu v©¡ yeri yaradan Ysrailin Allahy R©¡bb©¡ alqy©­ olsun ki, R©¡bb ucun bir m©¡'b©¡d v©¡ ozu ucun bir pad©­ah sarayy tik©¡n bacaryqly, d©¡rrak©¡li v©¡ mudrik o©£lu pad©­ah Davuda R©¡bb vermi©­dir.
+\v 13 S©¡nin ustalarynla v©¡ atan a©£am Davudun ustalary il©¡ birg©¡ i©­ tap©­yrylsyn dey©¡, bacaryqly v©¡ h©¡ssas olan Xiram-Avini yanyna gond©¡rdim.
+\v 14 O, Danly bir qadynyn o©£ludur, atasy is©¡ Surlu idi; qyzyl, gumu©­, tunc, d©¡mir, da©­, a©£ac i©­l©¡rini, tund qyrmyzy, b©¡nov©­©¡yi, al qyrmyzy parca v©¡ inc©¡ k©¡tan i©­l©¡rini bacaryr, h©¡r cur oyma i©­ini v©¡ ona tap©­yrylan h©¡r naxy©­y c©¡k©¡ bilir.
+\v 15 A©£amyn soyl©¡diyi bu©£dany v©¡ arpany, zeytun ya©£yny v©¡ ©­©¡raby qullaryna gond©¡r.
+\v 16 Biz is©¡ s©¡n©¡ lazym oldu©£u q©¡d©¡r Livandan a©£ac k©¡s©¡rik v©¡ onu sallarla d©¡niz yolu il©¡ s©¡nin yanyna Yafoya g©¡tir©¡rik v©¡ s©¡n d©¡ onu Yerus©¡lim©¡ cyxararsan>>.
+\p
+\v 17 Atasy Davud Ysrail torpa©£ynda olan butun q©¡ribl©¡ri siyahyya aldyqdan sonra Suleyman onlary bir d©¡ saydy; q©¡ribl©¡r yuz ©¡lli uc min alty yuz n©¡f©¡r idi.
+\v 18 Onlardan yetmi©­ min n©¡f©¡ri yuk da©­yma©£a, s©¡ks©¡n min n©¡f©¡ri da©£larda da©­ yonma©£a qoydu; uc min alty yuz adamy da xalqy i©­l©¡tm©¡k ucun n©¡zar©¡tci qoydu.
+\c 3
+\s M©¡'b©¡din tikilm©¡si
+\r (1 Pad. 6:1-38)
+\p
+\v 1 Suleyman Yerus©¡limd©¡ atasy Davuda R©¡bbin gorunduyu Moriya da©£ynda, Yevuslu Ornanyn xyrmanynda Davudun hazyrlady©£y yerd©¡ R©¡bbin m©¡'b©¡dini tikm©¡y©¡ ba©­lady.
+\v 2 Pad©­ahly©£ynyn dorduncu ilind©¡, ikinci ayyn ikinci gunund©¡ tikm©¡y©¡ ba©­lady.
+\v 3 Allahyn m©¡'b©¡dinin tikilm©¡si ucun Suleymanyn qoydu©£u bunovr©¡l©¡r bunlardyr: bunovr©¡l©¡rin uzunlu©£u kohn©¡ olcuy©¡ gor©¡ altmy©­ qulac v©¡ eni iyirmi qulac idi.
+\v 4 M©¡'b©¡din onund©¡ki eyvanyn uzunlu©£u m©¡'b©¡din enin©¡ gor©¡ iyirmi qulac v©¡ hundurluyu yuz iyirmi qulac idi; onu ic©¡rid©¡n xalis qyzylla ortdu.
+\v 5 Boyuk ota©£a ©­am a©£acy il©¡ ortuk vurub, onu xalis qyzylla ortdu v©¡ onun ustun©¡ xurma a©£aclary v©¡ z©¡ncir t©¡svirl©¡ri h©¡kk etdi.
+\v 6 ¨¡z©¡m©¡tli olsun dey©¡, evi qiym©¡tli da©­larla b©¡z©¡di. Qyzyl Parvayim qyzyly idi.
+\v 7 M©¡'b©¡di v©¡ onun dir©¡kl©¡rini, astanalaryny, divarlaryny v©¡ qapylaryny qyzylla ortdu, divarlarda keruvlaryn t©¡svirini oydu.
+\v 8 Suleyman ¨¡n Muq©¡dd©¡s yeri d©¡ tikdi. Onun uzunlu©£u m©¡'b©¡din enin©¡ gor©¡ iyirmi qulac v©¡ eni iyirmi qulac idi; onu alty yuz talant xalis qyzylla ortdu.
+\v 9 Qyzyl mismarlaryn a©£yrly©£y ©¡lli ©­ekel idi. Yuxary otaqlary da qyzylla ortdu.
+\p
+\v 10 ¨¡n Muq©¡dd©¡s yerd©¡ heyk©¡lt©¡ra©­ i©­i olan iki keruv duz©¡ltdi v©¡ onlary qyzylla ortdu.
+\v 11 Keruvlaryn qanadlary iyirmi qulac uzunlu©£unda idi; bir keruvun qanady be©­ qulac idi v©¡ evin divaryna d©¡yirdi. O biri qanady da be©­ qulac idi v©¡ o biri keruvun qanadyna d©¡yirdi.
+\v 12 O biri keruvun da qanady be©­ qulac idi v©¡ evin divaryna d©¡yirdi; o biri qanady da be©­ qulac idi v©¡ o biri keruvun qanadyna birl©¡©­mi©­di.
+\v 13 Bu keruvlaryn qanadlary iyirmi qulac uzanyrdy. Keruvlar ayaq ust©¡ durmu©­dular v©¡ uzl©¡ri boyuk ota©£a do©£ru cevrilmi©­di.
+\v 14 O, b©¡nov©­©¡yi, tund qyrmyzy, al qyrmyzy parca v©¡ inc©¡ k©¡tandan p©¡rd©¡ tikdi, uz©¡rind©¡ keruvlar i©­l©¡di.
+\s M©¡'b©¡d ucun qyzyldan v©¡ tuncdan olan ©¡©­yalar
+\r (1 Pad. 7:15-51)
+\p
+\v 15 Suleyman M©¡'b©¡din onund©¡ otuz be©­ qulac hundurluyund©¡ iki sutun duz©¡ltdi v©¡ h©¡r bir sutunun ustund©¡ki ba©­lyq be©­ qulac idi.
+\v 16 Yc otaqda z©¡ncirl©¡r duz©¡ltdi v©¡ onlary sutunlaryn ustun©¡ qoydu, yuz nar duz©¡ltdi v©¡ onlary z©¡ncirl©¡rin uz©¡rin©¡ qoydu.
+\v 17 O, sutunlary m©¡'b©¡din onun©¡ -- birini sa©£a v©¡ o birini sola qoydu. Sa©£da olany Yakin, solda olany is©¡ Boaz adlandyrdy.
+\c 4
+\p
+\v 1 Suleyman tuncdan bir qurbangah tikdi; onun uzunlu©£u v©¡ eni iyirmi qulac, hundurluyu is©¡ on qulac idi.
+\v 2 O, tokulmu©­ dair©¡vi bir hovuz duz©¡ltdi; onun hundurluyu be©­ qulac idi v©¡ bir k©¡naryndan dig©¡r k©¡naryna q©¡d©¡r on qulac idi v©¡ otuz qulaclyq bir ip onun ©¡trafyna dolanmy©­dy.
+\v 3 Altynyn h©¡r t©¡r©¡find©¡n onu bu©£a t©¡svirl©¡ri ©¡hat©¡ edirdi; h©¡r qulacda on bu©£a vardy. Bu©£alar iki c©¡rg©¡ idi v©¡ onlar hovuzla birg©¡ tokulmu©­dul©¡r.
+\v 4 Hovuz on iki tokm©¡ bu©£anyn ustund©¡ dururdu; ucu ©­imala, ucu q©¡rb©¡, ucu c©¡nuba, ucu d©¡ ©­©¡rq©¡ baxyrdy. Hovuz yuxaryda -- onlaryn uz©¡rind©¡ idi v©¡ bu©£alaryn butun sa©£rylary ic©¡riy©¡ do©£ru idi.
+\v 5 Hovuzun qalynly©£y bir ovuc idi. Onun k©¡nary kasa k©¡nary kimi duz©¡ldilmi©­di v©¡ acylan zanba©£a b©¡nz©¡yirdi; o, uc min bat su tuturdu.
+\v 6 Suleyman on l©¡y©¡n duz©¡ltdi, onlarda yuyunmaq ucun be©­ini sa©£a, be©­ini sola qoydu. Yandyrma qurbany olacaq ©­eyl©¡ri onlaryn icind©¡ yuyardylar. Ancaq hovuz kahinl©¡rin yuyunmasy ucun idi.
+\p
+\v 7 O, t©¡svirin©¡ gor©¡ on qyzyl cyraqdan duz©¡ltdi; be©­ini sa©£da v©¡ be©­ini solda olmaqla onlary m©¡'b©¡d©¡ qoydu.
+\v 8 On masa duz©¡ltdi; be©­i sa©£da v©¡ be©­i solda olmaqla onlary m©¡'b©¡d©¡ qoydu. Qyzyldan yuz piyal©¡ d©¡ duz©¡ltdi.
+\v 9 Kahinl©¡r h©¡y©¡tini, boyuk h©¡y©¡ti v©¡ h©¡y©¡tin qapylaryny duz©¡ltdi v©¡ onlaryn qapylaryny tuncla ortdu.
+\v 10 Hovuzu m©¡'b©¡din sa©£ynda, c©¡nub-©­©¡rq kuncund©¡ yerl©¡©­dirdi.
+\v 11 Xiram h©¡mcinin qazanlar, kur©¡kl©¡r, piyal©¡l©¡r duz©¡ltdi.
+\p Xiram Allahyn m©¡'b©¡di ucun pad©­ah Suleymanyn ©¡mri il©¡ butun bu i©­l©¡ri gorub qurtardy:
+\v 12 iki sutun; sutunlaryn ustund©¡ iki d©¡yirmi ba©­lyq; sutunlaryn ustund©¡ki ba©­lyqlary ortm©¡k ucun iki horm©¡ tor;
+\v 13 sutunlaryn ustund©¡ olan d©¡yirmi ba©­lyqlary ort©¡n h©¡r horm©¡ torun uz©¡rind©¡ iki c©¡rg©¡d©¡ dord yuz nar;
+\v 14 dayaqlar; dayaqlaryn uz©¡rind©¡ on l©¡y©¡n;
+\v 15 bir hovuz; onun altynda on iki tokm©¡ bu©£a;
+\v 16 qazanlar, kur©¡kl©¡r v©¡ piyal©¡l©¡r. Butun bu ©¡©­yalary Xiram-Avi R©¡bbin m©¡'b©¡di ucun pad©­ah Suleymanyn ©¡mri il©¡ cilalanmy©­ tuncdan tokmu©­du.
+\v 17 Pad©­ah bunlary Yordan cayynyn k©¡naryndaky duz©¡nlikd©¡, Sukkot il©¡ Seredata arasyndaky gil torpaqlarda tokmu©­du.
+\v 18 Suleyman bu ©¡©­yalaryn hamysyndan lap cox duz©¡ltdi v©¡ onlara i©­l©¡dil©¡n tuncun c©¡kisini mu©¡yy©¡n etm©¡di.
+\p
+\v 19 Suleyman Allahyn m©¡'b©¡dind©¡ki butun ©¡©­yalary duz©¡ltdi: qyzyl qurbangah; t©¡qdis cor©¡kl©¡ri qoyulan masalar;
+\v 20 qaydaya gor©¡ ic ota©£yn onund©¡ yandyrmaq ucun xalis qyzyldan cyraqdanlar v©¡ onlaryn cyraqlary;
+\v 21 xalis qyzyldan gull©¡r, cyraqlar v©¡ ma©­alar
+\v 22 xalis qyzyldan maqqa©­lar, piyal©¡l©¡r, nimc©¡l©¡r v©¡ buxurdanlar; m©¡'b©¡din qyzyl qapylary, y©¡'ni ¨¡n Muq©¡dd©¡s yer©¡ acylan ic©¡ri qapy taylary v©¡ m©¡'b©¡din boyuk ota©£ynyn qapy taylary.
+\c 5
+\p
+\v 1 R©¡bbin m©¡'b©¡di ucun Suleymanyn gorduyu butun i©­l©¡r qurtardy. Atasy Davudun t©¡qdis etdiyi qyzyly v©¡ gumu©­u v©¡ ©¡©­yalary Suleyman ic©¡ri g©¡tirib Allahyn m©¡'b©¡dinin x©¡zin©¡l©¡rin©¡ qoydu.
+\s ¨¡hd sandy©£ynyn m©¡'b©¡d©¡ g©¡tirilm©¡si
+\r (1 Pad. 8:1-9)
+\p
+\v 2 O zaman pad©­ah Suleyman Ysrailin a©£saqqallaryny, butun q©¡bil©¡ ba©­cylaryny, y©¡'ni Ysrail ovladlarynyn n©¡sil r©¡hb©¡rl©¡rini Yerus©¡lim©¡, ozunun yanyna toplady ki, R©¡bbin ¨¡hd sandy©£yny Davudun ©­©¡h©¡ri olan Siondan yuxary g©¡tirsinl©¡r.
+\v 3 Yeddinci ayda olan bayram vaxty butun Ysrail xalqy pad©­ahyn yanyna toplandy.
+\v 4 Butun Ysrail a©£saqqallary g©¡l©¡nd©¡ Levilil©¡r sandy©£y goturdul©¡r;
+\v 5 onunla birg©¡ Huzur cadyryny v©¡ cadyrda olan butun muq©¡dd©¡s ©¡©­yalary Levili kahinl©¡r yuxary g©¡tirdil©¡r.
+\v 6 Pad©­ah Suleyman v©¡ onun yanyna toplanmy©­ butun Ysrail icmasy sandy©£yn onund©¡ v©¡ coxlu©£una gor©¡ sayy-hesaby bilinm©¡y©¡n qoyun-keci v©¡ mal-qara qurban k©¡sirdil©¡r.
+\v 7 Kahinl©¡r R©¡bbin ¨¡hd sandy©£yny oz yerin©¡, m©¡'b©¡din ic ota©£yna -- ¨¡n Muq©¡dd©¡s yer©¡, keruvlaryn qanadlary altyndaky yerin©¡ g©¡tirdil©¡r.
+\v 8 Keruvlar qanadlaryny sandy©£yn yeri uz©¡rind©¡ acmy©­dylar; onlar sandy©£y v©¡ onun ©­uvull©¡rini ortmu©­dul©¡r.
+\v 9 ¨­uvull©¡r el©¡ uzun idi ki, onlaryn ucu ic ota©£yn onund©¡ki Muq©¡dd©¡s yerd©¡n gorunurdu, ancaq bayyr t©¡r©¡fd©¡n gorunmurdu. Onlar bu gun©¡ q©¡d©¡r oradadyrlar.
+\v 10 Ysrail ovladlary Misird©¡n cyxdyqlary zaman R©¡bbin onlarla ©¡hd ba©£lady©£y Xorevd©¡ Musa sandy©£yn icin©¡ iki lovh©¡ qoymu©­du; bunlardan ba©­qa, onun icind©¡ hec bir ©­ey yox idi.
+\p
+\v 11 Kahinl©¡r Muq©¡dd©¡s yerd©¡n cyxdylar. Hazyr olan kahinl©¡rin hamysy bolm©¡l©¡rini gozl©¡m©¡d©¡n ozl©¡rini t©¡qdis etmi©­di.
+\v 12 Ylahi oxuyan Levilil©¡rin hamysy da -- As©¡f, Heman, Yedutun v©¡ onlaryn o©£ullary il©¡ qohumlary inc©¡ k©¡tan gey©¡r©¡k, sincl©¡r, c©¡ngl©¡r v©¡ liralarla qurbangahyn ©­©¡rq t©¡r©¡find©¡ dayandylar v©¡ onlarla b©¡rab©¡r yuz iyirmi kahin k©¡r©¡nay calyrdy.
+\v 13 K©¡r©¡nay calanlar v©¡ ilahicil©¡r bir s©¡sl©¡ R©¡bb©¡ h©¡md v©¡ ©­ukur etm©¡kl©¡ s©¡sl©¡rini birg©¡ ucaltdylar. K©¡r©¡naylaryn, sincl©¡rin, musiqi al©¡tl©¡rinin s©¡si yuks©¡l©¡nd©¡ onlar dedil©¡r: <<R©¡bb©¡ h©¡md edin, cunki yax©­ydyr, cunki m©¡h©¡bb©¡ti ©¡b©¡didir>>. O vaxt bulud R©¡bbin m©¡'b©¡dini el©¡ doldurdu ki,
+\v 14 kahinl©¡r o buluda gor©¡ ibad©¡t etm©¡k ucun orada dayana bilm©¡dil©¡r, cunki R©¡bbin izz©¡ti Allahyn m©¡'b©¡dini doldurmu©­du.
+\c 6
+\p
+\v 1 O zaman Suleyman dedi: <<R©¡bb ist©¡di ki, qaty qaranlyqda m©¡sk©¡n salsyn.
+\v 2 M©¡n S©¡nin ucun uca bir m©¡'b©¡d tikdim ki, S©¡nin ©¡b©¡di ya©­ayaca©£yn yer olsun>>.
+\s Suleymanyn xalqa muraci©¡ti
+\r (1 Pad. 8:12-21)
+\p
+\v 3 Pad©­ah donub butun Ysrail camaatyna xeyir-dua verdi; bu zaman butun Ysrail camaaty ayaq ust©¡ durmu©­du.
+\v 4 Pad©­ah dedi: <<Ysrailin Allahy R©¡bb©¡ alqy©­ olsun ki, atam Davuda Oz a©£zy il©¡ dediyini Oz ©¡li il©¡ yerin©¡ yetirdi. O soyl©¡mi©­di:
+\v 5 <M©¡n xalqymy Misir torpa©£yndan cyxartdy©£ym gund©¡n b©¡ri bir m©¡'b©¡d tikm©¡k ucun Ysrailin hec bir q©¡bil©¡sind©¡n ©­©¡h©¡r secm©¡mi©­dim ki, adym ustund©¡ olsun; xalqym Ysrail uz©¡rind©¡ hokmdar olmaq ucun bir adam da secm©¡mi©­dim.
+\v 6 Ancaq indi is©¡ adym orada olsun dey©¡, Yerus©¡limi secmi©­©¡m v©¡ xalqym Ysrail uz©¡rind©¡ hokmdar olmaq ucun Davudu secmi©­©¡m>.
+\v 7 Atam Davudun ur©¡yind©¡ Ysrailin Allahy R©¡bbin adyna bir m©¡'b©¡d tikm©¡k ist©¡yi var idi;
+\v 8 lakin R©¡bb atam Davuda dedi: <S©¡n yax©­y el©¡mis©¡n ki, M©¡nim adyma bir m©¡'b©¡d tikm©¡k niyy©¡tin©¡ du©­mus©¡n;
+\v 9 ancaq m©¡'b©¡di s©¡n tikm©¡y©¡c©¡ks©¡n, s©¡nin belind©¡n g©¡l©¡n o©£lun M©¡nim adyma m©¡'b©¡d tik©¡c©¡k>.
+\v 10 R©¡bb v©¡'d etdiyini yerin©¡ yetirdi: bel©¡ ki m©¡n atam Davudun yerin©¡ qalxdym, R©¡bbin dediyi kimi Ysrail taxtynda oturdum v©¡ Ysrailin Allahy R©¡bbin adyna m©¡'b©¡d tikdim.
+\v 11 Sandy©£y oraya qoydum. R©¡bbin Ysrail ovladlary il©¡ ba©£lady©£y ©¡hd onun icind©¡dir>>.
+\s Suleymanyn duasy
+\r (1 Pad. 8:22-53)
+\p
+\v 12 Suleyman R©¡bbin qurbangahy onund©¡, butun Ysrail camaatynyn qar©­ysynda durub ©¡ll©¡rini goy©¡ acdy.
+\v 13 O, tuncdan uzunlu©£u il©¡ eni be©­ qulac, hundurluyu is©¡ uc qulac olan bir kursu duz©¡ldib, h©¡y©¡tin ortasyna qoymu©­du v©¡ indi onun ustund©¡ dururdu. Butun Ysrail camaaty onund©¡ diz cokub ©¡ll©¡rini goy©¡ acdy.
+\v 14 Suleyman dedi: <<Ya R©¡bb, Ysrailin Allahy! N©¡ goyd©¡, n©¡ d©¡ yerd©¡ S©¡nin kimi Allah yoxdur; S©¡n butun ur©¡kl©¡ri il©¡ onund©¡ g©¡z©¡n qullaryna ©¡hdini v©¡ lutfunu saxlayyrsan.
+\v 15 S©¡n qulun atam Davuda verdiyin v©¡'d©¡ ©¡m©¡l etdin, Oz a©£zynla soyl©¡diyini bu gun Oz ©¡linl©¡ yerin©¡ yetirdin.
+\v 16 Ya R©¡bb Ysrailin Allahy, indi d©¡ qulun atam Davuda dediyin soz©¡ ©¡m©¡l et, Ozun soyl©¡mi©­din: <S©¡n onumd©¡ sozl©¡rim©¡ ©¡m©¡l etdiyin kimi, o©£ullaryn da onumd©¡ qanunuma gor©¡ ©¡m©¡l ed©¡r©¡k oz yollaryna diqq©¡t ed©¡rl©¡rs©¡, Ysrail taxtynda s©¡nin n©¡slind©¡n bir ki©­i ©¡skik olmayacaq>.
+\v 17 Ey Ysrailin Allahy R©¡bb, indi qulun atam Davuda dediyin sozu t©¡sdiq et!
+\p
+\v 18 Lakin do©£rudan da, Allah yerd©¡, insanlaryn yanynda ya©­ayarmy? S©¡n goy©¡ v©¡ goyl©¡rin goyun©¡ sy©£mazsan, o ki qaldy m©¡nim tikdiyim m©¡'b©¡d©¡!
+\v 19 Ancaq S©¡n bu qulunun duasyna v©¡ yalvary©­yna n©¡z©¡r sal, ya R©¡bb Allahym; bu gun onun onund©¡ etdiyi f©¡ryady v©¡ duany e©­it.
+\v 20 Qoy S©¡nin n©¡z©¡rin gec©¡-gunduz bu m©¡'b©¡din ustund©¡ olsun. Bu yer bar©¡d©¡ S©¡n demis©¡n ki, adyny orada qoyursan. Qulunun buraya uz tutub etdiyi duany e©­it.
+\v 21 Bu yer©¡ t©¡r©¡f dua etdikl©¡ri vaxt Oz qulunun v©¡ xalqyn Ysrailin yalvary©­laryny S©¡n e©­it, goyl©¡rd©¡ olan m©¡sk©¡nind©¡n e©­it v©¡ ba©£y©­la!
+\p
+\v 22 ¨¡g©¡r bir adam oz yaxynyna qar©­y gunah ed©¡rs©¡ v©¡ ondan and icm©¡k t©¡l©¡b olunarsa, o da g©¡lib bu m©¡'b©¡dd©¡, S©¡nin qurbangahyn onund©¡ and ic©¡rs©¡,
+\v 23 o vaxt S©¡n goyd©¡n e©­it v©¡ bel©¡ et, qullaryn uz©¡rind©¡ hokm et: ©¡m©¡lini oz ba©­yna qoyaraq, gunahkary ittiham et v©¡ t©¡qsirsiz©¡ salehliyin©¡ gor©¡ b©¡ra©¡t ver.
+\p
+\v 24 ¨¡g©¡r xalqyn Ysrail S©¡n©¡ qar©­y gunah etdiyi ucun du©­m©¡n onund©¡ m©¡©£lub olsa, v©¡ onlar t©¡krar S©¡n©¡ donub adyny dill©¡rin©¡ g©¡tirs©¡l©¡r v©¡ bu m©¡'b©¡dd©¡ S©¡n©¡ yalvaryb f©¡ryad ets©¡l©¡r,
+\v 25 o vaxt S©¡n goyd©¡n e©­it v©¡ xalqyn Ysrailin gunahyny ba©£y©­la, onlary yen©¡ ozl©¡rin©¡ v©¡ atalaryna verdiyin torpa©£a qaytar.
+\p
+\v 26 ¨¡g©¡r xalqyn S©¡nin onund©¡ gunah etdiyi ucun goy ba©£lanyb ya©£y©­ ya©£mayan vaxt bu yer©¡ t©¡r©¡f dua ed©¡r©¡k, adyny dill©¡rin©¡ g©¡tirs©¡l©¡r v©¡ S©¡n onlara b©¡la gond©¡rdiyin vaxt oz gunahlaryndan dons©¡l©¡r,
+\v 27 o vaxt S©¡n goyd©¡ e©­it, qullarynyn v©¡ xalqyn Ysrailin gunahyny ba©£y©­la v©¡ ged©¡c©¡kl©¡ri do©£ru yolu onlara gost©¡r. Xalqyna irs kimi verdiyin torpa©£yna da ya©£y©­ gond©¡r.
+\p
+\v 28 ¨¡g©¡r olk©¡d©¡ aclyq, v©¡ba olarsa, s©¡mum kul©¡yi ya kif, c©¡yirtk©¡ ya bitki qurdu olarsa, ©¡g©¡r du©­m©¡n onlary olk©¡nin h©¡r hansy bir ©­©¡h©¡rind©¡ muhasir©¡y©¡ alarsa -- hansy b©¡la, hansy x©¡st©¡lik olursa olsun --
+\v 29 kims©¡ t©¡r©¡find©¡n, yaxud da butun xalqyn Ysrail t©¡r©¡find©¡n bir dua v©¡ yalvary©­ olarsa, h©¡r k©¡s oz b©¡lasyny v©¡ d©¡rdini bilib bu m©¡'b©¡d©¡ t©¡r©¡f ©¡ll©¡rini acsa,
+\v 30 o vaxt S©¡n goyd©¡n -- Oz m©¡sk©¡nind©¡n e©­it v©¡ ba©£y©­la; ur©¡yini bildiyin h©¡r adama butun ©¡m©¡ll©¡rin©¡ gor©¡ ©¡v©¡z ver, cunki butun insan ur©¡kl©¡rini yalnyz S©¡n bilirs©¡n.
+\v 31 Ta ki onlar atalarymyza verdiyin torpaqda ya©­adyqlary butun gunl©¡r boyu S©¡nin yolunla getm©¡k ucun S©¡nd©¡n qorxsunlar.
+\p
+\v 32 ¨¡g©¡r xalqyn Ysraild©¡n olmayan yadelli d©¡ uzaq olk©¡d©¡n g©¡ls©¡, S©¡nin boyuk adyn, qudr©¡tli ©¡lin v©¡ uzanan qolun bar©¡d©¡ e©­idib bu m©¡'b©¡d©¡ t©¡r©¡f dua ets©¡,
+\v 33 o vaxt S©¡n goyd©¡n -- Oz m©¡sk©¡nind©¡n e©­it v©¡ yadellinin S©¡n©¡ f©¡ryad etdiyi h©¡r ©­eyi el©¡ ki, yer uzunun butun xalqlary da S©¡nin adyny tanysynlar, xalqyn Ysrail kimi S©¡nd©¡n qorxsunlar v©¡ tikdiyim bu m©¡'b©¡din S©¡nin adynla ca©£yryldy©£yny bilsinl©¡r.
+\p
+\v 34 ¨¡g©¡r xalqyn gond©¡rdiyin yolla du©­m©¡nl©¡rin©¡ qar©­y muharib©¡y©¡ cyxsa v©¡ S©¡nin secdiyin bu ©­©¡h©¡r©¡ t©¡r©¡f, S©¡nin adyna tikdiyim m©¡'b©¡d©¡ do©£ru uz cevirib S©¡n©¡ dua ets©¡,
+\v 35 S©¡n goyd©¡n onlaryn dualaryny v©¡ yalvary©­laryny e©­it, onlaryn t©¡r©¡find©¡ ol.
+\p
+\v 36 ¨¡g©¡r onlar onund©¡ gunah ets©¡l©¡r -- cunki gunah etm©¡y©¡n insan yoxdur -- S©¡n q©¡z©¡bl©¡nib, onlary du©­m©¡n©¡ t©¡slim ets©¡n v©¡ du©­m©¡n onlary ©¡sir edib yaxyn ya uzaq torpa©£yna aparsa,
+\v 37 onlar ©¡sirlikd©¡ olduqlary olk©¡d©¡ ur©¡kl©¡rini dond©¡rib tovb©¡ ets©¡l©¡r v©¡ S©¡n©¡ dua ed©¡r©¡k <biz gunah v©¡ haqsyzlyq etdik, pislik etdik> des©¡l©¡r,
+\v 38 onlaryn ©¡sir olunub aparyldy©£y olk©¡d©¡ butun ur©¡kl©¡ri v©¡ canlary il©¡ S©¡n©¡ t©¡r©¡f dons©¡l©¡r, atalaryna verdiyin torpa©£a, secdiyin ©­©¡h©¡r©¡ v©¡ adyna tikdiyim m©¡'b©¡d©¡ t©¡r©¡f uz tutub S©¡n©¡ dua ets©¡l©¡r,
+\v 39 o vaxt S©¡n goyd©¡n -- Oz m©¡sk©¡nind©¡n onlaryn dua v©¡ yalvary©­laryny e©­it v©¡ onlaryn t©¡r©¡find©¡ ol; S©¡nin onund©¡ gunah ed©¡n xalqyny ba©£y©­la.
+\v 40 Yndi ey Allahym, S©¡n©¡ yalvaryram, bu yerd©¡ edil©¡n duany gozl©¡rin gorsun v©¡ qulaqlaryn e©­itsin.
+\q
+\v 41 Ya R©¡bb Allah, quvv©¡nin r©¡mzi olan sandy©£ynla birg©¡
+\q Ystirah©¡t ed©¡c©¡yin yer©¡ qalx,
+\q Gucun r©¡mzi olan sandy©£ynla birg©¡.
+\q Ya R©¡bb Allah, z©¡f©¡rinl©¡ ©¡hat©¡ olunsun kahinl©¡rin,
+\q Xeyirxahly©£yna gor©¡ sevinsin mo'minl©¡rin.
+\q
+\v 42 Ya R©¡bb Allah, uz dond©¡rm©¡ m©¡sh etdiyind©¡n.
+\q Yada sal qulun Davuda gost©¡rdiyin m©¡h©¡bb©¡tini S©¡n.
+\c 7
+\s M©¡'b©¡din t©¡qdis edilm©¡si
+\r (1 Pad. 8:62-66)
+\p
+\v 1 Suleyman duany bitirdikd©¡ goyd©¡n od du©­ub, yandyrma qurbanlary v©¡ t©¡qdiml©¡ri uddu; R©¡bbin izz©¡ti m©¡'b©¡di doldurdu.
+\v 2 Kahinl©¡r R©¡bbin m©¡'b©¡din©¡ gir©¡ bilm©¡dil©¡r, cunki R©¡bbin izz©¡ti Oz m©¡'b©¡dini doldurmu©­du.
+\v 3 Butun Ysrail ovladlary odun du©­duyunu v©¡ m©¡'b©¡din uz©¡rind©¡ olan R©¡bbin izz©¡tini gor©¡nd©¡ da©­ do©­©¡m©¡nin ustund©¡ uzust©¡ yer©¡ cokub <<R©¡bb©¡ ©­ukur olsun, cunki O yax©­ydyr, Onun m©¡h©¡bb©¡ti ©¡b©¡didir>> dey©¡r©¡k s©¡cd©¡ etdil©¡r.
+\p
+\v 4 Pad©­ah v©¡ butun xalq R©¡bbin onund©¡ qurbanlar k©¡sdil©¡r.
+\v 5 Pad©­ah Suleyman qurban olaraq iyirmi iki min ba©­ mal-qara v©¡ yuz iyirmi min ba©­ qoyun-keci t©¡qdim etdi. Bel©¡likl©¡, pad©­ah v©¡ butun xalq Allahyn m©¡'b©¡dini t©¡qdis etdil©¡r.
+\v 6 Kahinl©¡r oz v©¡zif©¡l©¡rin©¡ gor©¡ dayandylar, Levilil©¡r is©¡ R©¡bbin musiqi al©¡tl©¡ri il©¡ durdular; pad©­ah Davud bunlary duz©¡ltmi©­di ki, o, <<R©¡bb©¡ ©­ukur olsun, cunki lutfu ©¡b©¡didir>> oxuyaraq h©¡md ed©¡nd©¡ Levilil©¡r onlarda calsynlar. Kahinl©¡r onlaryn qar©­ysynda k©¡r©¡naylar calyrdylar v©¡ butun Ysraillil©¡r ayaq ust©¡ dayanmy©­dy.
+\v 7 Suleyman R©¡bbin m©¡'b©¡di onund©¡ki h©¡y©¡tin ortasyny t©¡qdis etdi ki, yandyrma qurbanlary v©¡ unsiyy©¡t qurbanlarynyn piyini orada t©¡qdim etsin, cunki duz©¡ltdiyi tunc qurbangaha kicik oldu©£u ucun yandyrma qurbanlary, cor©¡k t©¡qdiml©¡ri v©¡ piy oraya yerl©¡©­m©¡zdi.
+\p
+\v 8 O vaxt Suleyman v©¡ onunla birg©¡ cox boyuk bir camaat -- Xamat kecidind©¡n Misir vadisin©¡ q©¡d©¡r ya©­ayan butun Ysraillil©¡r yeddi gun bayram etdil©¡r.
+\v 9 S©¡kkizinci gun t©¡nt©¡n©¡li toplanty oldu; qurbangahyn t©¡qdisi yeddi gun, bayram da yeddi gun oldu.
+\v 10 Yeddinci ayyn iyirmi ucuncu gunu Suleyman xalqy buraxdy. R©¡bbin Davuda, Suleymana v©¡ xalqy Ysrail©¡ etdiyi yax©­ylyqlara gor©¡ onlar sevincl©¡ v©¡ ©­ad ur©¡kl©¡ oz evl©¡rin©¡ getdil©¡r.
+\s R©¡bb yen©¡ Suleymana gorunur
+\r (1 Pad. 9:1-9)
+\p
+\v 11 Suleyman R©¡bbin m©¡'b©¡dini v©¡ pad©­ah sarayyny tikib qurtardy; R©¡bbin m©¡'b©¡dind©¡ v©¡ oz sarayynda ur©¡yi ist©¡diyi h©¡r ©­eyi u©£urla etdi.
+\v 12 R©¡bb Suleymana gec©¡ gorunub ona dedi: <<S©¡nin duany e©­itdim v©¡ bu yeri ozum©¡ qurban evi secdim.
+\v 13 Goyl©¡ri ba©£lady©£ym v©¡ ya©£y©­ olmady©£y vaxt yeri yeyib qurtarsyn dey©¡, c©¡yirtk©¡y©¡ ©¡mr etdiyim v©¡ xalqymyn arasyna v©¡ba gond©¡rdiyim zaman
+\v 14 ©¡g©¡r M©¡nim adymla ca©£yrylan xalqym ozl©¡rini alcaldarlarsa, dua edib M©¡ni axtararlarsa v©¡ pis yollaryndan don©¡rl©¡rs©¡, o vaxt goyd©¡n e©­idib onlaryn gunahyny ba©£y©­layaca©£am v©¡ torpaqlaryny sa©£aldaca©£am.
+\v 15 Yndi bu yerd©¡ edil©¡n duany gozl©¡rim gor©¡c©¡k v©¡ qulaqlarym e©­id©¡c©¡k.
+\v 16 Yndi adymy ©¡b©¡dilik oraya qoymaq ucun bu m©¡'b©¡di secib t©¡qdis etdim; M©¡nim n©¡z©¡rim v©¡ ur©¡yim daim orada olacaq.
+\v 17 ¨¡g©¡r s©¡n M©¡nim ©¡mr etdikl©¡rimi yerin©¡ yetir©¡r©¡k atan Davud kimi yolumla gets©¡n, M©¡nim qanunlaryma v©¡ hokml©¡rim©¡ ©¡m©¡l ets©¡n,
+\v 18 s©¡nin pad©­ahlyq taxtyny ucaldaca©£am. Bunu <s©¡nin n©¡slind©¡n Ysrail©¡ hokm ed©¡n bir ki©­i ©¡skik olmayacaq> dey©¡ atan Davudla ©¡hd ba©£lamy©­dym.
+\p
+\v 19 Ancaq siz donub, qar©­ynyza qoydu©£um qanunlarymy v©¡ ©¡mrl©¡rimi t©¡rk ets©¡niz, gedib ba©­qa allahlara qulluq ed©¡r©¡k onlara s©¡cd©¡ ets©¡niz,
+\v 20 M©¡n Ysraillil©¡ri onlara verdiyim torpaqdan qovub ataca©£am v©¡ Oz adyma t©¡qdis etdiyim bu m©¡'b©¡di huzurumdan r©¡dd ed©¡c©¡y©¡m; onda Ysrail bar©¡d©¡ butun xalqlar arasynda m©¡s©¡l v©¡ kinay©¡ soyl©¡d©¡c©¡y©¡m.
+\v 21 Yndi uca olan bu m©¡'b©¡din, yanyndan kec©¡n h©¡r k©¡s d©¡h©­©¡t©¡ g©¡l©¡r©¡k dey©¡c©¡k: <N©¡ ucun R©¡bb bu torpa©£y v©¡ bu m©¡'b©¡di bu cur r©¡dd etdi?>
+\v 22 Onlara dey©¡c©¡kl©¡r: <Bu xalq atalaryny Misir torpa©£yndan cyxaran Allahy R©¡bbi t©¡rk etdi v©¡ ba©­qa allahlardan yapy©­dy, onlara s©¡cd©¡ v©¡ qulluq etdil©¡r; buna gor©¡ d©¡ O butun bu b©¡lany onlaryn uz©¡rin©¡ gond©¡rdi>.
+\c 8
+\s Suleymanyn tikinti i©­l©¡ri
+\r (1 Pad. 9:10-28)
+\p
+\v 1 Suleyman R©¡bbin m©¡'b©¡dini v©¡ oz sarayyny iyirmi il©¡ tikib qurtardyqdan sonra
+\v 2 Xiramyn Suleymana verdiyi ©­©¡h©¡rl©¡ri Suleyman yen©¡ tikdi v©¡ Ysrail ovladlary orada yerl©¡©­dirdi.
+\p
+\v 3 Suleyman Xamat-Sovaya getdi v©¡ bu olk©¡ni tutdu.
+\v 4 S©¡hrada Tadmoru v©¡ Xamatda butun anbar ©­©¡h©¡rl©¡rini tikdi.
+\v 5 Yuxary Bet-Xoronu v©¡ A©­a©£y Bet-Xoronu, divarlarla, qapylarla v©¡ surgul©¡rl©¡ olan qalaly ©­©¡h©¡rl©¡r kimi tikdi.
+\v 6 Baalaty, ozunun butun anbar ©­©¡h©¡rl©¡rini, butun doyu©­ arabalarynyn oldu©£u ©­©¡h©¡rl©¡ri, suvaril©¡rin oldu©£u ©­©¡h©¡rl©¡ri, Yerus©¡limd©¡, Livanda v©¡ onun hokmranly©£y altynda olan butun yerl©¡rd©¡ tikm©¡k ist©¡diyi h©¡r ©­eyi tikdi.
+\p
+\v 7 Olk©¡d©¡ Ysraillil©¡rd©¡n olmayan ba©­qa xalqlar --Xetlil©¡r, Emorlular, Perizlil©¡r, Xivlil©¡r v©¡ Yevuslular qalmy©­dy;
+\v 8 cunki Ysrail ovladlary onlaryn atalaryny m©¡hv etm©¡mi©­dil©¡r. Suleyman onlary muk©¡ll©¡fiyy©¡tci etdi v©¡ bu indiy©¡ q©¡d©¡r bel©¡dir.
+\v 9 Ysrail ovladlaryndan is©¡ oz i©­i ucun qul etm©¡di; ancaq onlar Suleymanyn ©¡sk©¡rl©¡ri, ke©­ik r©¡isl©¡ri, doyu©­ arabalarynyn v©¡ suvaril©¡rin ba©­cylary idi.
+\v 10 Pad©­ah Suleymanyn n©¡zar©¡t ed©¡n r©¡isl©¡ri d©¡ Ysraillil©¡rd©¡n idi; xalqa r©¡islik ed©¡n bu adamlar iki yuz ©¡lli n©¡f©¡r idi.
+\p
+\v 11 Suleyman fir'onun qyzyny Davud ©­©¡h©¡rind©¡n onun ucun tikdiyi evin©¡ kocurdu; cunki o dedi: <<Arvadym Ysrailin pad©­ahy Davudun sarayynda ya©­amasyn, ona gor©¡ ki R©¡bbin sandy©£ynyn g©¡ldiyi yerl©¡r muq©¡dd©¡sdir>>.
+\s Suleyman m©¡'b©¡dd©¡ ibad©¡t qaydasyny mu©¡yy©¡n edir
+\p
+\v 12 O vaxt Suleyman eyvanyn onund©¡ duz©¡ltdiyi R©¡bbin qurbangahynda R©¡bb©¡ yandyrma qurbanlary t©¡qdim ed©¡rdi.
+\v 13 ¨­©¡nb©¡ gunl©¡rind©¡ v©¡ T©¡z©¡ ay m©¡rasiml©¡rind©¡, ild©¡ uc d©¡f©¡ bayramlarda -- Mayasyz Cor©¡k bayramynda, H©¡ft©¡l©¡r bayramynda v©¡ Cardaqlar bayramynda Musanyn ©¡mr etdiyi t©¡qdiml©¡r gunund©¡ t©¡qdim ed©¡rdi.
+\p
+\v 14 Atasy Davudun s©¡r©¡ncamyna gor©¡, o, kahinl©¡rin bolm©¡l©¡rini xidm©¡tl©¡rin©¡ gor©¡, h©¡r gunun qaydasy il©¡ kahinl©¡rin yanynda h©¡md v©¡ xidm©¡t etm©¡k ucun Levilil©¡ri v©¡zif©¡l©¡rin©¡ gor©¡ v©¡ h©¡r qapyya qapycylary bolm©¡l©¡rin©¡ gor©¡ t©¡'yin etdi; cunki Allah adamy Davud bel©¡ ©¡mr etmi©­di.
+\v 15 H©¡r i©­ haqqynda v©¡ x©¡zin©¡l©¡r haqqynda pad©­ahyn kahinl©¡r©¡ v©¡ Levilil©¡r©¡ olan ©¡mrind©¡n cyxmadylar.
+\p
+\v 16 R©¡bbin m©¡'b©¡dinin bunovr©¡sinin qoyulmasyndan tikilib qurtarana q©¡d©¡r Suleymanyn h©¡r i©­i hazyrlanmy©­dy. Bel©¡c©¡ R©¡bbin m©¡'b©¡di tikilib qurtardy.
+\s Suleymanyn donanmasy
+\p
+\v 17 Suleyman Edom olk©¡sind©¡, d©¡nizin korf©¡zind©¡ olan Esyon-Gever©¡ v©¡ Elata getdi.
+\v 18 Xiram adamlarynyn vasit©¡sil©¡ ona g©¡mil©¡r v©¡ d©¡niz©¡ b©¡l©¡d adamlar gond©¡rdi. Onlar Suleymanyn adamlary il©¡ birg©¡ Ofir©¡ g©¡ldil©¡r v©¡ oradan dord yuz ©¡lli talant qyzyl goturub pad©­ah Suleymana g©¡tirdil©¡r.
+\c 9
+\s Suleyman v©¡ S©¡ba m©¡l©¡k©¡si
+\r (1 Pad. 13:1-13)
+\p
+\v 1 S©¡ba m©¡l©¡k©¡si Suleymanyn ©­ohr©¡tini e©­idib onu tapmacalarla synama©£a g©¡ldi. O, cox boyuk karvanla -- ©¡triyyat, coxlu qyzyl v©¡ qiym©¡tli da©­larla yukl©¡nmi©­ d©¡v©¡l©¡rl©¡ Yerus©¡lim©¡, Suleymanyn yanyna g©¡ldi v©¡ ur©¡yind©¡ olan h©¡r ©­ey bar©¡d©¡ onunla sohb©¡t etdi.
+\v 2 Suleyman onun butun suallaryna cavab verdi; el©¡ bir gizli ©­ey olmady ki, pad©­ah ona izah etm©¡sin.
+\v 3 S©¡ba m©¡l©¡k©¡si Suleymanyn hikm©¡tini v©¡ onun tikdiyi sarayy,
+\v 4 sufr©¡sind©¡ki yem©¡yi, ©¡yanlarynyn oturu©­unu, qulluqcularynyn xidm©¡tini v©¡ onlaryn geyiml©¡rini, saqil©¡rini v©¡ onlaryn geyiml©¡rini, R©¡bbin m©¡'b©¡dind©¡ g©¡tirdiyi yandyrma qurbanlary gor©¡nd©¡ daha ozunu saxlaya bilm©¡di.
+\v 5 O, pad©­aha dedi: <<S©¡nin i©­l©¡rin v©¡ hikm©¡tin bar©¡d©¡ oz olk©¡md©¡ e©­itdiyim sozl©¡r duz imi©­.
+\v 6 G©¡lib oz gozl©¡riml©¡ gor©¡n©¡ q©¡d©¡r m©¡n bu sozl©¡r©¡ inanmamy©­dym; m©¡n©¡ s©¡nin boyuk hikm©¡tinin yarysy dany©­ylmayyb, s©¡nin ©­ohr©¡tin bar©¡d©¡ e©­itdikl©¡rimd©¡n d©¡ ustuns©¡n.
+\v 7 S©¡nin adamlaryn v©¡ qulluqcularyn n©¡ b©¡xtiyardyrlar ki, h©¡mi©­©¡ onund©¡ durub hikm©¡tini e©­idirl©¡r.
+\v 8 Allahyn R©¡bb©¡ alqy©­ olsun ki, s©¡ni ist©¡yib, Allahyn R©¡bb ucun pad©­ah kimi Ysrail taxtynda oturtdu! Allahyn Ysraili ©¡b©¡di mohk©¡ml©¡ndirm©¡kd©¡n otru ona olan sevgisi namin©¡ ©¡dal©¡t v©¡ salehlikl©¡ hokm etm©¡k ucun s©¡ni onlar uz©¡rin©¡ pad©­ah qoydu>>.
+\v 9 S©¡ba m©¡l©¡k©¡si pad©­aha yuz iyirmi talant qyzyl, coxlu ©¡triyyat v©¡ qiym©¡tli da©­lar ba©£y©­lady. Onun pad©­ah Suleymana verdiyi q©¡d©¡r ©¡triyyat h©¡l©¡ hec vaxt g©¡lm©¡mi©­di.
+\p
+\v 10 Ofird©¡n qyzyl g©¡tir©¡n Xiramyn adamlary il©¡ Suleymanyn adamlary ardyc a©£acy v©¡ qiym©¡tli da©­lar da g©¡tirdil©¡r>>.
+\v 11 Pad©­ah ardyc a©£acyndan R©¡bbin m©¡'b©¡di v©¡ pad©­ah sarayy ucun pill©¡k©¡nl©¡r, musiqicil©¡r ucun lira v©¡ c©¡ng duz©¡ltdi; Y©¡huda diyarynda bu gun©¡ q©¡d©¡r bel©¡si gorunm©¡mi©­di.
+\v 12 S©¡ba m©¡l©¡k©¡sinin pad©­ah Suleymana g©¡tirdikl©¡rind©¡n d©¡ cox pad©­ah arzulady©£y v©¡ ist©¡diyi butun ©­eyl©¡ri ona verdi. O da adamlary il©¡ birg©¡ qayydyb oz olk©¡sin©¡ getdi.
+\s Suleymanyn var-dovl©¡ti
+\r (1 Pad. 10:14-25)
+\p
+\v 13 Bir ild©¡ Suleymana g©¡l©¡n qyzylyn c©¡kisi alty yuz altmy©­ alty talant idi;
+\v 14 alver ed©¡n adamlaryn v©¡ tacirl©¡rin g©¡tirdiyi qyzyl buraya daxil deyildi. Butun ¨¡r©¡b pad©­ahlary v©¡ olk©¡nin valil©¡ri d©¡ Suleymana qyzyl v©¡ gumu©­ g©¡tir©¡rdil©¡r.
+\v 15 Pad©­ah Suleyman doym©¡ qyzyldan iki yuz sip©¡r duz©¡ltdi; bir sip©¡r©¡ alty yuz ©­ekel doym©¡ qyzyl i©­l©¡ndi.
+\v 16 O, doym©¡ qyzyldan uc yuz qalxan da duz©¡ltdi v©¡ bir qalxana uc yuz ©­ekel qyzyl i©­l©¡ndi. Pad©­ah onlary <<Livan me©­©¡si>> adly sarayyna qoydu.
+\p
+\v 17 Pad©­ah fil sumuyund©¡n boyuk taxt duz©¡ltdi v©¡ onu xalis qyzylla ortdu.
+\v 18 Taxtyn alty pill©¡si v©¡ ayaqqoyulan qyzyl k©¡tili var idi, bunlar taxta ba©£ly idi. Oturaca©£yn h©¡r iki t©¡r©¡find©¡ qollar var idi, qollaryn yanynda iki ©­ir t©¡sviri var idy.
+\v 19 Alty pill©¡nin iki t©¡r©¡find©¡ is©¡ on iki ©­ir t©¡sviri var idi. Hec bir pad©­ahlyqda bel©¡ bir ©­ey yox idi.
+\v 20 Pad©­ah Suleymanyn butun icki qablary qyzyldan idi, <<Livan me©­©¡si>> adly sarayynda olan butun ©¡©­yalar da xalis qyzyldan idi. Cunki gumu©­ Suleymanyn dovrund©¡ hec n©¡ sayylyrdy.
+\v 21 Pad©­ahyn g©¡mil©¡ri Xiramyn adamlary il©¡ birg©¡ Tar©­i©­©¡ ged©¡rdil©¡r; uc ild©¡ bir d©¡f©¡ Tar©­i©­ g©¡mil©¡ri qyzyl, gumu©­, fil sumuyu, meymunlar v©¡ ©¡nt©¡rl©¡rl©¡ yukl©¡n©¡r©¡k g©¡lirdi.
+\p
+\v 22 Pad©­ah Suleyman var-dovl©¡td©¡ v©¡ hikm©¡td©¡ yer uzunun butun pad©­ahlaryndan ustun idi.
+\v 23 Butun yer uzunun pad©­ahlary Suleymanyn ur©¡yin©¡ Allahyn qoydu©£u hikm©¡ti e©­itm©¡k ucun onun uzunu gorm©¡k ist©¡yirdil©¡r.
+\v 24 Onun yanyna g©¡l©¡n h©¡r k©¡s h©¡diyy©¡ g©¡tirirdi; bel©¡c©¡ ona h©¡r il qyzyl qablar, gumu©­ qablar, paltarlar, silahlar, ©¡triyyat, atlar v©¡ qatyrlar g©¡tirilirdi.
+\v 25 Suleymanyn dord min axurunda doyu©­ arabalary ucun atlary v©¡ on iki min suvarisi vardy; onlary araba ©­©¡h©¡rl©¡rind©¡ v©¡ Yerus©¡limd©¡, pad©­ahyn yanynda yerl©¡©­dirdi.
+\v 26 O, F©¡rat cayyndan Fili©­tlil©¡rin torpa©£yna v©¡ Misir s©¡rh©¡din©¡ q©¡d©¡r butun pad©­ahlar uz©¡rind©¡ hokmranlyq edirdi.
+\v 27 Pad©­ah Yerus©¡limd©¡ coxlu©£una gor©¡ gumu©­u da©­lara, sidr a©£aclaryny is©¡ yamacly-duz©¡nlikli bolg©¡d©¡ bit©¡n fir'on ©¡nciri a©£aclaryna b©¡rab©¡r etdi.
+\v 28 Suleymanyn atlary Misird©¡n v©¡ Kuved©¡n g©¡tirilirdi.
+\s Suleymanyn olumu
+\r (1 Pad. 11:41-43)
+\p
+\v 29 Suleymanyn qalan i©­l©¡ri, ilk i©­l©¡rind©¡n son i©­l©¡rin©¡ q©¡d©¡r pey©£©¡mb©¡r Natanyn tarix kitabynda v©¡ ¨­ilolu Axiyanyn pey©£©¡mb©¡rliyind©¡ v©¡ gorucu Yddonun Nevat o©£lu Yarovam haqqyndaky v©¡hyl©¡rind©¡ yazylmy©­dyr.
+\v 30 O, Yerus©¡limd©¡ butun Ysrail uz©¡rind©¡ qyrx il pad©­ahlyq etmi©­di.
+\v 31 Suleyman atalary il©¡ uyudu v©¡ atasy Davudun ©­©¡h©¡rind©¡ basdyrdylar. Onun yerin©¡ o©£lu Rexavam pad©­ah oldu.
+\c 10
+\s Ysraillil©¡r Rexavama qar©­y cyxyrlar
+\r (1 Pad. 12:1-20)
+\p
+\v 1 Rexavam ¨­ekem©¡ getdi, cunki butun Ysraillil©¡r onu pad©­ah etm©¡k ucun ¨­ekem©¡ g©¡lmi©­dil©¡r.
+\v 2 Nevat o©£lu Yarovam bunu e©­itdiyi zaman pad©­ah Suleymanyn ©¡lind©¡n qacdy©£y Misird©¡n oraya qayytdy.
+\v 3 Onu ca©£yrtdyrdylar; Yarovam g©¡ldi v©¡ butun Ysraillil©¡rl©¡ birg©¡ Rexavama soyl©¡di:
+\v 4 <<Atan uz©¡rimiz©¡ a©£yr boyunduruq qoydu; s©¡n is©¡ indi atanyn c©¡tin qullu©£unu v©¡ uz©¡rimiz©¡ qoydu©£u a©£yr boyunduru©£u yungull©¡©­dir, biz d©¡ s©¡n©¡ qulluq ed©¡rik>>.
+\v 5 Rexavam onlara dedi: <<Uc gund©¡n sonra yen©¡ m©¡nim yanyma g©¡lin>>. Xalq getdi.
+\p
+\v 6 Pad©­ah Rexavam atasy Suleymanyn sa©£ly©£ynda onun onund©¡ duran a©£saqqallarla m©¡sl©¡h©¡t edib dedi: <<Bu xalqa cavab verm©¡k ucun m©¡n©¡ n©¡ m©¡sl©¡h©¡t verirsiniz?>>
+\v 7 A©£saqqallar ona dedil©¡r: <<¨¡g©¡r s©¡n bu xalqa xeyirxahlyq gost©¡rm©¡kl©¡ onlary razy salyb yax©­y sozl©¡r des©¡n, daim s©¡n©¡ qul olacaqlar>>.
+\v 8 Ancaq o, a©£saqqallaryn verdikl©¡ri m©¡sl©¡h©¡t©¡ m©¡h©¡l qoymady, onunla birg©¡ boyumu©­ v©¡ onun onund©¡ duran cavan adamlarla m©¡sl©¡h©¡tl©¡©­di.
+\v 9 Onlara dedi: <<Siz n©¡ m©¡sl©¡h©¡t verirsiniz? M©¡n©¡ <atanyn uz©¡rimiz©¡ qoydu©£u boyunduru©£u yungull©¡©­dir> dey©¡n bu xalqa n©¡ cavab verim?>
+\v 10 Onunla birg©¡ boyumu©­ cavan adamlar ona dedil©¡r: <<S©¡n©¡ <atan uz©¡rimiz©¡ a©£yr bir boyunduruq qoydu, s©¡n is©¡ onu yungull©¡©­dir> dey©¡n bu xalqa bel©¡ soyl©¡: <M©¡nim kicik barma©£ym atamyn belind©¡n yo©£undur.
+\v 11 Atam sizi a©£yr boyunduruqla yukl©¡mi©­di, m©¡n is©¡ sizin boyunduru©£unuzu daha da artyraca©£am; atam sizi qamcylarla c©¡zalandyryrdy, m©¡n is©¡ sizi ©¡qr©¡bl©¡rl©¡ c©¡zalandyraca©£am> >>.
+\p
+\v 12 <<Uc gun sonra yen©¡ yanyma g©¡lin>> dey©¡ pad©­ahyn soyl©¡diyi kimi, Yarovam butun xalqla birg©¡ uc gun sonra Rexavamyn yanyna g©¡ldi.
+\v 13 Pad©­ah onlara s©¡rt cavab verdi. Pad©­ah Rexavam a©£saqqallaryn m©¡sl©¡h©¡tin©¡ m©¡h©¡l qoymayyb
+\v 14 cavan adamlaryn m©¡sl©¡h©¡tin©¡ gor©¡ xalqa dedi: <<Atam sizi a©£yr boyunduruqla yukl©¡mi©­di, m©¡n is©¡ onu daha da artyraca©£am; atam sizi qamcylarla c©¡zalandyryrdy, m©¡n is©¡ ©¡qr©¡bl©¡rl©¡ c©¡zalandyraca©£am>>.
+\v 15 Pad©­ah xalqa qulaq asmady, cunki bu hadis©¡ Allah t©¡r©¡find©¡n oldu ki, R©¡bb ¨­ilolu Axiya vasit©¡sil©¡ Nevat o©£lu Yarovama soyl©¡diyi sozu yerin©¡ yetirsin.
+\p
+\v 16 Butun Ysraillil©¡r pad©­ahyn onlara qulaq asmady©£yny gordul©¡r. Onda xalq ona cavab verib dedi:
+\q <<Davudla bizim n©¡ i©­imiz var?
+\q Yessenin o©£lunda irsimiz yoxdur!
+\q Ey Ysrailli, h©¡r k©¡s evin©¡!
+\q Ey Davud, indi oz evin©¡ bax!>>
+\m Butun Ysraillil©¡r evl©¡rin©¡ getdil©¡r.
+\v 17 Rexavam yalnyz Y©¡huda ©­©¡h©¡rl©¡rind©¡ ya©­ayan Ysrail ovladlary uz©¡rind©¡ pad©­ahlyq etdi.
+\v 18 Pad©­ah Rexavam muk©¡ll©¡fiyy©¡tcil©¡r uz©¡rind©¡ n©¡zar©¡tci olan Adoniramy gond©¡rdi; Ysrail ovladlary onu da©­qalaq edib oldurdul©¡r. Pad©­ah Rexavam Yerus©¡lim©¡ qacmaq ucun t©¡l©¡sik oz doyu©­ arabasyna mindi.
+\v 19 Bel©¡c©¡ Ysraillil©¡r Davudun sulal©¡sin©¡ qar©­y qalxdylar v©¡ bu indiy©¡ q©¡d©¡r bel©¡dir.
+\c 11
+\s ¨­emayanyn pey©£©¡mb©¡rliyi
+\r (1 Pad. 12:21-24)
+\p
+\v 1 Rexavam Yerus©¡lim©¡ g©¡ldi. O, Ysraillil©¡rl©¡ muharib©¡ edib oz pad©­ahly©£yny qaytarmaq ucun Y©¡huda v©¡ Binyamin evini - yuz s©¡ks©¡n min secm©¡ doyu©­cunu toplady.
+\v 2 Ancaq Allah adamy ¨­emayaya R©¡bbin bu sozu g©¡ldi:
+\v 3 <<Y©¡huda pad©­ahy Suleyman o©£lu Rexavama, Y©¡huda v©¡ Binyamind©¡ olan butun Ysraillil©¡r©¡ soyl©¡ ki,
+\v 4 R©¡bb bel©¡ deyir: <Getm©¡yin v©¡ soyda©­larynyzla muharib©¡ etm©¡yin. H©¡r k©¡s oz evin©¡ qayytsyn, cunki bu i©­ M©¡nim t©¡r©¡fimd©¡n oldu> >>. Onlar R©¡bbin sozun©¡ qulaq asdylar v©¡ Yarovamyn uz©¡rin©¡ getm©¡kd©¡n ©¡l c©¡kdil©¡r.
+\s Rexavam qalalar tikir
+\p
+\v 5 Rexavam Yerus©¡limd©¡ ya©­ady v©¡ Y©¡hudada mudafiy©¡ olunmaq ucun bu ©­©¡h©¡rl©¡ri tikdi.
+\v 6 Bet-Lexem, Etam, Teqoa,
+\v 7 Bet-Sur, Soko, Adullam,
+\v 8 Qat, Mare©­a, Zif,
+\v 9 Adorayim, Laki©­, Azeqa,
+\v 10 Sora, Ayyalon v©¡ Xevron; Y©¡huda v©¡ Binyamin torpa©£ynda olan bu qalaly ©­©¡h©¡rl©¡ri tikdi.
+\v 11 Qalalary mohk©¡ml©¡dib onlara r©¡isl©¡r t©¡'yin etdi v©¡ ©¡rzaq, ya©£, ©­©¡rab ehtiyaty gordu.
+\v 12 H©¡r ©­©¡h©¡r©¡ sip©¡r v©¡ niz©¡l©¡r qoydu, onlary cox mohk©¡ml©¡ndirdi. Bel©¡c©¡ Y©¡huda il©¡ Binyamin torpaqlary onun t©¡r©¡find©¡ qaldylar.
+\p
+\v 13 Butun Ysraild©¡ olan kahinl©¡r v©¡ Levilil©¡r, onlaryn butun mahallaryndan g©¡lib Rexavamyn yanyna toplandylar.
+\v 14 Levilil©¡r otlaqlaryny v©¡ mulkl©¡rini qoyub, Y©¡hudaya v©¡ Yerus©¡lim©¡ g©¡ldil©¡r; cunki Yarovam onlary o©£ullary il©¡ birg©¡ R©¡bb©¡ kahinlik etm©¡kd©¡n k©¡nar etmi©­di.
+\v 15 O, s©¡cd©¡gahlar, t©¡k©¡ butl©¡ri v©¡ duz©¡ltdiyi dana butl©¡ri ucun ozun©¡ kahinl©¡r qoymu©­dur.
+\v 16 Onlaryn ardynca butun Ysrail q©¡bil©¡l©¡rind©¡n olan Ysrailin Allahy R©¡bbi axtarma©£a ur©¡kl©¡rini ba©£layanlar atalarynyn Allahy R©¡bb©¡ qurban etm©¡k ucun Yerus©¡lim©¡ g©¡ldil©¡r.
+\v 17 Y©¡huda pad©­ahly©£yny mohk©¡ml©¡ndirdil©¡r v©¡ uc il Suleymanyn o©£lu Rexavama kom©¡k etdil©¡r; cunki uc il Davudun v©¡ Suleymanyn yolu il©¡ getdil©¡r.
+\s Rexavamyn arvadlary v©¡ u©­aqlary
+\p
+\v 18 Rexavam Maxalaty ozun©¡ arvad aldy. Maxalat Davudun o©£lu Yerimotunla Yessenin o©£lu Eliavyn qyzy Avihayilin qyzy idi.
+\v 19 O, Rexavama o©£ullar -- Yeu©­u, ¨­emaryany, Zahamy do©£du.
+\v 20 Maxalatd©¡n sonra Av©­alomun qyzy Maakany aldy; o, Aviyany, Attayy, Zizany v©¡ ¨­elomiti do©£du.
+\v 21 Rexavam Av©­alomun qyzy Maakany butun arvadlary v©¡ cariy©¡l©¡rind©¡n daha cox sevirdi. O, on s©¡kkiz arvad v©¡ altmy©­ cariy©¡ almy©­dy; iyirmi s©¡kkiz o©£ul v©¡ altmy©­ qyz atasy oldu.
+\v 22 Rexavam Maaka o©£lu Aviyany qarda©­lary arasynda pad©­ah etm©¡k ucun ayyraraq v©¡li©¡hd t©¡'yin etdi.
+\v 23 A©£ylly davranyb butun Y©¡huda v©¡ Binyamin torpa©£ynda h©¡r qalaly ©­©¡h©¡r©¡ o©£ullaryny gond©¡rdi v©¡ onlara bol ©¡rzaq verdi; onlar ucun coxlu arvad aldy.
+\c 12
+\s Sisaqyn Y©¡hudaya hucumu
+\r (1 Pad. 4:25-28)
+\p
+\v 1 Pad©­ahly©£y mohk©¡ml©¡nib ozu quvv©¡tl©¡ndikd©¡ Rexavam, onunla b©¡rab©¡r butun Ysraillil©¡r R©¡bbin qanunundan uz dond©¡rdil©¡r.
+\v 2 Pad©­ah Rexavamyn be©­inci ilind©¡ R©¡bb©¡ qar©­y v©¡fasyzlyq etdikl©¡rin©¡ gor©¡ Misir pad©­ahy Sisaq min iki yuz doyu©­ arabasy v©¡ altmy©­ min suvari il©¡ Yerus©¡lim©¡ hucum etdi.
+\v 3 Onunla b©¡rab©¡r Misird©¡n g©¡l©¡n xalqyn, Luvlularyn, Suklularyn v©¡ Ku©­lularyn sayy-hesaby bilinmirdi.
+\v 4 O, Y©¡hudanyn qalaly ©­©¡h©¡rl©¡rini aldy v©¡ Yerus©¡lim©¡ yaxynla©­dy.
+\p
+\v 5 Pey©£©¡mb©¡r ¨­emaya Rexavamyn v©¡ Sisaqdan otru Yerus©¡lim©¡ toplanan Y©¡huda r©¡isl©¡rinin yanyna g©¡lib onlara dedi: <<R©¡bb bel©¡ deyir: <Siz m©¡ni t©¡rk etdiniz, buna gor©¡ d©¡ m©¡n sizi Sisaqa tslim etdim> >>.
+\v 6 Ysrail r©¡isl©¡ri il©¡ pad©­ah ozl©¡rini alcaltdylar v©¡ <<R©¡bb adildir>> dedil©¡r.
+\v 7 R©¡bb onlaryn alcaldy©£yny gor©¡nd©¡ ¨­emayaya R©¡bbin bu sozu g©¡ldi: <<Ozl©¡rini alcaltdyqlary ucun onlary m©¡hv etm©¡y©¡c©¡y©¡m, onlara bir az qurtulu©­ ver©¡c©¡y©¡m, Sisaqyn ©¡li il©¡ q©¡z©¡bim Yerus©¡limin uz©¡rin©¡ tokulm©¡y©¡c©¡kdir.
+\v 8 Amma M©¡n©¡ qulluq etm©¡kl©¡ dunya pad©­ahlyqlaryna qulluq etm©¡yin f©¡rqini ba©­a du©­sunl©¡r dey©¡, onun qullary olacaqlar.
+\p
+\v 9 Misir pad©­ahy Sisaq Yerus©¡lim©¡ hucum etdi v©¡ R©¡bbin m©¡'b©¡dinin v©¡ pad©­ah sarayynyn x©¡zin©¡l©¡rini goturdu. H©¡r ©­eyi aldy, Suleymanyn duz©¡ltdiyi qyzyl qalxanlary da goturdu.
+\v 10 Pad©­ah Rexavam onlaryn yerin©¡ tunc qalxanlar duz©¡ltdi v©¡ bunlary pad©­ah sarayynyn qapysyny qoruyan ke©­ikci r©¡isl©¡rinin ©¡lin©¡ verdi.
+\v 11 H©¡r d©¡f©¡ pad©­ah R©¡bbin m©¡'b©¡din©¡ g©¡l©¡nd©¡ ke©­ikcil©¡r onlary da©­yyyr v©¡ sonra ke©­ikcil©¡rin ota©£yna geri g©¡tirirdil©¡r.
+\v 12 Ozunu alcaltdyqda onu busbutun m©¡hv etm©¡m©¡k ucun R©¡bbin q©¡z©¡bi onun uz©¡rind©¡n dondu. Cunki Y©¡hudada yax©­y i©­l©¡r d©¡ var idi.
+\s Rexavamyn pad©­ahly©£ynyn sonu
+\p
+\v 13 Pad©­ah Rexavam Yerus©¡limd©¡ ozunu mohk©¡ml©¡ndir©¡r©¡k pad©­ahlyq etdi. Rexavam pad©­ah olan vaxt qyrx bir ya©­ynda idi. O, R©¡bbin Oz adyny qoymaq ucun Ysrailin butun q©¡bil©¡l©¡rind©¡n secdiyi ©­©¡h©¡rd©¡ -- Yerus©¡limd©¡ on yeddi il pad©­ahlyq etdi; anasynyn ady Ammonlu Naama idi.
+\v 14 O, pis olan i©­l©¡r etdi, cunki R©¡bbi axtarma©£y ur©¡k ba©£lamady.
+\p
+\v 15 Rexavamyn etdiyi i©­l©¡r, ilk i©­l©¡rind©¡n son i©­l©¡rin©¡ q©¡d©¡r, pey©£©¡mb©¡r ¨­emayanyn v©¡ gorucu Yddonun tarix kitablarynda n©¡sil ©­©¡c©¡r©¡sin©¡ gor©¡ yazylmy©­dyr. Rexavamla Yarovam arasynda h©¡mi©­©¡ muharib©¡ gedirdi.
+\v 16 Rexavam atalary il©¡ uyudu v©¡ Davud ©­©¡h©¡rind©¡ basdyryldy; yerin©¡ o©£lu Aviya pad©­ah oldu.
+\c 13
+\s Y©¡huda pad©­ahy Aviya
+\r (1 Pad. 15:1-18)
+\p
+\v 1 Yarovamyn pad©­ahly©£ynyn on s©¡kkizinci ilind©¡ Aviya Y©¡huda uz©¡rind©¡ pad©­ah oldu.
+\v 2 O, Yerus©¡limd©¡ uc il pad©­ahlyq etdi. Anasynyn ady Givealy Urielin qyzy Maaka idi. Aviya il©¡ Yarovamyn arasynda muharib©¡ gedirdi
+\v 3 Aviya dord yuz min secm©¡ igid doyu©­cud©¡n ibar©¡t olan bir ordu il©¡ h©¡rb©¡ giri©­di. Yarovam is©¡ s©¡kkiz yuz min secm©¡ igid doyu©­cunu ona qar©­y doyu©­ ucun duzdu.
+\p
+\v 4 Aviya Efrayimin da©£lyq bolg©¡sind©¡ olan Semarayim da©£yna qalxyb dedi: <<Ey Yarovam v©¡ butun Ysraillil©¡r, m©¡ni dinl©¡yin!
+\v 5 Bilmirsiniz ki Ysrailin Allahy R©¡bb, Ysrail uz©¡rind©¡ pad©­ahly©£y ©¡b©¡di olaraq Davuda v©¡ onun o©£ullaryna vermi©­dir? Bunu duzla ©¡hd etmi©­dir.
+\v 6 Ancaq Davudun o©£lu Suleymanyn qulu Nevat o©£lu Yarovam qalxyb a©£asyna qar©­y usyan etdi.
+\v 7 Onun ©¡trafyna bo©­ v©¡ yaramaz adamlar yy©£ylyb, Suleyman o©£lu Rexavama qar©­y cyxdylar. Rexavam g©¡nc v©¡ z©¡if irad©¡li oldu©£u ucun onlara qar©­y dura bilm©¡di.
+\v 8 Yndi siz Davud o©£ullarynyn ©¡lind©¡ olan R©¡bbin pad©­ahly©£yna qar©­y durma©£y du©­unursunuz v©¡ siz boyuk bir kutl©¡siniz, Yarovamyn allahlar dey©¡, siz©¡ duz©¡ltdiyi qyzyl danalar da aranyzdadyr.
+\v 9 Amma R©¡bbin Harun n©¡slind©¡n olan kahinl©¡rini v©¡ Levilil©¡ri qovmadynyzmy? Ba©­qa olk©¡l©¡rin xalqlarynyn qaydasyna gor©¡ ozunuz©¡ kahinl©¡r qoymadynyzmy? Bu©£a v©¡ yeddi qocla t©¡qdis olunmaq ucun g©¡l©¡n h©¡r k©¡s yalancy allahlaryn kahini ola bil©¡r.
+\v 10 Amma R©¡bb Allahymyz oldu©£una gor©¡ biz onu t©¡rk etm©¡mi©­ik v©¡ bizd©¡ R©¡bbin xidm©¡tind©¡, Harun n©¡slind©¡n olan kahinl©¡r v©¡ onlara kom©¡k ed©¡n Levilil©¡r vardy.
+\v 11 H©¡r s©¡h©¡r-ax©­am R©¡bb©¡ yandyrma qurbanlary v©¡ xo©­ ©¡tirli buxur yandyrarlar, v©¡ t©¡miz masa uz©¡rind©¡ cor©¡k t©¡qdimi ver©¡rl©¡r v©¡ h©¡r ax©­am qyzyl cyraqdanda cyraqlary yandyrarlar; cunki biz Allahymyz R©¡bbin qoydu©£u qaydalara ©¡m©¡l edirik siz is©¡ onu t©¡rk etdiniz.
+\v 12 Budur, Allah biziml©¡dir, ba©­ymyzyn ustund©¡dir. Onun kahinl©¡ri d©¡ biziml©¡dir; siz©¡ qar©­y calmaq ucun ©¡ll©¡rind©¡ yuks©¡k s©¡s ver©¡n k©¡r©¡naylar var. Ey Ysrail ovladlary, atalarynyzyn Allahy R©¡bb©¡ qar©­y muharib©¡ etm©¡yin, cunki i©­iniz yax©­y getm©¡z>>.
+\p
+\v 13 Yarovam onlaryn arxasyndan pusqu qurmaq ucun d©¡st©¡ gond©¡rmi©­di. Onun ozu Y©¡hudalylardan qabaqda idi. Pusqu is©¡ onlaryn arxasynda idi.
+\v 14 Y©¡hudalylar geriy©¡ baxdyqda gordul©¡r ki, onlara ond©¡n v©¡ arxadan hucum olunacaq. Onlar R©¡bb©¡ f©¡ryad etdil©¡r v©¡ kahinl©¡r k©¡r©¡naylary yuks©¡k s©¡sl©¡ caldylar.
+\v 15 Y©¡hudalylar n©¡r©¡ c©¡kdil©¡r v©¡ onlar n©¡r©¡ c©¡k©¡nd©¡ Allah Yarovamy v©¡ butun Ysraillil©¡ri Aviyanyn v©¡ Y©¡hudanyn onund©¡ qyrdy.
+\v 16 Ysrail ovladlary Y©¡hudalylaryn onund©¡n qacdylar v©¡ Allah onlary bunlara t©¡slim etdi.
+\v 17 Aviya il©¡ xalqy onlary boyuk t©¡l©¡fata u©£ratdylar: Ysraillil©¡rd©¡n be©­ yuz min secm©¡ adam h©¡lak oldu.
+\v 18 Bel©¡c©¡ o vaxt Ysrail ovladlary sakitl©¡©­dil©¡r, Y©¡hudalylar is©¡ atalarynyn Allahy R©¡bb©¡ guv©¡ndikl©¡ri ucun ustun g©¡ldil©¡r.
+\v 19 Aviya Yarovamy t©¡'qib etdi v©¡ ondan ©­©¡h©¡rl©¡ri -- Bet-Eli v©¡ q©¡s©¡b©¡l©¡rini, Y©¡©­anany v©¡ q©¡s©¡b©¡l©¡rini, Efronu v©¡ q©¡s©¡b©¡l©¡rini aldy.
+\v 20 Aviyanyn dovrund©¡ Yarovam bir daha guclu olmady; R©¡bb onu vurdu v©¡ o oldu.
+\v 21 Ancaq Aviya daha da gucl©¡ndi. O, on dord arvad aldy, iyirmi iki o©£ul v©¡ on alty qyz atasy oldu.
+\v 22 Aviyanyn qalan i©­l©¡ri, ©¡m©¡ll©¡ri v©¡ sozl©¡ri pey©£©¡mb©¡r Yddonun t©¡'limind©¡ yazylmy©­dyr.
+\b
+\c 14
+\p
+\v 1 Aviya atalary il©¡ uyudu v©¡ onu Davud ©­©¡h©¡rind©¡ basdyrdylar. Yerin©¡ o©£lu Asa pad©­ah oldu. Onun dovrund©¡ olk©¡ on il rahat ya©­ady.
+\s Y©¡huda pad©­ahy Asa
+\p
+\v 2 Asa Allahy R©¡bbin gozund©¡ yax©­y v©¡ do©£ru olan i©­l©¡r etdi.
+\v 3 Ozg©¡ allahlaryn qurbangahlaryny v©¡ s©¡cd©¡gahlary aradan qaldyrdy v©¡ sutunlary qyrdy, A©­era butl©¡rini k©¡sdi.
+\p
+\v 4 Asa atalarynyn Allahy R©¡bbi axtarma©£y v©¡ qanunla ©¡mrl©¡rin©¡ ©¡m©¡l etm©¡yi Y©¡hudaya soyl©¡di.
+\v 5 Y©¡hudanyn butun ©­©¡h©¡rl©¡rind©¡n s©¡cd©¡gahlary v©¡ buxur qurbangahlaryny aradan qaldyrdy. Onun dovrund©¡ olk©¡ rahat ya©­ady.
+\v 6 O, Y©¡hudada qalaly ©­©¡h©¡rl©¡r tikdi, cunki o ill©¡rd©¡ olk©¡d©¡ ©¡min-amanlyq idi v©¡ orada muharib©¡ yox idi. R©¡bb ona dinclik vermi©­di.
+\v 7 Asa Y©¡hudalylara dedi: <<Bu ©­©¡h©¡rl©¡ri tik©¡k v©¡ ©¡trafynda divarlar v©¡ qull©¡l©¡r, qapylar v©¡ surgul©¡r duz©¡ld©¡k. Olk©¡ h©¡l©¡ bizimdir, cunki biz Allahymyz R©¡bbi axtardyq; Onu axtardy©£ymyza gor©¡ Allah biz©¡ h©¡r t©¡r©¡fd©¡n dinclik verdi>>. Onlar bel©¡c©¡ u©£urla tikdil©¡r.
+\s Asanyn Zerah uz©¡rind©¡ q©¡l©¡b©¡si
+\p
+\v 8 Asanyn ordusu Y©¡hudadan sip©¡r v©¡ niz©¡ da©­yyan uc yuz min n©¡f©¡r v©¡ Binyamin n©¡slind©¡n qalxan da©­yyan v©¡ yay c©¡k©¡n iki yuz s©¡ks©¡n min n©¡f©¡rd©¡n ibar©¡t idi; onlaryn hamysy igid doyu©­cul©¡r idi.
+\p
+\v 9 Bunlara qar©­y Ku©­lu Zerah milyon ©¡sg©¡rl©¡ v©¡ uc yuz doyu©­ arabasy il©¡ Mare©­aya hucum etdi.
+\v 10 Asa onun uz©¡rin©¡ getdi v©¡ Mare©­ada Sefata d©¡r©¡sind©¡ doyu©­ ucun duzuldul©¡r.
+\v 11 Asa Allahy R©¡bbi ca©£yryb dedi: <<Ya R©¡bb, guclul©¡r arasynda gucsuz©¡m, yardym ed©¡c©¡k S©¡nd©¡n ba©­qasy yoxdur. Ya R©¡bb Allahymyz, biz©¡ yardym et, cunki S©¡n bizim daya©£ymyzsan v©¡ S©¡nin isminl©¡ bu qo©­unun ustun©¡ g©¡lmi©­ik. Ya R©¡bb, Allahymyz S©¡ns©¡n; qoy insan S©¡n©¡ ustun g©¡lm©¡sin>>.
+\v 12 Asanyn v©¡ Y©¡hudalylaryn onund©¡ R©¡bb Ku©­lulary qyrdy v©¡ Ku©­lular qacdylar.
+\v 13 Asa v©¡ onunla birg©¡ olan xalq onlary Gerara q©¡d©¡r t©¡'qib etdi v©¡ Ku©­lulardan o q©¡d©¡r ol©¡n oldu ki, hec k©¡s salamat qalmady; cunki R©¡bbin v©¡ onun ordusunun onund©¡ m©¡hv olmu©­dular. Y©¡hudalylar coxlu q©¡nim©¡t ©¡l©¡ kecirdil©¡r.
+\v 14 G©¡rar ©¡trafyndaky butun ©­©¡h©¡rl©¡ri da©£ytdylar, cunki onlaryn canyna R©¡bbin qorxusu du©­mu©­du. Butun ©­©¡h©¡rl©¡ri qar©¡t etdil©¡r, orada coxlu q©¡nim©¡t vardy.
+\v 15 Coban cadyrlaryny da da©£ytdylar, coxlu qoyun-keci v©¡ d©¡v©¡ apardylar. Sonra Yerus©¡lim©¡ qayytdylar.
+\c 15
+\s Azaryanyn pey©£©¡mb©¡rliyi
+\p
+\v 1 Oded o©£lu Azaryanyn uz©¡rin©¡ Allahyn Ruhu g©¡ldi.
+\v 2 O, Asanyn qar©­ysyna cyxyb ona dedi: <<Ey Asa, butun Y©¡hudalylar v©¡ Binyaminlil©¡r, m©¡ni dinl©¡yin! Siz R©¡bb il©¡ b©¡rab©¡r olark©¡n, O da sizinl©¡dir. ¨¡g©¡r siz Onu axtarsanyz, O da Ozunu siz©¡ gost©¡r©¡r; ancaq siz Onu t©¡rk ets©¡niz, O da sizi t©¡rk ed©¡r.
+\v 3 Uzun zamandan b©¡ri Ysraild©¡ h©¡qiqi Allah yoxdur, Onun oyr©¡d©¡n kahini v©¡ Tovraty yoxdur.
+\v 4 Ancaq a©£yr gunl©¡rind©¡ Ysrailin Allahy R©¡bb©¡ qayydyb Onu axtaranda O Ozunu onlara gost©¡rdi.
+\v 5 O vaxtlar gir©¡n v©¡ cyxan sa©£ qalmazdy. Cunki butun olk©¡l©¡rin ©¡halisi boyuk h©¡y©¡cana du©­mu©­du.
+\v 6 Mill©¡t mill©¡t©¡ qar©­y, ©­©¡h©¡r ©­©¡h©¡r©¡ qar©­y vuru©­urdu. Cunki Allah onlary h©¡r cur b©¡la il©¡ ca©­qynly©£a salmy©­dy.
+\v 7 Ancaq siz c©¡sar©¡tli olun v©¡ ©¡ll©¡riniz gucd©¡n du©­m©¡sin, cunki i©­iniz ucun mukafat vardyr>>.
+\p
+\v 8 Asa bu sozl©¡ri v©¡ pey©£©¡mb©¡r Odedin pey©£©¡mb©¡rliyini e©­itdikd©¡ c©¡sar©¡t©¡ g©¡lib butun Y©¡huda v©¡ Binyamin torpa©£yndan v©¡ Efrayimin da©£lyq bolg©¡sind©¡ olan aldy©£y ©­©¡h©¡rl©¡rd©¡ iyr©¡nc butl©¡ri goturub atdy v©¡ R©¡bbin eyvany onund©¡ olan R©¡bbin qurbangahyny t©¡'mir etdi.
+\v 9 Butun Y©¡hudalylary v©¡ Binyaminlil©¡ri, onlaryn arasynda ya©­ayan Efrayimlil©¡ri, Mena©­©­elil©¡ri v©¡ ¨­imeonlulary bir yer©¡ yy©£dy; Allahy R©¡bbin onunla birg©¡ oldu©£unu gordukd©¡ coxlu Ysrailli onun t©¡r©¡fin©¡ kecmi©­di.
+\v 10 Asanyn pad©­ahly©£ynyn on be©­inci ilinin ucuncu ayynda onlar Yerus©¡lim©¡ toplandylar.
+\v 11 O gun g©¡tirdikl©¡ri q©¡nim©¡td©¡n yeddi yuz ba©­ mal-qara v©¡ yeddi min ba©­ qoyun-keci R©¡bb©¡ qurban etdil©¡r.
+\v 12 Atalarynyn Allahy R©¡bbi butun ur©¡kl©¡ri il©¡ v©¡ butun canlary il©¡ axtarmaq ucun ©¡hd etdil©¡r;
+\v 13 ist©¡r kicik, ya boyuk, ist©¡rs©¡ d©¡ ki©­i, ya qadyn olsun, Ysrailin Allahy R©¡bbi axtarmayan h©¡r k©¡s oldurulm©¡li idi.
+\v 14 Borular v©¡ ©­eypurlar calaraq, ba©£yrty v©¡ yuks©¡k s©¡sl©¡ R©¡bb©¡ and icdil©¡r.
+\v 15 Bu anda gor©¡ butun Y©¡hudalylar sevindil©¡r; cunki butun ur©¡kl©¡ri il©¡ and icmi©­dil©¡r v©¡ butun s©¡'yl©¡ri il©¡ Onu axtarmy©­dylar v©¡ O da onlara Ozunu gost©¡rmi©­di. R©¡bb onlara h©¡r t©¡r©¡fd©¡n dinclik vermi©­di.
+\p
+\v 16 Pad©­ah Asa n©¡n©¡si Maakany m©¡l©¡k©¡likd©¡n m©¡hrum etdi, cunki o, A©­era ucun iyr©¡nc bir but duz©¡ltmi©­di. Asa onun butunu k©¡sdi v©¡ toz edib Qidron vadisind©¡ yandyrdy.
+\v 17 Ancaq Ysraild©¡ s©¡cd©¡gahlar aradan qaldyrylmady. Lakin Asanyn ur©¡yi butun omru boyu R©¡bb©¡ sadiq idi.
+\v 18 O, atasynyn v©¡ ozunun t©¡qdis etdiyi ©­eyl©¡ri -- qyzyly, gumu©­u v©¡ qablary Allahyn m©¡'b©¡din©¡ g©¡tirdi.
+\v 19 Asanyn pad©­ahly©£ynyn otuz be©­inci ilin©¡ q©¡d©¡r muharib©¡ olmady.
+\c 16
+\s Asa il©¡ Ysrail pad©­ahy Baa©­anyn muharib©¡si
+\r (1 Pad. 15:17-22)
+\p
+\v 1 Asanyn pad©­ahly©£ynyn otuz altyncy ilind©¡ Ysrail pad©­ahy Baa©­a Y©¡hudaya hucum etdi v©¡ Y©¡huda pad©­ahy Asanyn yanyna g©¡lib-getm©¡k ist©¡y©¡nl©¡ri buraxmamaq ucun Rama ©­©¡h©¡rini tikdi.
+\v 2 Asa R©¡bbin m©¡'b©¡dinin v©¡ pad©­ah sarayynyn x©¡zin©¡l©¡rind©¡n qyzyl-gumu©­u goturdu v©¡ onlary D©¡m©¡©­qd©¡ ya©­ayan Aram pad©­ahy Ben-Hadada bu x©¡b©¡rl©¡ gond©¡rdi:
+\v 3 <<S©¡nin atanla m©¡nim atam arasynda sazi©­ var idi, qoy bizim aramyzda da sazi©­ olsun. S©¡n©¡ qyzyl-gumu©­ gond©¡rdim; get Ysrail pad©­ahy Baa©­a il©¡ olan sazi©­ini poz ki, torpa©£ymdan geri c©¡kilsin>>.
+\v 4 Ben-Hadad pad©­ah Asaya qulaq asdy v©¡ qo©­un ba©­cylaryny Ysrail ©­©¡h©¡rl©¡rinin ustun©¡ gond©¡rdi. Onun qo©­unlary Yyona, Dana, Avel-Mayim©¡ v©¡ Naftalinin butun anbar ©­©¡h©¡rl©¡rin©¡ z©¡rb©¡ vurdular.
+\v 5 Baa©­a bunu e©­itdikd©¡ Ramany tikm©¡yi dayandyrdy v©¡ i©­ini buraxdy.
+\v 6 Pad©­ah Asa butun Y©¡hudalylary yanyna yy©£dy; onlar Ramada Baa©­anyn tikm©¡kd©¡ oldu©£u yerl©¡rin da©­laryny v©¡ dir©¡kl©¡rini da©­ydylar. Bunlarla Gevany v©¡ Mispany tikdi.
+\p
+\v 7 O vaxt gorucu Xanani Y©¡huda pad©­ahy Asanyn yanyna g©¡lib ona dedi: <<Madam ki Allahyn R©¡bb©¡ deyil, Aram pad©­ahyna guv©¡ndin, buna gor©¡ d©¡ Aram pad©­ahynyn ordusu s©¡nin ©¡lind©¡n qacyb qurtardy.
+\v 8 Ku©­lular v©¡ Luvlular coxlu suvari v©¡ doyu©­ arabalary il©¡ cox boyuk bir ordu deyildimi? R©¡bb©¡ guv©¡ndiyin ucun onlary s©¡n©¡ t©¡slim etdi.
+\v 9 Cunki R©¡bbin gozl©¡ri yer uzunu seyr edir ki, ur©¡yi butunlukl©¡ Onunla olanlary quvv©¡tl©¡ndirsin. A©£ylsyzlyq etdin. Yndid©¡n s©¡n©¡ muharib©¡ olacaq>>.
+\v 10 Asa gorucuy©¡ q©¡z©¡bl©¡ndi v©¡ onu i©­g©¡nc©¡ zindanyna atdy, cunki bunun ucun ona hidd©¡tl©¡nmi©­di. O vaxt Asa xalqdan b©¡'zil©¡rin©¡ zulm etdi.
+\s Asanyn pad©­ahly©£ynyn sonu
+\r (1 Pad. 15:23-24)
+\p
+\v 11 Asanyn i©­l©¡ri, ilk i©­l©¡rind©¡n son i©­l©¡rin©¡ q©¡d©¡r Y©¡huda v©¡ Ysrail pad©­ahlarynyn kitabynda yazylmy©­dyr.
+\v 12 Pad©­ahly©£ynyn otuz doqquzuncu ilind©¡ Asa ayaqlaryndan x©¡st©¡l©¡ndi; x©¡st©¡liyi get-ged©¡ a©£yrla©­dy. H©¡m d©¡ x©¡st©¡ olduqda R©¡bbi deyil, ancaq h©¡kiml©¡ri axtardy.
+\v 13 Asa pad©­ahly©£ynyn qyrx birinci ilind©¡ olub atalary il©¡ uyudu.
+\v 14 Onu Davud ©­©¡h©¡rind©¡ ozu ucun qazdy©£y q©¡bird©¡ basdyrdylar v©¡ onu goz©¡l ©¡dviyyat v©¡ h©¡r cur qaty©­my©­ ©¡triyyatla dolu yata©£a qoydular. Onun xatirin©¡ boyuk bir tonqal yandyrdylar.
+\c 17
+\s Y©¡huda pad©­ahy Yeho©­afat
+\p
+\v 1 Onun yerin©¡ o©£lu Yeho©­afat pad©­ah oldu v©¡ Ysrail©¡ qar©­y ozunu mohk©¡ml©¡ndirdi.
+\v 2 Y©¡hudanyn h©¡r qalaly ©­©¡h©¡rin©¡ qo©­un qoydu v©¡ Y©¡huda torpa©£yna v©¡ atasy Asanyn aldy©£y Efrayim ©­©¡h©¡rl©¡rin©¡ h©¡rbi d©¡st©¡l©¡r yerl©¡©­dirdi.
+\v 3 R©¡bb Yeho©­afatla idi, cunki atasy Davudun ilk yollary il©¡ getdi v©¡ Baal butl©¡rini deyil,
+\v 4 yalnyz atasynyn Allahyny axtardy v©¡ Ysraillil©¡rin etdiyi i©­l©¡r©¡ gor©¡ deyil, Allahyn ©¡mrl©¡ri il©¡ getdi.
+\v 5 R©¡bb pad©­ahly©£y onun ©¡lind©¡ mohk©¡ml©¡ndirdi v©¡ butun Y©¡hudalylar Yeho©­afata x©¡rac g©¡tirdil©¡r; onun bol s©¡rv©¡ti v©¡ ©­©¡r©¡fi vardy.
+\v 6 R©¡bbin yollarynda c©¡sar©¡tl©¡ndi; ust©¡lik s©¡cd©¡gahlary v©¡ A©­era butl©¡rini Y©¡hudadan goturdu.
+\p
+\v 7 Pad©­ahly©£ynyn ucuncu ilind©¡ Y©¡huda ©­©¡h©¡rl©¡rind©¡ xalqa t©¡'lim versinl©¡r dey©¡ bunlary gond©¡rdi: r©¡isl©¡ri olan Ben-Xayil, Avdiya, Z©¡k©¡riyy©¡, Natanel v©¡ Mikeya;
+\v 8 onlarla b©¡rab©¡r Levilil©¡r: ¨­emaya, Netanya, Zevadya, Asahel, ¨­emiramot, Yonatan, Adoniya, Toviya, Tov-Adoniya v©¡ onlarla birg©¡ kahinl©¡r: Eli©­ama v©¡ Yehoram.
+\v 9 Onlar Y©¡hudada xalqa t©¡'lim verdil©¡r; yanlarynda R©¡bbin Qanun kitaby olmaqla Y©¡hudanyn butun ©­©¡h©¡rl©¡rini dola©­dylar v©¡ xalqy oyr©¡tdil©¡r.
+\p
+\v 10 Y©¡huda ©¡trafynda olan butun olk©¡l©¡rin pad©­ahlyqlary uz©¡rin©¡ R©¡bbin qorxusu du©­du v©¡ Yeho©­afata qar©­y muharib©¡ etm©¡dil©¡r.
+\v 11 Fili©­tlil©¡rd©¡n b©¡'zil©¡ri Yeho©­afata h©¡diyy©¡ v©¡ x©¡rac olaraq gumu©­ g©¡tirdil©¡r. ¨¡r©¡bl©¡r d©¡ ona qoyun-keci -- yeddi min yeddi yuz qoc v©¡ yeddi min yeddi yuz t©¡k©¡ g©¡tirdil©¡r.
+\v 12 Yeho©­afat get-ged©¡ ©¡z©¡m©¡t qazandy. Y©¡hudada qalalar v©¡ anbar ©­©¡h©¡rl©¡ri tikdi.
+\v 13 Y©¡huda ©­©¡h©¡rl©¡rind©¡ coxlu ehtiyatlary vardy. Yerus©¡limd©¡ igid doyu©­cul©¡r olan ©¡sg©¡rl©¡ri vardy.
+\v 14 N©¡sill©¡rin©¡ gor©¡ onlaryn siyahysy bu idi: Y©¡hudadan minba©­ylar: ba©­cy Adna v©¡ onunla b©¡rab©¡r uc yuz min igid doyu©­cu,
+\v 15 Onun yanynda ba©­cy Yehoxanan v©¡ onunla birg©¡ iki yuz s©¡ks©¡n min n©¡f©¡r;
+\v 16 onun yanynda konullu olaraq R©¡bbin i©­ini boynuna gotur©¡n Zikri o©£lu Amasya v©¡ onunla birg©¡ iki yuz min igid doyu©­cu;
+\v 17 Binyamind©¡n igid bir doyu©­cu olan Elyada v©¡ onunla b©¡rab©¡r yay v©¡ qalxanla silahlanmy©­ iki yuz min n©¡f©¡r,
+\v 18 onun yanynda Yehozavad v©¡ onunla doyu©­©¡ hazyr olan yuz s©¡ks©¡n min n©¡f©¡r;
+\v 19 bunlar pad©­ahyn butun Y©¡hudadaky qalaly ©­©¡h©¡rl©¡r©¡ qoydu©£u doyu©­cul©¡rd©¡n ©¡lav©¡ ona xidm©¡t ed©¡nl©¡r idi.
+\c 18
+\s Yeho©­afat, Axav v©¡ pey©£©¡mb©¡r Mikeya
+\r (1 Pad. 22:1-28)
+\p
+\v 1 Yeho©­afatyn bol s©¡rv©¡ti v©¡ ©­©¡r©¡fi vardy. O, Axavla qohum v©¡ mutt©¡fiq oldu.
+\v 2 Bir nec©¡ il sonra Samariyaya Axavyn yanyna g©¡ldi. Axav onun ucun v©¡ onunla b©¡rab©¡r olan xalq ucun coxlu qoyun-keci v©¡ mal-qara k©¡sdi v©¡ onu Ramot-Gileada qalxma©£a t©¡hrik etdi.
+\v 3 Ysrail pad©­ahy Axav Y©¡huda pad©­ahy Yeho©­afata dedi: <<S©¡n m©¡niml©¡ birg©¡ Ramot-Gileada gedirs©¡nmi?>> Yeho©­afat ona dedi: <<M©¡ni ozun kimi, xalqymy xalqyn kimi hesab el©¡; s©¡ninl©¡ b©¡rab©¡r vuru©­aryq>>.
+\p
+\v 4 Yeho©­afat yen©¡ Ysrail pad©­ahyna dedi: <<¨¡vv©¡lc©¡ gor©¡k R©¡bbin sozu n©¡dir?>>
+\v 5 Ysrail pad©­ahy dord yuz pey©£©¡mb©¡ri toplady v©¡ onlara dedi: <<Vuru©­maq ucun Ramot-Gileada gedim, ya getm©¡yim?>> Onlar dedil©¡r: <<Get, Allah onu pad©­ahyn ©¡lin©¡ ver©¡c©¡k>>.
+\v 6 Yeho©­afat dedi: <<Burada olanlardan ba©­qa, R©¡bbin bir pey©£©¡mb©¡ri yoxdur ki, ondan soru©­aq?>>
+\v 7 Ysrail pad©­ahy Yeho©­afata dedi: <<R©¡bd©¡n soru©­maq ucun bir n©¡f©¡r d©¡ var: Ymla o©£lu Mikeya. Ancaq m©¡nim ondan z©¡hl©¡m gedir, cunki h©¡mi©­©¡ yax©­yly©£yma deyil, pisliyim©¡ pey©£©¡mb©¡rlik edir>>. Yeho©­afat dedi: <<Qoy pad©­ah bel©¡ soyl©¡m©¡sin>>.
+\v 8 Ysrail pad©­ahy bir saray xidm©¡tcisini ca©£yryb dedi: <<Tez Ymla o©£lu Mikeyany buraya g©¡tir>>.
+\v 9 Ysrail pad©­ahy v©¡ Y©¡huda pad©­ahy Yeho©­afat Samariya darvazalarynyn gir©¡c©¡yind©¡ki meydanda ©­ahlyq libasy geyinib oturmu©­dular. H©¡r biri oz taxtynda oturmu©­du v©¡ butun pey©£©¡mb©¡rl©¡r onlaryn onund©¡ pey©£©¡mb©¡rlik edirdil©¡r.
+\v 10 Kenaana o©£lu Sidqiya ozun©¡ d©¡mir buynuzlar duz©¡ldib dedi: <<R©¡bb bel©¡ deyir: <Aramlylary qyryb qurtarana q©¡d©¡r onlary bel©¡c©¡ buynuzlayacaqsan> >>.
+\v 11 Butun pey©£©¡mb©¡rl©¡r d©¡ pey©£©¡mb©¡rlik ed©¡r©¡k deyirdil©¡r: <<Ramot-Gileada get, qalib g©¡l©¡c©¡ks©¡n; cunki R©¡bb onu pad©­ahyn ©¡lin©¡ ver©¡c©¡k>>.
+\p
+\v 12 Mikeyany ca©£yrmaq ucun ged©¡n qasid ona dedi: <<Yndi pey©£©¡mb©¡rl©¡r pad©­aha bir a©£yzdan xo©­ sozl©¡r deyirl©¡r. S©¡nin sozun d©¡ onlardan birinin sozu kimi olsun v©¡ yax©­yly©£a dany©­>>.
+\v 13 Mikeya dedi: <<Var olan R©¡bb haqqy, Allahym m©¡n©¡ n©¡ des©¡, onu soyl©¡y©¡c©¡y©¡m>>.
+\v 14 O, pad©­ahyn yanyna g©¡ldi v©¡ pad©­ah ona dedi: <<Mikeya, vuru©­maq ucun Ramot-Gileada ged©¡k, yoxsa getm©¡y©¡k?>> Mikeya ona dedi: <<Gedin, qalib g©¡l©¡c©¡ksiniz; onlar sizin ©¡liniz©¡ veril©¡c©¡k>>.
+\v 15 Pad©­ah ona dedi: <<S©¡ni nec©¡ d©¡f©¡ and icdirim ki, m©¡n©¡ R©¡bbin ady il©¡ h©¡qiq©¡td©¡n ba©­qa bir ©­ey soyl©¡m©¡y©¡c©¡ks©¡n?>>
+\v 16 Mikeya dedi: <<M©¡n butun Ysraillil©¡ri t©¡p©¡l©¡r ustund©¡ cobany olmayan suru kimi s©¡p©¡l©¡nmi©­ gordum. R©¡bb dedi: <Onlaryn a©£alary yoxdur. Qoy h©¡r biri salamat oz evin©¡ qayytsyn> >>.
+\v 17 Ysrail pad©­ahy Yeho©­afata dedi: <<S©¡n©¡ demirdimmi, o m©¡nim yax©­yly©£yma deyil, pisliyim©¡ pey©£©¡mb©¡rlik ed©¡c©¡k?>>
+\v 18 Mikeya dedi: <<Onda R©¡bbin sozunu e©­it. M©¡n R©¡bbi oz taxtynda oturmu©­ v©¡ butun goyl©¡r ordusunu Onun sa©£ynda v©¡ solunda durmu©­ gordum.
+\v 19 R©¡bb dedi: <Ramot-Gileada gedib h©¡lak olmasy ucun Axavy kim tovlayacaq?> Biri el©¡ dedi, o biri bel©¡.
+\v 20 Bir ruh ir©¡li cyxyb, R©¡bbin onund©¡ dayandy v©¡ dedi: <M©¡n onu tovlayaram>. R©¡bb ona dedi: <Nec©¡?>
+\v 21 O dedi: <M©¡n cyxyb butun pey©£©¡mb©¡rl©¡rin a©£zynda yalancy bir ruh olaram>. R©¡bb dedi: <S©¡n onu tovlayacaqsan, bunu bacaryrsan, get v©¡ bel©¡ el©¡> >>.
+\v 22 Mikeya davam etdi: <<Yndi, budur, R©¡bb s©¡nin butun bu pey©£©¡mb©¡rl©¡rinin a©£zyna yalancy bir ruh qoymu©­dur; bel©¡c©¡ R©¡bb ba©­yna b©¡la g©¡tirm©¡yi q©¡rara aldy>>.
+\p
+\v 23 Kenaana o©£lu Sidqiya yaxynla©­dy v©¡ Mikeyanyn yana©£yna vurub dedi: <<R©¡bbin Ruhu s©¡nd©¡ dany©­maq ucun m©¡nd©¡n s©¡n©¡ hansy yolla kecdi?>>
+\v 24 Mikeya dedi: <<S©¡n gizl©¡nm©¡k ucun ic ota©£a girdiyin gun bunu bil©¡c©¡ks©¡n>>.
+\v 25 Ysrail pad©­ahy dedi: <<Mikeyany goturun, onu ©­©¡h©¡r r©¡isi Amonun v©¡ pad©­ahyn o©£lu Yoa©­yn yanyna gond©¡rin.
+\v 26 Onlara soyl©¡yin ki, pad©­ah bel©¡ deyir: <Bu adamy zindana atyn v©¡ m©¡n salamat qayydana q©¡d©¡r ona cox az cor©¡k v©¡ su ver©¡r©¡k zulm edin> >>.
+\v 27 Mikeya dedi: <<¨¡g©¡r s©¡n salamat qayytsan, R©¡bb m©¡nim vasit©¡ml©¡ dany©­mamy©­dyr>>. Sonra dedi: <<Ey camaat, hamynyz e©­idin!>>
+\s Axavyn olumu
+\r (1 Pad. 22:29-35)
+\p
+\v 28 Ysrail pad©­ahy v©¡ Y©¡huda pad©­ahy Yeho©­afat Ramot-Gileada getdil©¡r.
+\v 29 Ysrail pad©­ahy Yeho©­afata dedi: <<M©¡n qiyaf©¡mi d©¡yi©­ib doyu©­©¡ gir©¡c©¡y©¡m, ancaq s©¡n oz ©­ahlyq libasyny gey>>. Ysrail pad©­ahy qiyaf©¡sini d©¡yi©­dirib doyu©­©¡ girdi.
+\v 30 Aram pad©­ahy oz doyu©­ arabalarynyn ba©­cylaryna <<n©¡ kicikl©¡, n©¡ d©¡ boyukl©¡ vuru©­un, yalnyz Ysrail pad©­ahy il©¡ doyu©­©¡ girin>> dey©¡ ©¡mr etmi©­di.
+\v 31 Doyu©­ arabalarynyn ba©­cylary Yeho©­afaty gor©¡nd©¡ dedil©¡r: <<Ysrail pad©­ahy budur>>. Donub onunla vuru©­ma©£a getdil©¡r. Yeho©­afat cy©£yrdy. R©¡bb ona yardym etdi; Allah onlary onun yanyndan geri c©¡kdi;
+\v 32 doyu©­ arabalarynyn ba©­cylary onun Ysrail pad©­ahy olmady©£yny gor©¡nd©¡ onun ardyndan geri qayytdylar.
+\v 33 Bir adam ni©­an almadan yay c©¡kib, Ysrail pad©­ahyny zirehl©¡rin birl©¡©­diyi yerd©¡n vurdu. Pad©­ah arabacysyna dedi: <<Don v©¡ m©¡ni doyu©­d©¡n cyxar, cunki yaralanmy©­am>>.
+\v 34 O gun doyu©­ qyzy©­dy. Ysrail pad©­ahy ax©­amacan oz doyu©­ arabasynda Aramlylara t©¡r©¡f soyk©¡nib dayandy. Gun©¡©­ batmaqda ik©¡n o oldu.
+\c 19
+\p
+\v 1 Y©¡huda pad©­ahy Yeho©­afat Yerus©¡lim©¡, evin©¡ salamat qayytdy.
+\v 2 Xanani o©£lu gorucu Yehu onun onun©¡ cyxdy v©¡ pad©­ah Yeho©­afata dedi: <<S©¡n©¡ -- pis adama kom©¡k etm©¡k v©¡ R©¡bb©¡ nifr©¡t ed©¡nl©¡ri sevm©¡k lazym idimi? Bundan otru R©¡bbin q©¡z©¡bi s©¡nin uz©¡rind©¡dir.
+\v 3 Lakin s©¡nin yax©­y i©­l©¡rin d©¡ var: A©­era butl©¡rini olk©¡d©¡n yox etdin v©¡ oz ur©¡yini Allahy axtarmaq ucun hazyrladyn>>.
+\s Yeho©­afatyn hakiml©¡ri
+\p
+\v 4 Yeho©­afat Yerus©¡limd©¡ ya©­ady. T©¡krar Beer-¨­evad©¡n Efrayimin da©£lyq bolg©¡sin©¡ q©¡d©¡r xalq arasynda g©¡zdi v©¡ onlary atalarynyn Allahy R©¡bb©¡ t©¡r©¡f dond©¡rdi.
+\v 5 Olk©¡y©¡, Y©¡hudanyn butun qalaly ©­©¡h©¡rl©¡rin©¡ hakiml©¡r, h©¡r ©­©¡h©¡r©¡ bir hakim qoydu.
+\v 6 O, hakiml©¡r©¡ dedi: <<Baxyn ki, n©¡ edirsiniz; cunki insan ucun deyil, R©¡bb ucun hakimlik edirsiniz v©¡ hakimlik i©­ind©¡ O sizinl©¡dir.
+\v 7 Yndi sizin uz©¡rinizd©¡ R©¡bb qorxusu olsun; ehtiyat edin, cunki Allahymyz R©¡bd©¡ haqsyzlyq, t©¡r©¡fke©­lik, ru©­v©¡txorluq yoxdur>>.
+\p
+\v 8 Yeho©­afat R©¡bbin hakimliyin©¡ v©¡ mubahis©¡li i©­l©¡r ucun Yerus©¡lim©¡ d©¡ b©¡'zi Levil©¡ri, kahinl©¡ri v©¡ Ysrailin n©¡sil ba©­cylaryny t©¡'yin etdi. Onlar Yerus©¡lim©¡ qayydanda
+\v 9 pad©­ah onlara ©¡mr edib dedi: <<R©¡bb qorxusu il©¡, s©¡daq©¡tl©¡ v©¡ butun ur©¡kl©¡ bel©¡ edin:
+\v 10 oz ©­©¡h©¡rl©¡rind©¡ ya©­ayan qohumlarynyzdan siz©¡ g©¡l©¡c©¡k h©¡r mubahis©¡li i©­ ucun, ist©¡r qan i©­i olsun, ist©¡rs©¡ d©¡ qanun, ©¡mr, qayda v©¡ hokm bar©¡d©¡ olsun, onlara x©¡b©¡rdarlyq edin ki, R©¡bbin qar©­ysynda t©¡qsirkar olmasynlar v©¡ Onun q©¡z©¡bi sizin v©¡ qohumlarynyzyn uz©¡rin©¡ g©¡lm©¡sin; bel©¡ etm©¡kl©¡ siz t©¡qsirkar olmayacaqsynyz.
+\v 11 Budur, R©¡bbin h©¡r i©­i ucun ba©­ kahin Amarya, pad©­ahyn h©¡r i©­i ucun is©¡ Y©¡hudanyn q©¡bil©¡ r©¡isi Ysmail o©£lu Zevadya ba©­cynyz olacaq, onunuzd©¡ d©¡ Levilil©¡r m©¡'mur olacaqlar. C©¡sar©¡tl©¡ davranyn; R©¡bb yax©­ylyq ed©¡nl©¡rl©¡ olsun.
+\c 20
+\s Yeho©­afat Moavlylary v©¡ Ammonlulary m©¡©£lub edir
+\p
+\v 1 Bundan sonra Moavlylar v©¡ Ammonlular, onlarla b©¡rab©¡r Meonlulardan b©¡'zil©¡ri Yeho©­afata qar©­y doyu©­ ucun g©¡ldil©¡r.
+\v 2 Adamlar g©¡ldil©¡r v©¡ Yeho©­afata bildirib dedil©¡r: <<D©¡nizin o biri t©¡r©¡find©¡n, Aramdan s©¡n©¡ qar©­y boyuk bir izdiham g©¡lir; indi onlar Xaseson-Tamardadyr. Bura En-Gedidir>>.
+\v 3 Yeho©­afat qorxdu v©¡ uzunu R©¡bbi axtarma©£a dond©¡rdi v©¡ butun Y©¡huda ucun oruc e'lan etdi.
+\v 4 Y©¡hudalylar R©¡bd©¡n kom©¡k dil©¡m©¡k ucun toplandylar; Y©¡hudanyn butun ©­©¡h©¡rl©¡rind©¡n d©¡ R©¡bbi axtarmaq ucun g©¡ldil©¡r.
+\p
+\v 5 Yeho©­afat R©¡bbin m©¡'b©¡dind©¡, yeni h©¡y©¡tin qaba©£ynda, Y©¡huda v©¡ Yerus©¡lim camaatynyn onund©¡ durub dedi:
+\v 6 <<Ya R©¡bb, atalarymyzyn Allahy, goyl©¡rd©¡ olan Allah S©¡n deyilmis©¡n? Butun mill©¡tl©¡rin pad©­ahlyqlary uz©¡rin©¡ hakim olan S©¡n deyilmis©¡n? Qudr©¡tl©¡ quvv©¡t S©¡nin ©¡lind©¡dir v©¡ hec kim S©¡n©¡ qar©­y dura bilm©¡z.
+\v 7 Ey Allahymyz, bu torpaqda ya©­ayanlary xalqyn Ysrailin onund©¡ qovan v©¡ onu dostun Ybrahimin n©¡slin©¡ ©¡b©¡di olaraq ver©¡n S©¡n deyilmis©¡n?
+\v 8 Orada m©¡sk©¡n saldylar; orada S©¡nin adyna muq©¡dd©¡s bir m©¡'b©¡d tikdil©¡r v©¡ dedil©¡r:
+\v 9 <¨¡g©¡r uz©¡rimiz©¡ b©¡la, c©¡za qylyncy, v©¡ba v©¡ ya aclyq g©¡l©¡rs©¡, adyn bu m©¡'b©¡dd©¡ oldu©£una gor©¡ bu m©¡'b©¡din onund©¡, y©¡'ni S©¡nin onund©¡ d©¡ duraca©£yq v©¡ c©¡tin gunl©¡rd©¡ S©¡n©¡ f©¡ryad ed©¡c©¡yik, onda S©¡n e©­id©¡c©¡ks©¡n v©¡ xilas ed©¡c©¡ks©¡n>.
+\p
+\v 10 Yndi baxyn, Ammonlular, Moavlylar, Seir da©£ynyn sakinl©¡ri n©¡ edirl©¡r! Misird©¡n g©¡l©¡rk©¡n Ysraillil©¡ri onlaryn torpa©£yna girm©¡y©¡ qoymadyn, Ysraillil©¡r d©¡ donub onlary m©¡hv etm©¡dil©¡r.
+\v 11 Budur, biz©¡ irs olaraq verdiyin s©¡nin mulkund©¡n bizi qovma©£a g©¡l©¡r©¡k, ©¡v©¡zini nec©¡ od©¡yirl©¡r.
+\v 12 Ey Allahymyz, onlara hokm etm©¡y©¡c©¡ks©¡nmi? Cunki uz©¡rimiz©¡ g©¡l©¡n bu boyuk qo©­una qar©­y gucumuz yoxdur v©¡ biz n©¡ ed©¡c©¡yimizi bilmirik, ancaq gozl©¡rimiz S©¡nin uz©¡rind©¡dir>>.
+\p
+\v 13 Butun Y©¡hudalylar u©­aqlary, qadynlary v©¡ o©£ullary il©¡ birg©¡ R©¡bbin onund©¡ durmu©­dular.
+\v 14 Camaatyn arasynda olanda As©¡f n©¡slind©¡n olan bir Levili, Mattanya o©£lu Yeiel o©£lu Benaya o©£lu Z©¡k©¡riyy©¡ o©£lu Yaxazielin uz©¡rin©¡ R©¡bbin Ruhu g©¡ldi;
+\v 15 o dedi: <<Butun Y©¡hudalylar v©¡ Yerus©¡limd©¡ ya©­ayanlar v©¡ s©¡n pad©­ah Yeho©­afat, yax©­y dinl©¡yin! R©¡bb siz©¡ bel©¡ deyir: <Bu boyuk qo©­undan qorxmayyn v©¡ ruhdan du©­m©¡yin, cunki doyu©­ sizin deyil, ancaq Allahyndyr.
+\v 16 Sabah onlara qar©­y enin: budur, onlar Sis yoxu©­u il©¡ qalxyrlar v©¡ onlary vadinin sonunda, Yeruel colunun onund©¡ tapacaqsynyz.
+\v 17 Bu s©¡f©¡rd©¡ doyu©­m©¡k siz©¡ lazym olmayacaq; ey Y©¡hudalylar v©¡ Yerus©¡limlil©¡r, s©¡f ba©£layyb durun, sizinl©¡ b©¡rab©¡r olan R©¡bbin xilasyny gorun. Qorxmayyn v©¡ ruhdan du©­m©¡yin; sabah onlaryn qar©­ysyna gedin v©¡ R©¡bb sizinl©¡ olacaq> >>.
+\p
+\v 18 Yeho©­afat uzust©¡ yer©¡ qapandy v©¡ butun Y©¡hudalylar v©¡ Yerus©¡limd©¡ ya©­ayanlar, R©¡bb©¡ s©¡cd©¡ etm©¡k ucun R©¡bbin onund©¡ yer©¡ qapandylar.
+\v 19 Qohat v©¡ Qorah n©¡sill©¡rind©¡n olan Levilil©¡r aya©£a qalxyb Ysrailin Allahy R©¡bb©¡ yuks©¡k s©¡sl©¡ ©­ukur etdil©¡r.
+\p
+\v 20 Onlar s©¡h©¡r tezd©¡n qalxdylar v©¡ Teqoa colun©¡ cyxdylar. Cyxdyqlary zaman Yeho©­afat durub dedi: <<Ey Y©¡huda v©¡ Yerus©¡limd©¡ ya©­ayanlar, m©¡ni dinl©¡yin; Allahynyz R©¡bb©¡ inanyn, onda qorunacaqsynyz; onun pey©£©¡mb©¡rl©¡rin©¡ inanyn v©¡ u©£ur qazanacaqsynyz>>.
+\v 21 Xalqla m©¡sl©¡h©¡t etdikd©¡n sonra R©¡bb©¡ ilahi oxuyanlary ir©¡li qoydu ki, ordusunun onund©¡ ged©¡r©¡k muq©¡dd©¡s c©¡lalyna h©¡md edib oxusunlar: <<R©¡bb©¡ ©­ukur edin, cunki Onun m©¡h©¡bb©¡ti ©¡b©¡didir>>.
+\p
+\v 22 T©¡r©¡nnuml©¡ h©¡md©¡ ba©­ladyqlary zaman Y©¡hudaya g©¡l©¡n Ammonlulara, Moavlylara v©¡ Seir da©£ynyn sakinl©¡rin©¡ qar©­y R©¡bb pusqu qurdu v©¡ onlar qyryldylar.
+\v 23 Cunki Ammonlularla Moavlylar Seir da©£ynyn sakinl©¡rini qyryb tamam yox etm©¡k ucun onlara qar©­y qalxdylar v©¡ Seir sakinl©¡rini qyrandan sonra bir-birl©¡rini m©¡hv etm©¡y©¡ ba©­ladylar.
+\p
+\v 24 Y©¡hudalylar col©¡ baxan goz©¡tci yerin©¡ catdyqda qo©­una baxyb yer©¡ yyxylmy©­ meyitl©¡r gordul©¡r; sa©£ qalan yox idi.
+\v 25 Yeho©­afat v©¡ onun xalqy onlaryn q©¡nim©¡tini goturm©¡y©¡ g©¡ldil©¡r, onlaryn arasynda coxlu mallar, paltarlar v©¡ qiym©¡tli ©­eyl©¡r tapdylar. Bunlardan o q©¡d©¡r yy©£dylar ki, da©­yya bilm©¡dil©¡r. Onlar uc gun q©¡nim©¡t yy©£dylar, cunki o q©¡d©¡r cox idi.
+\v 26 Dorduncu gun Beraka|fn vadisind©¡ R©¡bb©¡ h©¡md etm©¡k ucun toplandylar; bundan otru o yerin adyny Beraka vadisi qoydular v©¡ bu gun©¡ q©¡d©¡r d©¡ bel©¡dir.
+\f 20:26 Beraka - ibrani dilind©¡ <<h©¡md>> v©¡ <<b©¡r©¡k©¡t>>.
+\v 27 Y©¡huda v©¡ Yerus©¡limd©¡n olan adamlaryn hamysy, Yeho©­afat, onlaryn ba©­ynda olaraq, sevincl©¡ Yerus©¡lim©¡ geri dondul©¡r, cunki R©¡bb du©­m©¡nl©¡ri uz©¡rind©¡ q©¡l©¡b©¡y©¡ gor©¡ onlara sevinc vermi©­di.
+\v 28 C©¡ngl©¡r, liralar v©¡ k©¡r©¡naylar calaraq Yerus©¡lim©¡, R©¡bbin m©¡'b©¡din©¡ g©¡ldil©¡r.
+\v 29 Ysrailin du©­m©¡nl©¡rin©¡ qar©­y R©¡bbin doyu©­duyunu e©­itdikd©¡ butun olk©¡l©¡rd©¡ki pad©­ahlar uz©¡rin©¡ Allahyn qorxusu du©­du.
+\v 30 Yeho©­afatyn pad©­ahly©£ynda is©¡ ©¡min-amanlyq oldu, cunki Allahy ona h©¡r t©¡r©¡fd©¡n dinclik verdi.
+\s Yeho©­afatyn pad©­ahly©£ynyn sonu
+\r (1 Pad. 22:41-50)
+\p
+\v 31 Yeho©­afat Ysrail uz©¡rind©¡ pad©­ahlyq etdi. Pad©­ah oldu©£u zaman otuz be©­ ya©­ynda idi; o, Yerus©¡limd©¡ iyirmi be©­ il pad©­ahlyq etdi. Anasynyn ady ¨­ilxi qyzy Azuva idi.
+\v 32 O, atasy Asanyn yolu il©¡ getdi v©¡ R©¡bbin gozund©¡ do©£ru olan i©­l©¡r ed©¡r©¡k bunlardan k©¡nara cyxmady.
+\v 33 Ancaq s©¡cd©¡gahlar aradan qaldyrylmady v©¡ xalq h©¡l©¡ atalarynyn Allahy R©¡bb©¡ t©¡r©¡f ur©¡yini ba©£lamamy©­dy.
+\v 34 Yeho©­afatyn qalan i©­l©¡ri, ilk i©­l©¡rind©¡n son i©­l©¡rin©¡ q©¡d©¡r Ysrail pad©­ahlarynyn kitabyna daxil olan X©¡nani o©£lu Yehunun tarix kitabynda yazylmy©­dyr.
+\p
+\v 35 Ondan sonra Y©¡huda pad©­ahy Yeho©­afat pis i©­l©¡r gor©¡n Ysrail pad©­ahy Axazya il©¡ razyly©£a g©¡ldi.
+\v 36 Tar©­i©­©¡ getm©¡y©¡ g©¡mil©¡r duz©¡ltm©¡k ucun onunla razyla©­dy v©¡ g©¡mil©¡ri Esyon-Geverd©¡ duz©¡ltdil©¡r.
+\v 37 Mare©­adan olan Dodavyn o©£lu Eliezer Yeho©­afata qar©­y pey©£©¡mb©¡rlik edib dedi: <<Axazya il©¡ razyly©£a g©¡ldiyin ucun R©¡bb s©¡nin i©­l©¡rini pozdu>>. G©¡mil©¡r parcalandy v©¡ Tar©­i©­©¡ ged©¡ bilm©¡dil©¡r.
+\c 21
+\s Y©¡huda pad©­ahy Yehoram
+\r (2 Pad. 8:17-24)
+\p
+\v 1 Yeho©­afat atalary il©¡ uyudu v©¡ Davud ©­©¡h©¡rind©¡, atalarynyn yanynda basdyryldy; onun yerin©¡ o©£lu Yehoram pad©­ah oldu.
+\v 2 Onun qarda©­lary, Yeho©­afatyn o©£ullary bunlar idi: Azarya, Yexiel, Z©¡k©¡riyy©¡, Azarya, Mikael v©¡ ¨­efatya; bunlaryn hamysy Ysrail pad©­ahy Yeho©­afatyn o©£ullary idi.
+\v 3 Atalary onlara coxlu h©¡diyy©¡l©¡r -- qyzyl, gumu©­ v©¡ qiym©¡tli ©­eyl©¡r, bunlarla b©¡rab©¡r Y©¡hudada olan qalaly ©­©¡h©¡rl©¡r verdi; pad©­ahly©£y is©¡ Yehorama verdi, cunki o, ilk o©£ul idi.
+\v 4 Yehoram atasynyn pad©­ahly©£y taxtyna cyxyb mohk©¡ml©¡ndikd©¡ butun qarda©­laryny v©¡ Ysrail r©¡isl©¡rind©¡n b©¡'zil©¡rini d©¡ qylyncdan kecirdi.
+\v 5 Yehoram pad©­ah oldu©£u vaxt otuz iki ya©­ynda idi v©¡ Yerus©¡limd©¡ s©¡kkiz il pad©­ahlyq etdi.
+\v 6 Axav n©¡slinin etdiyi kimi o da Ysrail pad©­ahlarynyn yolu il©¡ getdi, cunki Axavyn qyzy onun arvady idi. Yehoram R©¡bbin gozund©¡ pis olan i©­l©¡r etdi.
+\v 7 Ancaq R©¡bb Davudla etdiyi ©¡hdd©¡n otru Davudun sulal©¡sini m©¡hv etm©¡k ist©¡m©¡di; cunki Davuda v©¡ onun n©¡slin©¡ ©¡b©¡di olaraq bir cyraq ver©¡c©¡yini v©¡'d etmi©­di.
+\p
+\v 8 Onun dovrund©¡ Edomlular usyan qaldyryb Y©¡hudanyn ©¡sar©¡ti altyndan cyxdylar v©¡ ozl©¡rin©¡ bir pad©­ah qoydular.
+\v 9 Yehoram r©¡isl©¡ri v©¡ butun doyu©­ arabalary il©¡ birg©¡ getdi. Gec©¡ ik©¡n qalxyb onu h©¡r t©¡r©¡fd©¡n ©¡hat©¡ ed©¡n Edomlulary v©¡ araba r©¡isl©¡rini qyrdy.
+\v 10 Bel©¡c©¡ Edomlular usyan qaldyrdylar, bu gun©¡ q©¡d©¡r d©¡ Y©¡hudanyn ©¡sar©¡ti altynda deyil. H©¡min vaxt Livnalylar da usyan qaldyryb onun ©¡sar©¡ti altyndan cyxdylar, cunki Yehoram atalarynyn Allahy R©¡bbi t©¡rk etmi©­di.
+\p
+\v 11 Y©¡huda da©£larynda da s©¡cd©¡gahlar tikmi©­di. Yerus©¡limd©¡ ya©­ayanlary da x©¡yan©¡t©¡ t©¡hrik edib, Y©¡hudany da yoldan azdyrmy©­dy.
+\v 12 Ona pey©£©¡mb©¡r Ylyasdan bu m©¡ktub g©¡ldi: <<Atan Davudun Allahy R©¡bb bel©¡ deyir: <Atan Yeho©­afatyn v©¡ Y©¡huda pad©­ahy Asanyn yollary il©¡ deyil,
+\v 13 ancaq Ysrail pad©­ahlarynyn yolu il©¡ getdin, Axav n©¡slinin etdiyi kimi, Y©¡hudany v©¡ Yerus©¡limd©¡ ya©­ayanlary x©¡yan©¡t©¡ t©¡hrik etdin. H©¡m d©¡ atanyn n©¡slind©¡n qarda©­laryny, s©¡nd©¡n daha yax©­y olanlary oldurdun.
+\v 14 Buna gor©¡ d©¡ R©¡bb s©¡nin xalqyna, o©£ullaryna, arvadlaryna v©¡ butun malyna boyuk z©¡rb©¡ vuracaq.
+\v 15 S©¡n is©¡ a©£yr x©¡st©¡l©¡n©¡c©¡ks©¡n; el©¡ bir ©­idd©¡tli x©¡st©¡lik kecir©¡c©¡ks©¡n ki, n©¡tic©¡d©¡, ba©£yrsaqlaryn tokul©¡c©¡k> >>.
+\p
+\v 16 R©¡bb Yehorama qar©­y Fili©­tlil©¡rin ruhunu v©¡ Ku©­lularyn qon©­ulu©£unda ya©­ayan ¨¡r©¡bl©¡rin ruhunu oyandyrdy.
+\v 17 Onlar Y©¡hudanyn ustun©¡ g©¡lib oraya hucum c©¡kdil©¡r; pad©­ahyn sarayynda tapdyqlary butun maly, onun o©£ullaryny v©¡ arvadlaryny apardylar. O©£ullarynyn ©¡n balacasy Axazyadan ba©­qa o©£lu qalmady.
+\p
+\v 18 Bunlaryn hamysyndan sonra R©¡bb Yehoramy ba©£yrsaqlaryndan sa©£almaz bir x©¡st©¡likl©¡ vurdu.
+\v 19 Onun x©¡st©¡liyi gund©¡n-gun©¡ ©­idd©¡tl©¡ndi; n©¡hay©¡t, ikinci ilin sonunda x©¡st©¡liyin©¡ gor©¡ ba©£yrsaqlary tokuldu v©¡ o, ©­idd©¡tli a©£rylarla oldu. Xalqy atalary ucun tonqal yandyrdyqlary kimi onun xatirin©¡ yandyrmadylar.
+\v 20 Yehoram pad©­ah oldu©£u vaxt otuz iki ya©­ynda idi v©¡ Yerus©¡limd©¡ s©¡kkiz il pad©­ahlyq etdi. Olumun©¡ hec k©¡s t©¡©¡ssuf etm©¡di. Onu Davud ©­©¡h©¡rind©¡ basdyrdylar, lakin pad©­ahlaryn q©¡birl©¡rind©¡ basdyrmadylar.
+\c 22
+\s Y©¡huda pad©­ahy Axazya
+\r (2 Pad. 8:25-29; 9:21-28)
+\p
+\v 1 Yerus©¡limd©¡ ya©­ayanlar onun yerin©¡ ©¡n kicik o©£lu Axazyany pad©­ah etdil©¡r, cunki ¨¡r©¡bl©¡rl©¡ birg©¡ ordugaha gir©¡n d©¡st©¡l©¡r butun boyukl©¡ri oldurmu©­du; bel©¡c©¡ Y©¡huda pad©­ahy Yehoramyn o©£lu Axazya pad©­ah oldu.
+\v 2 Axazya pad©­ah oldu©£u vaxt qyrx iki ya©­ynda idi v©¡ Yerus©¡limd©¡ bir il pad©­ahlyq etdi. Anasy Omrinin n©¡v©¡si olub ady Atalya idi.
+\v 3 Axazya da Axav n©¡slinin yolu il©¡ getdi, cunki anasy onu pislik etm©¡y©¡ oyr©¡dirdi.
+\v 4 Axav n©¡sli kimi R©¡bbin gozund©¡ pis olan i©­l©¡r etdi; cunki atasynyn olumund©¡n sonra m©¡hvi ucun bu adamlar onun m©¡sl©¡h©¡tcil©¡ri oldular.
+\v 5 Onlaryn m©¡sl©¡h©¡ti il©¡ Aram pad©­ahy Xazael©¡ qar©­y vuru©­maq ucun Ysrail pad©­ahy Axav o©£lu Yehoramla birg©¡ Ramot-Gileada getdi. Aramlylar Yehoramy yaraladylar.
+\v 6 Ramot-Gileadda Aram pad©­ahy Xazael©¡ qar©­y vuru©­ark©¡n aldy©£y yaralary sa©£altmaq ucun Yzreel©¡ qayytdy. Y©¡huda pad©­ahy Yehoram o©£lu Axazya, Axav o©£lu Yehoramy gorm©¡k ucun Yzreel©¡ g©¡ldi, cunki o yaraly idi.
+\p
+\v 7 Axazyanyn bu yolla m©¡hv olmasy Allahdan idi; o, Yehoramyn yanyna g©¡ldi v©¡ oraya g©¡lib Axav n©¡slini yox etm©¡k ucun R©¡bbin m©¡sh etdiyi Nim©­i o©£lu Yehuya qar©­y Yehoramla b©¡rab©¡r cyxdy.
+\v 8 Yehu Axav n©¡slin©¡ hokmu icra ed©¡rk©¡n Y©¡huda r©¡isl©¡rini v©¡ Axazyanyn ona xidm©¡t ed©¡n qarda©­y o©£ullaryny tapdy v©¡ onlary oldurdu.
+\v 9 Axazyany axtardy v©¡ onu Samariyada gizl©¡ndiyi halda tutdular. Yehunun yanyna g©¡tirdil©¡r v©¡ onu oldurdul©¡r; sonra onu basdyrdylar, cunki dedil©¡r: <<R©¡bbi butun ur©¡yi il©¡ axtaran Yeho©­afatyn o©£lu budur>>. Bel©¡likl©¡, Axazyanyn n©¡slind©¡ pad©­ahly©£y ©¡ld©¡ saxlaya bil©¡c©¡k adam qalmady.
+\s Y©¡huda uz©¡rind©¡ Atalyanyn hokmranly©£y
+\r (2 Pad. 11:1-20)
+\p
+\v 10 Axazyanyn anasy Atalya o©£lunun olduyunu gor©¡nd©¡ qalxyb Y©¡hudanyn butun pad©­ah n©¡slini m©¡hv etdi.
+\v 11 Ancaq pad©­ahyn qyzy Yeho©­eva oldurul©¡n ©­ahzad©¡l©¡r arasyndan Axazyanyn o©£lu Yoa©­y gizlinc©¡ apardy v©¡ onu day©¡si il©¡ birg©¡ yataq ota©£ynda yerl©¡©­dirdi. Axazyanyn bacysy v©¡ kahin Yehoyadanyn arvady olan pad©­ah Yehoramyn qyzy Yeho©­eva bel©¡c©¡ Yoa©­y Atalyadan gizl©¡tdi v©¡ oldurulm©¡di.?????
+\v 12 Yoa©­ alty il gizli olaraq R©¡bbin m©¡'b©¡dind©¡ onlarla birg©¡ qaldy. Atalya is©¡ olk©¡ uz©¡rind©¡ pad©­ahlyq etdi.
+\c 23
+\p
+\v 1 Yeddinci ild©¡ Yehoyada c©¡sar©¡tl©¡ndi v©¡ yuzba©­ylar Y©¡roxam o©£lu Azarya, Yehoxanan o©£lu Ysmail, Oved o©£lu Azarya, Adaya o©£lu Maaseya v©¡ Zikri o©£lu Eli©­afatla ©¡hd etdi.
+\v 2 Onlar Y©¡hudany g©¡zib oranyn butun ©­©¡h©¡rl©¡rind©¡n Levilil©¡ri v©¡ Ysrailin n©¡sil ba©­cylaryny topladylar v©¡ Yerus©¡lim©¡ g©¡ldil©¡r.
+\v 3 Butun camaat Allahyn m©¡'b©¡dind©¡ pad©­ahla ©¡hd ba©£lady. Yehoyada onlara dedi: <<Pad©­ahyn o©£lu budur. Davud o©£ullary haqqynda R©¡bbin soyl©¡diyi kimi, pad©­ahlyq ed©¡c©¡k.
+\v 4 Siz bel©¡ edin: Sizd©¡n ©­©¡nb©¡ gunu novb©¡ c©¡k©¡n kahinl©¡rin v©¡ Levilil©¡rin ucd©¡ biri astanada dayanan qapycylar olsun,
+\v 5 ucd©¡ biri pad©­ah sarayynda olsun v©¡ ucd©¡ biri Bunovr©¡ darvazasynda. Butun xalq is©¡ R©¡bbin m©¡'b©¡dinin h©¡y©¡tind©¡ olsun.
+\v 6 Ancaq kahinl©¡rd©¡n v©¡ xidm©¡t ed©¡n Levilil©¡rd©¡n ba©­qa R©¡bbin m©¡'b©¡din©¡ hec k©¡s girm©¡sin; onlar girsinl©¡r, cunki muq©¡dd©¡sdirl©¡r. Butun xalq is©¡ R©¡bbin buyurdu©£unu qorusun.
+\v 7 Levilil©¡r, h©¡r biri silahy ©¡lind©¡ pad©­ahy h©¡r t©¡r©¡fd©¡n ©¡hat©¡y©¡ alsynlar, m©¡'b©¡d©¡ gir©¡n h©¡r k©¡s oldurulsun; pad©­ah girib cyxdy©£y vaxt onunla olsun>>.
+\p
+\v 8 Levilil©¡rl©¡ butun Y©¡hudalylar kahin Yehoyadanyn ©¡mr etdiyi h©¡r ©­eyi etdil©¡r; h©¡r biri oz adamlaryny, ©­©¡nb©¡ gunu novb©¡ c©¡k©¡nl©¡ri v©¡ novb©¡d©¡ olmayanlary goturdu; cunki kahin Yehoyada bolm©¡l©¡rin hec birini buraxmamy©­dy.
+\v 9 Kahin Yehoyada yuzba©­ylara Allahyn m©¡'b©¡dind©¡ olan pad©­ah Davudun niz©¡l©¡rini, qalxanlaryny v©¡ sip©¡rl©¡rini verdi.
+\v 10 Butun xalqy m©¡'b©¡din sa©£ t©¡r©¡find©¡n sol t©¡r©¡fin©¡ q©¡d©¡r qurbangahyn v©¡ m©¡'b©¡din yanynda, pad©­ahyn ©¡trafynda qoydu; h©¡r k©¡sin silahy ©¡lind©¡ idi.
+\v 11 Yehoyada il©¡ o©£ullary ©­ahzad©¡ni ir©¡li cyxartdylar v©¡ tacy ba©­yna qoyub ©­©¡had©¡tnam©¡ni ona verdil©¡r. Onu pad©­ah olmaq ucun m©¡sh etdil©¡r v©¡ <<Ya©­asyn pad©­ah!>> dedil©¡r.
+\p
+\v 12 Atalya qacy©­an v©¡ pad©­ahy alqy©­layan xalqyn s©¡sini e©­itdikd©¡ xalqyn yanyna, R©¡bbin m©¡'b©¡din©¡ g©¡ldi.
+\v 13 O baxyb gordu ki, pad©­ah gir©¡c©¡k yerd©¡ oz sutununun yanynda dayanmy©­dyr v©¡ r©¡isl©¡rl©¡ k©¡r©¡nay calanlar da pad©­ahyn yanyndadyr. Butun olk©¡ xalqy sevin©¡r©¡k k©¡r©¡nay calyrdy; ilahicil©¡r d©¡ musiqi al©¡tl©¡ri calaraq, ucadan h©¡md edirdil©¡r. Atalya paltaryny cyryb ba©£yrdy: <<X©¡yan©¡t! X©¡yan©¡t!>>
+\v 14 Kahin Yehoyada qo©­un ucun cavabdeh olan yuzba©­ylary ca©£yryb dedi: <<Onu c©¡rg©¡l©¡rin arasyndan cyxaryn v©¡ dalynca g©¡l©¡n qylyncla oldurulsun>>. Cunki kahin <<onu R©¡bbin m©¡'b©¡dind©¡ oldurm©¡yin>> demi©­di.
+\v 15 Atalyany tutdular v©¡ sarayyn atlar darvazasynyn gir©¡c©¡k yerin©¡ g©¡tirdil©¡r; orada onu oldurdul©¡r.
+\p
+\v 16 Yehoyada ozu v©¡ butun xalqla pad©­ah arasynda ©¡hd k©¡sdi ki, onlar R©¡bbin xalqy olsunlar.
+\v 17 Butun xalq Baal m©¡'b©¡din©¡ getdi. Onu da©£ydyb qurbangahlaryny v©¡ butl©¡rini parca-parca etdil©¡r. Baalyn kahini Mattany da qurbangahlaryn onund©¡ oldurdul©¡r.
+\v 18 Yehoyada R©¡bbin m©¡'b©¡di uz©¡rind©¡ m©¡s'uliyy©¡ti Davudun R©¡bbin bolm©¡l©¡rd©¡ ayyrdy©£y Levili kahinl©¡r©¡ verdi. Davud onlary oz qaydasyna gor©¡ sevincl©¡ v©¡ musiqi il©¡ Musanyn Qanununda yazyldy©£y kimi R©¡bb©¡ yandyrma qurbanlary t©¡qdim etm©¡k ucun R©¡bbin m©¡'b©¡din©¡ qoymu©­du.
+\v 19 H©¡r hansy yolla nat©¡miz bir k©¡s girm©¡sin dey©¡, R©¡bbin m©¡'b©¡dinin qapylaryna qapycylar qoydu.
+\v 20 O, yuzba©­ylary, ©¡'yanlary, xalqyn valil©¡rini, butun olk©¡ xalqyny ozu il©¡ goturdu. Onlar pad©­ahy R©¡bbin m©¡'b©¡dind©¡n du©­urtdul©¡r, yuxary darvazasynyn yolu il©¡ saraya g©¡ldil©¡r. Pad©­ahy pad©­ahlyq taxtynda oturtdular.
+\v 21 Butun olk©¡ xalqy sevindi v©¡ ©­©¡h©¡r sakitl©¡©­di, cunki Atalyany qylyncla oldurmu©­dul©¡r.
+\c 24
+\s Y©¡huda pad©­ahy Yoa©­
+\r (2 Pad. 12:1-16)
+\p
+\v 1 Yoa©­ pad©­ah oldu©£u vaxt yeddi ya©­ynda idi v©¡ Yerus©¡limd©¡ qyrx il pad©­ahlyq etdi. Anasy Beer-¨­evadan olub ady Sivya idi.
+\v 2 Yoa©­ kahin Yehoyadanyn butun omru boyu R©¡bbin gozund©¡ do©£ru olan i©­l©¡r etdi.
+\v 3 Yehoyada ona iki arvad aldy; o o©£ullar v©¡ qyzlar atasy oldu.
+\p
+\v 4 Bundan sonra Yoa©­ R©¡bbin m©¡'b©¡dini b©¡rpa etm©¡yi ur©¡yin©¡ qoydu.
+\v 5 Kahinl©¡rl©¡ Levilil©¡ri toplayyb onlara dedi: <<Y©¡hudanyn ©­©¡h©¡rl©¡rin©¡ cyxyn v©¡ Allahynyzyn m©¡'b©¡dini h©¡r il t©¡'mir etm©¡k ucun butun Ysraillil©¡rd©¡n pul toplayyn; bu i©­d©¡ t©¡l©¡sin>>. Ancaq Levilil©¡r t©¡l©¡sm©¡dil©¡r.
+\v 6 Ba©­da olan Yehoyadany pad©­ah ca©£yrdy v©¡ ona dedi: <<R©¡bbin qulu Musanyn v©¡ Ysrail camaatynyn ¨­©¡had©¡t cadyry ucun qoyduqlary vergini Y©¡hudadan v©¡ Yerus©¡limd©¡n g©¡tirm©¡l©¡rini, n©¡ ucun Levilil©¡rd©¡n t©¡l©¡b etm©¡din?>>
+\v 7 Cunki o pis qadyn Atalyanyn o©£ullary Allahyn m©¡'b©¡dini viran etmi©­dil©¡r v©¡ R©¡bbin m©¡'b©¡dinin butun muq©¡dd©¡s ©­eyl©¡rini d©¡ Baal butl©¡ri ucun i©­l©¡tmi©­dil©¡r.
+\p
+\v 8 Pad©­ah ©¡mr etdi v©¡ bir sandyq duz©¡ldib onu R©¡bbin m©¡'b©¡dinin darvazasyna, bayyr t©¡r©¡f©¡ qoydular.
+\v 9 Allahyn qulu Musanyn cold©¡ Ysrail uz©¡rin©¡ qoydu©£u vergini R©¡bb ucun g©¡tirsinl©¡r dey©¡ Y©¡hudada v©¡ Yerus©¡limd©¡ e'lan etdil©¡r.
+\v 10 R©¡isl©¡rl©¡ butun xalq sevindi v©¡ sandyq dolana q©¡d©¡r vergini g©¡tirib icin©¡ qoydular.
+\v 11 Pad©­ahly©£yn m©¡'murlary Levilil©¡rin onlaryn yanyna g©¡tirdikl©¡ri sandy©£ynyn icind©¡ cox pul oldu©£unu gordukl©¡ri vaxt pad©­ahyn mirz©¡si il©¡ ba©­ kahinin m©¡'muru g©¡lib sandy©£y bo©­aldar, sonra onu yen©¡ yerin©¡ qaytarardylar. H©¡r gun bel©¡c©¡ etm©¡kl©¡ olduqca cox pul topladylar.
+\v 12 Pad©­ahla Yehoyada onu R©¡bbin m©¡'b©¡dinin xidm©¡t i©­ini gor©¡nl©¡r©¡ verdil©¡r v©¡ R©¡bbin m©¡'b©¡dini b©¡rpa etm©¡k ucun da©­yonanlary v©¡ dulg©¡rl©¡ri, R©¡bbin m©¡'b©¡dini t©¡'mir etm©¡k ucun d©¡mir v©¡ tunc ustalaryny muzdla tutdular.
+\v 13 Y©­cil©¡r i©­l©¡dil©¡r, t©¡'mir i©­i onlaryn ©¡lind©¡ ir©¡li getdi v©¡ Allahyn m©¡'b©¡dini qaydasyna salyb onu mohk©¡ml©¡ndirdil©¡r.
+\v 14 Y©­i qurtardyqlary vaxt yerd©¡ qalan pulu pad©­ahyn v©¡ Yehoyadanyn onun©¡ g©¡tirdil©¡r v©¡ bununla R©¡bbin m©¡'b©¡di ucun ©¡©­yalar: xidm©¡t v©¡ yandyrma qurbanlary ucun ©¡©­yalar, nimc©¡l©¡r, qyzyl v©¡ gumu©­ ©¡©­yalar duz©¡ltdil©¡r.
+\p Yehoyadanyn butun omru boyu daim R©¡bbin m©¡'b©¡dind©¡ yandyrma qurbanlary t©¡qdim ed©¡rdil©¡r.
+\p
+\v 15 Yehoyada qocalyb ya©­a doldu v©¡ oldu; o, olduyu zaman yuz otuz ya©­ynda idi.
+\v 16 Onu Davud ©­©¡h©¡rind©¡ pad©­ahlaryn yanynda basdyrdylar, cunki Ysrail ucun v©¡ Allahla m©¡'b©¡di ucun yax©­ylyq etmi©­di.
+\p
+\v 17 Yehoyadanyn olumund©¡n sonra Y©¡huda r©¡isl©¡ri g©¡lib pad©­aha ba©­ ©¡ydil©¡r. O zaman pad©­ah onlara qulaq asdy.
+\v 18 Xalq atalarynyn Allahy R©¡bbin m©¡'b©¡dini t©¡rk etdi, A©­era butl©¡rin©¡ v©¡ ba©­qa butl©¡r©¡ qulluq etdi; onlaryn bu gunahyndan otru Y©¡huda il©¡ Yerus©¡lim uz©¡rin©¡ q©¡z©¡b g©¡ldi.
+\v 19 R©¡bb onlary ozun©¡ t©¡r©¡f dond©¡rm©¡k ucun onlaryn yanyna pey©£©¡mb©¡rl©¡r gond©¡rdi v©¡ pey©£©¡mb©¡rl©¡r onlara qar©­y ©­©¡had©¡t etdil©¡r, ancaq xalq qulaq asmady.
+\p
+\v 20 Kahin Yehoyadanyn o©£lu Z©¡k©¡riyy©¡nin uz©¡rin©¡ Allahyn Ruhu g©¡ldi v©¡ xalqyn arasynda cyxy©­ edib onlara dedi: <<Allah bel©¡ deyir: n©¡ ucun R©¡bbin ©¡mrl©¡rini pozursunuz? Y©­l©¡riniz yax©­y getm©¡z, cunki siz R©¡bbi t©¡rk etdiyiniz kimi O da sizi t©¡rk etdi>>.
+\v 21 Ona qar©­y q©¡sd hazyrladylar v©¡ onu pad©­ahyn ©¡mri il©¡ R©¡bbin m©¡'b©¡dinin h©¡y©¡tind©¡ da©­qalaq etdil©¡r.
+\v 22 Bel©¡c©¡ pad©­ah Yoa©­ Z©¡k©¡riyy©¡nin da atasy Yehoyadanyn ona etdiyi xeyirxahly©£y yada salmady v©¡ o©£lunu oldurdu. O da ol©¡rk©¡n dedi: <<R©¡bb gorsun v©¡ hokm etsin>>.
+\p
+\v 23 O biri ilin ©¡vv©¡lind©¡ Aram ordusu onun ustun©¡ g©¡ldi; onlar Y©¡hudaya v©¡ Yerus©¡lim©¡ hucum etdil©¡r. Xalqyn butun r©¡isl©¡rini xalqyn arasyndan goturub m©¡hv etdil©¡r v©¡ onlardan alynan butun q©¡nim©¡ti D©¡m©¡©­q pad©­ahyna gond©¡rdil©¡r.
+\v 24 Aramlylar az qo©­unla g©¡ldikl©¡ri halda R©¡bb cox boyuk bir ordunu onlara t©¡slim etdi; cunki xalq atalarynyn Allahy R©¡bd©¡n uz dond©¡rmi©­di. Bel©¡likl©¡, Yoa©­a qar©­y hokmu icra etdil©¡r.
+\p
+\v 25 Yoa©­yn yanyndan getdikl©¡ri zaman onu a©£yr yaraly v©¡ziyy©¡td©¡ qoydular. Onun ©¡'yanlary kahin Yehoyadanyn o©£ullarynyn qanyna gor©¡ ona qar©­y q©¡sd hazyrladylar v©¡ onu yata©£ynda oldurdul©¡r. Yoa©­ oldu v©¡ onu Davudun ©­©¡h©¡rind©¡ basdyrdylar, ancaq pad©­ahlaryn m©¡qb©¡r©¡sind©¡ basdyrmadylar.
+\v 26 Ona qar©­y q©¡sd quranlar bunlardyr: Ammonlu qadyn ¨­imatyn o©£lu Zavad v©¡ Moavly qadyn ¨­imritin o©£lu Yehozavad.
+\v 27 Yoa©­yn o©£ullary, ona edil©¡n coxlu x©¡b©¡rdarlyq v©¡ Allah m©¡'b©¡dinin b©¡rpasy bar©¡d©¡ pad©­ahlaryn tarix kitabynda yazylmy©­dyr. Onun yerin©¡ o©£lu Amasya pad©­ah oldu.
+\c 25
+\s Y©¡huda pad©­ahy Amasya
+\r (2 Pad. 14:2-20)
+\p
+\v 1 Amasya pad©­ah oldu©£u vaxt iyirmi be©­ ya©­ynda idi v©¡ Yerus©¡limd©¡ iyirmi doqquz il pad©­ahlyq etdi. Anasy Yerus©¡limd©¡n olub ady Yehoaddan idi.
+\v 2 Amasya R©¡bbin gozund©¡ do©£ru olan i©­l©¡ri etdi, ancaq bunlary butun ur©¡yil©¡ etm©¡di.
+\v 3 Pad©­ahlyq ©¡lind©¡ mohk©¡ml©¡n©¡nd©¡ Amasya atasyny oldurmu©­ ©¡'yanlaryny oldurdu.
+\v 4 Ancaq Musanyn Qanun kitabynda yazyldy©£y kimi, qatill©¡rin o©£ullaryny oldurm©¡di, cunki R©¡bb ©¡mr edib demi©­di: <<O©£ullara gor©¡ atalary, atalara gor©¡ o©£ullary oldurm©¡yin. H©¡r k©¡s oz gunahyndan otru ol©¡c©¡k>>.
+\p
+\v 5 Amasya Y©¡hudalylary toplady v©¡ n©¡sill©¡rin©¡ gor©¡ butun Y©¡hudalylary v©¡ Binyaminlil©¡ri minba©­ylaryn v©¡ yuzba©­ylaryn ba©­cyly©£y altynda duzdu; iyirmi ya©­da v©¡ ondan yuxary olanlary yy©£yb onlaryn arasyndan niz©¡ v©¡ sip©¡r da©­yyan, doyu©­m©¡k bacaran uc yuz min adam secdi.
+\v 6 Yuz talant gumu©­©¡ Ysraild©¡n yuz min igid doyu©­cunu d©¡ muzdla tutdu.
+\v 7 Ancaq bir Allah adamy g©¡lib ona dedi: <<Ey pad©­ah, qoy Ysrail ordusu s©¡ninl©¡ b©¡rab©¡r getm©¡sin, cunki R©¡bb Ysraillil©¡rl©¡, butun bu Efrayimlil©¡rl©¡ deyildir.
+\v 8 ¨¡g©¡r gets©¡n, t©¡k get, doyu©­d©¡ c©¡sar©¡tli ol, amma Allah s©¡ni du©­m©¡nin onund©¡ budr©¡d©¡c©¡k, cunki Allahda yardym etm©¡y©¡ v©¡ budr©¡tm©¡y©¡ qudr©¡t vardyr>>.
+\v 9 Amasya Allah adamyna dedi: <<Ancaq Ysrail ordusuna verdiyim yuz talant ucun n©¡ etm©¡li?>> Allah adamy dedi: <<R©¡bb s©¡n©¡ bundan arty©£yny ver©¡ bil©¡r>>.
+\v 10 Amasya Efrayimd©¡n yanyna g©¡l©¡n ordunu, yerl©¡rin©¡ getm©¡k ucun ayyrdy. Bundan otru Y©¡hudaya qar©­y onlaryn q©¡z©¡bi alovlandy v©¡ qyz©£yn q©¡z©¡bl©¡ yerl©¡rin©¡ qayytdylar.
+\p
+\v 11 Amasya c©¡sar©¡tl©¡ndi v©¡ xalqyny goturub Duz d©¡r©¡sin©¡ getdi Seirlil©¡rd©¡n on min n©¡f©¡ri qyrdy.
+\v 12 Y©¡hudalylar daha on min n©¡f©¡ri d©¡ diri ©¡sir aldylar, onlary qayanyn ba©­yna g©¡tirib oradan a©­a©£y atdylar; onlaryn hamysy parca-parca oldu.
+\v 13 Ancaq ozu il©¡ birg©¡ doyu©­©¡ getm©¡sinl©¡r dey©¡ Amasyanyn geri gond©¡rdiyi ordunun ©¡sg©¡rl©¡ri Samariyadan Bet-Xorona q©¡d©¡r Y©¡huda ©­©¡h©¡rl©¡rin©¡ basqyn etdil©¡r; onlardan uc min n©¡f©¡ri qyrdylar v©¡ qar©¡t olunmu©­ coxlu q©¡nim©¡t ©¡l©¡ kecirdil©¡r.
+\p
+\v 14 Amasya Edomlulary qyryb g©¡ldikd©¡n sonra Seirlil©¡rin butl©¡rini g©¡tirib onlary ozu ucun allahlar olaraq qoydu; o bunlaryn onund©¡ s©¡cd©¡ etdi v©¡ onlara buxur yandyrdy.
+\v 15 Amasyaya qar©­y R©¡bbin q©¡z©¡bi alovlandy v©¡ onun yanyna bir pey©£©¡mb©¡r gond©¡rdi. Bu pey©£©¡mb©¡r ona dedi: <<N©¡ ucun o xalqyn allahlaryna uz tutdun? Onlar oz xalqlaryny s©¡nin ©¡lind©¡n qurtara bilm©¡dil©¡r>>.
+\v 16 Bunu soyl©¡y©¡rk©¡n Amasya ona dedi: <<M©¡g©¡r s©¡ni pad©­aha m©¡sl©¡h©¡tci qoymu©­uq? Sus, olm©¡kmi ist©¡yirs©¡n?>> Pey©£©¡mb©¡r vaz kecib dedi: <<Allahyn s©¡ni m©¡hv etm©¡y©¡ q©¡rar verdiyini bilir©¡m, cunki bunu etdin v©¡ m©¡nim m©¡sl©¡h©¡tim©¡ qulaq asmadyn>>.
+\p
+\v 17 Y©¡huda pad©­ahy Amasya m©¡sl©¡h©¡tl©¡©­ib Ysrail pad©­ahy Yehu o©£lu Yehoaxaz o©£lu Yoa©­yn yanyna x©¡b©¡r gond©¡rib dedi: <<G©¡l, qar©­yla©­aq>>.
+\v 18 Ysrail pad©­ahy Yoa©­ Y©¡huda pad©­ahy Amasyaya cavab verib dedi: <<Livanda olan qanqal oradaky sidr a©£acyna x©¡b©¡r gond©¡rib <qyzyny o©£luma arvad olmaq ucun ver> dedi. Amma Livanda olan bir col heyvany kec©¡r©¡k qanqaly tapdalady.
+\v 19 S©¡n <Edomlulary qyrdym> dey©¡r©¡k ur©¡yin qururlanyb, bununla oyunurs©¡n. Yndi oz evind©¡ otur. N©¡ ucun s©¡n Y©¡hudalylarla birlikd©¡ b©¡laya du©­m©¡k ucun munaqi©­©¡y©¡ atylyrsan?>>
+\p
+\v 20 Ancaq Amasya qulaq asmady; bu i©­ onlary Yoa©­yn ©¡lin©¡ t©¡slim etm©¡k ucun Allahdan oldu, cunki Amasya Edomun allahlaryna uz tutmu©­du.
+\v 21 Ysrail pad©­ahy Yoa©­ cyxyb Y©¡huda pad©­ahy Amasya il©¡ Y©¡hudada olan Bet-¨­eme©­d©¡ qar©­yla©­dy.
+\v 22 Y©¡hudalylar Ysraillil©¡rin onund©¡ m©¡©£lub oldular v©¡ h©¡r k©¡s oz evin©¡ qacdy.
+\v 23 Ysrail pad©­ahy Yoa©­ Y©¡huda pad©­ahy Axazya o©£lu Yoa©­ o©£lu Amasyany Bet-¨­eme©­d©¡ tutdu; onu Yerus©¡lim©¡ g©¡tirdi v©¡ ©­©¡h©¡r divarynyn Efrayim darvazasyndan Kunc darvazasyna q©¡d©¡r dord yuz qulacyny ucurdu.
+\v 24 Butun qyzyl-gumu©­u, Allahyn m©¡'b©¡dind©¡ Oved-Edomun ixtiyarynda olan butun ©¡©­yalary, sarayyn x©¡zin©¡l©¡rini apardy. Girov olaraq tutdu©£u adamlary da goturub Samariyaya qayytdy.
+\p
+\v 25 Y©¡huda pad©­ahy Yoa©­ o©£lu Amasya Ysrail pad©­ahy Yehoaxaz o©£lu Yoa©­yn olumund©¡n sonra on be©­ il ya©­ady.
+\v 26 Amasyanyn qalan i©­l©¡ri, ilk i©­l©¡rind©¡n son i©­l©¡rin©¡ q©¡d©¡r Y©¡huda v©¡ Ysrail pad©­ahlarynyn kitabynda yazylmy©­dyr.
+\v 27 Amasya R©¡bbin yolundan azdy©£y vaxtdan ba©­layaraq Yerus©¡limd©¡ ona qar©­y q©¡sd hazyrladylar. O, Laki©­©¡ qacdy; ancaq Laki©­©¡ onun dalynca adamlar gond©¡rdil©¡r v©¡ orada onu oldurdul©¡r.
+\v 28 Onu atlar ustund©¡ g©¡tirib Y©¡huda ©­©¡h©¡rind©¡ atalarynyn yanynda basdyrdylar.
+\b
+\c 26
+\p
+\v 1 Butun Y©¡huda xalqy on alty ya©­ly Uzziyany goturub atasy Amasyanyn yerin©¡ pad©­ah etdi.
+\v 2 Pad©­ah atalary il©¡ uyuduqdan sonra o, Elaty Y©¡hudaya qaytaryb onu tikdi.
+\s Y©¡huda pad©­ahy Uzziya
+\r (2 Pad. 15:1-7)
+\p
+\v 3 Uzziya pad©­ah oldu©£u vaxt on alty ya©­ynda idi v©¡ Yerus©¡limd©¡ ©¡lli iki il pad©­ahlyq etdi. Anasy Yerus©¡limd©¡n olub, ady Yekolya idi.
+\v 4 Uzziya atasy Amasyanyn etdiyi kimi R©¡bbin gozund©¡ do©£ru olan i©­l©¡r etdi.
+\v 5 Allahdan qorxma©£y oyr©¡d©¡n Z©¡k©¡riyy©¡nin omru boyu Uzziya Allahy axtaryrdy v©¡ R©¡bbi axtardy©£y dovrd©¡ Allah onun i©­ini avand etdi.
+\p
+\v 6 O cyxyb Fili©­tlil©¡r©¡ qar©­y doyu©­du v©¡ Qat, Yavne v©¡ A©­dod ©­©¡h©¡rl©¡rinin divarlaryny yyxdy; A©­dod torpa©£ynda v©¡ Fili©­tlil©¡r arasynda ©­©¡h©¡rl©¡r tikdi.
+\v 7 Fili©­tlil©¡r©¡, Gur-Baald©¡ ya©­ayan ¨¡r©¡bl©¡r©¡, v©¡ Meonlulara qar©­y Allah ona yardym etdi.
+\v 8 Ammonlular Uzziyaya vergi verirdil©¡r. Onun ©­ohr©¡ti Misirin gir©¡c©¡yin©¡ q©¡d©¡r yayyldy, cunki get-ged©¡ cox guclu oldu.
+\p
+\v 9 Uzziya Yerus©¡limd©¡ Kunc v©¡ D©¡r©¡ darvazalary v©¡ divaryn kuncu uz©¡rind©¡ mohk©¡m qull©¡l©¡r duz©¡ltdi.
+\v 10 O, cold©¡ d©¡ qull©¡l©¡r duz©¡ltdi v©¡ coxlu su anbary ucun yer qazdy; cunki yamacly-duz©¡nlikli bolg©¡d©¡ v©¡ duz©¡nlikd©¡ coxlu heyvanlary vardy. Da©£larda v©¡ Karmeld©¡ ©¡kincil©¡r v©¡ uzumcul©¡r qoydu, cunki torpa©£y cox sev©¡rdi.
+\p
+\v 11 Uzziyanyn doyu©­m©¡yi bacaran ordusunda qayda bel©¡ idi. Pad©­ahyn qo©­un ba©­cylaryndan biri olan Xananyanyn n©¡zar©¡ti altynda ordu mirz©¡ Yeielin v©¡ m©¡'mur Maaseyanyn duzduyu d©¡st©¡l©¡rin saylaryna gor©¡ d©¡st©¡-d©¡st©¡ doyu©­©¡ cyxardy.
+\v 12 N©¡sil ba©­cylarynyn umumi sayy iki min alty yuz n©¡f©¡r igid doyu©­cu idi.
+\v 13 Onlaryn ©¡li altynda du©­m©¡n©¡ qar©­y pad©­aha yardym etm©¡k ucun boyuk igidlikl©¡ doyu©­©¡n uc yuz yeddi min be©­ yuz n©¡f©¡rlik h©¡rbi quvv©¡ vardy.
+\v 14 Uzziya butun ordu ucun qalxanlar, niz©¡l©¡r, d©¡bilq©¡l©¡r, zirehl©¡r, yaylar v©¡ sapand da©­lary hazyrlady.
+\v 15 Yerus©¡limd©¡ oxlar v©¡ boyuk da©­lar atmaq ucun m©¡har©¡tli adamlary icad etdiyi mancanaqlar duz©¡ldib qull©¡l©¡r v©¡ kuncl©¡r uz©¡rin©¡ qoydu. Onun ©­ohr©¡ti uzaqlara yayyldy; cunki ona mo'cuz©¡li ©­©¡kild©¡ kom©¡k olundu©£una gor©¡ cox mohk©¡ml©¡ndi.
+\p
+\v 16 Ancaq Uzziya quvv©¡tl©¡n©¡nd©¡ oz h©¡laky ucun onun ur©¡yi qururlandy. Allahy R©¡bb©¡ qar©­y xainlik ed©¡r©¡k, buxur qurbangahy uz©¡rind©¡ buxur yandyrmaq ucun R©¡bbin m©¡'b©¡din©¡ daxil oldu.
+\v 17 Kahin Azarya v©¡ onunla b©¡rab©¡r R©¡bbin s©¡ks©¡n igid kahini, onun ardynca girdil©¡r.
+\v 18 Pad©­ah Uzziyaya qar©­y durdular v©¡ ona dedil©¡r: <<Ey Uzziya, R©¡bb©¡ buxur yandyrmaq s©¡nin i©­in deyil, buxur yandyrmaq ucun t©¡qdis edilmi©­ Harun n©¡slind©¡n olan kahinl©¡rin i©­idir, muq©¡dd©¡s m©¡kandan cyx, cunki xainlik etdin v©¡ bu i©­ R©¡bb Allahdan s©¡n©¡ izz©¡t g©¡tirm©¡y©¡c©¡k>>.
+\v 19 Uzziya q©¡z©¡bl©¡ndi; buxur yandyrmaq ucun onun ©¡lind©¡ buxurdan vardy. Kahinl©¡r©¡ qar©­y q©¡z©¡bl©¡ndikd©¡ onlaryn onund©¡ R©¡bbin m©¡'b©¡dind©¡, buxur qurbangahynyn yanynda alnyndan cuzama tutuldu.
+\v 20 Ba©­ kahin Azarya v©¡ butun kahinl©¡r ona baxyb alnyndan cuzama tutuldu©£unu gordul©¡r. Onu oradan tez bayyra cyxartdylar; ozu d©¡ cyxma©£a t©¡l©¡sdi, cunki R©¡bb ona b©¡la gond©¡rmi©­di.
+\v 21 Pad©­ah Uzziya olum gunun©¡ q©¡d©¡r cuzamly qaldy. O, ba©­qa bir evd©¡ ya©­ayyrdy, cunki cuzamly oldu©£u ucun R©¡bbin m©¡'b©¡dind©¡n uzaqla©­dyryldy. Onun o©£lu Yotam is©¡ saray uz©¡rind©¡ olaraq olk©¡ xalqyna hokm edirdi.
+\v 22 Uzziyanyn qalan i©­l©¡ri bar©¡d©¡ ilk i©­l©¡rind©¡n son i©­l©¡rin©¡ q©¡d©¡r Amots o©£lu pey©£©¡mb©¡r Ye©­aya yazmy©­dyr.
+\v 23 Uzziya atalary il©¡ uyudu v©¡ onu pad©­ahlaryn q©¡biristanly©£ynda atalarynyn yanynda basdyrdylar, cunki <<cuzamlydyr>> dedil©¡r. Onun yerin©¡ o©£lu Yotam pad©­ah oldu.
+\c 27
+\s Y©¡huda pad©­ahy Yotam
+\r (2 Pad. 15:32-38)
+\p
+\v 1 Yotam pad©­ah oldu©£u vaxt iyirmi be©­ ya©­ynda idi v©¡ Yerus©¡limd©¡ on alty il pad©­ahlyq etdi. Anasy Sadoqun qyzy Yeru©­a idi.
+\v 2 Yotam atasy Uzziyanyn etdiyi kimi R©¡bbin gozund©¡ do©£ru olan i©­l©¡r etdi, ancaq R©¡bbin m©¡'b©¡dinin boyuk ota©£yna girm©¡di. Xalq h©¡l©¡ d©¡ poz©£unluq edirdi.
+\p
+\v 3 O, R©¡bbin m©¡'b©¡dinin yuxary darvazasyny duz©¡ltdi, Ofel divarynda coxlu tikinti i©­i gordu.
+\v 4 Y©¡hudanyn da©£lyq bolg©¡sind©¡ ©­©¡h©¡rl©¡r, me©­©¡l©¡rd©¡ qalalar v©¡ qull©¡l©¡r tikdi.
+\v 5 Yotam Ammonlular pad©­ahyna qar©­y vuru©­du v©¡ onlary m©¡©£lub etdi. Ammonlular ona o ild©¡ yuz talant gumu©­ v©¡ on min kor|fn bu©£da, on min kor arpa verdil©¡r. Ykinci v©¡ ucuncu il d©¡ Ammonlular ona bu q©¡d©¡r od©¡dil©¡r.
+\f 27:5 Kor -- olcu vahididir. C©¡dv©¡l©¡ bax.
+\v 6 Yotam quvv©¡tl©¡ndi, cunki Allahy R©¡bbin onund©¡ oz yollaryny duz©¡ltmi©­di.
+\v 7 Yotamyn qalan i©­l©¡ri, butun doyu©­l©¡ri v©¡ ©¡m©¡ll©¡ri bar©¡d©¡ Ysrail v©¡ Y©¡huda pad©­ahlarynyn kitabynda yazylmy©­dyr.
+\v 8 O, pad©­ah oldu©£u vaxt iyirmi be©­ ya©­ynda idi v©¡ Yerus©¡limd©¡ on alty il pad©­ahlyq etdi.
+\v 9 Yotam atalary il©¡ uyudu v©¡ onu Davud ©­©¡h©¡rind©¡ basdyrdylar; onun yerin©¡ o©£lu Axaz pad©­ah oldu.
+\c 28
+\s Y©¡huda pad©­ahy Axaz
+\r (2 Pad. 16:1-5)
+\p
+\v 1 Axaz pad©­ah oldu©£u vaxt iyirmi ya©­ynda idi v©¡ Yerus©¡limd©¡ on alty il pad©­ahlyq etdi. O, babasy Davuddan f©¡rqli olaraq R©¡bbin gozund©¡ do©£ru olan i©­l©¡r etm©¡di.
+\v 2 Axaz Ysrail pad©­ahlarynyn yolu il©¡ getdi, h©¡m d©¡ Baall©¡r ucun tokm©¡ butl©¡r duz©¡ltdi.
+\v 3 Ben-Hinnom d©¡r©¡sind©¡ buxur yandyrdy v©¡ Ysrail ovladlarynyn onund©¡n R©¡bbin qovdu©£u mill©¡tl©¡rin iyr©¡nc i©­l©¡rini ed©¡r©¡k o©£lunu oddan kecirtdi.
+\v 4 O, s©¡cd©¡gahlarda, t©¡p©¡l©¡r uz©¡rind©¡ v©¡ h©¡r kolg©¡li a©£ac altynda qurban g©¡tir©¡r v©¡ buxur yandyrardy.
+\p
+\v 5 Bundan otru Allahy R©¡bb onu Aram pad©­ahynyn t©¡slim etdi; Aramlylar onu m©¡©£lub edib coxlu ©¡sir goturdul©¡r v©¡ onlary D©¡m©¡©­q©¡ g©¡tirdil©¡r. Ozu d©¡ Ysrail pad©­ahynyn ©¡lin©¡ verildi; o da onu boyuk t©¡l©¡fatla m©¡©£lub etdi.
+\v 6 Remalya o©£lu Peqah Y©¡hudada yuz iyirmi min adamy bir gund©¡ oldurdu, hamysy igid adam idi; cunki atalarynyn Allahy R©¡bbi t©¡rk etmi©­dil©¡r.
+\v 7 Efrayimli bir igid olan Zikri pad©­ahyn o©£lu Maaseyany v©¡ saray r©¡isi Azriqamy, pad©­ahdan sonra ikinci adam olan Elqanany da oldurdu.
+\p
+\v 8 Ysraillil©¡r oz qohumlaryndan qadynlar, o©£ullar, qyzlar, iki yuz min n©¡f©¡r ©¡sir goturdul©¡r, h©¡m d©¡ onlardan coxlu q©¡nim©¡t goturub Samariyaya apardylar.
+\v 9 Ancaq orada R©¡bbin bir pey©£©¡mb©¡ri vardy, ady Oded idi. O, Samariyaya g©¡l©¡n ordunun qar©­ysyna cyxdy v©¡ onlara dedi: <<Budur, atalarynyzyn Allahy R©¡bb Y©¡hudaya qar©­y qyzdy©£y ucun onlary sizin ©¡liniz©¡ verdi, siz d©¡ goyl©¡r©¡ catan q©¡z©¡bl©¡ onlary oldurdunuz.
+\v 10 Yndi Y©¡huda v©¡ Yerus©¡lim xalqyny kol©¡ v©¡ cariy©¡ olaraq ozunuz©¡ tabe etm©¡k ist©¡yirsiniz. Ancaq sizin d©¡ Allahynyz R©¡bb©¡ qar©­y t©¡qsiriniz yoxdurmu?
+\v 11 Yndi m©¡n©¡ qulaq asyn! Qohumlarynyzdan aldy©£ynyz ©¡sirl©¡ri geri gond©¡rin; cunki R©¡bbin qyz©£yn q©¡z©¡bi uz©¡rinizd©¡dir>>.
+\p
+\v 12 Efrayimlil©¡rin ba©­cylaryndan olan Yehoxanan o©£lu Azarya, Me©­illemot o©£lu Berekya, ¨­allum o©£lu Yexizqiya v©¡ Xadlay o©£lu Amasa doyu©­d©¡n g©¡l©¡nl©¡r©¡ qar©­y qalxyb dedil©¡r:
+\v 13 <<¨¡sirl©¡ri buraya g©¡tirm©¡yin, cunki etm©¡k ist©¡diyiniz ©­ey R©¡bb©¡ qar©­y uz©¡rimiz©¡ t©¡qsir g©¡tirm©¡kl©¡ gunahlarymyzy v©¡ t©¡qsirl©¡rimizi artyracaq. Onsuz da t©¡qsirimiz coxdur v©¡ Ysrail uz©¡rin©¡ qyz©£yn q©¡z©¡b var>>.
+\v 14 Silahly ©¡sg©¡rl©¡r ©¡sirl©¡ri v©¡ q©¡nim©¡ti r©¡isl©¡rin v©¡ butun camaatyn onun©¡ buraxdylar.
+\v 15 Adlary c©¡kil©¡n adamlar qalxdylar v©¡ ©¡sirl©¡ri goturub onlardan cylpaq olanlaryn hamysyny q©¡nim©¡td©¡n goturulmu©­ paltar v©¡ caryqla geyindirdil©¡r; onlary yedirib-icirdil©¡r; onlara ya©£ surtdul©¡r, z©¡if olanlaryn hamysyny e©­©­©¡kl©¡r©¡ mindirdil©¡r v©¡ onlary xurma a©£aclary ©­©¡h©¡ri Yerixoya -- qohumlarynyn yanyna apardylar v©¡ sonra Samariyaya qayytdylar.
+\s Axazyn pad©­ahly©£ynyn sonu
+\r (2 Pad. 16:7-9)
+\p
+\v 16 O zaman pad©­ah Axaz ona kom©¡k ist©¡y©¡r©¡k A©­©­ur pad©­ahlaryna x©¡b©¡r gond©¡rdi.
+\v 17 Cunki yen©¡ Edomlular g©¡lib Y©¡hudalylary m©¡©£lub edib ©¡sir goturmu©­dul©¡r.
+\v 18 Fili©­tlil©¡r d©¡ yamacly-duz©¡nlikli bolg©¡d©¡ v©¡ Y©¡hudanyn c©¡nubunda olan ©­©¡h©¡rl©¡r©¡ basqyn etdil©¡r. Bet-¨­eme©­i, Ayyalonu, Gederotu v©¡ Soko il©¡ q©¡s©¡b©¡l©¡rini, Timna il©¡ q©¡s©¡b©¡l©¡rini v©¡ Gimzo il©¡ q©¡s©¡b©¡l©¡rini almy©­dylar v©¡ orada ya©­ayyrdylar.
+\v 19 Bel©¡c©¡ Ysrail pad©­ahy Axazyn uzund©¡n R©¡bb Y©¡hudany alcaltmy©­dy; cunki o, Y©¡hudada az©£ynlyq edib R©¡bb©¡ qar©­y cox xainlik etmi©­di.
+\v 20 A©­©­ur pad©­ahy Tiqlat-Pileser onun ustun©¡ g©¡lib kom©¡k etm©¡k ©¡v©¡zin©¡ onu syxy©­dyrdy.
+\v 21 Axaz R©¡bbin m©¡'b©¡dind©¡n, saraydan v©¡ r©¡isl©¡rin evl©¡rind©¡n pay toplayyb onu A©­©­ur pad©­ahyna vermi©­di; ancaq bu, ona kom©¡k etm©¡di.
+\p
+\v 22 Bu pad©­ah Axaz syxyntyly vaxtynda R©¡bb©¡ qar©­y xainliyi artyrdy.
+\v 23 Onu m©¡©£lub ed©¡n D©¡m©¡©­qlil©¡rin butl©¡rin©¡ qurban k©¡sdi v©¡ dedi: <<Madam ki Aram pad©­ahlarynyn allahlary onlara kom©¡k etdil©¡r, m©¡n d©¡ onlara qurban k©¡s©¡c©¡y©¡m ki, m©¡n©¡ d©¡ kom©¡k etsinl©¡r>>. Ancaq onlar onun v©¡ butun Ysrailin budr©¡m©¡sin©¡ s©¡b©¡b oldular.
+\v 24 Axaz Allahyn m©¡'b©¡dinin ©¡©­yalaryny yy©£yb parcalady v©¡ R©¡bbin m©¡'b©¡dinin qapylaryny ba©£lady. Yerus©¡limin h©¡r kuncund©¡ ozu ucun qurbangahlar,
+\v 25 Y©¡hudanyn h©¡r ©­©¡h©¡rind©¡ ba©­qa allahlara buxur yandyrmaq ucun s©¡cd©¡gahlar duz©¡ltdi. Bel©¡c©¡ atalarynyn Allahy R©¡bbi q©¡z©¡bl©¡ndirdi.
+\v 26 Onun qalan i©­l©¡ri v©¡ butun ©¡m©¡ll©¡ri, ilk i©­l©¡rind©¡n son i©­l©¡rin©¡ q©¡d©¡r Y©¡huda v©¡ Ysrail pad©­ahlarynyn kitabynda yazylmy©­dyr.
+\v 27 Axaz atalary il©¡ uyudu v©¡ onu Yerus©¡lim ©­©¡h©¡rind©¡ basdyrdylar. Onu Ysrail pad©­ahlarynyn q©¡birl©¡rin©¡ qoymadylar. Onun yerin©¡ o©£lu Xizqiya pad©­ah oldu.
+\c 29
+\s Y©¡huda pad©­ahy Xizqiya
+\r (2 Pad. 18:1-3)
+\p
+\v 1 Xizqiya pad©­ah oldu©£u vaxt iyirmi be©­ ya©­ynda idi v©¡ Yerus©¡limd©¡ iyirmi doqquz il pad©­ahlyq etdi. Anasy Z©¡k©¡riyy©¡ qyzy Aviya idi.
+\v 2 Xizqiya babasy Davudun etdiyi kimi R©¡bbin gozund©¡ do©£ru olan i©­l©¡r etdi.
+\s M©¡'b©¡din t©¡mizl©¡nm©¡si
+\p
+\v 3 Xizqiya pad©­ahly©£ynyn birinci ilind©¡, birinci ayda R©¡bbin m©¡'b©¡dinin qapylaryny acdy v©¡ onlary t©¡'mir etdi.
+\v 4 Kahinl©¡ri v©¡ Levilil©¡ri ic©¡ri ca©£yrdy; onlary ©­©¡rq meydanyna toplady.
+\v 5 Xizqiya onlara dedi: <<Ey Levilil©¡r, m©¡ni dinl©¡yin! Yndi ozunuzu v©¡ atalarynyzyn Allahy R©¡bbin m©¡'b©¡dini t©¡qdis edin v©¡ muq©¡dd©¡s yerd©¡n murdar ©­eyl©¡ri cyxaryn.
+\v 6 Atalarymyz R©¡bbin gozund©¡ xainlik v©¡ pis olan i©­l©¡r edib; onu t©¡rk etdil©¡r; R©¡bbin m©¡sk©¡nind©¡n uz dond©¡rib, ona arxa cevirdil©¡r.
+\v 7 Eyvanyn qapylaryny ba©£ladylar, cyraqlary sondurdul©¡r, Ysrail Allahynyn muq©¡dd©¡s yerind©¡ buxur yandyrmadylar v©¡ yandyrma qurbanlary g©¡tirm©¡dil©¡r.
+\v 8 Y©¡huda v©¡ Yerus©¡lim uz©¡rin©¡ R©¡bbin q©¡z©¡bi g©¡ldi v©¡ gozl©¡rinizl©¡ gorduyunuz kimi onlary d©¡h©­©¡t, heyr©¡t v©¡ t©¡hqir h©¡d©¡fin©¡ cevirdi.
+\v 9 Ona gor©¡ d©¡ atalarymyz qylyncla oldurulmu©­, o©£ullarymyz, qyzlarymyz v©¡ arvadlarymyz ©¡sirlikd©¡dirl©¡r.
+\v 10 Yndi is©¡ Ysrailin Allahy R©¡bb il©¡ ©¡hd ba©£lama©£y ur©¡yim©¡ qoydum ki, Oz qyz©£yn q©¡z©¡bini bizd©¡n dond©¡rsin.
+\v 11 O©£ullarym, laqeyd olmayyn, cunki R©¡bb sizi secib ki, Onun onund©¡ xidm©¡t ed©¡siniz v©¡ buxur yandyran Onun xidm©¡tcil©¡ri olasynyz>>.
+\p
+\v 12 Levilil©¡rd©¡n bu adamlar qalxdylar: Qohat n©¡slind©¡n Amasay o©£lu Maxat v©¡ Azarya o©£lu Yoel; Merari n©¡slind©¡n Avdi o©£lu Qi©­ v©¡ Yehallelel o©£lu Azarya; Ger©­on n©¡slind©¡n Zimma o©£lu Yoah v©¡ Yoah o©£lu Eden;
+\v 13 Elisafan n©¡slind©¡n ¨­imri v©¡ Yeiel; As©¡f n©¡slind©¡n Z©¡k©¡riyy©¡ v©¡ Mattanya;
+\v 14 Heman n©¡slind©¡n Yexiel v©¡ ¨­imeyi v©¡ Yedutun n©¡slind©¡n ¨­emaya v©¡ Uzziel.
+\v 15 Onlar qohumlaryny topladylar v©¡ ozl©¡rini t©¡qdis etdil©¡r; pad©­ahyn ©¡mr etdiyi kimi R©¡bbin sozun©¡ gor©¡ R©¡bbin m©¡'b©¡dini t©¡mizl©¡m©¡k ucun getdil©¡r.
+\v 16 Kahinl©¡r is©¡ R©¡bbin m©¡'b©¡dinin ic©¡risin©¡ girib orany t©¡mizl©¡dil©¡r v©¡ boyuk otaqda tapdyqlary butun murdar ©­eyl©¡ri m©¡'b©¡din h©¡y©¡tin©¡ cyxartdylar; Levilil©¡r is©¡ onlary goturub bayyra, Qidron vadisin©¡ apardylar.
+\v 17 Birinci ayyn birinci gunund©¡ t©¡qdisetm©¡ i©­in©¡ ba©­ladylar v©¡ h©¡min ayyn s©¡kkizinci gunund©¡ R©¡bbin eyvanyna q©¡d©¡r catdylar. S©¡kkiz gun R©¡bbin m©¡'b©¡dini t©¡qdis etdil©¡r v©¡ birinci ayyn on altyncy gunund©¡ bitirdil©¡r.
+\p
+\v 18 Onlar pad©­ah Xizqiyanyn yanyna girib dedil©¡r: <<Biz R©¡bbin butun m©¡'b©¡dini, yandyrma qurbanlarynyn g©¡tirildiyi qurbangahyny v©¡ onun butun avadanly©£yny, t©¡qdis cor©¡kl©¡ri qoyulan masanyn v©¡ onun butun l©¡vazimatyny t©¡mizl©¡dik.
+\v 19 Pad©­ah Axazyn pad©­ahly©£y zamanynda xainlik edib tullady©£y butun ©¡©­yalary da hazyrladyq v©¡ t©¡qdis etdik; indi onlar R©¡bbin qurbangahy onund©¡dirl©¡r>>.
+\p
+\v 20 Pad©­ah Xizqiya s©¡h©¡r tezd©¡n durdu v©¡ ©­©¡h©¡rin r©¡isl©¡rini toplayyb R©¡bbin m©¡'b©¡din©¡ qalxdy.
+\v 21 Pad©­ahlyq, muq©¡dd©¡s m©¡kan, Y©¡hudalylar ucun gunah qurbany olaraq yeddi bu©£a, yeddi qoc, yeddi quzu v©¡ yeddi t©¡k©¡ g©¡tirdil©¡r. O, Harun n©¡slind©¡n olan kahinl©¡r©¡ ©¡mr etdi ki, onlary R©¡bbin qurbangahynda qurban g©¡tirsinl©¡r.
+\v 22 Mal-qarany k©¡sdil©¡r v©¡ kahinl©¡r qany goturub qurbangaha s©¡pdil©¡r; qoclary k©¡sdil©¡r v©¡ qany qurbangaha s©¡pdil©¡r, quzulary k©¡sdil©¡r v©¡ qany qurbangaha s©¡pdil©¡r.
+\v 23 T©¡k©¡l©¡ri is©¡ gunah qurbany olmaq ucun pad©­ahyn v©¡ camaatyn onun©¡ g©¡tirdil©¡r v©¡ ©¡ll©¡rini onlaryn ustun©¡ qoydular.
+\v 24 Kahinl©¡r onlary k©¡sdil©¡r v©¡ qurbangahda gunah qurbany olaraq onlaryn qanyny butun Ysraillil©¡rin gunahlaryny ba©£y©­lamaq ucun axytdylar; cunki pad©­ah ©¡mr etmi©­di ki, yandyrma qurbany v©¡ gunah qurbany butun Ysrail ucun g©¡tirilsin.
+\p
+\v 25 Davudun, pad©­ahyn gorucusu Qadyn v©¡ pey©£©¡mb©¡r Natanyn ©¡mrin©¡ gor©¡ Xizqiya Levilil©¡ri sincl©¡rl©¡, c©¡ngl©¡rl©¡ v©¡ liralarla R©¡bbin m©¡'b©¡din©¡ qoydu; bu ©¡mr pey©£©¡mb©¡rl©¡r vasit©¡sil©¡ R©¡bd©¡n g©¡lmi©­di.
+\v 26 Levilil©¡r Davudun musiqi al©¡tl©¡ri il©¡ v©¡ kahinl©¡r k©¡r©¡naylarla dayandylar.
+\v 27 Xizqiya ©¡mr etdi ki, yandyrma qurbany qurbangahda t©¡qdim edilsin. Yandyrma qurbany t©¡qdimi ba©­lananda k©¡r©¡naylaryn v©¡ Ysrail pad©­ahy Davudun musiqi al©¡tl©¡rinin s©¡dasy altynda R©¡bbin ilahisi d©¡ ba©­landy.
+\v 28 Butun camaat s©¡cd©¡ etdi, ilahicil©¡r ilahi oxudular, k©¡r©¡nay calanlar caldylar; bunlaryn hamysy yandyrma qurbany t©¡qdimi qurtarana q©¡d©¡r davam etdi.
+\v 29 Yandyrma qurbany t©¡qdimi qurtaranda pad©­ah v©¡ yanynda olanlaryn hamysy ©¡yilib s©¡cd©¡ etdil©¡r.
+\v 30 Pad©­ah Xizqiya v©¡ r©¡isl©¡r Levilil©¡r©¡ ©¡mr etdil©¡r ki, Davudun v©¡ gorucu As©¡fin sozl©¡ri il©¡ R©¡bb©¡ h©¡md oxusunlar. Onlar sevincl©¡ h©¡md oxudular v©¡ ©¡yilib s©¡cd©¡ etdil©¡r.
+\p
+\v 31 Sonra Xizqiya dedi: <<Yndi ozunuzu R©¡bb©¡ h©¡sr etdiniz, yaxyn g©¡lin v©¡ R©¡bbin m©¡'b©¡din©¡ qurbanlar v©¡ ©­ukur t©¡qdiml©¡ri g©¡tirin>>. Camaat qurbanlar v©¡ ©­ukur t©¡qdiml©¡ri g©¡tirdi v©¡ ur©¡yi ist©¡y©¡nl©¡rin hamysy yandyrma qurbanlary t©¡qdim etdi.
+\v 32 Camaatyn g©¡tirdiyi yandyrma qurbanlarynyn sayy yetmi©­ ba©­ mal-qara, yuz qoc, iki yuz quzu idi; bunlaryn hamysy R©¡bb©¡ yandyrma qurbany g©¡tirildi.
+\v 33 T©¡qdis olunan heyvanlaryn sayy is©¡ alty yuz ba©­ mal-qara v©¡ uc min ba©­ qoyun-keci idi.
+\v 34 Ancaq kahinl©¡r az idi v©¡ butun yandyrma qurbanlarynyn d©¡risini soya bilm©¡dil©¡r; i©­ qurtarana q©¡d©¡r v©¡ kahinl©¡r ozl©¡rini t©¡qdis ed©¡n©¡ q©¡d©¡r qohumlary olan Levilil©¡r kahinl©¡r©¡ kom©¡k etdil©¡r; cunki Levilil©¡r kahinl©¡rd©¡n artyq sidq ur©¡kl©¡ ozl©¡rini t©¡qdis etmi©­dil©¡r.
+\v 35 Unsiyy©¡t qurbanlarynyn ya©£y v©¡ yandyrma qurbanlary il©¡ birg©¡ g©¡tirilmi©­ tokm©¡ t©¡qdiml©¡r d©¡ cox idi. Bel©¡c©¡ R©¡bbin m©¡'b©¡dinin xidm©¡ti b©¡rpa olundu.
+\v 36 Allahyn xalq ucun gorduyu i©­in©¡ gor©¡ Xizqiya v©¡ butun xalq sevindi; cunki bu i©­ gozl©¡nilm©¡d©¡n olmu©­du.
+\c 30
+\s Pasxa bayramynyn kecirilm©¡si
+\p
+\v 1 Xizqiya Ysrailin Allahy R©¡bb©¡ Pasxa bayramy etm©¡k ucun Yerus©¡limd©¡ olan R©¡bbin m©¡'b©¡din©¡ g©¡lsinl©¡r dey©¡ butun Ysraillil©¡r©¡ v©¡ Y©¡hudalylara x©¡b©¡r gond©¡rdi; Efrayimlil©¡r©¡ v©¡ Mena©­©­elil©¡r©¡ d©¡ nam©¡l©¡r yazdy;
+\v 2 Yerus©¡limd©¡ pad©­ah il©¡ r©¡isl©¡r v©¡ butun camaat Pasxa bayramyny ikinci ayda kecirm©¡k bar©¡d©¡ q©¡rara g©¡lmi©­dil©¡r;
+\v 3 cunki lazym oldu©£u q©¡d©¡r kahinl©¡r ozl©¡rini t©¡qdis etm©¡diyin©¡ gor©¡ v©¡ xalq Yerus©¡lim©¡ toplanmady©£y ucun onu lazym olan vaxt ed©¡ bilmi©­dil©¡r;
+\v 4 ona gor©¡ d©¡ bu q©¡rar pad©­ahyn v©¡ butun camaatyn gozund©¡ do©£ru idi.
+\v 5 Onlar g©¡lib Yerus©¡limd©¡ Ysrailin Allahy R©¡bb©¡ Pasxa bayramy etsinl©¡r dey©¡, Beer-¨­evadan Dana q©¡d©¡r butun Ysraild©¡ e'lan etm©¡y©¡ q©¡rar verdil©¡r; cunki coxdan b©¡ri yazyldy©£y kimi etm©¡mi©­dil©¡r.
+\p
+\v 6 Pad©­ahyn ©¡mrin©¡ gor©¡ caparlar pad©­ahyn v©¡ r©¡isl©¡rin yazdy©£y nam©¡l©¡rl©¡ butun Ysrail v©¡ Y©¡huda torpa©£yny dola©­yb dedil©¡r: <<Ey Ysrail ovladlary, Ybrahimin, Yshaqyn v©¡ Ysrailin Allahy R©¡bb©¡ qayydyn! O da siz©¡ -- A©­©­ur pad©­ahlarynyn ©¡lind©¡n qacyb qurtarmy©­, sa©£ qalan adamlarynyza t©¡r©¡f qayydacaq.
+\v 7 Atalarynyn Allahy R©¡bb©¡ qar©­y xainlik ed©¡n atalarynyz v©¡ qohumlarynyz kimi olmayyn; bel©¡ ki gorduyunuz kimi R©¡bb onlary tar-mar etdi.
+\v 8 Yndi atalarynyz kimi dikba©­ olmayyn, R©¡bb©¡ tabe olun v©¡ Onun ©¡b©¡di olaraq t©¡qdis etdiyi muq©¡dd©¡s m©¡kana g©¡lib, Allahynyz R©¡bb©¡ qulluq edin ki, v©¡ qyz©£yn q©¡z©¡bi sizd©¡n donsun.
+\v 9 Siz R©¡bb©¡ dondukd©¡ qohumlarynyz v©¡ o©£ullarynyz onlary ©¡sir alanlaryn onund©¡ m©¡rh©¡m©¡t tapacaq v©¡ bu torpa©£a qayydacaqlar. Cunki Allahynyz R©¡bb lutfkar v©¡ r©¡hmlidir. ¨¡g©¡r ona dons©¡niz, sizd©¡n uz dond©¡rm©¡z>>.
+\p
+\v 10 Caparlar Efrayim v©¡ Mena©­©­e torpaqlaryndan Zevuluna q©¡d©¡r bu ©­©¡h©¡rd©¡n o ©­©¡h©¡r©¡ kecdil©¡r; ancaq onlara guldul©¡r v©¡ la©£a qoydular.
+\v 11 Amma A©­erd©¡n, Mena©­©­ed©¡n v©¡ Zevulundan b©¡'zi adamlar qururlaryny qyryb Yerus©¡lim©¡ g©¡ldil©¡r.
+\v 12 Y©¡hudalylara da Allah Oz ©¡li il©¡ eyni ur©¡k verdi ki, R©¡bbin sozun©¡ gor©¡ pad©­ahyn v©¡ r©¡isl©¡rin ©¡mrl©¡rini yerin©¡ yetirsinl©¡r.
+\p
+\v 13 Ykinci ay Mayasyz Cor©¡k bayramyny Yerus©¡limd©¡ kecirm©¡k ucun coxlu xalq, boyuk bir camaat toplandy.
+\v 14 Qalxyb Yerus©¡limd©¡ olan qurbangahlary v©¡ butun buxur qurbangahlaryny l©¡©£v etdil©¡r v©¡ Qidron vadisin©¡ atdylar.
+\v 15 Ykinci ayyn on dorduncu gunund©¡ Pasxa qurbanlaryny k©¡sdil©¡r. Kahinl©¡rl©¡ Levilil©¡r utanyb ozl©¡rini t©¡qdis etdil©¡r v©¡ R©¡bbin m©¡'b©¡din©¡ yandyrma qurbanlary g©¡tirdil©¡r;
+\v 16 Allah adamy Musanyn Qanununda yazylmy©­ qaydalaryna gor©¡ oz yerl©¡rind©¡ durdular. Kahinl©¡r Levilil©¡rd©¡n aldyqlary qany s©¡pdil©¡r.
+\v 17 Cunki camaat icind©¡ ozl©¡rini t©¡qdis etm©¡mi©­ cox adam oldu©£una gor©¡ R©¡bb©¡ t©¡qdis etm©¡k ucun t©¡miz olmayan h©¡r adamyn Pasxa qurbanyny k©¡sm©¡k i©­i Levilil©¡rin ohd©¡sind©¡ idi.
+\v 18 Cunki xalqyn boyuk bir hiss©¡si, Efrayim v©¡ Mena©­©­e, Yssakar v©¡ Zevulun q©¡bil©¡l©¡rind©¡n bir coxlary ozl©¡rini t©¡mizl©¡yib yazylanlara uy©£un olmayaraq oz Pasxa qurbanlaryndan yedil©¡r.
+\v 19 Xizqiya onlar ucun dua edib demi©­di: <<Qoy xeyirxah olan Allah muq©¡dd©¡s yer ucun t©¡miz olmadyqlary halda sidq-ur©¡kl©¡ Allahy, atalarynyn Allahy R©¡bbi axtarma©£a hazyrla©­my©­ h©¡r k©¡si ba©£y©­lasyn>>.
+\v 20 R©¡bb Xizqiyany e©­itdi v©¡ xalqa ©­©¡fq©¡t gost©¡rdi.
+\v 21 Yerus©¡limd©¡ olan Ysraillil©¡r yeddi gun Mayasyz Cor©¡k bayramyny boyuk sevincl©¡ kecirdil©¡r. Levilil©¡r v©¡ kahinl©¡r yuks©¡k s©¡sli musiqi al©¡tl©¡ri il©¡ h©¡r gun R©¡bb©¡ h©¡md edirdil©¡r.
+\v 22 Xizqiya R©¡bbin xidm©¡tind©¡ bacaryqly olan butun Levilil©¡ri ruhlandyrdy. Onlar unsiyy©¡t qurbanlaryny k©¡s©¡r©¡k v©¡ atalarynyn Allahy R©¡bb©¡ ©­ukurl©¡r ed©¡r©¡k yeddi gun bayram yem©¡yi yedil©¡r.
+\p
+\v 23 Butun camaat bel©¡ q©¡rara g©¡ldi ki, daha yeddi gun d©¡ bayram olsun. Yeddi gunu d©¡ sevincl©¡ kecirdil©¡r.
+\v 24 Y©¡huda pad©­ahy Xizqiya camaata t©¡qdim etm©¡k ucun min bu©£a v©¡ yeddi min ba©­ qoyun-keci, r©¡isl©¡r is©¡ camaata min bu©£a v©¡ on min qoyun-keci verdil©¡r; bir cox kahinl©¡r ozl©¡rini t©¡qdis etdil©¡r.
+\v 25 Butun Y©¡huda camaaty, kahinl©¡r, Levilil©¡r, Ysraild©¡n g©¡l©¡n butun camaat v©¡ Ysrail torpa©£yndan olan v©¡ Y©¡hudada ya©­ayan q©¡ribl©¡r sevindil©¡r.
+\v 26 Yerus©¡lim boyuk sevinc icind©¡ idi; cunki Ysrail pad©­ahy Davud o©£lu Suleymanyn dovrund©¡n b©¡ri Yerus©¡limd©¡ bel©¡ bayram olmamy©­dy.
+\v 27 Levili kahinl©¡r qalxyb xalqa xeyir-dua verdil©¡r, Allah onlaryn s©¡sl©¡rini e©­itdi, cunki dualary Onun muq©¡dd©¡s m©¡sk©¡nin©¡ -- goyl©¡r©¡ catdy.
+\b
+\c 31
+\p
+\v 1 Butun bu i©­ qurtaranda orada olan butun Ysraillil©¡r Y©¡huda ©­©¡h©¡rl©¡rin©¡ cyxyb da©­ sutunlary syndyrdylar, A©­era butl©¡rini k©¡sdil©¡r; butun Y©¡huda v©¡ Binyamin, Efrayim, Mena©­©­e torpaqlarynda olan s©¡cd©¡gahlary v©¡ qurbangahlary axyra q©¡d©¡r da©£ytdylar. Sonra butun Ysrail ovladlary oz ©­©¡h©¡rl©¡rin©¡, h©¡r k©¡s oz mulkun©¡ qayytdy.
+\s Xizqiya kahinl©¡rin v©¡ Levilil©¡rin qay©£ysyna qalyr
+\p
+\v 2 Xizqiya kahinl©¡ri v©¡ Levilil©¡ri bolm©¡l©¡r©¡ ayyrdy v©¡ h©¡r k©¡si oz i©­in©¡ uy©£un olan bolm©¡y©¡ t©¡'yin etdi. O, R©¡bbin darvazalarla hasarlanmy©­ yerind©¡ yandyrma v©¡ unsiyy©¡t qurbanlaryny g©¡tirm©¡k, xidm©¡t etm©¡k, ©­ukur v©¡ h©¡md oxumaq ucun kahinl©¡ri v©¡ Levilil©¡ri qoydu.
+\v 3 R©¡bbin Qanununda yazyldy©£yna gor©¡, yandyrma qurbanlary -- s©¡h©¡r v©¡ ax©­amyn yandyrma qurbanlary, ¨­©¡nb©¡ gunl©¡rinin, T©¡z©¡ ay m©¡rasiml©¡rinin v©¡ bayramlaryn yandyrma qurbanlary ucun pad©­ah oz malyndan pay ayyrdy.
+\p
+\v 4 Kahinl©¡r v©¡ Levilil©¡r ozl©¡rini R©¡bbin Qanununa h©¡sr etsinl©¡r dey©¡, onlaryn payyny verm©¡yi Yerus©¡limd©¡ ya©­ayan xalqa ©¡mr etdi.
+\v 5 Bu ©¡mr h©¡r yana yayylanda Ysrail ovladlary taxylyn, t©¡z©¡ ©­©¡rabyn, ya©£yn, balyn v©¡ butun tarla m©¡hsullarynyn nubaryndan bol-bol verdil©¡r; h©¡r ©­eyin onda birini bol-bol g©¡tirdil©¡r.
+\v 6 Y©¡huda ©­©¡h©¡rl©¡rind©¡ ya©­ayan Ysraillil©¡r v©¡ Y©¡hudalylar mal-qaranyn v©¡ qoyun-kecinin onda birini, ozl©¡rinin Allahy R©¡bb©¡ t©¡qdis olunan muq©¡dd©¡s ©­eyl©¡rin onda birini d©¡ g©¡tirdil©¡r v©¡ qalaq-qalaq verdil©¡r.
+\v 7 Ucuncu ayda bunlary qalaqlarla ust-ust©¡ yy©£ma©£a ba©­ladylar v©¡ yeddinci ayda qurtardylar.
+\v 8 Xizqiya v©¡ r©¡isl©¡r g©¡lib qalaqlary gordul©¡r, R©¡bb©¡ v©¡ Onun xalqy Ysrail©¡ minn©¡tdarlyqlaryny bildirdil©¡r.
+\v 9 Xizqiya bu qalaqlar bar©¡d©¡ kahinl©¡rd©¡n v©¡ Levilil©¡rd©¡n soru©­du.
+\v 10 Sadoqun n©¡slind©¡n olan ba©­ kahin Azarya ona bel©¡ cavab verdi: <<R©¡bbin m©¡'b©¡din©¡ n©¡zirl©¡r g©¡tiril©¡n vaxtdan b©¡ri biz yeyib doyuruq, h©¡l©¡ artyq da qalyr; cunki R©¡bb Oz xalqyna b©¡r©¡k©¡t verdi v©¡ bu bolluq da artyq qaldy>>.
+\p
+\v 11 Xizqiya ©¡mr etdi ki, R©¡bbin m©¡'b©¡dind©¡ki otaqlary hazyrlasynlar. Onlar hazyrladylar.
+\v 12 N©¡zirl©¡ri, onda birl©¡ri v©¡ t©¡qdis olunan ©­eyl©¡ri s©¡daq©¡tl©¡ oraya g©¡tirib saxladylar. Bu ©­eyl©¡ri r©¡is olan Levili Konanya v©¡ muavini olan qarda©­y ¨­imey saxlayyrdylar;
+\v 13 Yexiel, Azazya, Naxat, Asahel, Yerimot, Yozavad, Eliel, Ysmakya, Maxat v©¡ Benaya da pad©­ah Xizqiyanyn v©¡ Allahyn m©¡'b©¡dind©¡ r©¡is olan Azaryanyn ©¡mrin©¡ gor©¡ Kon©¡nyanyn v©¡ qarda©­y ¨­imeyin ©¡li altynda m©¡'mur idil©¡r.
+\v 14 ¨­©¡rq darvazasynda qapycy olan Levili Ymna o©£lu Qore R©¡bb©¡ veril©¡n n©¡zirl©¡r v©¡ ©¡n muq©¡dd©¡s ©­eyl©¡ri paylamaqdan otru Allah ucun veril©¡n konullu t©¡qdiml©¡r©¡ n©¡zar©¡t edirdi.
+\v 15 Onun ba©­cyly©£y altynda olan Eden©¡, Minyamin©¡, Ye©­uaya, ¨­emayaya, Amaryaya v©¡ ¨­ekanyaya bolm©¡l©¡rin©¡ gor©¡ kahin ©­©¡h©¡rl©¡rind©¡ boyukd©¡n kiciy©¡ q©¡d©¡r bu qohumlaryna paylaryny bolm©¡k i©­i tap©­yrylmy©­dy.
+\v 16 N©¡sil ©­©¡c©¡r©¡l©¡rin©¡ baxmayaraq, uc ya©­ynda v©¡ ondan yuxary ya©­da olan, v©¡zif©¡l©¡rin©¡ v©¡ bolm©¡l©¡rin©¡ gor©¡ gund©¡lik xidm©¡t i©­i ucun R©¡bbin m©¡'b©¡din©¡ gir©¡n ki©­il©¡rin hamysy;
+\v 17 n©¡sil ©­©¡c©¡r©¡l©¡rind©¡ yazyldy©£y kimi, n©¡sill©¡rin©¡ gor©¡ kahinl©¡r, v©¡zif©¡l©¡rin©¡, h©¡m bolm©¡l©¡rin©¡ gor©¡ iyirmi ya©­ynda v©¡ ondan yuxary ya©­da olan Levilil©¡r;
+\v 18 n©¡sil ©­©¡c©¡r©¡l©¡rin©¡ gor©¡ butun camaatyn u©­aqlary, arvadlary, o©£ullary v©¡ qyzlary; cunki onlar ozl©¡rini s©¡daq©¡tl©¡ muq©¡dd©¡s xidm©¡t ucun t©¡qdis etmi©­dil©¡r.
+\v 19 Oz ©­©¡h©¡rl©¡rinin ©¡traf coll©¡rind©¡ ya©­ayan Harun n©¡slind©¡n kahinl©¡r; h©¡r ©­©¡h©¡rd©¡ adlary c©¡kil©¡n adamlar qoyulmu©­du ki, kahinl©¡r arasyndaky butun ki©­il©¡r©¡ v©¡ Levilil©¡r arasynda n©¡sil ©­©¡c©¡r©¡l©¡rind©¡ yazylanlaryn hamysyna pay versinl©¡r.
+\p
+\v 20 Xizqiya butun Y©¡hudada bel©¡ etdi; Allahy R©¡bbin onund©¡ yax©­y, do©£ru v©¡ s©¡daq©¡tli i©­l©¡r gordu.
+\v 21 O oz Allahyny axtararaq Allahyn m©¡'b©¡dinin xidm©¡tind©¡, qanuna v©¡ ©¡mrl©¡r©¡ ©¡m©¡l etm©¡kd©¡ ba©­lady©£y h©¡r i©­i butun q©¡lbi il©¡ etdi v©¡ u©£ur qazandy.
+\c 32
+\s Sanxerivin hucumu
+\r (2 Pad. 18:13-37; 19:14-19, 35-37; Ye©­. 36:1-22; 37:8-38)
+\p
+\v 1 Bu s©¡daq©¡tli i©­l©¡rd©¡n sonra A©­©­ur pad©­ahy Sanxeriv g©¡lib, Y©¡hudaya girdi; o, qalaly ©­©¡h©¡rl©¡r©¡ qar©­y ordugah qurdu v©¡ onlary ©¡l©¡ kecirm©¡k ist©¡di.
+\v 2 Xizqiya Sanxerivin Yerus©¡lim uz©¡rin©¡ doyu©­m©¡k ucun g©¡ldiyini gordukd©¡
+\v 3 ©­©¡h©¡rd©¡n k©¡narda olan su m©¡nb©¡l©¡rini k©¡sm©¡k ucun oz r©¡isl©¡ri v©¡ s©¡rk©¡rd©¡l©¡ri il©¡ m©¡sl©¡h©¡tl©¡©­di v©¡ onlar Xizqiyaya kom©¡k etdil©¡r.
+\v 4 Coxlu xalq yy©£yldy v©¡ <<A©­©­ur pad©­ahlary n©¡ ucun g©¡lib coxlu su tapsynlar?>> deyib, butun su m©¡nb©¡l©¡rinin v©¡ olk©¡d©¡n axan caylaryn yollaryny k©¡sdil©¡r.
+\v 5 Xizqiya c©¡sar©¡tl©¡ndi; divaryn butun ucmu©­ yerl©¡rini tikdi v©¡ onun ustund©¡ qull©¡l©¡r duz©¡ltdi. Bayyr t©¡r©¡fd©¡n ba©­qa bir divar da tikdi, Davudun ©­©¡h©¡rind©¡ olan qala yamacyny da mohk©¡ml©¡ndirdi. Coxlu silah v©¡ qalxan duz©¡ltdi.
+\v 6 O, xalqyn uz©¡rin©¡ s©¡rk©¡rd©¡l©¡r qoydu, onlary ©­©¡h©¡r darvazasy meydanynda yanyna toplady v©¡ onlary ur©¡kl©¡ndirib dedi:
+\v 7 <<C©¡sar©¡tli v©¡ mohk©¡m olun, A©­©­ur pad©­ahyndan v©¡ onun yanynda olan coxlu qo©­undan qorxmayyn v©¡ ruhdan du©­m©¡yin, cunki biziml©¡ olan onunla olandan boyukdur.
+\v 8 Onunla olan insan gucudur, ancaq biziml©¡ olan Allahymyz R©¡bdir ki, biz©¡ kom©¡k edir v©¡ muharib©¡l©¡rimizd©¡ vuru©­ur>>. Xalq Y©¡huda pad©­ahy Xizqiyanyn sozl©¡rind©¡n ur©¡kl©¡ndi.
+\p
+\v 9 Bundan sonra A©­©­ur pad©­ahy Sanxeriv yanynda olan butun q©¡rargahy il©¡ Laki©­in qar©­ysynda dayanark©¡n Yerus©¡lim©¡, Y©¡huda pad©­ahy Xizqiyanyn v©¡ Yerus©¡limd©¡ olan butun Y©¡hudalylaryn yanyna adamlaryny gond©¡rdi v©¡ onlar dedil©¡r:
+\v 10 <<A©­©­ur pad©­ahy Sanxeriv bel©¡ deyir: <<Siz n©¡y©¡ guv©¡nirsiniz ki, Yerus©¡limd©¡ muhasir©¡y©¡ oturursunuz?
+\v 11 <Allahymyz R©¡bb bizi A©­©­ur pad©­ahynyn ©¡lind©¡n qurtaracaq> dey©¡n Xizqiya sizi aclyqla v©¡ susuzluqla olum©¡ verm©¡k ucun aldatmyrmy?
+\v 12 O, h©¡min Allahyn s©¡cd©¡gahlaryny v©¡ qurbangahlaryny aradan qaldyran, Y©¡hudaya v©¡ Yerus©¡lim©¡ <bir qurbangahyn onund©¡ s©¡cd©¡ ed©¡c©¡ksiniz v©¡ onun uz©¡rind©¡ buxur yandyracaqsynyz> dey©¡ ©¡mr ed©¡n Xizqiyanyn ozu deyildimi?
+\v 13 Butun olk©¡l©¡rin xalqlaryna m©¡nim v©¡ atalarymyn n©¡ etdiyini bilmirsinizmi? O olk©¡l©¡rin mill©¡tl©¡rinin allahlary oz torpaqlaryny m©¡nim ©¡limd©¡n qurtara bildil©¡rmi?
+\v 14 Atalarymyn tamamil©¡ m©¡hv etdikl©¡ri o mill©¡tl©¡rin butun allahlary arasynda hansy biri oz xalqyny ©¡limd©¡n qurtara bildi ki, Allahynyz sizi m©¡nim ©¡limd©¡n qurtara bilsin?
+\v 15 Qoy indi Xizqiya sizi aldatmasyn v©¡ bu cur azdyrmasyn, ona inanmayyn; cunki hec bir mill©¡tin v©¡ hec bir olk©¡nin allahlaryndan hec biri oz xalqyny m©¡nim v©¡ atalarymyn ©¡lind©¡n qurtara bilm©¡di. Sizin Allahynyz da sizi m©¡nim ©¡limd©¡n qurtara bilm©¡y©¡c©¡k!>>
+\p
+\v 16 Sanxerivin adamlary R©¡bb Allaha v©¡ Onun qulu Xizqiyaya qar©­y h©¡l©¡ cox ©­eyl©¡r soyl©¡dil©¡r.
+\v 17 O ozu d©¡ Ysrailin Allahy R©¡bbi t©¡hqir etm©¡k ucun yazdy©£y m©¡ktublar da Ona qar©­y bel©¡ dedi: <<Olk©¡l©¡rin mill©¡tl©¡rinin allahlary oz xalqlaryny nec©¡ ©¡limd©¡n qurtara bilm©¡dil©¡rs©¡, Xizqiyanyn Allahy da xalqyny m©¡nim ©¡limd©¡n qurtara bilm©¡y©¡c©¡k>>.
+\v 18 Onun adamlary ©­©¡h©¡ri almaq ucun divar uz©¡rind©¡ olan Yerus©¡lim xalqyny qorxudub d©¡h©­©¡t©¡ salsynlar dey©¡, onlara t©¡r©¡f uca s©¡sl©¡ Y©¡hudi dilind©¡ ba©£yrdylar.
+\v 19 Yer uzu xalqlarynyn insan ©¡ll©¡rinin i©­i olan allahlaryna qar©­y dedikl©¡ri sozl©¡ri Yerus©¡limin Allahyna qar©­y da soyl©¡dil©¡r.
+\v 20 Bundan otru pad©­ah Xizqiya v©¡ pey©£©¡mb©¡r Amots o©£lu Ye©­aya dua edib goy©¡ f©¡ryad etdil©¡r.
+\p
+\v 21 R©¡bb bir m©¡l©¡k gond©¡rdi v©¡ o, A©­©­ur pad©­ahynyn ordugahynda olan butun igid doyu©­cul©¡ri, s©¡rk©¡rd©¡l©¡ri v©¡ r©¡isl©¡ri m©¡hv etdi; A©­©­ur pad©­ahy biabyrcylyqla oz olk©¡sin©¡ qayytdy. O oz allahynyn m©¡'b©¡din©¡ girdi v©¡ orada oz do©£ma o©£ullaryndan b©¡'zisi onu qylyncla oldurdu.
+\v 22 Bel©¡c©¡ R©¡bb Xizqiyany v©¡ Yerus©¡limd©¡ ya©­ayanlary A©­©­ur pad©­ahy Sanxerivin v©¡ butun ba©­qalarynyn ©¡lind©¡n qurtardy v©¡ onlary h©¡r t©¡r©¡fd©¡n qorudu.
+\v 23 Onda cox adamlar Yerus©¡lim©¡, R©¡bb©¡ h©¡diyy©¡l©¡r v©¡ Y©¡huda pad©­ahy Xizqiyaya d©¡y©¡rli ©­eyl©¡r g©¡tirdil©¡r. Bundan sonra Xizqiya butun mill©¡tl©¡rin gozund©¡ ucaldy.
+\s Xizqiyanyn pad©­ahly©£ynyn sonu
+\r (2 Pad. 20:1-3, 12-21; Ye©­. 38:1-3)
+\p
+\v 24 O gunl©¡rd©¡ Xizqiya olumcul x©¡st©¡l©¡ndi. O, R©¡bb©¡ dua etdi, R©¡bb d©¡ ona cavab verdi v©¡ ona bir ©¡lam©¡t gost©¡rdi.
+\v 25 Ancaq Xizqiya ona edil©¡n yax©­yly©£yn ©¡v©¡zini od©¡m©¡di; cunki ur©¡yi qururlanmy©­ v©¡ buna gor©¡ d©¡ ozunun, Y©¡hudanyn v©¡ Yerus©¡limin uz©¡rin©¡ Allahyn q©¡z©¡bi g©¡ldi.
+\v 26 Amma Xizqiya ur©¡yinin qururundan ©¡l c©¡kib ozunu alcaltdy, Yerus©¡limd©¡ ya©­ayanlar da bel©¡ etdil©¡r; buna gor©¡ d©¡ Xizqiyanyn dovrund©¡ onlaryn uz©¡rin©¡ R©¡bbin q©¡z©¡bi g©¡lm©¡di.
+\p
+\v 27 Xizqiyanyn olduqca coxlu s©¡rv©¡ti v©¡ ©­ohr©¡ti vardy; ozun©¡ qyzyl-gumu©­, qiym©¡tli da©­lar, ©¡triyyat, qalxanlar v©¡ h©¡r cur qiym©¡tli ©¡©­ya ucun x©¡zin©¡l©¡r tikdi.
+\v 28 Bu©£da, t©¡z©¡ ©­©¡rab v©¡ ya©£ m©¡hsullary ucun anbarlar, h©¡r cur heyvan ucun axurlar v©¡ surul©¡r ucun a©£yllar da tikdi.
+\v 29 O ozu ucun ©­©¡h©¡rl©¡r d©¡ tikdi. Onun coxlu qoyun-kecisi v©¡ mal-qarasy vardy; cunki Allah ona lap cox mal-dovl©¡t vermi©­di.
+\v 30 H©¡min Xizqiya Gixon sularynyn yuxary m©¡nb©¡yini ba©£lady v©¡ onlary yer altyndan q©¡rb©¡ do©£ru, Davud ©­©¡h©¡rin©¡ kecirdi. Xizqiya butun i©­l©¡rind©¡ u©£ur qazandy.
+\v 31 Ancaq Babil hokmdarlarynyn olk©¡d©¡ ba©­ ver©¡n ©¡lam©¡t bar©¡d©¡ soru©­maq ucun gond©¡rdiyi elcil©¡r g©¡ldikd©¡ olan i©­ind©¡ Allah onu syna©£a c©¡kib ur©¡yind©¡ olan h©¡r ©­eyi bilm©¡k ucun onu t©¡rk etdi.
+\p
+\v 32 Xizqiyanyn qalan i©­l©¡ri v©¡ s©¡daq©¡tli ©¡m©¡ll©¡ri bar©¡d©¡ pey©£©¡mb©¡r Amots o©£lu Ye©­ayanyn pey©£©¡mb©¡rlikl©¡rind©¡, Y©¡huda v©¡ Ysrail pad©­ahlarynyn kitabynda yazylmy©­dyr.
+\v 33 Xizqiya atalary il©¡ uyudu v©¡ onu Davud sulal©¡sinin q©¡birl©¡rinin yuxarysynda basdyrdylar. Olduyu zaman butun Y©¡hudalylar v©¡ Yerus©¡limd©¡ ya©­ayanlar ona ehtiram gost©¡rdil©¡r. Onun yerin©¡ o©£lu Mena©­©­e pad©­ah oldu.
+\c 33
+\s Y©¡huda pad©­ahy Mena©­©­e
+\r (2 Pad. 21:1-9)
+\p
+\v 1 Mena©­©­e pad©­ah oldu©£u vaxt on iki ya©­ynda idi v©¡ Yerus©¡limd©¡ ©¡lli be©­ il pad©­ahlyq etdi
+\v 2 O, Ysrail ovladlarynyn onund©¡n R©¡bbin qovdu©£u mill©¡tl©¡rin etdikl©¡ri iyr©¡nc i©­l©¡r kimi R©¡bbin gozund©¡ pis olan i©­l©¡r etdi.
+\v 3 Atasy Xizqiyanyn da©£ytdy©£y s©¡cd©¡gahlary yenid©¡n tikdi, Baal butl©¡ri ucun qurbangahlar qurdu v©¡ A©­era butl©¡ri duz©¡ltdi, butun s©¡ma cisiml©¡rin©¡ s©¡cd©¡ v©¡ qulluq etdi.
+\v 4 R©¡bbin <<adym ©¡b©¡di olaraq Yerus©¡limd©¡ qalacaq>> dediyi m©¡'b©¡dind©¡ qurbangahlar tikm©¡y©¡ ba©­lady.
+\v 5 Mena©­©­e R©¡bbin m©¡'b©¡dinin h©¡r iki h©¡y©¡tind©¡ butun s©¡ma cisiml©¡rin©¡ qurbangahlar duz©¡ltdi.
+\v 6 O, o©£ullaryny Ben-Hinnom d©¡r©¡sind©¡ oda qurban verdi, g©¡l©¡c©¡yi dedi, baxycylyq v©¡ cadug©¡rlik edib cindarlara v©¡ ruhca©£yranlara muraci©¡t etdi. R©¡bbin gozund©¡ coxlu pis i©­l©¡r gor©¡r©¡k Onu q©¡z©¡bl©¡ndirdi.
+\v 7 Duz©¡ltdiyi oyma butu Allahyn m©¡'b©¡din©¡ qoydu; bu m©¡'b©¡d bar©¡d©¡ Allah Davuda v©¡ o©£lu Suleymana demi©­di: <<Bu m©¡'b©¡dd©¡ v©¡ butun Ysrail q©¡bil©¡l©¡rind©¡n secdiyim Yerus©¡limd©¡ Oz adymy ©¡b©¡di qoyaca©£am.
+\v 8 ¨¡g©¡r M©¡nim onlara buyurdu©£um h©¡r ©­ey©¡ v©¡ Musa vasit©¡sil©¡ onlara veril©¡n butun qanuna, qaydalara v©¡ hokml©¡r©¡ ©¡m©¡l ets©¡l©¡r, Ysrail ovladlarynyn atalaryna t©¡'yin etdiyim torpaqdan did©¡rgin du©­m©¡y©¡ qoymayaca©£am>>.
+\v 9 Mena©­©­e Y©¡hudalylary v©¡ Yerus©¡limd©¡ ya©­ayanlary Ysrail ovladlary onund©¡ R©¡bbin m©¡hv etdiyi mill©¡tl©¡rd©¡n d©¡ cox pis i©­l©¡r etm©¡k ucun yoldan cyxardy.
+\p
+\v 10 R©¡bb Mena©­©­e v©¡ onun xalqy il©¡ dany©­dy, amma onlar qulaq asmadylar.
+\v 11 R©¡bb A©­©­ur pad©­ahynyn ordu ba©­cylaryny onlaryn uz©¡rin©¡ gond©¡rdi; onlar Mena©­©­ey©¡ qandal v©¡ tunc z©¡ncir vurub onu ©¡sir aldylar v©¡ Babil©¡ apardylar.
+\v 12 O oz syxyntysynda Allahy R©¡bb©¡ yalvardy v©¡ atalarynyn Allahy onund©¡ ozunu cox alcaltdy,
+\v 13 Allaha dua etdi. Allah da onun duasyny q©¡bul etdi v©¡ yalvary©­yny e©­itdi, onu yen©¡ Yerus©¡lim©¡ -- oz pad©­ahly©£yna g©¡tirdi. Onda Mena©­©­e bildi ki, R©¡bb h©¡qiqi Allahdyr.
+\p
+\v 14 Bundan sonra o, vadid©¡ olan Gixonun q©¡rb t©¡r©¡find©¡n Balyq darvazasynyn gir©¡c©¡k yerin©¡ q©¡d©¡r Davud ©­©¡h©¡rin©¡ bayyr t©¡r©¡fd©¡n bir divar tikdi, onunla Ofeli ©¡hat©¡y©¡ aldy v©¡ onu cox yuks©¡ltdi. Y©¡hudanyn butun qalaly ©­©¡h©¡rl©¡rin©¡ qo©­un ba©­cylary qoydu.
+\v 15 Mena©­©­e ozg©¡ allahlary, R©¡bbin m©¡'b©¡dind©¡ki butu, R©¡bbin m©¡'b©¡dinin da©£ynda v©¡ Yerus©¡limd©¡ tikdiyi butun qurbangahlary aradan qaldyryb onlary ©­©¡h©¡rin bayyryna atdy.
+\v 16 O, R©¡bbin qurbangahyny t©¡'mir edib orada unsiyy©¡t v©¡ ©­ukur qurbanlary t©¡qdim etdi v©¡ Ysrailin Allahy R©¡bb©¡ qulluq etm©¡yi Y©¡hudalylara ©¡mr etdi.
+\v 17 Bununla b©¡rab©¡r xalq h©¡l©¡ s©¡cd©¡gahlarda qurban g©¡tirirdi, h©¡rc©¡nd ki bunu Allahlary R©¡bb©¡ gor©¡ edirdil©¡r.
+\p
+\v 18 Mena©­©­enin qalan i©­l©¡ri, oz Allahyna duasy v©¡ Ysrailin Allahy R©¡bbin ady il©¡ ona soz dey©¡n gorucul©¡rin sozl©¡ri Ysrail pad©­ahlarynyn tarix kitabynda yazylmy©­dyr.
+\v 19 Onun duasy v©¡ duasynyn e©­idildiyi, butun gunahlary v©¡ xainliyi, ozunu alcaltmazdan ©¡vv©¡l s©¡cd©¡gahlar tikib, A©­era butl©¡rini v©¡ oyma butl©¡ri qoydu©£u yerl©¡r bar©¡d©¡ gorucul©¡rin tarix kitabynda yazylmy©­dyr.
+\v 20 Mena©­©­e atalary il©¡ uyudu v©¡ onu oz evind©¡ basdyrdylar. Onun yerin©¡ o©£lu Amon pad©­ah oldu.
+\s Y©¡huda pad©­ahy Amon
+\r (2 Pad. 21:19-26)
+\p
+\v 21 Amon pad©­ah oldu©£u vaxt iyirmi iki ya©­ynda idi v©¡ Yerus©¡limd©¡ iki il pad©­ahlyq etdi.
+\v 22 O, atasy Mena©­©­enin etdiyi kimi R©¡bbin gozund©¡ pis olan i©­l©¡r etdi; atasy Mena©­©­enin duz©¡ltdiyi butun oyma butl©¡r©¡ Amon da qurban k©¡sdi v©¡ onlara qulluq etdi.
+\v 23 O, atasy Mena©­©­ed©¡n f©¡rqli olaraq ozunu R©¡bbin onund©¡ alcaltmady, ©¡ksin©¡, Amon get-ged©¡ daha cox gunah etdi.
+\v 24 ¨¡'yanlary ona qar©­y q©¡sd hazyrladylar v©¡ onu oz sarayynda oldurdul©¡r.
+\v 25 Olk©¡ xalqy pad©­ah Amona qar©­y q©¡sd hazyrlayanlaryn hamysyny qyrdy v©¡ onun yerin©¡ o©£lu Yo©­iyany pad©­ah etdi.
+\c 34
+\s Y©¡huda pad©­ahy Yo©­iya
+\r (2 Pad. 22:1-2)
+\p
+\v 1 Yo©­iya pad©­ah oldu©£u vaxt s©¡kkiz ya©­ynda idi v©¡ Yerus©¡limd©¡ otuz bir il pad©­ahlyq etdi.
+\v 2 O, R©¡bbin gozund©¡ do©£ru olan i©­l©¡r etdi, h©¡r i©­d©¡ babasy Davudun yollary il©¡ ged©¡r©¡k onlardan k©¡nara cyxmady.
+\p
+\v 3 Pad©­ahly©£ynyn s©¡kkizinci ilind©¡ h©¡l©¡ g©¡nc ik©¡n babasy Davudun Allahyny axtarma©£a ba©­lady. On ikinci ild©¡ Y©¡hudany v©¡ Yerus©¡limi s©¡cd©¡gahlardan, A©­era butl©¡rind©¡n, oyma butl©¡rd©¡n v©¡ tokm©¡ butl©¡rd©¡n t©¡mizl©¡m©¡y©¡ ba©­lady.
+\v 4 Yo©­iyanyn onund©¡ Baal butl©¡rinin qurbangahlaryny da©£ytdylar. Onlaryn uz©¡rind©¡ qoyulan buxur qurbangahlaryny k©¡sib atdy. A©­era butl©¡rini, oyma butl©¡ri v©¡ tokm©¡ butl©¡ri syndyrdy, onlary ©¡zib toz etdi v©¡ bu butl©¡r©¡ qurban g©¡tir©¡nl©¡rin q©¡birl©¡ri uz©¡rin©¡ s©¡pdi.
+\v 5 Oz qurbangahlarynda onlaryn kahinl©¡rinin sumukl©¡rini yandyrdy, bel©¡c©¡ Y©¡hudany v©¡ Yerus©¡limi t©¡mizl©¡di.
+\v 6 Yo©­iya Mena©­©­e, Efrayim v©¡ ¨­imeon q©¡bil©¡l©¡rinin ©­©¡h©¡rl©¡rind©¡ v©¡ ©¡traf viran©¡likl©¡rind©¡ d©¡ Naftali torpa©£yna q©¡d©¡r qurbangahlary da©£ytdy.
+\v 7 A©­era butl©¡rini v©¡ oyma butl©¡ri toz ed©¡n©¡ q©¡d©¡r ©¡zdi, butun Ysrail olk©¡sind©¡ buxur qurbangahlarynyn hamysyny k©¡sib atdy sonra Yerus©¡lim©¡ qayytdy.
+\s M©¡'b©¡dd©¡ Qanun kitabynyn tapylmasy
+\r (2 Pad. 22:3-20)
+\p
+\v 8 Pad©­ahly©£ynyn on s©¡kkizinci ilind©¡ olk©¡ni v©¡ m©¡'b©¡di t©¡mizl©¡dikd©¡n sonra Yo©­iya Asalya o©£lu ¨­afany, ©­©¡h©¡r r©¡isi Maaseyany, salnam©¡ci Yoaxaz o©£lu Yoahy oz Allahy R©¡bbin m©¡'b©¡dini t©¡'mir etm©¡k ucun gond©¡rdi.
+\v 9 Onlar ba©­ kahin Xilqiyanyn yanyna g©¡ldil©¡r. Butun qalan Ysraillil©¡rin -- Mena©­©­elil©¡rin, Efrayimlil©¡rin, butun Y©¡hudalylaryn, Binyaminlil©¡rin v©¡ Yerus©¡limd©¡ ya©­ayanlaryn Allahyn m©¡'b©¡din©¡ g©¡tirdikl©¡ri, qapyda duran Levili ke©­ikcil©¡rin yy©£dyqlary pulu
+\v 10 R©¡bbin m©¡'b©¡dinin i©­in©¡ n©¡zar©¡t ed©¡nl©¡r©¡ verdil©¡r. Onlar da pulu m©¡'b©¡din ucuq yerl©¡rini t©¡'mir etm©¡k ucun R©¡bbin m©¡'b©¡dind©¡ olan i©­cil©¡r©¡ --
+\v 11 dulg©¡rl©¡r©¡ v©¡ ustalara verdil©¡r ki, Y©¡huda pad©­ahlarynyn xaraba qoyduqlary evl©¡r ucun yonulmu©­ da©­ v©¡ r©¡z©¡l©¡rl©¡ dir©¡kl©¡r ucun taxta alsynlar.
+\v 12 Bu adamlar s©¡daq©¡tl©¡ i©­ gordul©¡r. Y©­©¡ n©¡zar©¡t etm©¡k ucun onlaryn uz©¡rin©¡ Levilil©¡r -- Merari n©¡slind©¡n olan Yaxat v©¡ Avdiya, Qohat n©¡slind©¡n olan Z©¡k©¡riyy©¡ v©¡ Me©­ullam, h©¡r biri musiqi al©¡tl©¡rind©¡ cala bil©¡n Levilil©¡r qoyulmu©­du.
+\v 13 Bunlar yuk da©­yyanlaryn da uz©¡rind©¡ idil©¡r v©¡ h©¡r cur xidm©¡td©¡ butun i©­i gor©¡nl©¡r©¡ n©¡zar©¡t edirdil©¡r. Mirz©¡l©¡r, m©¡'murlar, qapycylar da Levilil©¡rd©¡n idi.
+\p
+\v 14 R©¡bbin m©¡'b©¡din©¡ g©¡tirilmi©­ olan pulu cyxartdyqlary zaman kahin Xilqiya Musa vasit©¡sil©¡ veril©¡n R©¡bbin Qanun kitabyny tapdy.
+\v 15 Xilqiya mirz©¡ ¨­afana dedi: <<R©¡bbin m©¡'b©¡dind©¡ Qanun kitabyny tapdym>>. Xilqiya kitaby ¨­afana verdi.
+\v 16 ¨­afan kitaby pad©­ahyn yanyna apardy, h©¡m d©¡ ona x©¡b©¡r g©¡tirib dedi: <<Qullaryn tap©­yrdy©£yn h©¡r ©­eyi edirl©¡r.
+\v 17 R©¡bbin m©¡'b©¡dind©¡ tapylan pulu bo©­altdylar, onu n©¡zar©¡tcil©¡rin v©¡ i©­cil©¡rin ©¡lin©¡ verdil©¡r>>.
+\v 18 Mirz©¡ ¨­afan pad©­aha bildirib dedi: <<Kahin Xilqiya m©¡n©¡ bir kitab verdi>>. ¨­afan onu pad©­ahyn onund©¡ oxudu.
+\v 19 Pad©­ah Qanun sozl©¡rini e©­id©¡nd©¡ paltaryny cyrdy.
+\v 20 Pad©­ah Xilqiyaya, ¨­afan o©£lu Axiqama, Mikeya o©£lu Avdona, mirz©¡ ¨­afana v©¡ pad©­ahyn xidm©¡tcisi Asayaya ©¡mr edib dedi:
+\v 21 <<Gedin, tapylmy©­ kitabyn sozl©¡rin©¡ gor©¡ m©¡nim ucun, Ysraillil©¡rin v©¡ Y©¡hudalylaryn qalany ucun R©¡bd©¡n soru©­un, cunki R©¡bbin biz©¡ qar©­y tokulmu©­ q©¡z©¡bi boyukdur. Ona gor©¡ ki atalarymyz bu kitabda yazylan h©¡r ©­ey©¡ gor©¡ R©¡bbin sozun©¡ ©¡m©¡l etm©¡mi©­dil©¡r>>.
+\p
+\v 22 Xilqiya v©¡ pad©­ahyn adamlary qadyn pey©£©¡mb©¡r Xuldanyn yanyna getdil©¡r. O, paltarlara baxan Xasra o©£lu Toqhat o©£lu ¨­allumun arvady idi v©¡ Yerus©¡limd©¡ ikinci m©¡h©¡ll©¡d©¡ ya©­ayyrdy. Onunla bu bar©¡d©¡ sohb©¡t etdil©¡r.
+\v 23 Qadyn onlara dedi: <<Ysrailin Allahy R©¡bb bel©¡ deyir, <<sizi M©¡nim yanyma gond©¡r©¡n adama soyl©¡yin ki,
+\v 24 R©¡bb bel©¡ deyir: <M©¡n Y©¡huda pad©­ahynyn onund©¡ oxuduqlary kitabda yazylan butun l©¡'n©¡tl©¡r©¡ gor©¡ bu yer©¡ v©¡ burada ya©­ayanlaryn uz©¡rin©¡ b©¡la g©¡tir©¡c©¡y©¡m.
+\v 25 Onlar M©¡ni t©¡rk etdil©¡r v©¡ butun ©¡m©¡ll©¡ri il©¡ M©¡ni q©¡z©¡bl©¡ndirm©¡k ucun ba©­qa allahlara buxur yandyrdylar. Buna gor©¡ d©¡ bu yer©¡ qar©­y q©¡z©¡bim tokul©¡c©¡k v©¡ sonm©¡y©¡c©¡k>.
+\v 26 Ancaq R©¡bd©¡n soru©­maq ucun sizi gond©¡r©¡n Y©¡huda pad©­ahyna soyl©¡yin ki, Ysrailin Allahy R©¡bb bel©¡ deyir: <Sozl©¡rimi dinl©¡yin.
+\v 27 Allahyn bu yer©¡ v©¡ orada ya©­ayanlara qar©­y Allah sozl©¡rini e©­id©¡nd©¡ ur©¡yin yum©­aldy v©¡ Onun onund©¡ ozunu alcaltdyn; b©¡li, M©¡nim onumd©¡ ozunu alcaltdyn, paltaryny cyryb onumd©¡ a©£ladyn. Buna gor©¡ d©¡ M©¡n s©¡ni e©­itdim. R©¡bb bel©¡ b©¡yan edir.
+\v 28 M©¡n s©¡ni atalaryna qo©­aca©£am v©¡ rahat oz q©¡brin©¡ qoyulacaqsan; bu yerin v©¡ orada ya©­ayanlaryn uz©¡rin©¡ g©¡tir©¡c©¡yim butun b©¡lany gozl©¡rin gorm©¡y©¡c©¡k?> >>. Onlar bu x©¡b©¡ri pad©­aha catdyrdylar.
+\s Pad©­ah v©¡ xalq R©¡bb il©¡ ©¡hd ba©£layyr
+\r (2 Pad. 23:1-20)
+\p
+\v 29 Pad©­ah Y©¡hudanyn v©¡ Yerus©¡limin butun a©£saqqallaryny ca©£yrtdyryb oz yanyna toplady.
+\v 30 Pad©­ah, onunla birg©¡ butun Y©¡hudalylar, Yerus©¡limd©¡ ya©­ayanlar, kahinl©¡r, Levilil©¡r v©¡ boyukd©¡n kiciy©¡ q©¡d©¡r butun xalq R©¡bbin m©¡'b©¡din©¡ qalxdylar. O, R©¡bbin m©¡'b©¡dind©¡ tapylmy©­ ¨¡hd kitabynyn butun sozl©¡rini onlara e©­itdir©¡r©¡k oxudu.
+\v 31 Pad©­ah oz yerind©¡ dayandy. O, R©¡bbin onund©¡ ©¡hd ba©£lady ki, R©¡bbin yolu il©¡ gedib Onun ©¡mrl©¡rin©¡, f©¡rmanlaryna, qaydalaryna butun q©¡lbi v©¡ butun varly©£y il©¡ ©¡m©¡l etsin v©¡ bu kitabda yazylmy©­ ©¡hdin sozl©¡rini yerin©¡ yetirsin.
+\v 32 O, Yerus©¡limd©¡ olanlaryn hamysyna v©¡ Binyaminlil©¡r©¡ bu ©¡hdi t©¡sdiq etdirdi. Yerus©¡limd©¡ ya©­ayanlar Allahyn, atalarynyn Allahynyn ©¡hdin©¡ gor©¡ bel©¡ etdil©¡r.
+\v 33 Yo©­iya Ysraillil©¡rin butun torpaqlarynda iyr©¡nc ©­eyl©¡rin hamysyny aradan qaldyrdy v©¡ Ysraild©¡ olanlaryn hamysyna Allahlary R©¡bb©¡ qulluq etm©¡yi ©¡mr etdi. Onun butun omru boyu xalq atalarynyn Allahy R©¡bbin ardynca getm©¡kd©¡n donm©¡di.
+\c 35
+\s Yo©­iya Pasxa bayramyny kecirir
+\r (2 Pad. 23:21-23)
+\p
+\v 1 Yo©­iya Yerus©¡limd©¡ R©¡bb ucun Pasxa bayramyny kecirdi v©¡ birinci ayyn on dorduncu gunund©¡ Pasxa qurbanyny k©¡sdil©¡r.
+\v 2 O, kahinl©¡ri v©¡zif©¡l©¡rin©¡ qoydu v©¡ onlary R©¡bbin m©¡'b©¡dinin xidm©¡ti ucun ruhlandyrdy.
+\v 3 R©¡bb ucun t©¡qdis edilmi©­ v©¡ butun Ysrail©¡ t©¡'lim ver©¡n Levilil©¡r©¡ dedi: <<Muq©¡dd©¡s sandy©£y Ysrail pad©­ahy Davud o©£lu Suleymanyn tikdiyi m©¡'b©¡d©¡ qoyun; daha sizin ciyinl©¡riniz©¡ yuk olmayacaq. Yndi Allahynyz R©¡bb©¡ v©¡ onun xalqy Ysrail©¡ xidm©¡t edin.
+\v 4 Ysrail pad©­ahy Davudun v©¡ onun o©£lu Suleymanyn yazdy©£y kimi n©¡sill©¡riniz©¡, bolm©¡l©¡riniz©¡ gor©¡ hazyr olun.
+\v 5 Qohumlarynyz olan xalqyn n©¡sil bolm©¡l©¡rin©¡ v©¡ Levilil©¡rin n©¡sil bolm©¡l©¡rin©¡ gor©¡ Muq©¡dd©¡s yerd©¡ dayanyn.
+\v 6 Pasxa qurbanyny k©¡sin, ozunuzu t©¡qdis edin v©¡ Musa vasit©¡sil©¡ olan R©¡bbin sozun©¡ ©¡m©¡l ed©¡r©¡k qohumlarynyz ucun hazyrlyq gorun>>.
+\p
+\v 7 Yo©­iya xalqa, orada olan h©¡r k©¡s©¡ Pasxa qurbany olaraq surud©¡n otuz min quzu v©¡ o©£laq verdi, uc min ba©­ mal-qara da verdi; bunlar pad©­ahyn malyndan idi.
+\v 8 Onun r©¡isl©¡ri d©¡ konullu xalqa, kahinl©¡r©¡ v©¡ Levilil©¡r©¡ h©¡diyy©¡l©¡r verdil©¡r. Allah m©¡'b©¡dinin r©¡isl©¡ri olan Xilqiya, Z©¡k©¡riyy©¡ v©¡ Yexiel, kahinl©¡r©¡ iki min alty yuz Pasxa qurbany olacaq davar v©¡ uc yuz ba©­ mal-qara verdil©¡r.
+\v 9 Konanya, onun qarda©­lary ¨­emaya v©¡ Netanel, Levilil©¡rin r©¡isl©¡ri Xa©­avya, Yeiel v©¡ Yozavad Levilil©¡r©¡ be©­ min Pasxa qurbany olacaq heyvan v©¡ be©­ yuz ba©­ mal-qara verdil©¡r.
+\p
+\v 10 Xidm©¡t i©­i hazyr olanda pad©­ahyn ©¡mri il©¡ kahinl©¡r yerl©¡rind©¡ v©¡ Levilil©¡r bolm©¡l©¡rin©¡ gor©¡ dayanyb
+\v 11 Pasxa qurbanyny k©¡sdil©¡r, kahinl©¡r ozl©¡rin©¡ veril©¡n qany s©¡pdil©¡r, Levilil©¡r is©¡ qurbanlaryn d©¡risini soydular.
+\v 12 Musanyn kitabynda yazyldy©£y kimi, yandyrma qurbanlary R©¡bb©¡ t©¡qdim etsinl©¡r dey©¡ xalqa n©¡sil bolgul©¡rin©¡ gor©¡ verm©¡k ucun onlary ayyrdylar. Mal-qarany da bel©¡ etdil©¡r;
+\v 13 Pasxa qurbanyny da qaydaya gor©¡ odda qyzartdylar; muq©¡dd©¡s qurbanlary qazanlarda, tiyanlarda v©¡ tavalarda bi©­irdil©¡r v©¡ butun xalqa t©¡l©¡sik payladylar.
+\v 14 Bundan sonra ozl©¡ri v©¡ kahinl©¡r ucun hazyrladylar, cunki Harun n©¡slind©¡n olan kahinl©¡r gec©¡ du©­©¡n©¡ q©¡d©¡r yandyrma qurbanlary v©¡ ya©£lary t©¡qdim etm©¡kl©¡ m©¡©­©£ul idil©¡r; bundan otru Levilil©¡r ozl©¡ri v©¡ Harun n©¡slind©¡n olan kahinl©¡r ucun hazyrlyq gordul©¡r.
+\v 15 As©¡f n©¡slind©¡n olan ilahicil©¡r Davudun, As©¡fin, Hemanyn v©¡ pad©­ahyn gorucusu Yedutunun ©¡mr etdiyi yerl©¡rd©¡, qapycylar is©¡ h©¡r darvaza a©£zynda dayandylar. Xidm©¡tl©¡rind©¡n ayrylmalary lazym deyildi, cunki Levili olan qohumlary onlar ucun hazyrlyq gordul©¡r.
+\p
+\v 16 Pad©­ah Yo©­iyanyn ©¡mrin©¡ gor©¡ Pasxa bayramyny kecirm©¡k v©¡ R©¡bbin qurbangahynda yandyrma qurbanlary t©¡qdim etm©¡k ucun R©¡bbin butun xidm©¡ti o gun bel©¡c©¡ hazyrlandy.
+\v 17 Orada olan Ysrail ovladlary o zaman Pasxa bayramyny, yeddi gun is©¡ Mayasyz Cor©¡k bayramyny qeyd etdil©¡r.
+\v 18 Pey©£©¡mb©¡r ¨­amuelin dovrund©¡n b©¡ri Pasxa bayramy Ysraild©¡ bel©¡ kecirilm©¡mi©­di. Ysrail pad©­ahlaryndan hec biri Yo©­iya il©¡ kahinl©¡rin v©¡ Levilil©¡rin, butun Y©¡hudalylaryn, orada olan Ysraillil©¡rin v©¡ Yerus©¡limd©¡ ya©­ayanlaryn qeyd etdikl©¡ri bu Pasxa kimi bir Pasxa kecirm©¡mi©­di.
+\v 19 Bu Pasxa Yo©­iyanyn pad©­ahly©£ynyn on s©¡kkizinci ilind©¡ kecirildi.
+\s Yo©­iyanyn olumu
+\r (2 Pad. 23:28-30)
+\p
+\v 20 Yo©­iyanyn m©¡'b©¡dd©¡ gorduyu butun bu i©­l©¡rd©¡n sonra Misir pad©­ahy Neko muharib©¡ etm©¡k ucun F©¡rat cayy yanynda olan Karkemi©­in uz©¡rin©¡ g©¡ldi. Yo©­iya onunla qar©­yla©­ma©£a cyxdy.
+\v 21 Misir pad©­ahy onun yanyna qasidl©¡r gond©¡rib dedi: <<Ey Y©¡huda pad©­ahy, m©¡nim s©¡ninl©¡ n©¡ i©­im var? M©¡n bu gun s©¡nin ustun©¡ deyil, muharib©¡ etdiyim xan©¡dana qar©­y gedir©¡m. Allah m©¡n©¡ t©¡l©¡sm©¡yi ©¡mr etdi, m©¡niml©¡ olan Allahdan c©¡kin ki, s©¡ni h©¡lak etm©¡sin>>.
+\v 22 Yo©­iya ondan ©¡l c©¡km©¡di v©¡ onunla vuru©­maq ucun qiyaf©¡sini d©¡yi©­di, Allah t©¡r©¡find©¡n olan Nekonun sozl©¡rin©¡ qulaq asmady v©¡ vuru©­maq ucun Megiddo duz©¡nliyin©¡ getdi.
+\p
+\v 23 Oxatanlar pad©­ah Yo©­iyany oxla vurdular. Pad©­ah adamlaryna dedi: <<M©¡ni buradan aparyn; cunki a©£yr yaralandym>>.
+\v 24 Adamlary onu arabadan goturdul©¡r v©¡ onu ozunun ikinci arabasyna mindirib, Yerus©¡lim©¡ apardylar. Yo©­iya oldu v©¡ atalarynyn q©¡birl©¡rind©¡ basdyryldy. Butun Y©¡hudalylar v©¡ Yerus©¡limlil©¡r Yo©­iya ucun yas tutdular.
+\v 25 Yeremya Yo©­iya ucun m©¡rsiy©¡ qo©­du. Butun ki©­i v©¡ qadyn xan©¡nd©¡l©¡r bu gun©¡ q©¡d©¡r m©¡'lum olan m©¡rsiy©¡l©¡rind©¡ Yo©­iya bar©¡d©¡ dany©­my©­lar; bu m©¡rsiy©¡l©¡ri oxuma©£y Ysraild©¡ ad©¡t etdil©¡r v©¡ bunlar m©¡rsiy©¡l©¡r kitabynda yazylmy©­dyr.
+\v 26 Yo©­iyanyn qalan i©­l©¡ri, R©¡bbin Qanununda yazyldy©£yna gor©¡ etdiyi s©¡daq©¡tli i©­l©¡ri,
+\v 27 ilk i©­l©¡rind©¡n son i©­l©¡rin©¡ q©¡d©¡r Ysrail v©¡ Y©¡huda pad©­ahlarynyn kitabynda yazylmy©­dyr.
+\b
+\c 36
+\p
+\v 1 Olk©¡ xalqy Yo©­iyanyn o©£lu Yehoaxazy goturub atasynyn yerin©¡ Yerus©¡limd©¡ pad©­ah etdi.
+\s Y©¡huda pad©­ahy Yehoaxaz
+\r (2 Pad. 23:30-35)
+\p
+\v 2 Yehoaxaz pad©­ah oldu©£u vaxt iyirmi uc ya©­ynda idi v©¡ Yerus©¡limd©¡ uc ay pad©­ahlyq etdi.
+\v 3 Misir pad©­ahy onu Yerus©¡limd©¡ taxtdan saldy v©¡ olk©¡ uz©¡rin©¡ bir talant qyzyl v©¡ yuz talant gumu©­ miqdarynda x©¡rac qoydu.
+\v 4 Misir pad©­ahy onun qarda©­y Elyaqimi Y©¡huda v©¡ Yerus©¡lim uz©¡rind©¡ pad©­ah etdi v©¡ adyny d©¡yi©­dirib Yehoyaqim qoydu. Neko onun qarda©­y Yehoaxazy goturub Misir©¡ apardy.
+\s Y©¡huda pad©­ahy Yehoyaqim
+\r (2 Pad. 23:36-24:7)
+\p
+\v 5 Yehoyaqim pad©­ah oldu©£u vaxt iyirmi be©­ ya©­ynda idi v©¡ Yerus©¡limd©¡ on bir il pad©­ahlyq etdi. O, Allahy R©¡bbin gozund©¡ pis olan i©­l©¡r etdi.
+\v 6 Babil pad©­ahy Navuxodonosor onun ustun©¡ hucum etdi, tunc z©¡ncir vurub onu ©¡sir etdi v©¡ Babil©¡ apardy.
+\v 7 Navuxodonosor R©¡bbin m©¡'b©¡dinin ©¡©­yalaryndan b©¡'zil©¡rini Babil©¡ apardy v©¡ onlary Babild©¡ki oz m©¡'b©¡din©¡ qoydu.
+\v 8 Yehoyaqimin qalan i©­l©¡ri, etdiyi iyr©¡nc i©­l©¡r v©¡ onun t©¡qsiri Ysrail v©¡ Y©¡huda pad©­ahlarynyn kitabynda yazylmy©­dyr. Onun yerin©¡ o©£lu Yehoyakin pad©­ah oldu.
+\s Y©¡huda pad©­ahy Yehoyakin
+\r (2 Pad. 24:8-17)
+\p
+\v 9 Yehoyakin pad©­ah oldu©£u vaxt on s©¡kkiz ya©­ynda idi v©¡ Yerus©¡limd©¡ uc ay on gun pad©­ahlyq etdi. O, R©¡bbin gozund©¡ pis olan i©­l©¡r etdi.
+\v 10 Bahar g©¡l©¡nd©¡ Navuxodonosor onu R©¡bbin m©¡'b©¡dinin qiym©¡tli ©¡©­yalary il©¡ birg©¡ Babil©¡ g©¡tirtdi v©¡ qohum Sidqiyany Y©¡huda v©¡ Yerus©¡lim uz©¡rind©¡ pad©­ah etdi.
+\s Y©¡hudanyn son pad©­ahy Sidqiya
+\r (2 Pad. 24:18-20; Yer. 52:1-3)
+\p
+\v 11 Sidqiya pad©­ah oldu©£u vaxt iyirmi bir ya©­ynda idi v©¡ Yerus©¡limd©¡ on bir il pad©­ahlyq etdi.
+\v 12 O, Allahy R©¡bbin gozund©¡ pis olan i©­l©¡r etdi; R©¡bbin dili il©¡ soz dey©¡n pey©£©¡mb©¡r Yeremyanyn onund©¡ ozunu alcaltmady.
+\v 13 H©¡m d©¡ Allahyn ady il©¡ onu and icdirmi©­ pad©­ah Navuxodonosor qar©­y usyan etdi; dikba©­lyqla Ysrailin Allahy R©¡bb©¡ t©¡r©¡f donm©¡k ist©¡m©¡yib ur©¡yini s©¡rtl©¡©­dirdi.
+\v 14 Kahinl©¡rin butun r©¡hb©¡rl©¡ri d©¡ xalqla birg©¡ ba©­qa mill©¡tl©¡rin butun iyr©¡nc i©­l©¡rin©¡ gor©¡ davranaraq boyuk xainlik etdil©¡r v©¡ R©¡bbin Yerus©¡limd©¡ t©¡qdis etdiyi m©¡'b©¡dini murdarladylar.
+\s Yerus©¡limin suqutu
+\p
+\v 15 Atalarynyn Allahy R©¡bb d©¡f©¡l©¡rl©¡ elcil©¡rinin vasit©¡sil©¡ onlara x©¡b©¡r gond©¡rdi; cunki Oz xalqyna v©¡ m©¡sk©¡nin©¡ r©¡hmi g©¡lirdi.
+\v 16 Ancaq onlar R©¡bbin q©¡z©¡bi ©¡lacsyzlyqdan Oz xalqynyn uz©¡rin©¡ g©¡l©¡n©¡ q©¡d©¡r Allahyn elcil©¡rini la©£a qoydular, Onun sozl©¡rin©¡ xor baxdylar v©¡ pey©£©¡mb©¡rl©¡rini t©¡hqir etdil©¡r.
+\p
+\v 17 R©¡bb onlaryn uz©¡rin©¡ Xaldeylil©¡rin pad©­ahyny gond©¡rdi. O da muq©¡dd©¡s m©¡kanlarynda onlaryn cavanlaryny qylyncla oldurdu, yeniyetm©¡y©¡ v©¡ bakir©¡ qyza, qocaya v©¡ z©¡if©¡ r©¡hm etm©¡di; R©¡bb hamysyny ona t©¡slim etdi.
+\v 18 O, Allahyn m©¡'b©¡dinin butun boyuk v©¡ kicik ©¡©­yalaryny, R©¡bbin m©¡'b©¡dinin x©¡zin©¡l©¡rini v©¡ pad©­ahyn v©¡ onun r©¡isl©¡rinin x©¡zin©¡l©¡rini -- h©¡r ©­eyi Babil©¡ apardy.
+\v 19 Xaldeylil©¡r Allahyn m©¡'b©¡dini yandyrdylar, Yerus©¡limin divaryny ucurdular, onun butun saraylaryna od vurdular v©¡ orada olan butun qiym©¡tli ©¡©­yalary m©¡hv etdil©¡r.
+\v 20 Xaldeylil©¡r pad©­ahy qylyncdan qurtaranlary Babil©¡ ©¡sirliy©¡ apardy v©¡ Fars pad©­ahlarynyn hokmranly©£yna q©¡d©¡r ona v©¡ onun o©£ullaryna qul oldular.
+\v 21 Yeremyanyn dili il©¡ deyil©¡n R©¡bbin sozu yerin©¡ yetsin dey©¡, yetmi©­ il bit©¡n©¡ q©¡d©¡r torpaq oz ©­©¡nb©¡ vaxtlaryny qeyd ed©¡r©¡k butun bu viran©¡lik mudd©¡ti dinc©¡ldi.
+\s Kir Y©¡hudil©¡r©¡ oz olk©¡l©¡rin©¡ qayytma©£a icaz©¡ verir
+\r (Ezr. 1:1-4)
+\p
+\v 22 R©¡bb Fars pad©­ahy Kirin hokmranly©£ynyn birinci ilind©¡ Yeremyanyn dili il©¡ dediyi sozu yerin©¡ yetirm©¡k ucun Kirin ruhunu oyatdy. Ona gor©¡ Kir pad©­ahly©£ynyn butun ©¡razisind©¡ yazyly v©¡ ©­ifahi ©­©¡kild©¡ e'lan etdi:
+\v 23 <<Budur, Fars pad©­ahy Kir bel©¡ deyir: <Goyl©¡rin Allahy R©¡bb dunyanyn butun pad©­ahlyqlaryny m©¡n©¡ verdi v©¡ m©¡n©¡ Y©¡hudanyn Yerus©¡lim ©­©¡h©¡rind©¡ Oz m©¡'b©¡dini tikm©¡k ucun ©¡mr etdi. Aranyzda Onun butun xalqyna m©¡nsub olanlara qoy Allahy R©¡bb yar olsun v©¡ oraya getsinl©¡r> > >. 
+\z
+51
+

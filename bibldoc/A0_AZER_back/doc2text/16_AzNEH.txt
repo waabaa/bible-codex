@@ -1,0 +1,595 @@
+\id NEH Nehemiah Azerbaijani 6 draft 10.02.2003 
+\mt Nehemya
+\st Kitaby
+\ict Giri©­
+\ip <<Nehemya>> kitaby <<Salnam©¡l©¡r>> v©¡ <<Ezra>> kitablary il©¡ syx ©¡laq©¡d©¡dir. Kitabda y©¡hudil©¡rin ucuncu hiss©¡sinin ©¡sirlikd©¡n Yerus©¡lim ©­©¡h©¡rin©¡ qayytmasyndan b©¡hs olunur. Kitabyn ba©­ q©¡hr©¡many olan Nehemya Fars pad©­ahynyn sarayynda yuks©¡k v©¡zif©¡ sahibi h©¡m d©¡ Allaha s©¡mimi q©¡lbl©¡ ba©£ly bir ©­©¡xs idi. Nehemyanyn qiym©¡tli keyfiyy©¡tl©¡rind©¡n biri d©¡ vaxta©­yry Allaha dua etm©¡si idi. O, cox f©¡al adam oldu©£una gor©¡ ©¡sirlikd©¡n qayydan h©¡mv©¡t©¡nl©¡rini ruhlandyryb onlaryn ruhani h©¡yatlaryna istiqam©¡t verirdi. Allah da v©¡'dl©¡rin©¡ sadiq qalyb Oz xalqyna kom©¡k edirdi.
+\b
+\ich Kitabyn m©¡zmunu:
+\io2 Yerus©¡lim©¡ s©¡yah©¡t 1:1-2:20
+\io2 Divaryn tikilm©¡si 3:1-6:19
+\io2 Siyahyyaalma 7:1-73
+\io2 Xalqyn ruhani oyanmasy 8:1-11:36
+\io2 Kahinl©¡rin v©¡ Levilil©¡rin siyahyyaalynmasy 12:1-26
+\io2 Divaryn t©¡qdis edilm©¡si 12:27-43
+\io2 M©¡'b©¡dd©¡ ibad©¡tin b©¡rpa olunmasy 12:44-47
+\io2 Nehemyanyn qayda-qanunu b©¡rpa etm©¡si 13:1-31
+\ine
+\c 1
+\s Nehemyanyn Yerus©¡lim ucun qay©£ysy
+\p
+\v 1 Xakalya o©£lu Nehemyanyn sozl©¡ri:
+\p M©¡n iyirminci ild©¡|fn Kislev ayynda ¨­u©­an qalasynda olark©¡n
+\f 1:1 Fars pad©­ahy Artax©­astanyn hakimiyy©¡tinin iyirminci ili n©¡z©¡rd©¡ tutulur.
+\v 2 qarda©­larymdan biri X©¡nani v©¡ Y©¡hudadan b©¡'zi adamlar g©¡ldil©¡r. M©¡n onlardan ©¡sirlikd©¡n qurtulub qayydan Y©¡hudil©¡rl©¡ Yerus©¡lim ©­©¡h©¡ri bar©¡sind©¡ soru©­dum. 
+\v 3 M©¡n©¡ bel©¡ dedil©¡r: <<¨¡sirlikd©¡n qurtulub qayydanlar orada -- vilay©¡td©¡ boyuk m©¡©­©¡qq©¡t v©¡ x©¡cal©¡t icind©¡ ya©­ayyrlar. Yerus©¡limin divary da©£ydylyb, darvazalary is©¡ yandyrylmy©­dyr>>.
+\v 4 Bu sozl©¡ri e©­itdikd©¡ oturub a©£ladym. Gunl©¡rl©¡ yas tutdum v©¡ goyl©¡r Allahynyn onund©¡ oruc tutaraq dua edib bel©¡ dedim:
+\s Nehemyanyn duasy
+\p
+\v 5 <<Ey goyl©¡rin Allahy R©¡bb! S©¡ni sev©¡nl©¡rl©¡, ©¡mrl©¡rin©¡ ©¡m©¡l ed©¡nl©¡rl©¡ oz ©¡hdin©¡ sadiq qalyb lutf gost©¡rirs©¡n. Ey boyuk, z©¡hmli Allah!
+\v 6 Yalvaryram, m©¡n©¡ diqq©¡tl©¡ qulaq as. Qullaryn olan Ysrail ovladlary ucun gozl©¡rini ac, S©¡nin onund©¡ gec©¡-gunduz bu qulunun etdiyi duany dinl©¡. M©¡n, biz Ysrail ovladlarynyn S©¡n©¡ qar©­y etdiyimiz gunahlary e'tiraf edir©¡m. M©¡n d©¡ atalarym da gunah etmi©­ik.
+\v 7 Huzurunda t©¡qsirimiz coxdur. Qulun Musaya buyurdu©£un ©¡mrl©¡r©¡, qaydalara v©¡ hokml©¡r©¡ ©¡m©¡l etm©¡dik.
+\v 8 Yalvaryram, qulun Musaya: <¨¡g©¡r x©¡yan©¡t ets©¡niz, sizi xalqlar arasyna s©¡p©¡l©¡y©¡c©¡y©¡m.
+\v 9 Amma M©¡n©¡ t©¡r©¡f dons©¡niz v©¡ ©¡mrl©¡rimi tutub onlara ©¡m©¡l ets©¡niz, goyl©¡rin o ba©­yna qovulsanyz bel©¡, oradan sizi toplayaca©£am. Adymy ya©­atmaq ucun secdiyim yer©¡ g©¡tir©¡c©¡y©¡m> dey©¡ buyurdu©£un sozl©¡rini xatyrla.
+\v 10 Onlar S©¡nin qullaryn v©¡ xalqyndyr. Boyuk qudr©¡tinl©¡ v©¡ quvv©¡tli ©¡linl©¡ onlary S©¡n qurtardyn.
+\v 11 Ya Xudav©¡nd, yalvaryram, bu qulunun duasyna v©¡ S©¡nin adyna ehtiram etm©¡kd©¡n zovq alan qullarynyn duasyna diqq©¡tl©¡ qulaq as! Yalvaryram, bu gun qulunun i©­ini u©£urlu et, qoy pad©­ahyn gozund©¡ lutf tapsyn>>.
+\p M©¡n o vaxt pad©­ahyn saqisi idim.
+\c 2
+\s Artax©­astanyn Nehemyany Yerus©¡lim©¡ gond©¡rm©¡si
+\p
+\v 1 Pad©­ah Artax©­astanyn|fn hakimiyy©¡tinin iyirminci ili Nisan ayy idi. Pad©­ahyn qar©­ysyna ©­©¡rab g©¡tirildi. M©¡n ©­©¡rab camyny qaldyryb ona verdim. O gun©¡ q©¡d©¡r m©¡n hec vaxt onun huzurunda k©¡d©¡rli gorunm©¡mi©­dim.
+\f 2:1 Artax©­asta - Az©¡rbaycanda indiki tarixi ©¡d©¡biyyatlarda Artakserks.
+\v 2 Pad©­ah m©¡n©¡ dedi: <<Uzun niy©¡ bel©¡ q©¡mlidir? X©¡st©¡ olmasan da, h©¡r halda, ur©¡yin d©¡rdlidir>>. Onda m©¡n cox qorxdum.
+\v 3 Sonra pad©­aha dedim: <<Pad©­ah h©¡mi©­©¡ sa©£ olsun! Atalarymyn d©¡fn edildiyi yer, ©­©¡h©¡rimiz xaraba qalyb, darvazalary yandyrylyb. B©¡s m©¡n nec©¡ k©¡d©¡rl©¡nm©¡yim?>>
+\v 4 Pad©­ah is©¡ m©¡n©¡ dedi: <<S©¡n m©¡nd©¡n n©¡ dil©¡yirs©¡n?>> M©¡n goyl©¡rin Allahyna dua ed©¡r©¡k pad©­aha dedim:
+\v 5 <<¨¡g©¡r pad©­aha bu xo©­ g©¡lirs©¡ v©¡ qulun s©¡nin gozund©¡ lutf tapybsa, m©¡ni Y©¡hudaya, atalarymyn d©¡fn edildiyi ©­©¡h©¡r©¡ gond©¡r ki, orany b©¡rpa ed©¡ bilim>>.
+\v 6 M©¡l©¡k©¡ d©¡ pad©­ahyn yanynda oturmu©­du. Pad©­ah m©¡n©¡ dedi: <<Bu s©¡f©¡rin n©¡ q©¡d©¡r c©¡k©¡r? N©¡ vaxt qayyda bil©¡rs©¡n?>> M©¡ni gond©¡rm©¡k pad©­aha m©¡qbul oldu v©¡ m©¡n qayydaca©£ym vaxty mu©¡yy©¡n etdim.
+\v 7 Sonra m©¡n pad©­aha dedim: <<¨¡g©¡r pad©­aha xo©­ g©¡lirs©¡, F©¡rat cayynyn q©¡rbind©¡ki torpaqlaryn valil©¡ri ucun m©¡n©¡ nam©¡l©¡r verilsin ki, Y©¡hudaya catana q©¡d©¡r m©¡ni vilay©¡tl©¡rind©¡n kecirtsinl©¡r.
+\v 8 H©¡m d©¡ pad©­ahyn me©­©¡ n©¡zar©¡tcisi As©¡f©¡ nam©¡ gond©¡rilsin ki, m©¡'b©¡din yanyndaky qala darvazalaryna, ©­©¡h©¡rin divaryna v©¡ iqam©¡tgahyma tirl©¡r duz©¡ltm©¡k ucun m©¡n©¡ a©£ac versin>>. Allahyn m©¡rh©¡m©¡tli ©¡li uz©¡rimd©¡ oldu©£una gor©¡ pad©­ahdan n©¡ ist©¡dims©¡, m©¡n©¡ verdi.
+\v 9 F©¡rat cayynyn q©¡rbind©¡ki valil©¡rin yanyna getdim v©¡ pad©­ahyn nam©¡l©¡rini verdim. Pad©­ah m©¡niml©¡ birg©¡ ordu zabitl©¡ri il©¡ atlylary da gond©¡rmi©­di.
+\v 10 Xoronlu Sanballat v©¡ Ammonlu m©¡'mur Toviya Ysrail ovladlarynyn xeyrin©¡ caly©­an bir n©¡f©¡rin g©¡ldiyini e©­itdikd©¡ cox hirsl©¡ndil©¡r.
+\s Nehemyanyn da©£ylmy©­ divarlara n©¡z©¡r salmasy
+\p
+\v 11 M©¡n Yerus©¡lim©¡ g©¡lib orada uc gun qaldym.
+\v 12 Gec©¡ ik©¡n qalxyb yanyma bir nec©¡ adam aldym. Yerus©¡lim ucun n©¡ etm©¡k bar©¡sind©¡ Allahymyn ur©¡yim©¡ verdiyi fikirl©¡ri hec k©¡s©¡ acmadym. Mindiyimd©¡n ba©­qa hec bir heyvan goturm©¡mi©­dim.
+\v 13 Gec©¡ D©¡r©¡ darvazasyndan cyxyb ¨¡jdaha quyusuna v©¡ Peyin darvazasyna do©£ru getdim, Yerus©¡limin da©£ydylan divaryna v©¡ yandyrylan darvazalaryna n©¡z©¡r saldym.
+\v 14 Sonra Ce©­m©¡ darvazasyna v©¡ Pad©­ah hovuzuna t©¡r©¡f getdim; lakin mindiyim heyvan o yerl©¡rd©¡n kec©¡ bilmirdi.
+\v 15 Gec©¡ is©¡ vadi boyunca cyxaraq divary gozd©¡n kecirtdim. Sonra donub D©¡r©¡ darvazasyndan girib geri qayytdym.
+\v 16 Hokum©¡t m©¡'murlary haraya getdiyimi, n©¡ etdiyimi bilmirdil©¡r. Cunki Y©¡hudil©¡r©¡, kahinl©¡r©¡, ©¡'yanlara, m©¡'murlara v©¡ dig©¡r v©¡zif©¡lil©¡r©¡ hec bir ©­ey dany©­mamy©­dym.
+\p
+\v 17 M©¡n onlara dedim: <<Du©­duyumuz bu pis v©¡ziyy©¡ti gorursunuz; Yerus©¡lim xarabaly©£a cevrilmi©­, darvazalaryna is©¡ od vurulmu©­dur. G©¡lin Yerus©¡limin divaryny b©¡rpa ed©¡k ki, bir daha rusvaycylyq ic©¡risind©¡ qalmayaq>>.
+\v 18 M©¡n Allahyn m©¡rh©¡m©¡tli ©¡linin uz©¡rimd©¡ oldu©£unu bildir©¡r©¡k pad©­ahyn m©¡n©¡ dediyi sozl©¡ri onlara catdyrdym. Onlar bel©¡ dedil©¡r: <<G©¡lin qalxaq, buralary b©¡rpa ed©¡k>>. Bu xeyirli i©­ ucun hamy ©¡lbir oldu.
+\p
+\v 19 Lakin Xoronlu Sanballat, Ammonlu m©¡'mur Toviya v©¡ ¨¡r©¡b Ge©­em bundan x©¡b©¡r tutanda biz©¡ xor baxaraq ©¡l©¡ salyb dedil©¡r: <<Bu n©¡ i©­dir tutursunuz? Yoxsa siz pad©­aha qar©­y usyan qaldyryrsynyz?>>
+\v 20 M©¡n onlara cavab ver©¡r©¡k dedim: <<Goyl©¡rin Allahy i©­imizi u©£urlu ed©¡c©¡k. Onun qullary olan bizl©¡r qalxyb burany b©¡rpa ed©¡c©¡yik. Sizin is©¡ Yerus©¡limd©¡ n©¡ payynyz, n©¡ haqqynyz, n©¡ d©¡ adynyz olmayacaqdyr>>.
+\c 3
+\s Divary tik©¡nl©¡r
+\p
+\v 1 Ba©­ kahin Elya©­iv il©¡ qarda©­lary qalxyb Qoyun darvazasyny tikdil©¡r. Sonra onu t©¡qdis edib qapy taylaryny yerin©¡ qoydular. Onlar Yuz qull©¡sind©¡n Xananel qull©¡sin©¡ q©¡d©¡r olan divary t©¡qdis etdil©¡r.
+\v 2 Elya©­ivin yanyndaki hiss©¡d©¡ Yerixo sakinl©¡ri tikdil©¡r. Onlaryn yanynda Ymri o©£lu Zakkur tikdi.
+\p
+\v 3 Balyqlar darvazasyny Hassenaa o©£ullary tikdil©¡r. Onlar tirl©¡ri yerin©¡ qoydular, qapy taylaryny, r©¡z©¡l©¡rini v©¡ c©¡ft©¡l©¡rini yerin©¡ taxdylar.
+\v 4 Onlaryn yanynda is©¡ Haqqos o©£lu Uriya o©£lu Meremot b©¡rpa i©­l©¡ri gordu. Meremotun yanynda Me©­ezavel o©£lu Berekya o©£lu Me©­ullam b©¡rpa i©­l©¡ri gordu. Onlaryn yanynda da Baana o©£lu Sadoq b©¡rpa etdi.
+\v 5 Sadoqun yanynda Teqoa sakinl©¡ri b©¡rpa i©­l©¡ri gordul©¡r, amma oranyn ©¡silzad©¡l©¡ri n©¡zar©¡tcil©¡rin verdiyi i©­l©¡ri gorm©¡k ucun q©¡ddini ©¡ym©¡dil©¡r.
+\p
+\v 6 Kohn©¡ darvazasyny Paseah o©£lu Yoyada v©¡ Besodya o©£lu Me©­ullam b©¡rpa etdil©¡r. Onlar tirl©¡ri yerin©¡ qoyub qapy taylaryny, r©¡z©¡l©¡ri v©¡ c©¡ft©¡l©¡ri taxdylar.
+\v 7 Onlaryn yanynda Giveonlu Melatya, Meronotlu Yadon, F©¡rat cayynyn q©¡rbind©¡ki torpaqlaryn valisinin hokmun©¡ tabe olan Giveon v©¡ Mispa sakinl©¡ri b©¡rpa i©­l©¡ri gordul©¡r.
+\v 8 Onlaryn yanynda da z©¡rg©¡rl©¡rd©¡n Xarhaya o©£lu Uzziel b©¡rpa i©­l©¡ri gordu. Uzzielin yanynda ©¡triyyatcylardan biri olan Xananya b©¡rpa i©­l©¡ri gordu. Onlar Yerus©¡limi Geni©­ divara q©¡d©¡r t©¡z©¡d©¡n qurdular.
+\v 9 Onlaryn yanyndaky divary Yerus©¡lim ©¡yal©¡tinin yary hiss©¡ r©¡isi Xur o©£lu Refaya b©¡rpa etdi.
+\v 10 Xarumaf o©£lu Yedaya is©¡ onun yanynda oz evinin qar©­ysynda b©¡rpa i©­l©¡ri gordu. Onunla yana©­y Xa©­avneya o©£lu Xattu©­ b©¡rpa i©­l©¡ri gorurdu.
+\v 11 Xarim o©£lu Malkiya v©¡ Paxat-Moav o©£lu Xa©­©­uv ba©­qa bir sah©¡ni v©¡ Sobalar Qull©¡sini b©¡rpa etdil©¡r.
+\v 12 Malkiyanyn v©¡ Xa©­©­uvun yanynda Yerus©¡lim ©¡yal©¡tinin o biri yarysynyn r©¡isi H©¡lloxe©­ o©£lu ¨­allum qyzlary il©¡ birg©¡ b©¡rpa i©­l©¡ri gordu.
+\p
+\v 13 Vadi darvazasyny Xanun v©¡ Zanoah sakinl©¡ri b©¡rpa etdil©¡r. Onlar darvazany t©¡z©¡d©¡n tikib qapy taylaryny, r©¡z©¡l©¡rini v©¡ c©¡ft©¡l©¡rini yerin©¡ vurdular. Peyin darvazasyna q©¡d©¡r min qulac m©¡saf©¡y©¡ divary b©¡rpa etdil©¡r.
+\p
+\v 14 Peyin Darvazasyny Bet-Hakkerem ©¡yal©¡tinin r©¡isi Rekav o©£lu Malkiya b©¡rpa etdi. Orany t©¡z©¡d©¡n tikib, qapy taylaryny, r©¡z©¡l©¡rini v©¡ c©¡ft©¡l©¡rini yerin©¡ vurdu.
+\p
+\v 15 Ce©­m©¡ darvazasyny Mispa ©¡yal©¡tinin r©¡isi Qal-Xoze o©£lu ¨­allun b©¡rpa ed©¡r©¡k orany t©¡z©¡d©¡n tikib ustunu ortdu v©¡ qapy taylaryny, r©¡z©¡l©¡rini, c©¡ft©¡l©¡rini yerin©¡ vurdu. O, Pad©­ah ba©£casynyn yanynda ¨­elah hovuzunun divaryny da Davud ©­©¡h©¡rind©¡n en©¡n pill©¡k©¡n©¡ q©¡d©¡r b©¡rpa etdi.
+\v 16 ¨­allundan sonra Bet-Sur ©¡yal©¡tinin yary hiss©¡ r©¡isi Azbuq o©£lu Nehemya divary Davudun q©¡brinin qar©­ysyna, hovuza v©¡ ©¡sk©¡r qy©­lasyna q©¡d©¡r tikdi.
+\v 17 Ondan sonra is©¡ Levilil©¡r Bani o©£lu Rexumun r©¡hb©¡rliyi altynda b©¡rpa i©­l©¡ri gordul©¡r. Rexumun yanynda Qeila ©¡yal©¡tinin yary hiss©¡ r©¡isi Xa©­avya oz ©¡yal©¡ti ucun b©¡rpa i©­l©¡ri gordu.
+\v 18 Xa©­avyadan sonra onlaryn qarda©­lary Qaila ©¡yal©¡tinin yary hiss©¡ r©¡isi Xenadad o©£lu Binnuy b©¡rpa i©­l©¡ri gordu.
+\v 19 Onun yanynda Mispa ©¡yal©¡tinin r©¡isi Ye©­ua o©£lu Ezer silah anbaryna cyxan yolun qar©­ysyndan divaryn kuncun©¡ q©¡d©¡r ba©­qa sah©¡ni b©¡rpa etdi.
+\v 20 Onun yanynda Zabbay o©£lu Baruk divaryn kuncund©¡n ba©­ kahin Elya©­ivinin evinin qapysyna q©¡d©¡r olan ba©­qa bir sah©¡ni s©¡'yl©¡ b©¡rpa etdi.
+\v 21 Ondan sonra Haqqos o©£lu Uriya o©£lu Meremot, Elya©­ivin evinin giri©­ind©¡n axyryna q©¡d©¡r b©¡rpa etdi.
+\v 22 Ondan sonra is©¡ o duz©¡nlikd©¡ ya©­ayan kahinl©¡r b©¡rpa i©­l©¡ri gordul©¡r.
+\v 23 Onlardan sonra Binyamin v©¡ Xa©­©­uv oz evl©¡rinin yanyndaky sah©¡ni b©¡rpa etdil©¡r. Onlardan sonra Ananya o©£lu Maaseya o©£lu Azarya oz evinin yanyndaky sah©¡ni b©¡rpa etdi.
+\v 24 Azaryadan sonra Xenadad o©£lu Binnuy Azaryanyn evind©¡n divaryn kunc-bucaqlaryna q©¡d©¡r olan sah©¡ni b©¡rpa etdi.
+\v 25 Uzay o©£lu Palal divaryn kuncunun qar©­ysyndan v©¡ pad©­ahyn yuxary sarayyndan ir©¡li cyxan ke©­ikcil©¡r h©¡y©¡tinin yanynda olan goz©¡tcilik qull©¡sind©¡n ba©­layaraq b©¡rpa i©­l©¡ri gordu. Ondan sonra Paro©­ o©£lu Pedaya il©¡
+\v 26 Ofeld©¡ ya©­ayan m©¡'b©¡d qulluqculary ©­©¡rq©¡ do©£ru Su darvazasynyn qar©­ysyny v©¡ goz©¡tci qull©¡sin©¡ q©¡d©¡r sah©¡ni b©¡rpa etdil©¡r.
+\v 27 Onlaryn yanynda Teqoa sakinl©¡ri boyuk goz©¡tci qull©¡sind©¡n Ofel divarynad©¡k olan ba©­qa bir sah©¡ni b©¡rpa etdil©¡r.
+\p
+\v 28 At darvazasynyn yuxary hiss©¡sind©¡ kahinl©¡rd©¡n h©¡r biri oz evinin qaba©£yny b©¡rpa etdi.
+\v 29 Kahinl©¡rd©¡n sonra Ymmer o©£lu Sadoq oz evinin qaba©£yny b©¡rpa etdi. Ondan sonra ¨­©¡rq qapysynyn goz©¡tcisi ¨­ekanya o©£lu ¨­emaya b©¡rpa i©­l©¡ri gordu.
+\v 30 Ondan sonra ¨­elemya o©£lu X©¡n©¡nya v©¡ Salafyn altyncy o©£lu Xanun bir sah©¡ni b©¡rpa etdil©¡r. Xananya v©¡ Xanundan sonra Berekya o©£lu Me©­ullam oz evinin qar©­ysyny b©¡rpa etdi.
+\v 31 Ondan sonra Malkiya adly bir z©¡rg©¡r m©¡'b©¡d qulluqcularynyn v©¡ tacirl©¡rin N©¡zar©¡t darvazasynyn qar©­ysyndaky binasyna v©¡ divaryn kunc t©¡r©¡fd©¡ki ota©£a q©¡d©¡r sah©¡ni b©¡rpa etdi.
+\v 32 Divaryn kunc t©¡r©¡fd©¡ki ota©£y il©¡ Qoyun darvazasynyn arasyny z©¡rg©¡rl©¡r v©¡ tacirl©¡r b©¡rpa etdil©¡r.
+\c 4
+\s Du©­m©¡nl©¡rin Y©¡hudil©¡r©¡ ri©­x©¡nd etm©¡si
+\p
+\v 1 Sanballat divary tikdiyimiz bar©¡d©¡ e©­id©¡nd©¡ qany qaraldy, q©¡z©¡bl©¡ndi v©¡ biz Y©¡hudil©¡r©¡ ri©­x©¡nd etm©¡y©¡ ba©­lady.
+\v 2 O soyda©­larynyn v©¡ Samariyalylaryn silahly d©¡st©¡sinin qar©­ysynda bel©¡ dedi: <<Bu yazyq Y©¡hudil©¡r n©¡ edirl©¡r? Onlar burany t©¡z©¡d©¡n quracaqlarmy? Onlar qurban k©¡s©¡c©¡kl©¡rmi? Gor©¡s©¡n bu i©­i bir gun bitir©¡ bil©¡c©¡kl©¡rmi? M©¡g©¡r yanmy©­ viran©¡likd©¡n yenid©¡n da©­lar yaradacaqlar my?>>
+\v 3 Onun yanynda olan Ammonlu Toviya bel©¡ dedi: <<¨¡g©¡r tikdikl©¡ri da©­ divaryn ustun©¡ bir tulku cyxarsa, ora da©£ylacaq>>.
+\s Nehemyanyn dua il©¡ cavab verm©¡si
+\p
+\v 4 E©­it, ey Allahymymyz, cunki biz©¡ xor baxyrlar. Qoy h©¡qar©¡tl©¡ri oz ba©­laryna du©­sun v©¡ ©¡sir du©­dukl©¡ri olk©¡d©¡ talan olunsunlar!
+\v 5 Onlaryn gunahyny ©¡fv etm©¡ v©¡ qoy t©¡qsirl©¡ri S©¡nin yadyndan cyxmasyn! Axy onlar b©¡nnalary t©¡hqir etdil©¡r.
+\s B©¡rpa i©­l©¡rinin davam etdirilm©¡si
+\p
+\v 6 Biz divaryn b©¡rpasyny davam etdirdik v©¡ onun h©¡r yeri hundurluyunun yarysyna q©¡d©¡r biti©­dirildi. Cunki xalq ur©¡kd©¡n caly©­yrdy.
+\v 7 Sanballat, Toviya, ¨¡r©¡bl©¡r, Ammonlular v©¡ A©­dodlular Yerus©¡lim divarynyn b©¡rpa i©­l©¡rinin ir©¡lil©¡diyini v©¡ da©£ydylmy©­ yerl©¡rin tikildiyini e©­id©¡nd©¡ cox hirsl©¡ndil©¡r.
+\v 8 Onlaryn hamysy Yerus©¡lim©¡ g©¡lib hucum etm©¡k v©¡ orada qarmaqary©­yqlyq salmaq ucun ©¡lbir oldular.
+\v 9 Lakin biz Allahymyza dua etdik v©¡ divaryn ustund©¡ onlaryn h©¡d©¡-qorxusu qar©­ysynda gec©¡-gunduz goz©¡tcil©¡r qoyduq.
+\v 10 O zaman Y©¡hudalylar deyirdil©¡r: <<Y©­l©¡y©¡nl©¡r taq©¡td©¡n du©­ub, tokuntu is©¡ coxdur. Ona gor©¡ d©¡ biz bu divary daha tik©¡ bilm©¡rik>>.
+\p
+\v 11 Du©­m©¡nl©¡rimiz is©¡ dedil©¡r: <<Biz Y©¡hudil©¡rin arasyna girib onlary oldur©¡k. Bu i©­i el©¡ ed©¡k ki, kims©¡ n©¡ gorsun, n©¡ d©¡ ba©­a du©­sun>>.
+\v 12 Onlaryn yanynda ya©­ayan Y©¡hudil©¡r g©¡lib biz©¡ on d©¡f©¡ dedil©¡r ki, du©­m©¡nl©¡r h©¡r t©¡r©¡fd©¡n biz©¡ hucum ed©¡c©¡kl©¡r.
+\v 13 Buna gor©¡ d©¡ m©¡n qylyncly, niz©¡li, yayly xalqy n©¡silb©¡n©¡sil divaryn arxasyndaky ©¡n a©­a©£ydaky acyq yerl©¡r©¡ duzdum.
+\v 14 Bu v©¡ziyy©¡ti gor©¡nd©¡ m©¡n qalxyb ©¡'yanlara, hokum©¡t m©¡'murlaryna v©¡ xalqyn qalan hiss©¡sin©¡ bel©¡ dedim: <<Onlardan qorxmayyn! Boyuk v©¡ z©¡hmli Xudav©¡ndi xatyrlayyn! Siz soyda©­larynyz, o©£ullarynyz, qyzlarynyz, arvadlarynyz v©¡ evl©¡riniz u©£runda vuru©­acaqsynyz>>.
+\p
+\v 15 Du©­m©¡nl©¡rimiz e©­itdi ki, bu i©­ biz©¡ m©¡'lum olmu©­dur, cunki Allah onlaryn niyy©¡tini bo©­a cyxarmy©­dy. Buna gor©¡ hamymyz i©­imiz©¡, divaryn tikintisin©¡ qayytdyq.
+\v 16 O gund©¡n sonra adamlarymyn yarysy tikintid©¡ caly©­dy. Yarysy is©¡ niz©¡l©¡ri, qalxanlary, yaylaryny tutub zireh geydi. R©¡isl©¡r butun divar tik©¡n Y©¡huda xalqynyn arxasynda ke©­ik c©¡kirdil©¡r.
+\v 17 Yuk da©­yyan f©¡hl©¡l©¡r bir ©¡li il©¡ i©­ gorur, o biri ©¡li il©¡ silah tuturdu.
+\v 18 B©¡nnalaryn da h©¡r biri qylyncy belin©¡ ba©£layaraq divar tikirdi. ¨­eypurcu is©¡ m©¡nim yanymda idi.
+\v 19 ¨¡'yanlara, hokum©¡t m©¡'murlaryna v©¡ xalqyn qalan hiss©¡sin©¡ dedim: <<Y©­imiz coxdur, tikinti sah©¡miz geni©­dir. Biz divar uz©¡rind©¡ olan ayry-ayry sah©¡l©¡rd©¡ bir-birimizd©¡n uzaqdayyq.
+\v 20 Harada ©­eypur s©¡si e©­its©¡niz, oraya -- yanymyza toplanyn. Allahymyz bizim ucun vuru©­acaq>>.
+\p
+\v 21 Bel©¡likl©¡, i©­imizi gorduk v©¡ xalqyn yarysy dan sokul©¡nd©¡n ulduzlar gorun©¡n©¡ q©¡d©¡r niz©¡ tutmu©­du.
+\v 22 O vaxt m©¡n camaata dedim: <<H©¡r k©¡s oz nok©¡ri il©¡ birg©¡ Yerus©¡limd©¡ gec©¡l©¡sin v©¡ gec©¡ ke©­ikd©¡ durub, gunduz is©¡ i©­l©¡sin>>.
+\v 23 N©¡ m©¡n, n©¡ soyda©­larym, n©¡ nok©¡rl©¡rim, n©¡ d©¡ arxamda dayanan ke©­ikcil©¡r, hec birimiz paltarlarymyzy soyunmadyq. Su g©¡tir©¡nd©¡ d©¡ silah ©¡limizd©¡ idi.
+\c 5
+\s Nehemyanyn ©¡dal©¡tsizlikl©¡ uzl©¡©­m©¡si
+\p
+\v 1 O zaman xalqyn ki©­il©¡ri v©¡ qadynlary Y©¡hudi soyda©­laryndan b©¡rk ©­ikay©¡t etm©¡y©¡ ba©­ladylar.
+\v 2 B©¡'zil©¡ri bel©¡ deyirdi: <<Bizim kulf©¡timiz boyuk, o©£ullarymyz, qyzlarymyz coxdur. Ya©­amaq ucun yem©¡y©¡ taxyl tapmalyyyq>>.
+\v 3 B©¡'zil©¡ri is©¡ bel©¡ deyirdi: <<Qytly©£yn uzund©¡n tarlalarymyzy, ba©£larymyzy v©¡ evl©¡rimizi girov qoyuruq ki, taxyl tapaq>>.
+\v 4 Bel©¡ dey©¡nl©¡r d©¡ var idi: <<Pad©­ahyn tarlalarymyza v©¡ ba©£larymyza qoydu©£u vergini od©¡m©¡k ucun borc pul aldyq.
+\v 5 Yndi biziml©¡ soyda©­larymyz eyni n©¡sildir, bizim u©­aqlarymyz da onlarynkyndan f©¡rql©¡nmir. Budur, o©£ullarymyzy v©¡ qyzlarymyzy kol©¡ kimi satma©£a m©¡cburuq. Artyq qyzlarymyzdan b©¡'zil©¡ri bel©¡ satyldy. Lakin bicar©¡yik, cunki tarlalarymyz v©¡ ba©£larymyz ba©­qalarynyn ©¡lind©¡dir>>.
+\p
+\v 6 M©¡n onlaryn ©­ikay©¡t v©¡ ittihamlaryny e©­id©¡nd©¡ cox q©¡z©¡bl©¡ndim.
+\v 7 Ciddi du©­undukd©¡n sonra ©¡'yanlarla hokum©¡t m©¡'murlaryny t©¡nbeh edib bel©¡ dedim: <<Siz hamynyz soyda©­larynyza s©¡l©¡ml©¡ pul verirsiniz>>. Onlaryn ©¡leyhin©¡ boyuk yy©£yncaq topladym.
+\v 8 M©¡n onlara dedim: <<Biz yadellil©¡r©¡ kol©¡ kimi satylan Y©¡hudi soyda©­larymyzy gucumuz catana q©¡d©¡r satyn alyryq. Siz is©¡ soyda©­larymyzy satyrsynyz ki, onlary t©¡z©¡d©¡n biz©¡ satsynlar?>> Onlar dem©¡y©¡ bir soz tapmayyb susdular.
+\v 9 Sonra m©¡n dedim: <<Etdiyiniz bu i©­ yax©­y deyil. Siz du©­m©¡nl©¡rimiz olan yadelli mill©¡tl©¡rin danla©£yndan qurtulmaq ucun Allahymyza ehtiram gost©¡r©¡r©¡k ya©­amaly deyilsinizmi?
+\v 10 M©¡n d©¡ qarda©­larym v©¡ nok©¡rl©¡riml©¡ birg©¡ onlara pul v©¡ taxyl borc verir©¡m. G©¡lin bu s©¡l©¡mciliyi dayandyraq.
+\v 11 Yndi is©¡ bu gun onlara tarlalaryny, ba©£laryny, zeytunluqlaryny, evl©¡rini, onlardan aldy©£ynyz pulun, taxylyn, t©¡z©¡ ©­©¡rabyn v©¡ ya©£yn s©¡l©¡mini geri qaytaryn>>.
+\v 12 ¨¡'yanlar v©¡ hokum©¡t m©¡'murlary dedil©¡r: <<Biz bunlary qaytararyq v©¡ daha onlardan hec bir ©­ey t©¡l©¡b etm©¡rik. S©¡n nec©¡ deyirs©¡n, biz d©¡ el©¡ ed©¡rik>>. M©¡n kahinl©¡ri ca©£yrdym v©¡ bu soz©¡ ©¡m©¡l ed©¡c©¡kl©¡ri bar©¡d©¡ onlara and icdirdim.
+\v 13 Sonra ©¡t©¡yimi silk©¡l©¡yib dedim: <<Qoy bu soz©¡ ©¡m©¡l etm©¡y©¡n h©¡r k©¡si Allah evind©¡n, mal-mulkund©¡n silk©¡l©¡yib ataraq bo©­ yerd©¡ qoysun!>> Butun camaat <<Amin>> deyib R©¡bb©¡ h©¡md etdi. Ycma bu sozl©¡r©¡ ©¡m©¡l etdi.
+\s Nehemyanyn t©¡m©¡nnasyz xidm©¡ti
+\p
+\v 14 Bundan ©¡lav©¡ pad©­ah Artax©­astyn hokmranly©£ynyn iyirminci ilind©¡n otuz ikinci ilin©¡ q©¡d©¡r -- Y©¡huda torpa©£yna vali t©¡'yin edildiyim gund©¡n b©¡ri on iki il m©¡n v©¡ qarda©­larym valil©¡r©¡ t©¡'yin olunmu©­ azuq©¡ni i©­l©¡tm©¡dik.
+\v 15 Amma m©¡nd©¡n ©¡vv©¡lki valil©¡r xalqyn uz©¡rind©¡ yuk olmu©­dular. Onlardan cor©¡k v©¡ ©­©¡rabdan ©¡lav©¡ qyrx ©­ekel gumu©­ alyrdylar. H©¡tta o valil©¡rin nok©¡rl©¡ri d©¡ xalqa a©£alyq edirdil©¡r. M©¡n is©¡ Allah qorxusuna gor©¡ bel©¡ etmirdim.
+\v 16 M©¡n ozumu bu divaryn b©¡rpasyna h©¡sr etdim. Biz bir tarla bel©¡ almadyq. Butun nok©¡rl©¡rim oraya -- i©­ ba©­yna topla©­my©­dylar.
+\v 17 ¨¡traf mill©¡tl©¡rd©¡n yanymyza g©¡l©¡nl©¡rd©¡n ©¡lav©¡, Y©¡hudil©¡rd©¡n v©¡ m©¡'murlardan da yuz ©¡lli adam sufr©¡md©¡ oturardy.
+\v 18 H©¡r gun m©¡nim ucun bir okuz, alty secm©¡ qoyun v©¡ toyuqlar k©¡sil©¡rdi. On gund©¡n bir muxt©¡lif nov bol-bol ©­©¡rab g©¡tiril©¡rdi. Buna baxmayaraq, m©¡n valil©¡r©¡ t©¡'yin olunmu©­ azuq©¡ni t©¡l©¡b etmirdim, onsuz da xalqyn yuku a©£yr idi.
+\p
+\v 19 Ey Allahym, bu xalq ucun etdiyim i©­l©¡r©¡ gor©¡ m©¡ni yax©­ylyqla xatyrla!
+\c 6
+\s Du©­m©¡nl©¡rin f©¡nd i©­l©¡tm©¡si
+\p
+\v 1 Divary b©¡rpa etdiyimi v©¡ orada ucuq-sokuyun qalmady©£yny Sanballata, Toviyaya, ¨¡r©¡b Ge©­em©¡ v©¡ ba©­qa du©­m©¡nl©¡rimiz©¡ x©¡b©¡r verdil©¡r. Lakin m©¡n o vaxta q©¡d©¡r darvazalaryn qapy taylaryny yerin©¡ vurmamy©­dym.
+\v 2 Sanballat v©¡ Ge©­em yanyma adam gond©¡rib dedi: <<G©¡l Ono duz©¡nliyind©¡ki k©¡ndl©¡rin birind©¡ goru©­©¡k>>. Amma onlar m©¡n©¡ pislik etm©¡k niyy©¡tind©¡ idi.
+\v 3 M©¡n onlaryn yanyna qasid gond©¡rib dedim: <<Boyuk bir i©­ gorur©¡m v©¡ oraya en©¡ bilm©¡r©¡m. Bu i©­i qoyub yanynyza endiyim mudd©¡t ©¡rzind©¡ i©­ n©¡ ucun dayansyn?>>
+\v 4 Du©­m©¡nl©¡r yanyma dord d©¡f©¡ bu x©¡b©¡ri gond©¡rdi v©¡ m©¡n onlara eyni cavab verdim.
+\v 5 Sanballat be©­inci d©¡f©¡ nok©¡rini eyni x©¡b©¡rl©¡ m©¡nim yanyma yollady v©¡ onun ©¡lind©¡ mohurl©¡nm©¡mi©­ nam©¡ var idi.
+\v 6 M©¡ktubda bel©¡ yazylmy©­dy: <<Ba©­qa mill©¡tl©¡r arasynda soz yayylyb v©¡ Ge©­em deyir ki, s©¡n v©¡ Y©¡hudil©¡r usyan etm©¡k niyy©¡tind©¡siniz. Divary da buna gor©¡ tikirs©¡n. ¨­ayi©¡l©¡r©¡ gor©¡ s©¡n onlaryn pad©­ahy olmaq ist©¡yirs©¡n.
+\v 7 <<Y©¡hudada pad©­ah var>> dey©¡ ozun haqqynda car c©¡km©¡k ucun Yerus©¡limd©¡ pey©£©¡mb©¡rl©¡r d©¡ t©¡'yin etmis©¡n. Yndi is©¡ bu sozl©¡r pad©­aha catacaq. Buna gor©¡ d©¡ g©¡l bu bar©¡d©¡ birlikd©¡ m©¡sl©¡h©¡tl©¡©­©¡k>>.
+\v 8 O vaxt m©¡n Sanballatyn yanyna adam gond©¡rib dedim: <<Dediyin ©­eyl©¡rin hec biri olmayyb, s©¡n onlary ozund©¡n uydurmusan>>.
+\v 9 Cunki hamy bizi qorxutma©£a caly©­yb deyirdi: <<Bu i©­d©¡n ©¡ll©¡ri soyuyacaq v©¡ bu i©­ ba©­ tutmayacaq>>. Ay Allah, indi S©¡n ©¡ll©¡rim©¡ quvv©¡t ver!
+\p
+\v 10 M©¡n Mehetavel o©£lu Delaya o©£lu ¨­em©¡yanyn evin©¡ getdim. O, evin©¡ qapanyb qalmy©­dy. M©¡n©¡ dedi: <<G©¡l Allahyn evind©¡ -- m©¡'b©¡dd©¡ goru©­©¡k v©¡ qapylaryny ba©£layaq. Cunki s©¡ni oldurm©¡y©¡ adamlar g©¡l©¡c©¡k. B©¡li, gec©¡ ik©¡n s©¡ni oldurm©¡y©¡ g©¡l©¡c©¡kl©¡r>>.
+\v 11 M©¡n is©¡ dedim: <<M©¡nim kimi adam qacarmy? Canyny qurtarmaq ucun m©¡'b©¡dd©¡ gizl©¡n©¡rmi? ¨¡sla bel©¡ etm©¡r©¡m!>>
+\v 12 Bunu ba©­a du©­dum ki, ¨­emayany Allah gond©¡rm©¡mi©­di. Bu pey©£©¡mb©¡rlik sozunu m©¡n©¡ qar©­y ona gor©¡ soyl©¡mi©­di ki, Toviya il©¡ Sanballat onu pulla tutmu©­du.
+\v 13 O m©¡ni qorxutmaq ucun muzdla tutulmu©­du ki, m©¡n dediyini edib gunaha batym. Bel©¡c©¡ m©¡ni pisl©¡yib m©¡ni horm©¡td©¡n salma©£a furs©¡t axtaryrdylar.
+\p
+\v 14 Ey Allahym, Toviya il©¡ Sanballaty, h©¡m d©¡ m©¡ni qorxutmaq ist©¡y©¡n qadyn pey©£©¡mb©¡r Noadyany v©¡ dig©¡r pey©£©¡mb©¡rl©¡ri bu ©¡m©¡ll©¡rin©¡ gor©¡ yadda saxla!
+\s Divaryn tikintisinin tamamlanmasy
+\p
+\v 15 Elul ayynyn iyirmi be©­ind©¡, ©¡lli iki gun ©¡rzind©¡ divaryn tikintisi tamamlandy.
+\v 16 Butun du©­m©¡nl©¡rimiz, ©¡trafymyzdaky xalqlar bunu e©­id©¡nd©¡ qorxdu v©¡ oz gozl©¡rind©¡ cox kicildil©¡r. Cunki onlar ba©­a du©­dul©¡r ki, bu i©­ Allahymyzyn kom©¡yi il©¡ edilib.
+\p
+\v 17 H©¡m d©¡ o gunl©¡r Y©¡hudanyn ©¡'yanlary Toviyaya coxlu nam©¡ gond©¡rirdi v©¡ Toviyadan da onlara cavablar g©¡lirdi.
+\v 18 Toviya Arah o©£lu ¨­ekanyanyn kur©¡k©¡ni oldu©£una gor©¡ Y©¡hudada cox adam onunla ©¡hd ba©£lamy©­dy. H©¡m d©¡ Toviyanyn o©£lu Yehoxanan Berekya o©£lu Me©­ullamyn qyzyny almy©­dy.
+\v 19 ¨¡'yanlar onun yax©­y i©­l©¡ri haqqynda m©¡nim yanymda dany©­ardylar v©¡ m©¡nim sozl©¡rimi ona catdyrardylar. Toviya m©¡ni qorxutmaq ucun nam©¡l©¡r gond©¡rirdi.
+\c 7
+\p
+\v 1 Divar tikilib qurtaranda v©¡ m©¡n qapy taylaryny vuranda m©¡'b©¡d qapycylary, ilahicil©¡r v©¡ Levilil©¡r t©¡'yin olundu.
+\v 2 Qarda©­ym Xananini v©¡ qala r©¡isi Xananyany Yerus©¡lim©¡ m©¡'mur t©¡'yin etdim. Cunki Xanani coxlaryndan sadiq v©¡ Allahdan qorxan adam idi.
+\v 3 M©¡n onlara dedim: <<Gun qyzana q©¡d©¡r Yerus©¡limin darvazalary acylmasyn. Adamlar oyaq oldu©£u mudd©¡t qapylary ba©£layyb qyfyllayyn. Yerus©¡lim sakinl©¡rind©¡n d©¡ ke©­ikci t©¡'yin edin, qoy hamy oz evinin qaba©£ynda ke©­ik c©¡ksin>>.
+\s ¨¡sirlikd©¡n Y©¡hudaya qayydanlaryn siyahysy
+\r (Ezr. 2:1-70)
+\p
+\v 4 ¨­©¡h©¡r geni©­ v©¡ boyuk idi, lakin icind©¡ adam az idi. Evl©¡r h©¡l©¡ tikilm©¡mi©­di.
+\p
+\v 5 Allahym ur©¡yim©¡ fikir gond©¡rdi ki, ©¡'yanlary, hokum©¡t m©¡'murlaryny v©¡ habel©¡ xalqy yy©£yb siyahyya alym. M©¡n ilk qayydanlaryn n©¡sil ©­©¡c©¡r©¡l©¡rinin siyahysyny ©¡ld©¡ edib, icind©¡ bel©¡ bir yazy tapdym:
+\v 6 <<Babil pad©­ahy Navuxodonosorun ©¡sir aldy©£y adamlar ya©­adyqlary vilay©¡td©¡n Yerus©¡lim©¡ v©¡ Y©¡hudadaky oz ©­©¡h©¡rl©¡rin©¡ qayytdylar>>.
+\v 7 Bunlar Zerubbabil, Ye©­ua, Nehemya, Azarya, Raamya, Naxamani, Mordokay, Bil©­an, Misperet, Biqvay, Nexum v©¡ Baananyn ba©­cyly©£y il©¡ g©¡ldil©¡r.
+\s ¨¡sirlikd©¡n qayydan Ysraillil©¡rin sayy:
+\q
+\v 8 Paro©­ ovladlary -- 2172 n©¡f©¡r;
+\q
+\v 9 ¨­efatya ovladlary -- 372 n©¡f©¡r;
+\q
+\v 10 Arah ovladlary -- 652 n©¡f©¡r;
+\q
+\v 11 Ye©­ua v©¡ Yoav n©¡slind©¡n Paxat-Moav ovladlary -- 2818 n©¡f©¡r;
+\q
+\v 12 Elam ovladlary 1254 n©¡f©¡r;
+\q
+\v 13 Zattu ovladlary -- 845 n©¡f©¡r;
+\q
+\v 14 Zakkay ovladlary -- 760 n©¡f©¡r;
+\q
+\v 15 Binnuy ovladlary -- 648 n©¡f©¡r;
+\q
+\v 16 Bevay ovladlary -- 628 n©¡f©¡r;
+\q
+\v 17 Azqad ovladlary -- 2322 n©¡f©¡r;
+\q
+\v 18 Adoniqam ovladlary 667 n©¡f©¡r;
+\q
+\v 19 Biqvay ovladlary -- 2067 n©¡f©¡r;
+\q
+\v 20 Adin ovladlary -- 655 n©¡f©¡r;
+\q
+\v 21 Ater, y©¡'ni Xizqiya ovladlary -- 98 n©¡f©¡r;
+\q
+\v 22 Xa©­um ovladlary -- 328 n©¡f©¡r;
+\q
+\v 23 Besay ovladlary -- 324 n©¡f©¡r;
+\q
+\v 24 Xarif ovladlary -- 112 n©¡f©¡r;
+\q
+\v 25 Giveon ovladlary -- 95 n©¡f©¡r;
+\q
+\v 26 Bet-Lexem v©¡ Netofa sakinl©¡ri -- 188 n©¡f©¡r;
+\q
+\v 27 Anatot sakinl©¡ri -- 128 n©¡f©¡r;
+\q
+\v 28 Bet-Azmavet sakinl©¡ri -- 42 n©¡f©¡r;
+\q
+\v 29 Qiryat-Yearim, Kefira v©¡ Beerot sakinl©¡ri -- 743 n©¡f©¡r;
+\q
+\v 30 Rama v©¡ Geva sakinl©¡ri -- 621 n©¡f©¡r;
+\q
+\v 31 Mikmas sakinl©¡ri -- 122 n©¡f©¡r;
+\q
+\v 32 Bet-El v©¡ Ay sakinl©¡ri -- 123 n©¡f©¡r;
+\q
+\v 33 Dig©¡r Nevo sakinl©¡ri -- 52 n©¡f©¡r;
+\q
+\v 34 Dig©¡r Elam ovladlary -- 1254 n©¡f©¡r;
+\q
+\v 35 Xarim ovladlary -- 320 n©¡f©¡r;
+\q
+\v 36 Yerixo ovladlary -- 345 n©¡f©¡r;
+\q
+\v 37 Lod, Xadid v©¡ Ono ovladlary -- 721 n©¡f©¡r;
+\q
+\v 38 Senaa ovladlary -- 3930 n©¡f©¡r.
+\b
+\q
+\v 39 Kahinl©¡r: Ye©­ua n©¡slind©¡n Yedaya ovladlary -- 973 n©¡f©¡r;
+\q
+\v 40 Ymmer ovladlaryndan -- 1052 n©¡f©¡r;
+\q
+\v 41 Pa©­xur ovladlary -- 1247 n©¡f©¡r;
+\q
+\v 42 Xarim ovladlary -- 1017 n©¡f©¡r.
+\q
+\v 43 Levilil©¡r: Hodavya n©¡slind©¡n Ye©­ua il©¡ Qadmiel ovladlary -- 74 n©¡f©¡r.
+\q
+\v 44 Ylahicil©¡r: As©¡f ovladlary -- 148 n©¡f©¡r.
+\p
+\v 45 M©¡'b©¡d qapycylary: ¨­allum ovladlary, Ater ovladlary, Talmon ovladlary, Aqquv ovladlary, Xatita ovladlary, ¨­ovay ovladlary -- 138 n©¡f©¡r.
+\p
+\v 46 M©¡'b©¡d qulluqculary: Sixa ovladlary, Xasufa ovladlary, Tabbaot ovladlary,
+\v 47 Qeros ovladlary, Siya ovladlary, Padon ovladlary,
+\v 48 Levana ovladlary, Xaqava ovladlary, ¨­almay ovladlary,
+\v 49 Xanan ovladlary, Giddel ovladlary, Qaxer ovladlary,
+\v 50 Reaya ovladlary, Resin ovladlary, Neqoda ovladlary,
+\v 51 Qazzam ovladlary, Uzza ovladlary, Paseah ovladlary,
+\v 52 Besay ovladlary, Meunim ovladlary, Nefu©­sim ovladlary,
+\v 53 Baqbuq ovladlary, Xaqufa ovladlary, Xarxur ovladlary,
+\v 54 Baslit ovladlary, Mexida ovladlary, Xar©­a ovladlary,
+\v 55 Barqos ovladlary, Sisra ovladlary, Tamah ovladlary,
+\v 56 Nesiah ovladlary, Xatifa ovladlary.
+\p
+\v 57 Suleymanyn ©¡'yanlarynyn n©¡slind©¡n: Sotay ovladlary, Soferet ovladlary, Perida ovladlary,
+\v 58 Yaala ovladlary, Darqon ovladlary, Giddel ovladlary,
+\v 59 ¨­efatya ovladlary, Xattil ovladlary, Pokeret-Hassevayim ovladlary, Amon ovladlary.
+\v 60 M©¡'b©¡d qulluqculary il©¡ Suleymanyn ©¡'yanlarynyn ovladlary -- c©¡mi 392 n©¡f©¡r.
+\p
+\v 61 Tel-Melahdan, Tel-Xar©­adan, Keruvdan, Addondan, Ymmerd©¡n qayydan, ancaq ail©¡l©¡rinin v©¡ n©¡sill©¡rinin Ysrail ovladlaryndan oldu©£unu subut ed©¡ bilm©¡y©¡nl©¡r bunlardyr:
+\v 62 Delaya ovladlary, Toviya ovladlary, Neqoda ovladlary -- 642 n©¡f©¡r.
+\p
+\v 63 Kahinl©¡rd©¡n: Xovaya ovladlary, Haqqos ovladlary, Gileadly Barzillayyn qyzlaryndan arvad alyb, qaynatasynyn adyny gotur©¡n Barzillay ovladlary.
+\v 64 Bunlar n©¡sil ©­©¡c©¡r©¡sini axtardylar, lakin oz adlaryny tapa bilm©¡dil©¡r v©¡ buna gor©¡ murdar sayylaraq kahinlikd©¡n cyxaryldylar.
+\v 65 Y©¡hudi valisi onlara ©¡mr edib bel©¡ dedi: <<Urim v©¡ Tummimi i©­l©¡d©¡n bir kahin olmayynca onlar ©¡n muq©¡dd©¡s yem©¡kl©¡rd©¡n yem©¡sinl©¡r>>.
+\p
+\v 66 7337 n©¡f©¡r kol©¡ v©¡ k©¡nizl©¡rd©¡n ba©­qa,
+\v 67 butun camaat birlikd©¡ 42360 n©¡f©¡r idi. Onlaryn ki©­i v©¡ qadynlardan ibar©¡t 245 ilahisi var idi.
+\v 68 Bu adamlaryn 736 aty v©¡ 245 qatyry,
+\v 69 435 d©¡v©¡si, 6720 e©­©­©¡yi var idi.
+\p
+\v 70 N©¡sil ba©­cylarynyn b©¡'zil©¡ri i©­in gorulm©¡si ucun konullu ian©¡l©¡r verdil©¡r. Vali x©¡zin©¡y©¡ 1000 darik|fn qyzyl, 50 l©¡y©¡n, 530 kahin cubb©¡si verdi.
+\f 7:70 Darik - qyzyl sikk©¡.
+\v 71 N©¡sil ba©­cylaryndan b©¡'zil©¡ri i©­ ucun x©¡zin©¡y©¡ 20000 darik qyzyl v©¡ 2200 mina gumu©­ verdil©¡r.
+\v 72 Xalqyn sa©£ qalanlarynyn verdikl©¡ri 20000 darik qyzyl, 2000 mina gumu©­, 67 kahin cubb©¡si idi.
+\p
+\v 73 Kahinl©¡rl©¡ Levilil©¡r, qapycylarla ilahicil©¡r, xalqyn b©¡'zil©¡ri, m©¡'b©¡d qulluqculary v©¡ butun Ysraillil©¡r oz ©­©¡h©¡rl©¡rind©¡ yerl©¡©­dil©¡r. Yeddinci ay catanda artyq Ysraillil©¡r oz ©­©¡h©¡rl©¡rind©¡ idi.
+\c 8
+\s Ezranyn Qanunu oxuyub izah etm©¡si
+\p
+\v 1 Butun xalq bir n©¡f©¡r kimi Su darvazasynyn qar©­ysyndaky meydana topla©­dy. Xalq ilahiyyatcy Ezraya dedi ki, R©¡bbin Ysraillil©¡r©¡ ©¡mr etdiyi Musanyn Qanun kitabyny g©¡tirsin.
+\v 2 Yeddinci ayyn birinci gunu Ezra Qanunu ki©­il©¡rd©¡n, qadynlardan v©¡ dinl©¡yib anlaya bil©¡n u©­aqlardan ibar©¡t olan butun camaatyn qaba©£yna g©¡tirdi.
+\v 3 Ezra Su darvazasynyn qar©­ysyndaky meydanda ki©­il©¡rin, qadynlaryn v©¡ anlaya bil©¡nl©¡rin qaba©£ynda s©¡h©¡r acylandan gunortaya q©¡d©¡r bu kitabdan oxudu. Butun xalq Qanun kitabyna qulaq asdy. 
+\v 4 Ylahiyyatcy Ezra bu i©­ ucun taxtadan duz©¡ldilmi©­ hundur kursunun ustun©¡ cyxdy. Onun sa©£ t©¡r©¡find©¡ Mattitya, ¨­ema, Anaya, Uriya, Xilqiya v©¡ Maaseya; solunda is©¡ Pedaya, Mi©­ael, Malkiya, Xa©­um, Xa©­baddana, Z©¡k©¡riyy©¡ v©¡ Me©­ullam dayanmy©­dy.
+\v 5 Ezra butun xalqyn gozu qaba©£ynda kitaby acdy (cunki o butun xalqdan daha yuks©¡kd©¡ durmu©­du). O kitaby acanda butun xalq aya©£a qalxdy.
+\v 6 Ezra boyuk Allaha, R©¡bb©¡ h©¡md etdi v©¡ butun xalq ©¡ll©¡rini qaldyraraq <Amin! Amin!> dey©¡ cavab verdi. Sonra ba©­ ©¡ydil©¡r v©¡ uzust©¡ yer©¡ do©­©¡nib R©¡bb©¡ s©¡cd©¡ qyldylar.
+\v 7 Ye©­ua, Bani, ¨­erevya, Yamin, Aqquv, ¨­abbetay, Hodiya, Maaseya, Qelita, Azarya, Yozavad, Xanan, Pelaya adly Levilil©¡r Qanunu xalqa izah etdil©¡r. Xalq is©¡ yerind©¡ dayanmy©­dy.
+\v 8 Onlar Allahyn Qanun kitabyndan oxuyub aydynla©­dyrdylar v©¡ m©¡'nasyny camaata izah etdil©¡r ki, oxunan ay©¡l©¡r ba©­a du©­ulsun.
+\p
+\v 9 Vali Nehemya, kahin ilahiyyatcy Ezra v©¡ xalqy oyr©¡d©¡n Levilil©¡r hamyya dedil©¡r: <<Bu gun Allahynyz R©¡bb ucun muq©¡dd©¡s gundur. Buna gor©¡ k©¡d©¡rl©¡nm©¡yin v©¡ a©£lamayyn>>. Cunki butun xalq Qanunun sozl©¡rini e©­id©¡rk©¡n a©£layyrdy.
+\v 10 Nehemya da onlara dedi: <<Gedin, ya©£ly yem©¡k yeyin, ©­irin icki icin v©¡ hazyrlyqly olmayanlara da pay gond©¡rin, cunki bu gun Xudav©¡ndimiz ucun muq©¡dd©¡sdir. K©¡d©¡rl©¡nm©¡yin, cunki R©¡bbin verdiyi sevinc sizin quvv©¡tinizdir>>.
+\v 11 Levilil©¡r <<Susun, k©¡d©¡rl©¡nm©¡yin cunki bu gun muq©¡dd©¡sdir>> dey©¡ butun xalqy sakitl©¡©­dirdil©¡r.
+\v 12 Butun xalq yeyib-icm©¡y©¡, paylar gond©¡rm©¡y©¡ v©¡ boyuk ©­©¡nlik etm©¡y©¡ getdi. Cunki xalq ona deyil©¡nl©¡ri ba©­a du©­du.
+\s Cardaqlar bayramynyn qeyd olunmasy
+\p
+\v 13 Ert©¡si gun butun xalqyn n©¡sil ba©­cylary, kahinl©¡r v©¡ Levilil©¡r Qanunun sozl©¡rini dinl©¡m©¡k ucun ilahiyyatcy Ezranyn yanyna topla©­dylar.
+\v 14 R©¡bbin Musa vasit©¡sil©¡ buyurdu©£u Qanunda bu yazyny tapdylar: <<Ysrail ovladlary yeddinci ayyn bayram gunl©¡rind©¡ cardaqlarda ya©­asyn>>.
+\v 15 Onlar butun ©­©¡h©¡rl©¡rd©¡ v©¡ Yerus©¡limd©¡ bu x©¡b©¡ri e'lan edib yaydylar: <<Da©£a cyxyn, yazyldy©£y kimi cardaq qurmaq ucun zeytun, cyr zeytun, m©¡rsin, xurma v©¡ syx yarpaqly a©£aclaryn budaqlaryny buraya g©¡tirin>>.
+\v 16 Butun xalq cyxyb budaq g©¡tirdi, h©¡r k©¡s oz evinin damynda, h©¡y©¡tl©¡rind©¡, Allahyn m©¡'b©¡dinin h©¡y©¡tind©¡, Su darvazasyndaky meydanda v©¡ Efrayim darvazasyndaky meydanda ozl©¡rin©¡ cardaq duz©¡ltdi.
+\v 17 Butun ©¡sirlikd©¡n geri qayydan camaat cardaqlar duz©¡ldib orada qaldylar. ¨¡slind©¡ Nun o©£lu Ye©­uanyn dovrund©¡n bu gun©¡ q©¡d©¡r Ysrail ovladlary bel©¡ etm©¡mi©­di. Cox boyuk sevinc oldu.
+\v 18 Ezra birinci gund©¡n sonuncu gun©¡ q©¡d©¡r h©¡r gun Allahyn Qanun kitabyndan oxuyurdu. Onlar yeddi gun bayram kecirtdil©¡r, s©¡kkizinci gun is©¡ qayda-qanuna gor©¡ t©¡nt©¡n©¡li toplanty quruldu.
+\c 9
+\s Xalqyn orucu v©¡ tovb©¡si
+\p
+\v 1 H©¡min ayyn iyirmi dorduncu gunu Ysrail ovladlary oruc tutaraq ©¡yinl©¡rind©¡ cul v©¡ ba©­lary toz-torpaq icind©¡ toplandylar.
+\v 2 Ysrail ovladlary n©¡sli butun yadellil©¡rd©¡n ayrylaraq durub oz gunahlaryny v©¡ atalarynyn ©­©¡r i©­l©¡rini e'tiraf etdi.
+\v 3 Onlar olduqlary yerd©¡ dayanyb gunun dordd©¡ bir hiss©¡sini Allahlary R©¡bbin Qanun kitabyndan oxudular. Gunun dig©¡r dordd©¡ bir hiss©¡sini is©¡ gunahlaryny e'tiraf edib Allahlary R©¡bb©¡ s©¡cd©¡ qyldylar.
+\p
+\v 4 Ye©­ua, Bani, Qadmiel, ¨­evanya, Bunni, ¨­erevya, Bani v©¡ Kenani Levilil©¡rin pill©¡k©¡ninin ustun©¡ qalxyb Allahlary R©¡bb©¡ uca s©¡sl©¡ yalvardylar.
+\v 5 Levilil©¡r -- Ye©­ua, Qadmiel, Bani, Xa©­avneya, ¨­erevya, Hodiya, ¨­evanya, Petahya dedil©¡r: <<Aya©£a qalxyn v©¡ ©¡b©¡di olan Allahynyz R©¡bb©¡ h©¡md edin! Qoy S©¡nin izz©¡tli adyna h©¡md olsun v©¡ etdiyiniz butun h©¡mdl©¡rd©¡n, ©­ukurl©¡rd©¡n d©¡ cox ucaldylsyn!
+\v 6 S©¡n, yalnyz S©¡n R©¡bs©¡n, goyl©¡ri, goyl©¡rin ©¡n uca qatlaryny v©¡ butun s©¡ma cisiml©¡rini, yer uzunu v©¡ onun m©¡xluqlaryny, d©¡nizl©¡ri v©¡ icind©¡ki h©¡r ©­eyi S©¡n yaratdyn v©¡ hamysyna h©¡yat verirs©¡n. S©¡ma cisiml©¡ri S©¡n©¡ s©¡cd©¡ qylyr!
+\v 7 Ya R©¡bb, S©¡n o Allahsan ki, Ybramy secib Xaldeylil©¡rin Ur ©­©¡h©¡rind©¡n cyxaryb ona Ybrahim adyny verdin.
+\v 8 S©¡n Oz onund©¡ onun sadiq ur©¡yini gordun. Ona gor©¡ d©¡ K©¡n'anlylaryn, Xetlil©¡rin, Emorlularyn, Perizlil©¡rin, Yevuslularyn v©¡ Qirqa©­lylaryn diyaryny Ybrahim ovladlaryna verm©¡k ucun onunla ©¡hd k©¡sdin v©¡ sozl©¡rini yerin©¡ yetirdin. Cunki S©¡n adils©¡n.
+\p
+\v 9 Misird©¡ atalarymyzyn c©¡kdikl©¡ri ©¡ziyy©¡ti gordun v©¡ Qyrmyzy d©¡nizin yanyndaky f©¡ryadlaryny e©­itdin.
+\v 10 Fir'onla butun ©¡'yanlaryna v©¡ olk©¡sinin butun xalqyna ©¡lam©¡tl©¡r v©¡ mo'cuz©¡l©¡r gost©¡rdin. Cunki Misirlil©¡rin atalarymyza qar©­a az©£ynlyq etdiyini bildin v©¡ bu gun©¡ kimi adyny izz©¡tl©¡ndirdin.
+\v 11 Atalarymyzyn qar©­ysynda d©¡nizi yardyn v©¡ onlar d©¡nizin ortasynda quru yerd©¡n kecib getdil©¡r. Onlary t©¡'qib ed©¡nl©¡ri is©¡ d©¡rinlikl©¡r©¡, co©­qun sulara atylan bir da©­ kimi atdyn.
+\v 12 Atalarymyza gunduz bulud dir©¡yi il©¡, gec©¡l©¡r is©¡ ged©¡c©¡kl©¡ri yolu nurlandyrmaq ucun od dir©¡yi il©¡ yol gost©¡rdin.
+\v 13 Sina da©£ynyn ustun©¡ enib v©¡ onlarla goyl©¡rd©¡n dany©­dyn. Onlara ©¡dal©¡tli hokml©¡r, do©£ru qanunlar, yax©­y qaydalar v©¡ ©¡mrl©¡r verdin.
+\v 14 S©¡n muq©¡dd©¡s ¨­©¡nb©¡ gununu onlara bildirdin v©¡ qulun Musa vasit©¡sil©¡ ©¡mrl©¡ri, qaydalary v©¡ qanunu buyurdun.
+\v 15 Atalarymyz acanda onlara goyl©¡rd©¡n cor©¡k gond©¡rdin. Susayanda onlar ucun qayadan su cyxardyn. Atalarymymyza ©¡mr verdin ki, v©¡'d etdiyin torpa©£a girib sahib olsunlar.
+\p
+\v 16 Lakin atalarymyz t©¡k©¡bburlu olub dikba©­lyq etdil©¡r v©¡ S©¡nin ©¡mrl©¡rini dinl©¡m©¡dil©¡r.
+\v 17 Yta©¡t etm©¡k ist©¡m©¡yib S©¡nin onlar ucun gost©¡rdiyin mo'cuz©¡l©¡ri yada salmadylar, dikba©­lyq etdil©¡r, usyankarlyqlary il©¡ kol©¡lik h©¡yatlaryna qayytmaq ucun ozl©¡rin©¡ bir ba©­cy t©¡'yin etdil©¡r. Lakin S©¡n ba©£y©­lama©£y sev©¡n, lutfkar, r©¡hmli, cox s©¡brli v©¡ bol m©¡h©¡bb©¡ti olan Allah oldu©£una gor©¡ onlary t©¡rk etm©¡din.
+\v 18 H©¡tta atalarymyz ozl©¡ri ucun tokm©¡ dana duz©¡ldib <<Budur, s©¡ni Misird©¡n cyxaran Allahyn!>> dey©¡ boyuk kufr ed©¡nd©¡ 
+\v 19 S©¡n Oz boyuk m©¡rh©¡m©¡tin namin©¡ onlary s©¡hrada t©¡k qoymadyn. Gunduz onlara yolda b©¡l©¡dcilik etm©¡k ucun bulud dir©¡yini, gec©¡l©¡r is©¡ ged©¡c©¡kl©¡ri yolu nurlandyrmaq ucun od dir©¡yini qabaqlaryndan ©¡skik etm©¡din.
+\v 20 S©¡n onlara n©¡sih©¡t verm©¡k ucun Oz xeyirxah Ruhunu verdin. Ysrail ovladlarynyn a©£yzlaryndan mannany ©¡sirg©¡m©¡din, susayanda su verdin.
+\v 21 Qyrx il onlary s©¡hrada b©¡sl©¡din v©¡ onlar hec n©¡d©¡n korluq c©¡km©¡dil©¡r. N©¡ paltarlary kohn©¡ldi, n©¡ ayaqlary ©­i©­di.
+\v 22 Olk©¡l©¡ri v©¡ xalqlary onlara t©¡slim ed©¡r©¡k torpaqlaryny aralarynda bolu©­durdun. Onlar Sixonun olk©¡sini, y©¡ni Xe©­bon pad©­ahynyn olk©¡sini v©¡ Ba©­an pad©­ahy Oqun olk©¡sini ©¡l©¡ kecirtdi.
+\v 23 Ovladlary is©¡ goyd©¡ki ulduzlar q©¡d©¡r coxaltdyn. Onlaryn atalaryna <<oraya girib sahib olsunlar>>, v©¡'d etdiyin olk©¡y©¡ g©¡tirdin.
+\v 24 Onlaryn ovladlary o torpa©£a girib sahib oldu. S©¡n oranyn ©¡halisini, K©¡n'anlylary onlara tabe etdirib pad©­ahlaryny olk©¡nin ©¡halisi il©¡ b©¡rab©¡r onlara t©¡slim etdirdin ki, o adamlarla ist©¡dikl©¡ri kimi r©¡ftar etsin.
+\v 25 Onlar mohk©¡ml©¡nmi©­ ©­©¡h©¡rl©¡ri v©¡ b©¡r©¡k©¡tli torpa©£y tutub mal-dovl©¡tl©¡ dolu evl©¡r©¡, qazylmy©­ quyulara, ba©£lara, zeytunluqlara v©¡ bol-bol meyv©¡ a©£aclaryna sahib oldular. Yeyib doydular, kok©¡ldil©¡r v©¡ verdiyin boyuk ne'm©¡tl©¡r ucun sevindil©¡r.
+\p
+\v 26 Lakin onlar ita©¡tsizlik ed©¡r©¡k, s©¡n©¡ qar©­y usyankar oldular. Qanununa arxa cevirdil©¡r, S©¡n©¡ t©¡r©¡f donm©¡k ucun onlara x©¡b©¡rdarlyq ed©¡n pey©£©¡mb©¡rl©¡rini oldurdul©¡r v©¡ boyuk kufr etdil©¡r.
+\v 27 Onda S©¡n onlary du©­m©¡n©¡ t©¡slim etdin. Du©­m©¡nl©¡ri d©¡ onlara zulm etdil©¡r. Syxyntyly vaxtlarynda Ysrail ovladlary S©¡n©¡ f©¡ryad etdil©¡r. S©¡n goyl©¡rd©¡n e©­itdin v©¡ Oz boyuk m©¡rh©¡m©¡tin©¡ gor©¡ onlara xilaskarlar gond©¡rdin; onlar da Ysrail ovladlaryny du©­m©¡n ©¡lind©¡n qurtardylar.
+\v 28 Lakin rahat olan kimi yen©¡ S©¡nin n©¡z©¡rind©¡ pis i©­l©¡r gordul©¡r. Buna gor©¡ d©¡ S©¡n onlary du©­m©¡n©¡ t©¡slim etdin, du©­m©¡nl©¡ri d©¡ onlara hokm etdil©¡r. Onlar yen©¡ d©¡ S©¡n©¡ f©¡ryad etdil©¡r, S©¡n d©¡ onlary goyl©¡rd©¡n e©­idib Oz boyuk m©¡rh©¡m©¡tin©¡ gor©¡ d©¡f©¡l©¡rl©¡ qurtardyn.
+\v 29 Onlara x©¡b©¡rdarlyq etdin ki, S©¡nin Qanununa t©¡r©¡f donsunl©¡r. Amma onlar t©¡k©¡bburlu olub ©¡mrl©¡rin©¡ qulaq asmadylar v©¡ hokml©¡rini pozub gunah etdil©¡r. Halbuki o hokml©¡r©¡ ©¡m©¡l ed©¡n h©¡r k©¡s h©¡yat tapar. Onlar inadkarlyqla S©¡n©¡ arxa cevirib dikba©­lyq v©¡ ita©¡tsizlik etdil©¡r.
+\v 30 Lakin S©¡n ill©¡r boyu onlarla s©¡birl©¡ davrandyn. Oz Ruhunla, pey©£©¡mb©¡rl©¡rin vasit©¡sil©¡ onlara x©¡b©¡rdarlyq etdin. Onlar is©¡ qulaq asmadylar v©¡ ona gor©¡ S©¡n onlary ©¡traflaryndaky xalqlara t©¡slim etdin.
+\v 31 Lakin S©¡n boyuk m©¡rh©¡m©¡tin©¡ gor©¡ Ysrail ovladlarynyn m©¡hv olmasyny qoymadyn, onlary t©¡rk etm©¡din, cunki S©¡n lutfkar v©¡ r©¡hmli Allahsan.
+\p
+\v 32 Ey ©¡hdin©¡ sadiq olan, boyuk, qudr©¡tli v©¡ z©¡hmli Allahymyz! A©­©­ur pad©­ahlarynyn dovrund©¡n bu gun©¡ q©¡d©¡r bizim c©¡kdiyimiz pad©­ahlarymyzyn, a©£alarymyzyn, kahinl©¡rimizin, pey©£©¡mb©¡rl©¡rimizin, atalarymyzyn v©¡ butun xalqynyn c©¡kdiyi ©¡zab-©¡ziyy©¡t S©¡nin gozund©¡ kicik gorunm©¡sin.
+\v 33 S©¡n haqlysan, ba©­ymyza g©¡l©¡n h©¡r i©­d©¡ biziml©¡ ©¡dal©¡tl©¡ davrandyn, biz is©¡ pis i©­l©¡r etdik.
+\v 34 Pad©­ahlarymyz, r©¡isl©¡rimiz, kahinl©¡rimiz, atalarymyz S©¡nin Qanununa riay©¡t etm©¡dil©¡r. S©¡nin ©¡mrl©¡rin©¡ v©¡ verdiyin x©¡b©¡rdarlyqlara qulaq asmadylar.
+\v 35 Onlar oz olk©¡l©¡rind©¡ verdiyin boyuk ne'm©¡tl©¡r icind©¡, geni©­, b©¡r©¡k©¡tli torpaqda bel©¡, S©¡n©¡ qulluq etm©¡dil©¡r v©¡ pis ©¡m©¡ll©¡rind©¡n ©¡l c©¡km©¡dil©¡r.
+\v 36 Budur, bu gun biz kol©¡yik. Atalarymyza meyv©¡sini v©¡ goz©¡l m©¡hsulunu yem©¡k ucun verdiyin o torpaqda biz kol©¡lik edirik.
+\v 37 Gunahlarymyza gor©¡ torpa©£ymyzyn bol m©¡hsulu uz©¡rimizd©¡ hokm sur©¡n pad©­ahlara n©¡sib olur. Bizim ozumuzu d©¡, heyvanlarymyzy da ist©¡dikl©¡ri kimi idar©¡ edirl©¡r. Biz is©¡ boyuk zulm icind©¡yik.
+\p
+\v 38 Butun bunlara gor©¡ biz S©¡ninl©¡ yazyly sabit ©¡hd ba©£layyryq. R©¡isl©¡rimiz, Levilil©¡rimiz v©¡ kahinl©¡rimiz d©¡ bu ©¡hdi mohurl©¡yir>>.
+\c 10
+\s ¨¡hdi mohurl©¡y©¡nl©¡rin siyahysy
+\p
+\v 1 ¨¡hdi mohurl©¡y©¡nl©¡r bunlar idi: Xakalya o©£lu vali Nehemya, Sidqiya,
+\v 2 Seraya, Azarya, Yeremya,
+\v 3 Pa©­xur, Amarya, Malkiya,
+\v 4 Xattu©­, ¨­evanya, Malluk,
+\v 5 Xarim, Meremot, Avdiya,
+\v 6 Daniel, Ginneton, Baruk,
+\v 7 Me©­ullam, Aviya, Miyamin,
+\v 8 Maazya, Bilqay, ¨­emaya -- bunlar kahinl©¡r idil©¡r.
+\p
+\v 9 Levilil©¡r: Azanyanyn o©£lu Ye©­ua, Xenada ovladlaryndan Binnuy v©¡ Qedmiel,
+\v 10 onlaryn qarda©­lary ¨­evanya, Hodiya, Qelita, Pelaya, Xanan,
+\v 11 Mikeya, Rexov, Xa©­avya,
+\v 12 Zakkur, ¨­erevya, ¨­evanya,
+\v 13 Hodiya, Bani, Beninu.
+\p
+\v 14 Xalqyn ba©­cylary: Paro©­, Paxat-Moav, Elam, Zattu, Bani,
+\v 15 Bunni, Azqad, Bevay,
+\v 16 Adoniya, Biqvay, Adin,
+\v 17 Ater, Xizqiya, Azzur,
+\v 18 Hodiya, Xa©­um, Besay,
+\v 19 Xarif, Anatot, Nevay,
+\v 20 Maqpia©­, Me©­ullam, Xezir,
+\v 21 Me©­ezavel, Sadoq, Yaddua,
+\v 22 Pelatya, Xanan, Anaya,
+\v 23 Hu©­©¡, Xananya, Xa©­©­uv,
+\v 24 Halloxe©­, Pilxa, ¨­oveq,
+\v 25 Rexum, Xa©­avna, Maaseya,
+\v 26 Axiya, Xanan, Anan,
+\v 27 Malluk, Xarim, Baana.
+\p
+\v 28 Qalan xalq -- kahinl©¡r, Levilil©¡r, m©¡'b©¡d qapycylary, ilahicil©¡r, m©¡'b©¡d qulluqculary, Allahyn qanununa gor©¡ ©¡traf xalqlardan ayrylan h©¡r k©¡s, arvadlary v©¡ a©£lyk©¡s©¡n o©£ul v©¡ qyzlary il©¡ b©¡rab©¡r
+\v 29 ©¡sl soyda©­lary il©¡ birl©¡©­dil©¡r. Allahyn qulu Musanyn ©¡li il©¡ verilmi©­ Qanuna gor©¡ h©¡r©¡k©¡t etm©¡k, Xudav©¡ndimiz R©¡bbin butun ©¡mrl©¡rin©¡, hokml©¡rin©¡ v©¡ qanunlaryna e'tina il©¡ ©¡m©¡l etm©¡k ucun and icdil©¡r. ¨¡m©¡l etm©¡y©¡nl©¡r©¡ is©¡ l©¡'n©¡t oxudular.
+\v 30 And icdik ki, qyzlarymyzy ©¡trafymyzdaky xalqlara verm©¡yib onlaryn qyzlaryny oz o©£ullarymyza almayaca©£yq.
+\v 31 ¨¡traf xalqlara m©¡nsub olanlar ¨­©¡nb©¡ gunu yaxud ba©­qa muq©¡dd©¡s bir gund©¡ satmaq ucun ©¡©­ya yaxud taxyl g©¡tirs©¡l©¡r, onlardan hec n©¡ almayaca©£yq. Yeddi ild©¡ bir d©¡f©¡ torpa©£y dinc©¡ qoyaca©£yq v©¡ butun borclary l©¡©£v ed©¡c©¡yik.
+\p
+\v 32 Allahymyzyn m©¡'b©¡dinin xidm©¡ti ucun ild©¡ ©­ekelin ucd©¡ bir hiss©¡sini verm©¡yi ohd©¡miz©¡ goturduk.
+\v 33 Bu pul t©¡qdim cor©¡kl©¡ri, daimi taxyl t©¡qdimi, daimi yandyrma qurbany, ¨­©¡nb©¡ gunl©¡ri, T©¡z©¡ ay m©¡rasiml©¡ri v©¡ ba©­qa bayramlar, muq©¡dd©¡s sovqatlar, Ysrail ovladlarynyn gunahyny k©¡ffar©¡ etm©¡k ucun gunah qurbanlary v©¡ Allahymyzyn m©¡'b©¡dinin dig©¡r ehtiyaclary ucundur.
+\p
+\v 34 Biz kahinl©¡r, Levilil©¡r v©¡ xalq h©¡r il mu©¡yy©¡n vaxtda Allahymyzyn m©¡'b©¡dini odunla t©¡'min etm©¡k ucun n©¡sill©¡rimiz©¡ gor©¡ pu©­k atdyq. Bu odunlar Qanunda yazyldy©£y kimi Allahymyz R©¡bbin qurbangahynda yandyrylmaly idi.
+\v 35 H©¡r il torpa©£ymyzyn ilk m©¡hsulunu v©¡ h©¡r novlu a©£acyn nubaryny R©¡bbin m©¡'b©¡din©¡ aparmalyyyq.
+\v 36 Qanunda yazyldy©£y kimi ilk do©£ulan o©£ullarymyzy, heyvanlarymyzy, ilk do©£ulan mal-qara v©¡ qoyun-kecimizi Allahymyzyn m©¡'b©¡din©¡, orada xidm©¡t ed©¡n kahinl©¡rin yanyna g©¡tirm©¡liyik.
+\v 37 H©¡m d©¡ x©¡mirimizin, taxyl t©¡qdiml©¡rimizin, h©¡r nov a©£aclarymyzyn meyv©¡sinin, t©¡z©¡ ©­©¡rablarymyzyn, zeytun ya©£ymyzyn nubaryny kahinl©¡r©¡, Allahymyzyn m©¡'b©¡dinin anbaryna, torpaq m©¡hsullarymyzyn onda birini is©¡ Levilil©¡r©¡ g©¡tirm©¡liyik. Cunki i©­l©¡diyimiz butun ©­©¡h©¡rl©¡rd©¡ onda bir hiss©¡ni Levilil©¡r alyr.
+\v 38 Levilil©¡r onda bir hiss©¡ni alark©¡n Harun o©£ullaryndan olan kahin onlarla olacaq; Levilil©¡r is©¡ alacaqlary onda bir hiss©¡nin onda birini Allahymyzyn m©¡'b©¡din©¡, x©¡zin©¡nin anbar otaqlaryna aparacaqlar.
+\v 39 Cunki Ysrail ovladlary v©¡ Levilil©¡r taxylyn, t©¡z©¡ ©­©¡rabyn v©¡ zeytun ya©£y t©¡qdiml©¡rini anbar otaqlaryna g©¡tirm©¡lidirl©¡r. Orada muq©¡dd©¡s m©¡kanyn qablary, xidm©¡t ed©¡n kahinl©¡r, m©¡'b©¡d qapycylary v©¡ ilahicil©¡r olacaq. Bel©¡c©¡ biz Allahymyzyn m©¡'b©¡din©¡ laqeyd yana©­mayaca©£yq.
+\c 11
+\s Yerus©¡lim v©¡ dig©¡r ©­©¡h©¡rl©¡rinin ©¡halisi haqda
+\p
+\v 1 Xalqyn r©¡isl©¡ri Yerus©¡lim©¡ yerl©¡©­dil©¡r. Xalqyn yerd©¡ qalany is©¡ pu©­k atdy ki, h©¡r on n©¡f©¡rind©¡n biri muq©¡dd©¡s Yerus©¡lim ©­©¡h©¡rin©¡ ya©­ama©£a getsin, doqquzu is©¡ o biri ©­©¡h©¡rl©¡rd©¡ ya©­asyn.
+\v 2 Yerus©¡limd©¡ konullu ya©­ama©£a ged©¡nl©¡rin hamysyna xalq xeyir-dua verdi.
+\p
+\v 3 Yerus©¡limd©¡ yerl©¡©­©¡n vilay©¡t ba©­cylary bunlardyr. Ancaq b©¡'zi Ysraillil©¡r, kahinl©¡r, Levilil©¡r, m©¡'b©¡d qulluqculary v©¡ Suleymanyn ©¡yanlarynyn o©£ullary Y©¡huda ©­©¡h©¡rl©¡rin©¡, h©¡r k©¡s oz ©­©¡h©¡rind©¡ki mulkun©¡ yerl©¡©­di.
+\v 4 Binyamin ovladlaryndan v©¡ Y©¡huda ovladlaryndan b©¡'zil©¡ri is©¡ Yerus©¡limd©¡ m©¡skunla©­dylar.
+\p Y©¡huda ovladlary: Peres n©¡slind©¡n Mahalalel o©£lu ¨­efatya o©£lu Amarya o©£lu Z©¡k©¡riyy©¡ o©£lu Uzziya o©£lu Ataya,
+\v 5 ¨­ilolu Z©¡k©¡riyy©¡ o©£lu Yoyariv o©£lu Adaya o©£lu Xazaya o©£lu Qal-Xoze o©£lu Baruk o©£lu Maaseya.
+\v 6 Peres ovladlaryndan Yerus©¡limd©¡ yerl©¡©­©¡nl©¡r 468 n©¡f©¡r igid adam idi.
+\p
+\v 7 Binyamin ovladlary bunlardyr: Y©¡©­aya o©£lu Ytiel o©£lu Maaseya o©£lu Qolaya o©£lu Pedaya o©£lu Yoed o©£lu Me©­ullam o©£lu Sallu
+\v 8 v©¡ ondan sonra Qabbay, Sallay -- 928 n©¡f©¡r.
+\v 9 Zikri o©£lu Yoel onlaryn r©¡hb©¡ri idi, Hassenua o©£lu Y©¡huda is©¡ ©­©¡h©¡rin vali muavini idi.
+\p
+\v 10 Kahinl©¡rd©¡n: Yoyariv o©£lu Yedaya, Yakin,
+\v 11 Axituv o©£lu Merayot o©£lu Sadoq o©£lu Me©­ullam o©£lu Xilqiya o©£lu Allahyn m©¡'b©¡dinin ba©­cysy Seraya
+\v 12 v©¡ m©¡'b©¡dd©¡ i©­ gor©¡n soyda©­lary -- 822 n©¡f©¡r; Malkiya o©£lu Pa©­xur o©£lu Z©¡k©¡riyy©¡ o©£lu Amsi o©£lu Pelalya o©£lu Yeroxam o©£lu Adaya
+\v 13 v©¡ onun n©¡sil ba©­cysy olan soyda©­lary -- 242 n©¡f©¡r; Ymmer o©£lu Me©­illemot o©£lu Axzay o©£lu Azarel o©£lu Ama©­say
+\v 14 v©¡ onun soyda©­lary -- 128 n©¡f©¡r igid doyu©­cu. Haqqedolim o©£lu Zavdiel onlaryn r©¡hb©¡ri idi.
+\p
+\v 15 Levilil©¡rd©¡n: Bunni o©£lu Xa©­avya o©£lu Azriqam o©£lu Xa©­©­uv o©£lu ¨­emaya.
+\v 16 Levilil©¡rin ba©­cylaryndan ¨­abbetay v©¡ Yozavad Allahyn m©¡'b©¡dinin bayyr i©­l©¡rini idar©¡ edirdil©¡r.
+\v 17 As©¡f o©£lu Zavdi o©£lu Mikeya o©£lu Mattanya ©­ukur duasyny oxuyan m©¡'b©¡d ilahicil©¡rin d©¡st©¡ r©¡hb©¡ri v©¡ soyda©­laryndan Baqbuqya onun muavini idi. Yedutun o©£lu Qalal o©£lu ¨­ammua o©£lu Avda da var idi.
+\v 18 Muq©¡dd©¡s ©­©¡h©¡rd©¡ ya©­ayan butun Levilil©¡r 284 n©¡f©¡r idi.
+\p
+\v 19 M©¡'b©¡d qapycylary Aqquv, Talmon il©¡ qarda©­lary darvazalarda ke©­ik c©¡k©¡nl©¡r, 172 n©¡f©¡r idi.
+\p
+\v 20 Ysraillil©¡rin, kahinl©¡rin, Levilil©¡rin yerd©¡ qalanlary butun Y©¡huda ©­©¡h©¡rl©¡rind©¡ ya©­ayyrdylar. H©¡r k©¡s oz mulkund©¡ ya©­ayyrdy.
+\p
+\v 21 M©¡'b©¡d qulluqculary is©¡ Ofeld©¡ qalyrdylar. Sixa v©¡ Gi©­pa onlara r©¡hb©¡rlik edirdil©¡r.
+\p
+\v 22 Allahyn m©¡'b©¡dind©¡ki ibad©¡td©¡ ilahil©¡r oxuyan As©¡f ovladlaryndan Mikeya o©£lu Mattanya o©£lu Xa©­avya o©£lu Bani o©£lu Uzzi Yerus©¡limd©¡ Levilil©¡rin r©¡hb©¡ri idi.
+\v 23 O ilahicil©¡r pad©­ahyn f©¡rmanyna tabe idi v©¡ h©¡r gun v©¡zif©¡l©¡rini mu©¡yy©¡n ed©¡n qaydalary yerin©¡ yetirirdil©¡r.
+\p
+\v 24 Y©¡huda o©£lu Zerah ovladlaryndan Me©­ezavel o©£lu Petahya Ysrail xalqynyn umumi i©­l©¡rind©¡ Fars pad©­ahyna kom©¡k edirdi.
+\p
+\v 25 K©¡ndl©¡r©¡ v©¡ tarlalaryna g©¡linc©¡, Y©¡huda ovladlaryndan b©¡'zil©¡ri Qiryat-Arba il©¡ q©¡s©¡b©¡l©¡rind©¡, Divon il©¡ q©¡s©¡b©¡l©¡rind©¡, Yeqqavseel il©¡ k©¡ndl©¡rind©¡,
+\v 26 Ye©­uada, Moladada, Bet-Peletd©¡,
+\v 27 Xasar-¨­ualda v©¡ Beer-¨­eva il©¡ q©¡s©¡b©¡l©¡rind©¡,
+\v 28 Ziqlaqda, Mekona il©¡ q©¡s©¡b©¡l©¡rind©¡,
+\v 29 En-Rimmonda, Sorada, Yarmutda,
+\v 30 Zanoahda, Adullam il©¡ k©¡ndl©¡rind©¡, Laki©­ il©¡ tarlalarynda, Azeqa il©¡ q©¡s©¡b©¡l©¡rind©¡ qaldylar. Ya©­adyqlary m©¡nt©¡q©¡ Beer-¨­evadan Hinnom d©¡r©¡sin©¡ q©¡d©¡r idi.
+\p
+\v 31 Binyamin ovladlary Gevadan ba©­layaraq Mikma©­ il©¡ Ayyaya, Bet-El il©¡ q©¡s©¡b©¡l©¡rin©¡,
+\v 32 Anatot, Nov, Ananya,
+\v 33 Xasor, Rama, Gittayim,
+\v 34 Xadid, Sevoim, Nevallat,
+\v 35 Lod, Ono v©¡ S©¡n©¡tkarlar d©¡r©¡sind©¡ m©¡sk©¡n saldylar.
+\v 36 Y©¡hudadaky Levilil©¡rin b©¡'zi bolm©¡l©¡ri Binyamin ©¡razisi ucun ayryldy.
+\c 12
+\s Zerubbabil il©¡ g©¡l©¡n kahinl©¡r v©¡ Levilil©¡r
+\p
+\v 1 ¨­ealtiel o©£lu Zerubbabil il©¡ qayydan kahinl©¡r v©¡ Levilil©¡r bunlar idi: Seraya, Yeremya, Ezra,
+\v 2 Amarya, Malluk, Xattu©­,
+\v 3 ¨­ekanya, Rexum, Meremot,
+\v 4 Yddo, Ginnetoy, Aviya,
+\v 5 Miyamin, Maadya, Bilqa,
+\v 6 ¨­emaya, Yoyariv, Yedaya,
+\v 7 Sallu, Amoq, Xilqiya, Yedaya. Bunlar Ye©­uanyn dovrund©¡ kahinl©¡rin v©¡ qarda©­larynyn ba©­cylary idil©¡r.
+\p
+\v 8 Levilil©¡r: Ye©­ua, Binnuy, Qadmiel, ¨­erevya, Y©¡huda, Mattanya. Mattanya qarda©­lary il©¡ birg©¡ ©­ukur ilahil©¡ri ucun m©¡s'uliyy©¡t da©­yyyrdylar.
+\v 9 Onlaryn qarda©­lary Baqbuqya il©¡ Unni ibad©¡td©¡ onlaryn qar©­ysynda dururdu.
+\p
+\v 10 Ye©­uadan Yoyaqim tor©¡di, Yoyaqimd©¡n Elya©­iv tor©¡di, Elya©­ivd©¡n Yoyada tor©¡di.
+\v 11 Yoyadadan Yonatan tor©¡di, Yonatandan Yaddua tor©¡di.
+\p
+\v 12 Yoyaqimin dovrund©¡ n©¡sil ba©­cylary olan kahinl©¡r bunlar idi: Seraya n©¡slind©¡n Meraya, Yeremya n©¡slind©¡n Xananya,
+\v 13 Ezra n©¡slind©¡n Me©­ullam, Amarya n©¡slind©¡n Yehoxanan,
+\v 14 Malluk n©¡slind©¡n Yonatan, ¨­evanya n©¡slind©¡n Yusif,
+\v 15 Xarim n©¡slind©¡n Adna, Merayot n©¡slind©¡n Xelqay,
+\v 16 Yddo n©¡slind©¡n Z©¡k©¡riyy©¡, Ginneton n©¡slind©¡n Me©­ullam,
+\v 17 Aviya n©¡slind©¡n Zikri, Minyamin n©¡slind©¡n, Moadya n©¡slind©¡n Piltay,
+\v 18 Bilqa n©¡slind©¡n ¨­ammua, ¨­emaya n©¡slind©¡n Yehonatan,
+\v 19 Yoyariv n©¡slind©¡n Metten©¡y, Yedaya n©¡slind©¡n Uzzi,
+\v 20 ¨­allay n©¡slind©¡n Qallay, Amoq n©¡slind©¡n Ever,
+\v 21 Xilqiya n©¡slind©¡n Xa©­avya, Yedaya n©¡slind©¡n Netanel idi.
+\p
+\v 22 Elya©­iv, Yoyada, Yoxanan v©¡ Yadduanyn gunl©¡rind©¡ Levili n©¡sil ba©­cylary v©¡ kahinl©¡r Fars pad©­ahy Daranyn hokmranly©£yna q©¡d©¡r qeyd edilmi©­dil©¡r.
+\v 23 Levili n©¡sil ba©­cylary, Elya©­iv o©£lu Yoxananyn gunl©¡rin©¡ q©¡d©¡r salnam©¡l©¡r kitabynda yazyldy.
+\v 24 Levilil©¡rin ba©­cylary Xa©­avya, ¨­erevya v©¡ Qadmiel o©£lu Ye©­ua bir t©¡r©¡fd©¡, qarda©­lary da o biri t©¡r©¡fd©¡ dayanyb, Allah adamy Davudun gost©¡ri©­in©¡ gor©¡ qar©­ylyqly h©¡mdl©¡r v©¡ ©­ukurl©¡r edirdil©¡r.
+\v 25 Mattanya, Baqbuqya, Avdiya, Me©­ullam, Talmon v©¡ Aqquv qapycylyq edib darvazalardaky anbarlary qoruyurdular.
+\v 26 Bunlar Yosadaq o©£lu Ye©­ua o©£lu Yoyaqimin gunl©¡rind©¡, vali Nehemya v©¡ ilahiyyatcy kahin Ezranyn dovrund©¡ ya©­ayyrdylar.
+\s Yerus©¡lim divarynyn t©¡qdis edilm©¡si
+\p
+\v 27 Yerus©¡lim divarynyn t©¡qdisetm©¡ m©¡rasimini sevincl©¡, ©­ukurl©¡, ilahil©¡rl©¡, sinc, c©¡ng v©¡ lira il©¡ kecirm©¡k ucun Levilil©¡r ya©­adyqlary h©¡r yerd©¡n ca©£yrylyb Yerus©¡lim©¡ g©¡tirildil©¡r.
+\v 28 Yerus©¡lim ©¡trafyndaky sah©¡d©¡n v©¡ Netofalylaryn k©¡ndl©¡rind©¡n,
+\v 29 Bet-Qilqaldan v©¡ Geva il©¡ Azmavet coll©¡rind©¡n ilahicil©¡r toplandylar. Cunki ilahicil©¡r Yerus©¡lim ©¡trafynda ozl©¡ri ucun k©¡ndl©¡r salmy©­dylar.
+\p
+\v 30 Kahinl©¡r v©¡ Levilil©¡r ozl©¡rini pak ed©¡nd©¡n sonra xalqy, darvazalary v©¡ divary pak etdil©¡r.
+\p
+\v 31 Onda m©¡n Y©¡huda r©¡isl©¡rini divaryn ustun©¡ cyxartdym v©¡ ©­ukur ilahil©¡ri oxuyan iki boyuk d©¡st©¡ t©¡'yin etdim. Onlardan biri divaryn ustu il©¡ sa©£ t©¡r©¡fd©¡n Peyin darvazasyna do©£ru gedirdi.
+\v 32 Onlaryn ardynca Ho©­aya v©¡ Y©¡huda r©¡isl©¡rinin yarysy,
+\v 33 Azarya, Ezra, Me©­ullam,
+\v 34 Y©¡huda, Binyamin, ¨­emaya, Yeremya,
+\v 35 v©¡ ©¡ll©¡rind©¡ k©¡r©¡naylarla kahinl©¡rd©¡n b©¡'zil©¡ri -- As©¡f o©£lu Zakkur o©£lu Mikeya o©£lu Mattanya o©£lu ¨­emaya o©£lu Yonatan o©£lu Z©¡k©¡riyy©¡,
+\v 36 qarda©­lary ¨­emaya, Azarel, Milalay, Gilalay, Maay, Netanel, Y©¡huda, Xanani, Allah adamy Davudun musiqi al©¡tl©¡ri il©¡ gedirdil©¡r. Ylahiyyatcy Ezra onlaryn qaba©£ynda gedirdi.
+\v 37 Ce©­m©¡ darvazasy yanynda v©¡ onlaryn qar©­ysynda divar yoxu©­unda Davud ©­©¡h©¡rinin pill©¡k©¡nl©¡ri il©¡ cyxyb Davudun sarayynyn ust t©¡r©¡find©¡n ©­©¡rq©¡ do©£ru Su darvazasyna q©¡d©¡r getdil©¡r.
+\p
+\v 38 ¨­ukur ilahil©¡r oxuyanlaryn o biri d©¡st©¡si divaryn ustu il©¡ sol t©¡r©¡f©¡ gedirdi. M©¡n xalqyn yarysy il©¡ onlaryn ardynca yeriyirdim. Sobalar qull©¡sind©¡n kecib Geni©­ divara q©¡d©¡r,
+\v 39 Efr©¡yim darvazasynyn ustund©¡n Kohn©¡ darvaza, Balyqlar darvazasy, Xananel qull©¡si, Yuz qull©¡si v©¡ Qoyun darvazasyna q©¡d©¡r gedib Ke©­ikcil©¡r darvazasynda dayandyq.
+\v 40 ¨­ukur ilahil©¡ri oxuyanlaryn iki d©¡st©¡si Allah m©¡'b©¡dinin yanynda ayaq saxlady. M©¡n d©¡ hokum©¡t m©¡'murlarynyn yarysy il©¡ dayandym.
+\v 41 Yanymda k©¡r©¡nay calan kahinl©¡r bunlar idi: Elyaqim, Maaseya, Minyamin, Mikeya, Elyoenay, Z©¡k©¡riyy©¡ v©¡ Xananya;
+\v 42 habel©¡ Maaseya, ¨­emaya, Eleazar, Uzzi, Yehoxanan, Malkiya, Elam v©¡ Ezer. Ylahicil©¡r Yzrahyanyn r©¡hb©¡rliyi altynda t©¡r©¡nnum etdil©¡r.
+\v 43 O gun coxlu qurban k©¡sildi v©¡ ©­adlyq oldu, cunki Allah xalqa boyuk sevinc b©¡x©­ etmi©­di. Qadynlar v©¡ u©­aqlar da sevinirdil©¡r v©¡ Yerus©¡limin ©­©¡nliyi uzaqlardan e©­idilirdi.
+\s M©¡'b©¡d ibad©¡ti ucun t©¡'minat
+\p
+\v 44 El©¡ o gun ian©¡l©¡rin, ilk m©¡hsulun v©¡ onda bir hiss©¡l©¡rin yy©£ylaca©£y anbarlary qorumaq ucun adamlar t©¡'yin edildi. Butun bunlar Qanunda kahinl©¡r v©¡ Levilil©¡r ucun n©¡z©¡rd©¡ tutulan ©­©¡h©¡rl©¡rin ©¡trafyndaky tarlalardan anbarlara g©¡tirilm©¡li idi. Cunki Y©¡hudalylar ibad©¡t ed©¡n kahinl©¡rl©¡ Levilil©¡rd©¡n m©¡mnun idil©¡r.
+\v 45 Onlar, ilahicil©¡rl©¡ m©¡'b©¡d qapycylary Davud v©¡ o©£lu Suleymanyn ©¡mrin©¡ ©¡sas©¡n Allahlaryna xidm©¡t edib pak olma m©¡rasimini yerin©¡ yetirdil©¡r.
+\v 46 Cunki q©¡dim zamanlarda -- Davudun v©¡ As©¡fin gunl©¡rind©¡ ilahicil©¡rin ba©­cylary var idi v©¡ Allaha h©¡md v©¡ ©­ukur mahnylary oxunurdu.
+\v 47 Zerubbabilin v©¡ Nehemyanyn gunl©¡rind©¡ butun Ysraillil©¡r h©¡r gun ilahicil©¡ri v©¡ m©¡'b©¡d qapycylaryny gund©¡lik paylar il©¡ t©¡'min edirdil©¡r. Onlar Levilil©¡r©¡ du©­©¡n payy ayyrdylar. Levilil©¡r d©¡ Harun ovladlaryna du©­©¡n payy ayyrdylar.
+\c 13
+\s Nehemyanyn qayda-qanunu b©¡rpa etm©¡si
+\p
+\v 1 O gun Musanyn kitabyndan oxundu v©¡ xalq qulaq asyrdy. Bu kitabda bel©¡ bir yazy a©­kar olundu: <<Allahyn icmasyna Ammonlu v©¡ yaxud Moavly hec vaxt daxil ola bilm©¡z>>.|fn
+\f 13:1 Bax: Qan.T©¡k. 23:3. 
+\v 2 Cunki Moav v©¡ Ammon ovladlary Ysrail ovladlaryny cor©¡k v©¡ su il©¡ qar©­ylamamy©­dylar. Lakin Ysrail ovladlaryna qar©­y l©¡'n©¡t oxumaq ucun Bilamy muzdla tutmu©­dular. Allahymyz is©¡ l©¡'n©¡ti b©¡r©¡k©¡t©¡ cevirdi.
+\v 3 Ysrail ovladlary qanunu dinl©¡dikd©¡ butun yadellil©¡ri aralaryndan ayyrdylar.
+\p
+\v 4 Bundan ©¡vv©¡l Allahymyzyn m©¡'b©¡dinin anbarlaryna n©¡zar©¡tci t©¡'yin edil©¡n kahin Elya©­iv Toviyanyn yaxyn tany©­y oldu©£una gor©¡
+\v 5 ona boyuk bir otaq hazyrlamy©­dy. Oraya ©¡vv©¡ll©¡r taxyl t©¡qdiml©¡ri, kundur, m©¡'b©¡d ©¡©­yalary, qanun uzr©¡ Levilil©¡r©¡, ilahicil©¡r©¡ v©¡ m©¡'b©¡d qapycylaryna veril©¡n taxylyn, t©¡z©¡ ©­©¡rabyn v©¡ zeytun ya©£ynyn onda bir hiss©¡l©¡ri v©¡ kahinl©¡r©¡ veril©¡n ian©¡l©¡r qoyulardy.
+\v 6 Bu i©­ ba©­ ver©¡nd©¡ m©¡n Yerus©¡limd©¡ deyildim. Ona gor©¡ ki, Babil pad©­ahy Artax©­astyn hakimiyy©¡tinin otuz ikinci ilind©¡ onun huzuruna getmi©­dim. Bir mudd©¡t sonra pad©­ahdan izin alyb
+\v 7 Yerus©¡lim©¡ qayytdym. Elya©­ivin etdiyi pisliyi -- Allah m©¡'b©¡dinin h©¡y©¡tind©¡ Toviyaya bir otaq hazyrlady©£y bar©¡d©¡ x©¡b©¡r aldym.
+\v 8 Bu m©¡ni cox q©¡z©¡bl©¡ndirdi v©¡ Toviyanyn butun ev ©¡©­yalaryny otaqdan bayyra atdym.
+\v 9 M©¡nim ©¡mriml©¡ otaqlary t©¡mizl©¡dil©¡r v©¡ Allah m©¡'b©¡dinin ©¡©­yalaryny, taxyl t©¡qdiml©¡rini kundurl©¡ birg©¡ oraya geri g©¡tirdim.
+\p
+\v 10 Bir d©¡ x©¡b©¡r tutdum ki, Levilil©¡rin paylary onlara verilmir v©¡ xidm©¡t ed©¡n Levilil©¡rl©¡ ilahicil©¡rin h©¡r biri oz torpa©£yna qayytmy©­dyr.
+\v 11 M©¡n hokum©¡t m©¡'murlaryny t©¡nbeh edib dedim: <<N©¡ ucun Allahyn m©¡'b©¡din©¡ e'tinasyzlyq edilir?>> Sonra Levilil©¡rl©¡ ilahicil©¡ri toplayyb yerl©¡rin©¡ qaytardym.
+\v 12 Butun Y©¡hudalylar anbarlara taxylyn, t©¡z©¡ ©­©¡rabyn v©¡ zeytun ya©£ynyn onda bir hiss©¡l©¡rini g©¡tirdil©¡r.
+\v 13 Kahin ¨­elemyany, ilahiyyatcy Sadoqu v©¡ Levilil©¡rd©¡n Pedayany anbarlara n©¡zar©¡tci v©¡ Mattanya o©£lu Zakkur o©£lu Xanany onlaryn kom©¡kcisi t©¡'yin etdim. Bu adamlar e'timada layiq sayyldyqlaryna gor©¡ qarda©­laryna paybolm©¡ i©­i onlara du©­du.
+\p
+\v 14 Ey Allahym, buna gor©¡ m©¡ni yadda saxla. Allahymyn m©¡'b©¡di v©¡ oradaky xidm©¡tl©¡r ucun etdiyim yax©­y i©­l©¡rimi yoxa cyxarma!
+\p
+\v 15 O gunl©¡r Y©¡hudada gordum ki, b©¡'zi adamlar ¨­©¡nb©¡ gunu uzum syxylan yerd©¡ ayaqlary il©¡ uzum syxyrdylar v©¡ ic©¡ri taxyl g©¡tirib e©­©­©¡kl©¡rin ustun©¡ yukl©¡yirdil©¡r. ¨­©¡rab, uzum, ©¡ncir v©¡ h©¡r cur yukl©¡ri d©¡ ¨­©¡nb©¡ gunund©¡ Yerus©¡limin icin©¡ g©¡tirirdil©¡r. H©¡min gun m©¡n ©¡rzaq satanlary tohm©¡tl©¡ndirdim.
+\v 16 Orada ya©­ayan Surlular balyq, h©¡r cur mallar g©¡tir©¡r©¡k ¨­©¡nb©¡ gunu Yerus©¡limd©¡ Y©¡hudalylara satyrdylar.
+\v 17 Y©¡huda ©¡'yanlaryny tohm©¡tl©¡ndirib onlara dedim: <<N©¡ ucun bu pis i©­i gorub ¨­©¡nb©¡ gununu murdar edirsiniz?
+\v 18 Atalarymyz bel©¡ i©­l©¡r etm©¡dil©¡rmi? Allahymyz butun bu b©¡lalary bizim v©¡ bu ©­©¡h©¡rin uz©¡rin©¡ buna gor©¡ g©¡tirm©¡dimi? Siz is©¡ ¨­©¡nb©¡ gununu murdar ed©¡r©¡k Onun Ysrail ovladlaryna q©¡z©¡bini artyryrsynyz>>.
+\p
+\v 19 Yerus©¡lim darvazalarynda ¨­©¡nb©¡nin ba©­layaca©£y ax©­am ca©£y ©¡mr etdim ki, qapylar qyfyllansyn. ¨­©¡nb©¡ bit©¡n©¡ q©¡d©¡r qapylaryn acylmamasyny tap©­yrdym. B©¡'zi nok©¡rl©¡rimi d©¡ darvazalaryn qaba©£yna qoymu©­dum ki, ¨­©¡nb©¡ gunu ©­©¡h©¡r©¡ hec bir yuk g©¡tirilm©¡sin.
+\v 20 Tacirl©¡r v©¡ h©¡r cur mal satanlar bir-iki d©¡f©¡ Yerus©¡limd©¡n k©¡narda gec©¡l©¡mi©­dil©¡r.
+\v 21 M©¡n onlara x©¡b©¡rdarlyq ed©¡r©¡k dedim: <<N©¡ ucun divaryn yanynda gec©¡l©¡yirsiniz? Bir d©¡ bel©¡ ets©¡niz, siz©¡ ©¡l qaldyraram!>> Tacirl©¡r d©¡ o vaxtdan ¨­©¡nb©¡ gunu g©¡lm©¡dil©¡r.
+\v 22 Sonra m©¡n Levilil©¡r©¡ ©¡mr etdim ki, ¨­©¡nb©¡ gununu t©¡qdis etm©¡k ucun ozl©¡rini t©¡mizl©¡yib g©¡lsinl©¡r v©¡ darvazalaryn ke©­iyini c©¡ksinl©¡r.
+\p Ey Allahym, bundan otru m©¡ni unutma v©¡ boyuk m©¡h©¡bb©¡tin©¡ gor©¡ r©¡hm el©¡!
+\p
+\v 23 H©¡m d©¡ o gunl©¡r A©­dodlu, Ammonlu v©¡ Moavlylardan arvad alan Y©¡hudil©¡ri d©¡ gordum.
+\v 24 Onlaryn u©­aqlarynyn yarysy A©­dod dilind©¡ yaxud dig©¡r xalqlaryn dilind©¡ dany©­yrdylar, ancaq Y©¡hudi dilind©¡ dany©­a bilmirdil©¡r.
+\v 25 M©¡n onlary t©¡nbeh v©¡ l©¡'n©¡t etdim. B©¡'zil©¡rini is©¡ doyub saclaryny yoldum. O adamlara Allah haqqyna and icdirib dedim: <<Qyzlarynyzy yadelli o©£ullaryna verm©¡yin, o©£ullarynyza v©¡ ozunuz©¡ onlaryn qyzlaryny almayyn.
+\v 26 Ysrail pad©­ahy Suleyman buna gor©¡ gunaha batmadymy? Cox mill©¡tl©¡rin arasynda onun kimi pad©­ah yox idi v©¡ o, Allahyn sevimlisi idi. Allah onu butun Ysrail uz©¡rin©¡ pad©­ah etdi, lakin yadelli qadynlar onu bel©¡ gunaha saldylar.
+\v 27 Yndi siz Allahymyza qar©­y xainlik edib yadelli qadynlar alyrsynyz? Etdiyiniz bu boyuk pisliy©¡ yol ver©¡rikmi?>>
+\p
+\v 28 Ba©­ kahin Elya©­ivin o©£lu Yoyadanyn o©£ullaryndan biri Xoronlu Sanballatyn kur©¡k©¡ni idi. Buna gor©¡ d©¡ onu yanymdan qovdum.
+\p
+\v 29 Ey Allahym, onlary yadda saxla, cunki onlar kahinliyi, kahinl©¡r v©¡ Levilil©¡rl©¡ k©¡sdiyin ©¡hdi murdar etdil©¡r!
+\p
+\v 30 Bel©¡likl©¡, xalqy butun yadelli ©¡n'©¡n©¡l©¡rd©¡n t©¡mizl©¡dim. Kahinl©¡rl©¡ Levilil©¡rin v©¡zif©¡l©¡rini mu©¡yy©¡nl©¡©­dirdim. H©¡r k©¡sin oz i©­i var idi.
+\v 31 Mu©¡yy©¡n edilmi©­ vaxtda odun g©¡tirilm©¡sini v©¡ ilk m©¡hsulun t©¡qdim edilm©¡sini t©¡©­kil etdim.
+\p Ey Allahym, m©¡ni yadda saxla v©¡ m©¡n©¡ xeyirxah ol!
+\z
+

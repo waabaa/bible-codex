@@ -1,0 +1,2286 @@
+\id GEN Genesis Azerbaijani 6 draft 10.02.2003
+\mt Yaradyly©­
+\st Kitaby
+\ict Giri©­
+\ip <<Yaradyly©­ Kitaby>> Tovratyn birinci kitabydyr. Bu kitab h©¡m d©¡ b©¡©­©¡r tarixind©¡ ©¡n q©¡dim kitablardan biridir. <<Yaradyly©­ Kitaby>>nyn ilk f©¡sill©¡rind©¡ goy v©¡ yerin yaranmasy, dunyada canly al©¡min meydana g©¡lm©¡si bar©¡d©¡ dany©­ylyr v©¡ bu f©¡sill©¡rin movzusu ©¡sasynda da kitab bel©¡ adlanyr. Burada Allahyn dunya v©¡ insany yaratmasyndan, ideal muhitd©¡ ya©­ayan insanyn gunaha batmasy v©¡ gunahyn get-ged©¡ artyb coxalmasyndan b©¡hs olunur. Kitabda t©¡svir olunan movzular b©¡©­©¡r tarixinin t©¡©­©¡kkulunu, sivilizasiyanyn meydana g©¡lm©¡sini, q©¡dim dunyanyn ayry-ayry tarixi simalarynyn v©¡ xalqlarynyn f©¡aliyy©¡tini ©¡hat©¡ edir.
+\ip <<Yaradyly©­ Kitaby>> ©­©¡rti olaraq iki ©¡sas hiss©¡y©¡ bolun©¡ bil©¡r: birinci hiss©¡ dunyanyn yaranmasy v©¡ b©¡©­©¡rin q©¡dim tarixi, ikinci hiss©¡ is©¡ Ysrail xalqynyn ©¡cdadlary bar©¡d©¡ hekay©¡tl©¡rd©¡n ibar©¡tdir. 
+\ip <<Yaradyly©­ Kitaby>>nyn ©¡sas ideyasyny kamil yaranmy©­, lakin gunaha bataraq maddi v©¡ m©¡'n©¡vi probleml©¡r©¡ ducar olmu©­ insanyn Allah f©¡aliyy©¡ti n©¡tic©¡sind©¡ ruhani m©¡qs©¡dl©¡r©¡ istiqam©¡tl©¡ndirilm©¡si fikri t©¡©­kil edir. Bu kitabda Allahyn butun varlyq uz©¡rind©¡ hakimiyy©¡t©¡ malik olmasy v©¡ b©¡©­©¡r tarixini Oz m©¡qs©¡din©¡ -- secilmi©­ ruhani xalqyn xilasyna do©£ru yon©¡ltm©¡si ideyalary xususi vur©£ulanyr.
+\b
+\ich Kitabyn m©¡zmunu:
+\io2 Kainatyn v©¡ insanyn yaranmasy 1:1-2:25
+\io2 Ynsanyn gunaha batmasy 3:1-24
+\io2 Ad©¡md©¡n Nuha q©¡d©¡r 4:1-5:32
+\io2 Babil qull©¡si 11:1-9
+\io2 Samdan Ybrahim©¡ q©¡d©¡r 11:10-32
+\io2 ¨¡cdadlar: Ybrahim, Yshaq, Yaqub 12:1-35:29
+\io2 Esavyn n©¡sli 36:1-43
+\io2 Yusif v©¡ onun qarda©­lary 37:1-45:28
+\io2 Ysraillil©¡r Misird©¡ 46:1-50:26 
+\ine
+\c 1
+\s Dunyanyn yaranmasy
+\p
+\v 1 Ba©­lan©£ycda Allah goyl©¡ri v©¡ yeri yaratdy.
+\v 2 Yer qurulu©­suz v©¡ bo©­ idi. D©¡rin sular uz©¡rind©¡ qaranlyq var idi. Allahyn Ruhu sularyn uz©¡rind©¡ dola©­yrdy.
+\p
+\v 3 Allah dedi: <<Qoy i©­yq olsun>>. Y©­yq oldu.
+\v 4 Allah gordu ki, i©­yq yax©­ydyr. Sonra O, i©­y©£y qaranlyqdan ayyrdy.
+\v 5 Allah i©­y©£y <<gunduz>>, qaranly©£y is©¡ <<gec©¡>> adlandyrdy. Ax©­am oldu, s©¡h©¡r acyldy; bu, birinci gun idi.
+\p
+\v 6 Sonra Allah dedi: <<Qoy sularyn arasynda bir qubb©¡ olsun v©¡ sulary bir-birind©¡n ayyrsyn>>.
+\v 7 Allah qubb©¡ni duz©¡ltdi v©¡ qubb©¡nin altyndaky sulary onun ustund©¡ki sulardan ayyrdy. Bel©¡ d©¡ oldu.
+\v 8 Allah qubb©¡ni <<goy>> adlandyrdy. Ax©­am oldu, s©¡h©¡r acyldy; bu, ikinci gun idi.
+\p
+\v 9 Sonra Allah dedi: <<Qoy goyun altyndaky sular bir yer©¡ yy©£ylsyn ki, quru gorunsun>>. Bel©¡ d©¡ oldu.
+\v 10 Allah qurunu <<yer>>, su yy©£ynlaryny is©¡ <<d©¡nizl©¡r>> adlandyrdy. Allah gordu ki, bu, yax©­ydyr.
+\v 11 Sonra Allah dedi: <<Qoy yer uzu bitkil©¡r yetirsin: toxumlar bitir©¡n ot-©¡l©¡f v©¡ torpaqda h©¡r nov b©¡h©¡rli a©£aclar yeti©­sin. A©£aclar meyv©¡ g©¡tirsin v©¡ toxumlary meyv©¡l©¡rinin icind©¡ olsun>>. Bel©¡ d©¡ oldu.
+\v 12 Yer uzu bitkil©¡r yetirdi: h©¡r nov toxum bitir©¡n ot-©¡l©¡f v©¡ h©¡r nov a©£ac yeti©­di. A©£aclar meyv©¡ g©¡tirirdi v©¡ toxumlary meyv©¡l©¡rinin icind©¡ idi. Allah gordu ki, bu, yax©­ydyr.
+\v 13 Ax©­am oldu, s©¡h©¡r acyldy; bu, ucuncu gun idi.
+\p
+\v 14 Sonra Allah dedi: <<Qoy goy qubb©¡sind©¡ gec©¡ni gunduzd©¡n ayyran cyraqlar olsun. Onlar i©­ar©¡l©¡ri, f©¡sill©¡ri v©¡ gunl©¡rl©¡ ill©¡ri gost©¡rsin.
+\v 15 Qoy onlar goy qubb©¡sind©¡ cyraq olub, yer uzun©¡ i©­yq sacsyn>>. Bel©¡ d©¡ oldu.
+\v 16 Allah iki boyuk cyraq duz©¡ltdi: gunduzu idar©¡ etm©¡k ucun boyuk cyraq, gec©¡ni idar©¡ etm©¡k ucun kicik cyraq. O h©¡mcinin ulduzlary duz©¡ltdi.
+\v 17 Allah onlary goy qubb©¡sin©¡ qoydu ki, yer uzun©¡ i©­yq sacsyn,
+\v 18 gunduzu v©¡ gec©¡ni idar©¡ etsin, i©­y©£y qaranlyqdan ayyrsyn. Allah gordu ki, bu, yax©­ydyr.
+\v 19 Ax©­am oldu, s©¡h©¡r acyldy; bu, dorduncu gun idi.
+\p
+\v 20 Sonra Allah dedi: <<Qoy sular coxlu canly m©¡xluqlarla qayna©­syn, yer ustund©¡ki goy qubb©¡sind©¡ qu©­lar ucsun>>.
+\v 21 Allah n©¡h©¡ng su ©¡jd©¡halaryny v©¡ suda qayna©­an h©¡r nov butun surun©¡n canly m©¡xluqlary, h©¡mcinin h©¡r nov butun qanadly qu©­lary yaratdy. Allah gordu ki, bu, yax©­ydyr.
+\v 22 Allah onlara b©¡r©¡k©¡t ver©¡r©¡k dedi: <<Tor©¡yib coxalyn v©¡ d©¡nizl©¡rd©¡ki sulary doldurun, qu©­lar da yer uzund©¡ coxalsyn>>.
+\v 23 Ax©­am oldu, s©¡h©¡r acyldy; bu, be©­inci gun idi.
+\p
+\v 24 Sonra Allah dedi: <<Qoy yer uzu h©¡r nov canly m©¡xluqlar -- h©¡r nov ev heyvanlary, surun©¡n canlylar v©¡ col heyvanlary ©¡m©¡l©¡ g©¡tirsin>>. Bel©¡ d©¡ oldu.
+\v 25 Allah h©¡r nov col heyvanlaryny, h©¡r nov ev heyvanlaryny v©¡ yerd©¡ surun©¡n butun canlylary yaratdy. Allah gordu ki, bu, yax©­ydyr.
+\p
+\v 26 Sonra Allah dedi: <<Oz sur©¡timiz©¡ v©¡ b©¡nz©¡rimiz©¡ gor©¡ insany yaradaq. Qoy o, d©¡nizd©¡ki heyvanlara, goyd©¡ki qu©­lara, yerd©¡ki heyvanlara, butun yer uzun©¡ v©¡ yerd©¡ surun©¡n canlylaryn hamysyna hokmranlyq etsin>>.
+\q
+\v 27 Allah insany Oz sur©¡tind©¡ yaratdy, 
+\q Allahyn sur©¡tind©¡ yaratdy,
+\q Onlary ki©­i v©¡ qadyn kimi yaratdy.
+\m
+\v 28 Allah onlara xeyir-dua ver©¡r©¡k dedi: <<Tor©¡yib coxalyn v©¡ yer uzunu buruyub ona sahib olun: d©¡nizd©¡ki heyvanlar, goyd©¡ki qu©­lar, yerd©¡ surun©¡n butun canlylar uz©¡rind©¡ hokmranlyq edin>>.
+\v 29 Allah dedi: <<Budur, yer uzund©¡ toxum ver©¡n butun ot-©¡l©¡fi v©¡ meyv©¡l©¡rind©¡ toxumu olan butun a©£aclaryn b©¡h©¡rini siz©¡ verir©¡m ki, qidalanasynyz.
+\v 30 Yerd©¡ki heyvanlaryn, goyd©¡ki qu©­laryn v©¡ yerd©¡ surun©¡n canlylaryn hamysyna -- n©¡f©¡si olan butun canlylara is©¡ yem olmaq ucun butun ya©­yl otlary verir©¡m>>. Bel©¡ d©¡ oldu.
+\v 31 Allah gordu ki, yaratdy©£y h©¡r ©­ey cox yax©­ydyr. Ax©­am oldu, s©¡h©¡r acyldy; bu, altyncy gun idi.
+\c 2
+\p
+\v 1 Goyl©¡r v©¡ yer, oradaky h©¡r ©­ey bel©¡c©¡ tamamlandy.
+\v 2 Allah yeddinci gun©¡ q©¡d©¡r gorduyu i©­l©¡ri qurtardy v©¡ yeddinci gun gorduyu i©­l©¡rd©¡n ayrylyb istirah©¡t etdi.
+\v 3 Allah yeddinci gun©¡ b©¡r©¡k©¡t verdi v©¡ onu t©¡qdis etdi, cunki gorduyu butun yaratma i©­ini qurtaryb h©¡min gun istirah©¡t etdi.
+\s Ad©¡m v©¡ H©¡vva Eden ba©£ynda
+\p
+\v 4 R©¡bb Allahyn goyl©¡ri v©¡ yeri yaratmasynyn hekay©¡ti bel©¡dir: R©¡bb Allah goyl©¡ri v©¡ yeri yaradanda
+\v 5 yer uzund©¡ bir bitki yox idi, hec bir col otu da bitmirdi, cunki R©¡bb Allah yer uzun©¡ h©¡l©¡ ya©£y©­ gond©¡rm©¡mi©­di v©¡ torpa©£y bec©¡r©¡n insan da yaranmamy©­dy.
+\v 6 Amma yerd©¡n su cyxyrdy v©¡ butun torpa©£y sulayyrdy.
+\v 7 R©¡bb Allah yerin torpa©£yndan insany|fn duz©¡ltdi v©¡ onun burnuna h©¡yat n©¡f©¡si ufurdu. Bel©¡c©¡ insan canly bir varlyq oldu.
+\f 2:7 Ynsan -- ibrani dilind©¡ <<adam>> sozu olub, ilk insana veril©¡n ady ifad©¡ edir. Bu soz h©¡m d©¡ <<adama>> -- <<torpaq>> sozun©¡ b©¡nz©¡yir.
+\p
+\v 8 Sonra R©¡bb Allah ©­©¡rqd©¡ yerl©¡©­©¡n Edend©¡ bir ba©£ saldy v©¡ duz©¡ltdiyi insany orada yerl©¡©­dirdi.
+\v 9 R©¡bb Allah torpaqda goz©¡l gorunu©­lu v©¡ yem©¡k ucun ©­irin meyv©¡li curb©¡cur a©£aclar yetirdi. O h©¡mcinin ba©£yn ortasynda h©¡yat a©£acyny v©¡ xeyirl©¡ ©­©¡ri bilm©¡ a©£acyny bitirdi.
+\p
+\v 10 Ba©£y suvarmaq ucun Edend©¡n bir cay cyxyrdy, oradan is©¡ dord qola bolunurdu.
+\v 11 Onlardan birinin ady Pi©­ondur. O butun Xavila olk©¡sini dolanaraq axyr. Orada qyzyl cyxyr.
+\v 12 Bu olk©¡nin qyzyly yax©­ydyr. Burada h©¡m d©¡ ©¡tirli qatran v©¡ damarly ©¡qiq var.
+\v 13 Ykinci cayyn ady Gixondur. O, Ku©­ olk©¡sini dolanaraq axyr.
+\v 14 Ucuncu cayyn ady D©¡cl©¡dir. O, A©­©­ur olk©¡sinin ©­©¡rqind©¡n axyr. Dorduncu cay F©¡ratdyr.
+\p
+\v 15 R©¡bb Allah insany goturub Eden ba©£yna qoydu ki, orany bec©¡rsin v©¡ saxlasyn.
+\v 16 R©¡bb Allah insana ©¡mr edib dedi: <<Ba©£daky butun a©£aclaryn b©¡hr©¡sind©¡n ist©¡y©¡nd©¡ yey©¡ bil©¡rs©¡n.
+\v 17 Ancaq xeyirl©¡ ©­©¡ri bilm©¡ a©£acynyn meyv©¡sind©¡n yem©¡, cunki ondan yey©¡n gun hokm©¡n ol©¡c©¡ks©¡n>>.
+\p
+\v 18 R©¡bb Allah yen©¡ dedi: <<Ynsanyn t©¡k olmasy yax©­y deyil, M©¡n ona munasib olan bir kom©¡kci yaradaca©£am>>.
+\v 19 R©¡bb Allah butun col heyvanlaryny v©¡ goyd©¡ki butun qu©­lary torpaqdan duz©¡ltdi. Sonra onlary insanyn yanyna g©¡tirdi ki, onun bunlary nec©¡ adlandyraca©£yny gorsun. Ynsan h©¡r heyvana hansy ady qoydusa, o cur d©¡ adlandy.
+\v 20 Ynsan butun ev heyvanlaryna, goyd©¡ki qu©­lara v©¡ butun col heyvanlaryna ad verdi, amma insana munasib olan bir kom©¡kci tapylmady.
+\v 21 O zaman R©¡bb Allah insana d©¡rin yuxu gond©¡rdi v©¡ o, yuxuya getdi. Onda R©¡bb Allah onun qabyr©£asynyn birini goturdu v©¡ yerini ©¡tl©¡ ortdu.
+\v 22 R©¡bb Allah insandan goturduyu qabyr©£adan qadyny duz©¡ltdi v©¡ onu insanyn yanyna g©¡tirdi.
+\v 23 Ynsan dedi:
+\q <<Bax, n©¡hay©¡t, bunun
+\q Sumuyu m©¡nim sumuyumd©¡n,
+\q B©¡d©¡ni m©¡nim b©¡d©¡nimd©¡ndir.
+\q Adyna <qadyn> deyil©¡c©¡k,
+\q Cunki o, ki©­id©¡n|fn goturulub>>.
+\f 2:23 Soz oyunu: ki©­i -- ibrani dilind©¡ <<i©­>>, qadyn -- <<i©­©­a>>.
+\p
+\v 24 Buna gor©¡ d©¡ ki©­i oz ata-anasyny t©¡rk edib, qadynyna qovu©­acaq v©¡ onlar bir b©¡d©¡n olacaq.
+\v 25 Ad©¡m v©¡ arvady -- ikisi d©¡ cylpaq idi, ancaq bundan utanmyrdylar.
+\c 3
+\s Ad©¡m v©¡ H©¡vvanyn gunaha batmasy
+\p
+\v 1 R©¡bb Allahyn yaratdy©£y butun col heyvanlarynyn ©¡n hiyl©¡g©¡ri ilan idi. Ylan qadyna dedi: <<Do©£rudanmy, Allah siz©¡ <ba©£da olan hec bir a©£acyn b©¡hr©¡l©¡rind©¡n yem©¡yin> deyib?>>
+\v 2 Qadyn ilana dedi: <<Ba©£daky a©£aclaryn b©¡hr©¡l©¡rind©¡n yey©¡ bil©¡rik.
+\v 3 Amma ba©£yn ortasyndaky a©£acyn meyv©¡l©¡ri bar©¡d©¡ Allah deyib: <Ondan yem©¡yin v©¡ ona toxunmayyn, yoxsa ol©¡c©¡ksiniz!> >>
+\v 4 Ylan qadyna dedi: <<Yox, ©¡sla olm©¡zsiniz.
+\v 5 ¨¡ksin©¡, Allah bilir ki, o meyv©¡l©¡rd©¡n yediyiniz gun gozl©¡riniz acylacaq v©¡ xeyirl©¡ ©­©¡ri bil©¡r©¡k Allah kimi olacaqsynyz>>.
+\v 6 Qadyn gordu ki, a©£acyn meyv©¡si yem©¡k ucun yax©­ydyr, goz©¡ xo©­ gorunur v©¡ bu a©£ac insana d©¡rrak©¡ verm©¡yi v©¡'d edir. Buna gor©¡ d©¡ o h©¡min meyv©¡d©¡n d©¡rib yedi. Sonra yanynda olan ©¡rin©¡ d©¡ verdi, o da yedi.
+\v 7 O vaxt ikisinin d©¡ gozl©¡ri acyldy v©¡ cylpaq olduqlaryny bildil©¡r. Buna gor©¡ d©¡ ©¡ncir yarpaqlaryny bir-birin©¡ horub ozl©¡rin©¡ fit©¡ duz©¡ltdil©¡r.
+\p
+\v 8 Onlar gunun s©¡rinliyind©¡ ba©£da g©¡zi©­©¡n R©¡bb Allahyn s©¡sini e©­itdil©¡r. Ad©¡m v©¡ onun arvady R©¡bb Allahyn huzurundan qacyb ba©£daky a©£aclaryn arasynda gizl©¡ndil©¡r.
+\v 9 R©¡bb Allah Ad©¡mi s©¡sl©¡yib dedi: <<Haradasan?>>
+\v 10 O cavab verdi: <<Ba©£da s©¡sini e©­itdim v©¡ cylpaq oldu©£um ucun qorxdum, ona gor©¡ d©¡ gizl©¡nmi©­©¡m>>.
+\v 11 Allah dedi: <<Kim s©¡n©¡ bildirdi ki, cylpaqsan? S©¡n©¡ yem©¡yi qada©£an etdiyim a©£acyn meyv©¡sind©¡n yem©¡mis©¡n ki?>>
+\v 12 Ad©¡m dedi: <<M©¡niml©¡ birg©¡ olmaq ucun verdiyin qadyn o a©£acyn meyv©¡sind©¡n verdi, m©¡n d©¡ yedim>>.
+\v 13 R©¡bb Allah qadyna dedi: <<S©¡n niy©¡ bel©¡ etdin?>> Qadyn dedi: <<Ylan m©¡ni yoldan cyxartdy, m©¡n d©¡ yedim>>.
+\p
+\v 14 R©¡bb Allah ilana dedi:
+\q <<S©¡n bunu etdiyin ucun
+\q Butun ev heyvanlary v©¡ col heyvanlary arasynda
+\q L©¡'n©¡t qazanyrsan.
+\q Qarnyn ustund©¡ surun©¡c©¡ks©¡n,
+\q Butun omrun boyu torpaq yey©¡c©¡ks©¡n.
+\q
+\v 15 M©¡n s©¡ninl©¡ qadyn arasyna,
+\q S©¡nin balanla onun ovlady arasyna
+\q Du©­m©¡ncilik salyram.
+\q Bu ovlad s©¡nin ba©­yndan vuracaq,
+\q S©¡n d©¡ onu dabanyndan sancacaqsan>>.
+\p
+\v 16 Sonra R©¡bb Allah qadyna dedi:
+\q <<Hamil©¡ olanda s©¡n©¡
+\q Cox ©¡ziyy©¡t ver©¡c©¡y©¡m,
+\q U©­aqlaryny a©£ry icind©¡ do©£acaqsan.
+\q ¨¡rin©¡ ehtiyacyn olacaq,
+\q O s©¡n©¡ a©£alyq ed©¡c©¡k>>.
+\p
+\v 17 Sonra R©¡bb Allah Ad©¡m©¡ dedi:
+\q <<Arvadynyn sozun©¡ qulaq asdy©£yn ucun,
+\q Qada©£an etdiyim, <meyv©¡sini yem©¡> dediyim
+\q A©£acdan yediyin ucun
+\q S©¡n©¡ gor©¡ torpaq l©¡'n©¡tl©¡nir.
+\q Omrun boyu z©¡hm©¡tl©¡
+\q Torpaqdan yem©¡k ©¡ld©¡ ed©¡c©¡ks©¡n.
+\q
+\v 18 O s©¡n©¡ tikan v©¡ qanqal bitir©¡c©¡k,
+\q S©¡n d©¡ cold©¡ki ot-©¡l©¡fi yey©¡c©¡ks©¡n.
+\q
+\v 19 Alyn t©¡rinl©¡ cor©¡k yey©¡c©¡ks©¡n.
+\q Axyrda torpa©£a qayydacaqsan,
+\q Cunki oradan goturulmus©¡n,
+\q Ona gor©¡ ki yerin torpa©£ysan,
+\q Torpa©£a da qayydacaqsan>>.
+\p
+\v 20 Ad©¡m arvadynyn adyny H©¡vva qoydu, cunki o, yer uzund©¡ ya©­ayanlaryn|fn hamysynyn anasy oldu.
+\f 3:20 H©¡vva -- ibrani dilind©¡ <<ya©­amaq>> m©¡'nasy ver©¡n bir sozd©¡n goturulmu©­dur.
+\v 21 Onda R©¡bb Allah Ad©¡ml©¡ arvady ucun d©¡rid©¡n paltar duz©¡ltdi v©¡ onlara geyindirdi.
+\p
+\v 22 Sonra R©¡bb Allah dedi: <<Budur, insan xeyirl©¡ ©­©¡rin n©¡ oldu©£unu bil©¡r©¡k bizd©¡n biri kimi oldu. Qoy indi ©¡lini uzadaraq h©¡yat a©£acynyn meyv©¡sind©¡n d©¡rib yem©¡sin v©¡ ©¡b©¡di ya©­amasyn!>>
+\v 23 R©¡bb Allah insany Eden ba©£yndan cyxartdy ki, o ozunun d©¡ bir qismind©¡n goturulduyu torpa©£y bec©¡rsin.
+\v 24 R©¡bb Allah insany qovdu. O, Eden ba©£ynyn ©­©¡rqin©¡ keruvlaryny v©¡ h©¡r t©¡r©¡f©¡ fyrlanan odlu qylyncyny qoydu ki, h©¡yat a©£acyna ged©¡n yolu qorusunlar.
+\c 4
+\s Qabil v©¡ Habil
+\p
+\v 1 Ad©¡m arvady H©¡vva il©¡ yaxynlyq etdi v©¡ H©¡vva hamil©¡ olub Qabili do©£du. H©¡vva dedi: <<R©¡bbin kom©¡yi il©¡ bir insan qazandym>>.|fn
+\f 4:1 Qabil -- ibrani m©¡tnind©¡ <<qayin>> sozu olub, <<qazanma>> dem©¡kdir.
+\v 2 Sonra o, Qabilin qarda©­y Habili do©£du. Habil coban oldu, Qabil is©¡ ©¡kinci.
+\p
+\v 3 Bir mudd©¡t kec©¡nd©¡n sonra Qabil torpa©£yn b©¡hr©¡sind©¡n R©¡bb Allaha t©¡qdim g©¡tirdi.
+\v 4 Habil d©¡ surusund©¡ ilk do©£ulan heyvanlardan bir nec©¡sini v©¡ onlaryn piyini t©¡qdim etdi. R©¡bb Habili v©¡ onun t©¡qdimini q©¡bul etdi,
+\v 5 ancaq Qabili v©¡ onun t©¡qdimini q©¡bul etm©¡di. Buna gor©¡ d©¡ Qabil b©¡rk q©¡z©¡bl©¡nib qa©­-qaba©£yny sallady.
+\v 6 R©¡bb Qabil©¡ dedi: <<Niy©¡ q©¡z©¡bl©¡nmis©¡n? Niy©¡ qa©­-qaba©£yny sallamysan?
+\v 7 ¨¡g©¡r yax©­y i©­ gorurs©¡ns©¡, M©¡n q©¡bul etm©¡r©¡mmi? ¨¡g©¡r yax©­y i©­ gormurs©¡ns©¡, gunah qapynyn a©£zynda durub. O s©¡ni ozun©¡ c©¡km©¡k ist©¡yir, ancaq s©¡n ona ustun g©¡lm©¡lis©¡n>>.
+\p
+\v 8 Sonra Qabil qarda©­y Habil©¡ bir soz dedi v©¡ onlar col©¡ getdil©¡r. Orada Qabil qarda©­y Habilin ustun©¡ hucum c©¡kib onu oldurdu.
+\v 9 Sonra R©¡bb Qabild©¡n soru©­du: <<Qarda©­yn Habil haradadyr?>> O dedi: <<Bilmir©¡m, m©¡g©¡r m©¡n qarda©­ymyn ke©­ikcisiy©¡m?>>
+\v 10 R©¡bb dedi: <<S©¡n n©¡ etdin? Qarda©­ynyn qanynyn s©¡si torpaqdan M©¡n©¡ f©¡ryad edir.
+\v 11 Buna gor©¡ d©¡ bu torpaqda l©¡'n©¡t almysan; o torpaq ki s©¡nin ©¡linl©¡ tokul©¡n qarda©­ qanyny udmaq ucun a©£zyny acdy.
+\v 12 Torpa©£y bec©¡rdiyin zaman o daha gucunu s©¡n©¡ verm©¡y©¡c©¡k. Yer uzund©¡ qacaq v©¡ s©¡rg©¡rdan olacaqsan>>.
+\v 13 Qabil R©¡bb©¡ dedi: <<C©¡zam c©¡k©¡ bil©¡c©¡yimd©¡n daha artyqdyr.
+\v 14 Bax bu gun S©¡n m©¡ni torpaqdan qovursan. M©¡n d©¡ S©¡nin huzurundan gizl©¡nib yer uzund©¡ qacaq v©¡ s©¡rg©¡rdan olaca©£am. Ancaq kim m©¡n©¡ rast g©¡ls©¡, m©¡ni oldur©¡c©¡k>>.
+\v 15 R©¡bb ona dedi: <<Xeyr! Kim Qabili oldurs©¡, ondan yeddi qat intiqam alynacaq>>. R©¡bb Qabil©¡ bir ©¡lam©¡t qoydu ki, kim ona rast g©¡ls©¡, onu oldurm©¡sin.
+\v 16 Bel©¡c©¡ Qabil R©¡bbin huzurunu t©¡rk etdi v©¡ Eden ba©£yndan ©­©¡rqd©¡ -- Nod torpa©£ynda ya©­ama©£a ba©­lady.
+\s Qabilin n©¡sli
+\p
+\v 17 Qabil arvady il©¡ yaxynlyq etdi v©¡ arvady hamil©¡ olub Xanoku do©£du. O zaman o, bir ©­©¡h©¡r tikdi, ©­©¡h©¡r©¡ o©£lu Xanokun adyny verdi.
+\v 18 Xanokdan Yrad tor©¡di. Yraddan Mehuyael tor©¡di. Mehuyaeld©¡n Metu©­ael tor©¡di. Metu©­aeld©¡n Lemek tor©¡di.
+\v 19 Lemek iki arvad aldy: birinin ady Ada, o birinin ady Silla idi.
+\v 20 Ada Yavaly do©£du. Yaval cadyrda ya©­ama©£yn v©¡ suru saxlama©£yn ©¡sasyny qoydu.
+\v 21 Onun qarda©­ynyn ady Yuval idi. O h©¡r cur lira v©¡ tut©¡k calma©£yn ©¡sasyny qoydu.
+\v 22 Silla is©¡ Tuval-Qayini do©£du. Tuval-Qayin tuncdan v©¡ d©¡mird©¡n h©¡r cur k©¡sici al©¡tl©¡r duz©¡ld©¡rdi. Onun Naama adly bacysy var idi.
+\p
+\v 23 Bir d©¡f©¡ Lemek arvadlaryna dedi:
+\q <<Ey Ada v©¡ Silla, s©¡simi e©­idin,
+\q Ey Lemekin arvadlary, sozum©¡ qulaq asyn:
+\q M©¡ni yaralady©£y ucun
+\q Bir adam oldurdum,
+\q M©¡ni z©¡d©¡l©¡diyi ucun
+\q Bir cavan oldurdum.
+\q
+\v 24 Qabil ucun yeddi qat qisas alynacaqsa,
+\q Lemek ucun yetmi©­ yeddi qat alynacaq>>.
+\s ¨­et v©¡ Eno©­
+\p
+\v 25 Ad©¡m yen©¡ arvady il©¡ yaxynlyq etdi v©¡ H©¡vva bir o©£lan do©£ub adyny ¨­et qoyaraq dedi: <<Qabilin oldurduyu Habilin yerin©¡ Allah m©¡n©¡ ba©­qa bir o©£ul b©¡x©­ etdi>>.|fn
+\f 4:25 ¨­et -- ibrani dilind©¡ <<b©¡x©­ etm©¡k>>.
+\v 26 ¨­etin d©¡ bir o©£lu oldu v©¡ adyny Eno©­ qoydu. O zaman insanlar R©¡bbin adyny ca©£yrma©£a ba©­lady.
+\c 5
+\s Ad©¡md©¡n Nuha q©¡d©¡r olan n©¡sill©¡r
+\p
+\v 1 Ad©¡min n©¡sil tarixc©¡si bel©¡dir. Allah insany yaradanda onu Oz b©¡nz©¡rin©¡ gor©¡ yaratdy.
+\v 2 Allah onlary ki©­i v©¡ qadyn olaraq yaratdy, onlara xeyir-dua verdi v©¡ yaratdy©£y gun onlary <<insan>> adlandyrdy.
+\p
+\v 3 Ad©¡min yuz otuz ya©­y olanda ozun©¡ b©¡nz©¡r, oz sur©¡tind©¡ bir o©£lu oldu v©¡ adyny ¨­et qoydu.
+\v 4 ¨­et do©£ulandan sonra Ad©¡m s©¡kkiz yuz il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\v 5 Ad©¡m doqquz yuz otuz il omur surub oldu.
+\p
+\v 6 ¨­et yuz be©­ ya©­ynda olanda o©£lu Eno©­ do©£uldu.
+\v 7 Eno©­ do©£ulandan sonra ¨­et s©¡kkiz yuz yeddi il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\v 8 ¨­et doqquz yuz on iki il omur surub oldu.
+\p
+\v 9 Eno©­ doxsan ya©­ynda olanda o©£lu Qenan do©£uldu.
+\v 10 Qenan do©£ulandan sonra Eno©­ s©¡kkiz yuz on be©­ il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\v 11 Eno©­ doqquz yuz be©­ il omur surub oldu.
+\p
+\v 12 Qenan yetmi©­ ya©­ynda olanda o©£lu Mahalalel do©£uldu.
+\v 13 Mahalalel do©£ulandan sonra Qenan s©¡kkiz yuz qyrx il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\v 14 Qenan doqquz yuz on il omur surub oldu.
+\p
+\v 15 Mahalalel altmy©­ be©­ ya©­ynda olanda o©£lu Yered do©£uldu.
+\v 16 Yered do©£ulandan sonra Mahalalel s©¡kkiz yuz otuz il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\v 17 Mahalalel s©¡kkiz yuz doxsan be©­ il omur surub oldu.
+\p
+\v 18 Yered yuz altmy©­ iki ya©­ynda olanda o©£lu Xanok do©£uldu.
+\v 19 Xanok do©£ulandan sonra Yered s©¡kkiz yuz il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\v 20 Yered doqquz yuz altmy©­ iki il omur surub oldu.
+\p
+\v 21 Xanok altmy©­ be©­ ya©­ynda olanda o©£lu Metu©­elah do©£uldu.
+\v 22 Metu©­elah do©£ulandan sonra Xanok uc yuz il Allaha yaxyn oldu. Onun coxlu o©£lu v©¡ qyzy oldu.
+\v 23 Xanok uc yuz altmy©­ be©­ il ya©­ady.
+\v 24 O, Allaha yaxyn idi. Sonra qeyb oldu, cunki Allah onu Oz yanyna goturdu.
+\p
+\v 25 Metu©­elah yuz s©¡ks©¡n yeddi ya©­ynda olanda o©£lu Lemek do©£uldu.
+\v 26 Lemek do©£ulandan sonra Metu©­elah yeddi yuz s©¡ks©¡n iki il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\v 27 Metu©­elah doqquz yuz altmy©­ doqquz il omur surub oldu.
+\p
+\v 28 Lemek yuz s©¡ks©¡n iki ya©­ynda olanda bir o©£lu do©£uldu.
+\v 29 O dedi: <<Bu o©£ul R©¡bbin l©¡'n©¡tl©¡diyi torpa©£y bec©¡r©¡nd©¡ c©¡kdiyimiz ©¡ziyy©¡tl©¡rd©¡, ©¡limizin z©¡hm©¡tind©¡ biz©¡ t©¡s©¡lli ver©¡c©¡k>>. Buna gor©¡ d©¡ onun adyny Nuh|fn qoydu.
+\f 5:29 Nuh -- ibrani dilind©¡ <<t©¡s©¡lli>>.
+\v 30 Nuh do©£ulandan sonra Lemek be©­ yuz doxsan be©­ il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\v 31 Lemek yeddi yuz yetmi©­ yeddi il omur surub oldu.
+\p
+\v 32 Nuh be©­ yuz ya©­ynda olanda Sam, Ham v©¡ Yaf©¡s adynda o©£ullary oldu.
+\c 6
+\s Ynsanlaryn poz©£unla©­masy v©¡ da©­qyn
+\p
+\v 1 Ynsanlar yer uzund©¡ coxalma©£a ba©­lady v©¡ onlaryn qyzlary do©£uldu.
+\v 2 O zaman Allah o©£ullary gordul©¡r ki, insan qyzlary cox goz©¡ldir v©¡ b©¡y©¡ndikl©¡ri h©¡r qyzy ozl©¡rin©¡ arvad etdil©¡r.
+\v 3 R©¡bb dedi: <<M©¡nim Ruhum insanda ©¡b©¡di qalmayacaq, cunki onlar ancaq b©¡d©¡ndir. Onlaryn omru yuz iyirmi il olacaq>>.
+\p
+\v 4 H©¡min dovrd©¡ v©¡ Allah o©£ullary insan qyzlaryny arvad alyb ovladlary do©£ulan dovrd©¡ d©¡ yer uzund©¡ boyuk adamlar|fn ya©­ayyrdy. Bunlar q©¡dim dovrun q©¡hr©¡man v©¡ adly-sanly adamlary idi.
+\f 6:4 Boyuk adamlar -- ibrani m©¡tnind©¡ <<nefilim>> sozu olub, m©¡'nasy tam aydyn deyil.
+\p
+\v 5 R©¡bb gordu ki, yer uzund©¡ki insanlaryn ©­©¡r ©¡m©¡ll©¡ri coxdur v©¡ h©¡r zaman onlaryn ur©¡yind©¡ki fikirl©¡r v©¡ niyy©¡tl©¡r pisliy©¡ do©£ru yon©¡lir.
+\v 6 O, yer uzund©¡ insanlary yaratdy©£yna pe©­man oldu v©¡ ur©¡yind©¡ k©¡d©¡rl©¡ndi.
+\v 7 R©¡bb dedi: <<Yaratdy©£ym insanlary yer uzund©¡n sil©¡c©¡y©¡m, bunu insanlarla birg©¡ heyvanlaryn, surun©¡nl©¡rin v©¡ qu©­laryn da ba©­yna g©¡tir©¡c©¡y©¡m, cunki onlary yaratma©£yma pe©­man olmu©­am>>.
+\v 8 Ancaq Nuh R©¡bbin gozund©¡ lutf tapdy.
+\p
+\v 9 Nuhun tarixc©¡si bel©¡dir: Nuh saleh v©¡ oz n©¡sli arasynda qusursuz bir adam idi. O, Allaha yaxyn idi.
+\v 10 Nuhun uc o©£lu oldu: Sam, Ham v©¡ Yaf©¡s.
+\v 11 Ancaq Allahyn n©¡z©¡rind©¡ yer uzund©¡ki insanlar poz©£unla©­my©­dy v©¡ dunya zorakylyqla dolmu©­du.
+\v 12 Allah yer uzund©¡ki insanlaryn daha da poz©£unla©­dy©£yny gordu, cunki dunyadaky butun b©¡©­©¡r yolunu azmy©­dy.
+\p
+\v 13 Allah Nuha dedi: <<Onumd©¡ olan butun b©¡©­©¡rin sonu catyb, cunki yer uzu onlaryn zorakyly©£y il©¡ dolub. Buna gor©¡ d©¡ M©¡n onlary yer uzu il©¡ birg©¡ m©¡hv ed©¡c©¡y©¡m.
+\v 14 Ozun©¡ qofer|fn a©£acyndan bir g©¡mi duz©¡lt, onun icind©¡ otaqlar duz©¡lt, ustun©¡ ic©¡rid©¡n v©¡ bayyrdan qatran vur.
+\f 6:14 Qofer -- bu soz nam©¡'lum bir a©£ac novunu bildirir.
+\v 15 G©¡mini bel©¡ duz©¡lt: onun uzunlu©£u uc yuz qulac, eni ©¡lli qulac, hundurluyu is©¡ otuz qulac olsun.
+\v 16 G©¡minin ustund©¡n bir qulac a©­a©£y p©¡nc©¡r©¡ acarsan v©¡ qapysyny yan t©¡r©¡fd©¡n qoyarsan. G©¡minin uc m©¡rt©¡b©¡si olsun: biri altda, biri ortada, biri d©¡ ustd©¡.
+\p
+\v 17 Bax M©¡n yer uzunu suya q©¡rq ed©¡c©¡y©¡m ki, goyl©¡r altynda h©¡yat n©¡f©¡si olan butun canlylar m©¡hv olsun v©¡ yer uzund©¡ olanlaryn hamysy ol©¡c©¡k.
+\v 18 Ancaq ©¡hdimi s©¡ninl©¡ ba©£layyram. S©¡n o©£ullaryn, arvadyn v©¡ g©¡linl©¡rinl©¡ birg©¡ g©¡miy©¡ min©¡rs©¡n.
+\v 19 Butun heyvanlardan, canly m©¡xluqlardan bir cutunu -- erk©¡k v©¡ di©­isini g©¡miy©¡ gotur©¡rs©¡n ki, s©¡ninl©¡ birg©¡ sa©£ qalsyn.
+\v 20 Novl©¡rin©¡ gor©¡ qu©­laryn, heyvanlaryn v©¡ yerd©¡ surun©¡nl©¡rin h©¡r birind©¡n bir cutu s©¡nin yanyna g©¡l©¡c©¡k ki, sa©£ qalsyn.
+\v 21 H©¡mcinin ozunl©¡ birlikd©¡ h©¡r cur azuq©¡ goturub yanyna yy©£ ki, s©¡nin v©¡ onlaryn yem©¡yi olsun>>.
+\p
+\v 22 Nuh h©¡r ©­eyi etdi: Allah ona nec©¡ ©¡mr etmi©­dis©¡, o da h©¡r ©­eyi el©¡c©¡ yerin©¡ yetirdi.
+\c 7
+\p
+\v 1 R©¡bb Nuha dedi: <<S©¡n butun ail©¡nl©¡ birg©¡ g©¡miy©¡ gir, cunki bu b©¡©­©¡r n©¡sli icind©¡ yalnyz s©¡ni onumd©¡ saleh gordum.
+\v 2 Butun yer uzund©¡ n©¡sli k©¡silm©¡sin dey©¡ h©¡r pak heyvanyn erk©¡k v©¡ di©­isind©¡n yeddi cut, h©¡r murdar heyvanyn erk©¡k v©¡ di©­isind©¡n bir cut gotur. 
+\v 3 H©¡mcinin goyd©¡ki h©¡r qu©­un erk©¡k v©¡ di©­isind©¡n yeddi cut gotur.
+\v 4 Cunki yeddi gun sonra yer uzun©¡ qyrx gun-qyrx gec©¡ ya©£y©­ ya©£dyraca©£am v©¡ yaratdy©£ym butun canlylary yer uzund©¡ m©¡hv ed©¡c©¡y©¡m>>.
+\v 5 R©¡bb Nuha nec©¡ ©¡mr etmi©­dis©¡, o da h©¡r ©­eyi el©¡c©¡ yerin©¡ yetirdi.
+\p
+\v 6 Yer uzund©¡ da©­qyn olanda Nuhun alty yuz ya©­y var idi.
+\v 7 Nuh, onun arvady, o©£ullary v©¡ g©¡linl©¡ri da©­qyndan qurtarmaq ucun birlikd©¡ g©¡miy©¡ mindil©¡r.
+\v 8 Allahyn Nuha ©¡mr etdiyi kimi pak v©¡ murdar heyvanlaryn, qu©­laryn, butun yerd©¡ surun©¡nl©¡rin 
+\v 9 erk©¡k v©¡ di©­isi cut-cut Nuhun yanyna g©¡lib g©¡miy©¡ mindi.
+\p
+\v 10 Yeddi gun sonra yer uzund©¡ da©­qyn oldu.
+\v 11 H©¡min gun -- Nuhun omrunun alty yuzuncu ilind©¡, ikinci ayyn on yeddinci gunu d©¡rinlikd©¡ olan butun gur su qaynaqlary puskurdu v©¡ goyl©¡rin p©¡nc©¡r©¡l©¡ri acyldy.
+\v 12 Yer uzun©¡ qyrx gun-qyrx gec©¡ ya©£y©­ ya©£dy.
+\p
+\v 13 El©¡ h©¡min gun Nuh, onun arvady, o©£ullary Sam, Ham, Yaf©¡s v©¡ uc g©¡lini g©¡miy©¡ mindil©¡r.
+\v 14 Onlarla birg©¡ h©¡r nov col heyvany, h©¡r nov ev heyvany, h©¡r nov yerd©¡ surun©¡n, h©¡r nov goyd©¡ ucan canly v©¡ h©¡r cur qu©­ g©¡miy©¡ girdi:
+\v 15 h©¡yat n©¡f©¡si olan butun canlylardan cut-cut Nuhun yanyna g©¡lib g©¡miy©¡ mindi.
+\v 16 Allahyn Nuha ©¡mr etdiyi kimi butun canlylardan erk©¡k v©¡ di©­i heyvanlar g©¡miy©¡ girdil©¡r. Onlaryn dalynca R©¡bb g©¡minin qapysyny ortdu.
+\p
+\v 17 Yer uzund©¡ qyrx gun da©­qyn oldu v©¡ su coxalyb g©¡mini yerd©¡n yuxary qaldyrdy.
+\v 18 Su cox yuxary qalxyb yer uzunu aldy v©¡ g©¡mi suyun uzund©¡ uzm©¡y©¡ ba©­lady.
+\v 19 Su yer uzunu el©¡ tutdu ki, goyl©¡r altynda olan butun uca da©£lar suya q©¡rq oldu.
+\v 20 Su da©£laryn zirv©¡sind©¡n on be©­ qulac qalxdy v©¡ onlary ortdu.
+\v 21 Yer uzund©¡ h©¡r©¡k©¡t ed©¡n canlylaryn hamysy -- qu©­lar, ev heyvanlary, col heyvanlary, yerd©¡ surun©¡nl©¡r v©¡ butun insanlar m©¡hv oldu.
+\v 22 Quruda ya©­ayan burnunda h©¡yat n©¡f©¡si olan canly varlyqlaryn hamysy oldu.
+\v 23 R©¡bb yer uzund©¡ olan butun canlylary m©¡hv etdi: insanlardan tutmu©­ heyvanlara, surun©¡nl©¡r©¡ v©¡ goyd©¡ki qu©­lara q©¡d©¡r h©¡r ©­ey yer uzund©¡ m©¡hv oldu. Yalnyz Nuh v©¡ onunla birg©¡ g©¡mid©¡ olanlar sa©£ qaldy.
+\v 24 Yuz ©¡lli gun ©¡rzind©¡ su yer uzund©¡ coxaldy.
+\c 8
+\s Da©­qynyn sonu
+\p
+\v 1 Allah Nuhu v©¡ onunla birg©¡ g©¡mid©¡ olan butun col heyvanlaryny v©¡ ev heyvanlaryny yada saldy. Allah yer uzun©¡ kul©¡k gond©¡rdi v©¡ su azalma©£a ba©­lady.
+\v 2 D©¡rinlikd©¡ olan su qaynaqlary v©¡ goyl©¡rin p©¡nc©¡r©¡l©¡ri ba©£landy, ya©£y©­ dayandy.
+\v 3 Su yer uzund©¡n t©¡dric©¡n c©¡kildi, yuz ©¡lli gun kecdikd©¡n sonra su azaldy.
+\v 4 Yeddinci ayyn on yeddinci gunu g©¡mi Ararat da©£larynda dayandy.
+\v 5 Onuncu aya q©¡d©¡r su yava©­-yava©­ c©¡kildi, onuncu ayyn birinci gunu da©£laryn zirv©¡l©¡ri gorundu.
+\p
+\v 6 Qyrx gun sonra Nuh duz©¡ltdiyi g©¡minin p©¡nc©¡r©¡sini acyb,
+\v 7 bir qar©£a buraxdy; qar©£a ucub getdi v©¡ yer uzund©¡ su quruyana q©¡d©¡r h©¡r t©¡r©¡fi dola©­dy.
+\v 8 Nuh bu d©¡f©¡ bir goy©¡rcin buraxdy ki, suyun yer uzund©¡n c©¡kilib-c©¡kilm©¡diyini bilsin.
+\v 9 Amma goy©¡rcin qonmaq ucun rahat bir yer tapmady©£yna gor©¡ onun yanyna -- g©¡miy©¡ qayytdy, cunki h©¡l©¡ butun yer uzund©¡ su var idi. Nuh ©¡lini uzadyb goy©¡rcini tutdu v©¡ g©¡miy©¡ -- oz yanyna apardy.
+\v 10 O daha yeddi gun gozl©¡di v©¡ goy©¡rcini yen©¡ g©¡mid©¡n buraxdy.
+\v 11 Ax©­amustu goy©¡rcin onun yanyna qayytdy. Goy©¡rcinin a©£zynda t©¡z©¡ zeytun yarpa©£y var idi. Nuh suyun yer uzund©¡n c©¡kildiyini bildi.
+\v 12 O daha yeddi gun gozl©¡di v©¡ goy©¡rcini yen©¡ buraxdy, artyq goy©¡rcin onun yanyna qayytmady.
+\p
+\v 13 Nuhun omrunun alty yuz birinci ilind©¡, birinci ayyn birinci gunu yer uzund©¡ su qurudu. Nuh g©¡minin qapa©£yny qaldyrdy v©¡ torpa©£yn uz©¡rind©¡ki suyun qurudu©£unu gordu.
+\v 14 Ykinci ayyn iyirmi yeddinci gunu yer uzund©¡ki su tamamil©¡ qurudu.
+\p
+\v 15 Allah Nuha dedi:
+\v 16 <<S©¡n oz arvadyn, o©£ullaryn v©¡ g©¡linl©¡rinl©¡ birg©¡ g©¡mid©¡n cyx.
+\v 17 S©¡ninl©¡ birg©¡ olan butun canlylary -- qu©­lary, heyvanlary v©¡ yerd©¡ surun©¡nl©¡ri bayyra cyxart. Qoy yer uzun©¡ yayylsynlar v©¡ yer uzund©¡ tor©¡yib coxalsynlar>>.
+\v 18 Nuh oz arvady, o©£ullary v©¡ g©¡linl©¡ri il©¡ birg©¡ g©¡mid©¡n cyxdy.
+\v 19 Butun heyvanlar, surun©¡nl©¡r, qu©­lar v©¡ yerd©¡ surun©¡n butun canlylar d©¡st©¡-d©¡st©¡ g©¡mini t©¡rk etdil©¡r.
+\p
+\v 20 Nuh R©¡bb©¡ bir qurbangah duz©¡ltdi. O h©¡r cur pak heyvandan v©¡ pak qu©­dan goturub orada yandyrma qurbany t©¡qdim etdi.
+\v 21 Bundan R©¡bb©¡ xo©­ ©¡tir qalxdy v©¡ R©¡bb ur©¡yind©¡ dedi: <<Cavanly©£yndan b©¡ri insan ur©¡yinin fikirl©¡rinin h©¡mi©­©¡ pis olmasyna baxmayaraq, insanlara gor©¡ bir daha yer uzunu l©¡'n©¡tl©¡m©¡y©¡c©¡y©¡m. Yndi el©¡diyim kimi butun canlylary bir daha m©¡hv etm©¡y©¡c©¡y©¡m.
+\p
+\v 22 Dunya durduqca
+\q ¨¡kin-bicin, isti-soyuq,
+\q Yay-qy©­ v©¡ gec©¡-gunduz
+\q Sona yetm©¡y©¡c©¡k>>.
+\c 9
+\s Allahyn Nuha v©¡'di
+\p
+\v 1 Allah Nuha v©¡ onun o©£ullaryna xeyir-dua verib dedi: <<Tor©¡yib coxalyn v©¡ yer uzunu buruyun.
+\v 2 Qurudaky butun heyvanlar, goyd©¡ki butun qu©­lar, yerd©¡ surun©¡n butun canlylar v©¡ d©¡nizd©¡ olan butun balyqlar sizd©¡n qorxub d©¡h©­©¡t©¡ g©¡l©¡c©¡k. Onlar sizin ixtiyarynyza verilib.
+\v 3 Butun canlylar da siz©¡ qida olsun, onlaryn hamysyny butun goy otlar kimi siz©¡ verir©¡m.
+\v 4 Ancaq ©¡ti onun cany olan qanla birg©¡ yem©¡yin.
+\v 5 M©¡n sizin d©¡ qanynyzyn qisasyny h©¡r canlydan alaca©£am. H©¡r heyvandan qanynyzy alaca©£am, h©¡r insanyn qanyny da onun qarda©­yndan -- ba©­qa insandan alaca©£am.
+\p
+\v 6 Kim insan qany toks©¡,
+\q Onun da qany
+\q Ynsan ©¡li il©¡ tokul©¡c©¡k.
+\q Cunki Allah insany
+\q Oz sur©¡tin©¡ gor©¡ yaradyb.
+\q
+\v 7 Siz tor©¡yib coxalyn,
+\q Yer uzun©¡ yayylyn,
+\q Orada coxalyn>>.
+\p
+\v 8 Allah Nuha v©¡ yanynda olan o©£ullaryna dedi:
+\v 9 <<M©¡n sizinl©¡, sizd©¡n sonraky n©¡slinizl©¡ Oz ©¡hdimi ba©£layyram,
+\v 10 g©¡mid©¡n cyxan yer uzund©¡ki butun canly m©¡xluqlarla -- qu©­lar, ev heyvanlary v©¡ butun col heyvanlary il©¡ ©¡hdimi ba©£layyram.
+\v 11 Sizinl©¡ Oz ©¡hdimi qoyuram ki, butun canlylar bir daha da©­qynla m©¡hv olmayacaq v©¡ hec vaxt yer uzunu viran ed©¡n da©­qyn ba©­ verm©¡y©¡c©¡k>>.
+\v 12 Allah yen©¡ dedi: <<M©¡nim sizinl©¡ v©¡ sizinl©¡ olan butun canlylarla ©¡b©¡di olaraq ba©£lady©£ym ©¡hdin ©¡lam©¡ti budur:
+\v 13 buludda Oz goy qur©­a©£ymy qoyuram ki, M©¡niml©¡ yer uzu arasynda olan ©¡hdin ©¡lam©¡ti olsun.
+\v 14 M©¡n yer uzun©¡ bulud g©¡tirdiyim zaman buludda goy qur©­a©£y gorun©¡c©¡k.
+\v 15 Onda M©¡n sizinl©¡ v©¡ butun canly m©¡xluqlarla ba©£lady©£ym ©¡hdi yada salaca©£am. Sular bir daha da©­qyna cevrilib butun canlylary m©¡hv etm©¡y©¡c©¡k.
+\v 16 Buludda goy qur©­a©£y olacaq. M©¡n Allah onu gorub yer uzund©¡ ya©­ayan butun canly m©¡xluqlarla ba©£lady©£ym ©¡b©¡di ©¡hdi yada salaca©£am>>.
+\v 17 Allah yen©¡ Nuha dedi: <<M©¡nim yer uzund©¡ ya©­ayan butun canlylarla ba©£lady©£ym ©¡hdin ©¡lam©¡ti budur>>.
+\s Nuhun o©£ullary
+\p
+\v 18 G©¡mid©¡n cyxan Nuhun o©£ullary bunlardyr: Sam, Ham v©¡ Yaf©¡s. Hamdan K©¡n'an tor©¡di.
+\v 19 Nuhun uc o©£lu bunlardyr v©¡ yer uzund©¡ki butun insanlar onlardan tor©¡di.
+\p
+\v 20 Nuh torpa©£y bec©¡rm©¡y©¡ ba©­lady v©¡ bir uzum ba©£y saldy.
+\v 21 O, ©­©¡rab icib s©¡rxo©­ oldu v©¡ oz cadyrynda cylpaq uzandy.
+\v 22 K©¡n'anyn atasy Ham atasynyn cylpaq oldu©£unu gordu v©¡ bunu bayyrda iki qarda©­yna soyl©¡di.
+\v 23 Sam v©¡ Yaf©¡s bir paltar goturub oz ciyinl©¡rin©¡ saldylar v©¡ daldaly ic©¡ri girib, atalarynyn cylpaq b©¡d©¡nini ortdul©¡r. Onlar uzl©¡rini ©¡ks t©¡r©¡f©¡ cevirmi©­dil©¡r ki, atalarynyn cylpaqly©£yny gorm©¡sinl©¡r.
+\v 24 Nuh oz s©¡rxo©­lu©£undan ayyldy v©¡ kicik o©£lunun ©¡m©¡lini bilib dedi:
+\q
+\v 25 <<K©¡n'ana l©¡'n©¡t olsun,
+\q Oz qarda©­larynyn qullaryna qul olsun>>.
+\p
+\v 26 Yen©¡ dedi:
+\q <<Samyn Allahy R©¡bb©¡ alqy©­ olsun,
+\q K©¡n'an ona qul olsun.
+\q
+\v 27 Allah Yaf©¡s©¡ geni©­lik versin,
+\q Samyn cadyrlarynda ya©­asyn.
+\q K©¡n'an ona qul olsun>>.
+\s Nuhun olumu
+\p
+\v 28 Nuh da©­qyndan sonra uc yuz ©¡lli il ya©­ady.
+\v 29 O, doqquz yuz ©¡lli il omur surub oldu.
+\c 10
+\s Nuhun n©¡sli 
+\r (1 Sal. 1:5-23)
+\p
+\v 1 Nuhun o©£ullary Sam, Ham v©¡ Yaf©¡sin n©¡sil tarixc©¡si bel©¡dir. Da©­qyndan sonra onlaryn o©£ullary oldu.
+\p
+\v 2 Yaf©¡sin o©£ullary: Qomer, Maqoq, Maday, Yavan, Tuval, Me©­ek v©¡ Tiras.
+\v 3 Qomerin o©£ullary: A©­kenaz, Rifat v©¡ Toqarma.
+\v 4 Yavanyn o©£ullary: Eli©­a, Tar©­i©­, Kittim v©¡ Dodanim.
+\v 5 Onlaryn n©¡sill©¡ri adalara, oz torpaqlaryna yayyldy. Oz mill©¡tl©¡rinin arasynda dill©¡r©¡ v©¡ q©¡bil©¡l©¡r©¡ ayryldy.
+\p
+\v 6 Hamyn o©£ullary: Ku©­, Misrayim, Put v©¡ K©¡n'an.
+\v 7 Ku©­un o©£ullary: Seva, Xavila, Savta, Raama v©¡ Savteka. Raamanyn o©£ullary: S©¡ba v©¡ Dedan.
+\v 8 Ku©­un N©¡mrud adly bir o©£lu da oldu. O, yer uzund©¡ ilk qudr©¡tli adam oldu.
+\v 9 N©¡mrud R©¡bbin onund©¡ mahir bir ovcu idi, buna gor©¡ d©¡ xalqyn arasynda <<R©¡bbin onund©¡ N©¡mrud kimi mahir ovcu>> sozu deyilir.
+\v 10 ¨¡vv©¡lc©¡ onun pad©­ahly©£yna ¨­inar olk©¡sind©¡ olan Babil, Erek, Akkad v©¡ Kalne daxil idi.
+\v 11 O bu torpaqdan A©­©­ur torpa©£yna kocub, Ninevany, Rehovot-Yri, Kelahy,
+\v 12 Nineva il©¡ boyuk ©­©¡h©¡r olan Kelahyn arasyndaky Reseni tikdi.
+\p
+\v 13 Misrayimin n©¡sill©¡ri bunlardyr: Ludlular, Anamlylar, Lehavlylar, Naftuhlular,
+\v 14 Patruslular, Fili©­tlil©¡rin ©¡cdady olan Kasluhlular, h©¡mcinin Kaftorlular.
+\p
+\v 15 K©¡n'anyn n©¡sill©¡ri bunlardyr: ilk o©£lu Sidon, Xet,
+\v 16 h©¡mcinin Yevuslular, Emorlular, Qirqa©­lylar,
+\v 17 Xivlil©¡r, Arqlylar, Sinlil©¡r,
+\v 18 Ervadlylar, Semarlylar v©¡ Xamatlylar. Sonralar K©¡n'an q©¡bil©¡l©¡ri ©¡traf yerl©¡r©¡ yayyldy.
+\v 19 K©¡n'anlylaryn ©¡razisi Sidondan Gerara t©¡r©¡f Q©¡zz©¡y©¡ q©¡d©¡r, Sodoma, Homorraya, Admaya, Sevoyim©¡ t©¡r©¡f Le©­aya q©¡d©¡r uzanyrdy.
+\v 20 Bunlar oz olk©¡l©¡rind©¡ v©¡ mill©¡tl©¡rinin arasynda q©¡bil©¡l©¡rin©¡ v©¡ dill©¡rin©¡ gor©¡ ayrylan Ham o©£ullary idi.
+\p
+\v 21 Everin butun o©£ullarynyn ©¡cdady v©¡ Yaf©¡sin boyuk qarda©­y olan Samyn|fn da o©£ullary oldu.
+\f 10:21 <<...Yaf©¡sin boyuk qarda©­y olan Samyn...>> yaxud <<...boyuk olan Yaf©¡sin qarda©­y Samyn...>>.
+\v 22 Samyn o©£ullary: Elam, A©­©­ur, Arpak©­ad, Lud v©¡ Aram.
+\v 23 Aramyn o©£ullary: Us, Xul, Geter v©¡ Ma©­.
+\v 24 Arpak©­addan ¨­elah tor©¡di, ¨­elahdan Ever tor©¡di.
+\v 25 Everin iki o©£lu oldu: birinin ady Peleq|fn idi, cunki onun dovrund©¡ yer uzu bolundu. Qarda©­ynyn ady Yoqtan idi.
+\f 10:25 Peleq -- ibrani dilind©¡ <<bolunm©¡>>.
+\v 26 Yoqtandan Almodad, ¨­elef, Xasarmavet, Yerah,
+\v 27 Hadoram, Uzal, Diqla,
+\v 28 Oval, Avimael, S©¡ba,
+\v 29 Ofir, Xavila v©¡ Yovav tor©¡di; bunlaryn hamysy Yoqtanyn o©£ullary idi.
+\v 30 Onlar ©­©¡rqd©¡ -- Me©­adan Sefara t©¡r©¡f yerl©¡©­©¡n da©£lyq bolg©¡d©¡ m©¡sk©¡n salmy©­dy.
+\v 31 Bunlar oz olk©¡l©¡rind©¡ v©¡ mill©¡tl©¡ri arasynda q©¡bil©¡l©¡rin©¡ v©¡ dill©¡rin©¡ gor©¡ ayrylan Sam o©£ullary idi.
+\p
+\v 32 Oz mill©¡tl©¡ri arasynda n©¡sill©¡rin©¡ gor©¡ Nuh o©£ullarynyn q©¡bil©¡l©¡ri bunlardyr. Da©­qyndan sonra onlaryn n©¡sill©¡rind©¡n yer uzun©¡ mill©¡tl©¡r yayyldy.
+\c 11
+\s Babil qull©¡si
+\p
+\v 1 Butun dunyada bir dil v©¡ bir dany©­yq var idi.
+\v 2 Ynsanlar ©­©¡rqd©¡n kocub g©¡ldikl©¡ri zaman ¨­inar torpa©£ynda bir duz©¡nliy©¡ rast g©¡ldil©¡r v©¡ orada m©¡sk©¡n saldylar.
+\v 3 Sonra bir-birl©¡rin©¡ dedil©¡r: <<G©¡lin k©¡rpic duz©¡ld©¡k v©¡ onu yax©­y bi©­ir©¡k>>. Onlar da©­ ©¡v©¡zin©¡ k©¡rpic v©¡ palcyq ©¡v©¡zin©¡ qatran goturdul©¡r.
+\v 4 Yen©¡ dedil©¡r: <<G©¡lin ozumuz©¡ bir ©­©¡h©¡r v©¡ ba©­y goyl©¡r©¡ catan bir qull©¡ tikib ad cyxaraq, daha butun yer uzun©¡ yayylmayaq>>.
+\p
+\v 5 R©¡bb b©¡©­©¡r ovladlarynyn tikdiyi ©­©¡h©¡ri v©¡ qull©¡ni gorm©¡k ucun a©­a©£y endi.
+\v 6 R©¡bb dedi: <<Budur, onlaryn hamysy bir xalqdyr v©¡ bir dill©¡ri var. Buna gor©¡ d©¡ bu i©­i gorm©¡y©¡ ba©­lamy©­lar v©¡ indi etm©¡k ist©¡dikl©¡ri i©­©¡ hec k©¡s mane olmayacaq.
+\v 7 G©¡lin a©­a©£y enib, orada onlaryn dilini qary©­dyraq ki, bir-birl©¡rinin dilini ba©­a du©­m©¡sinl©¡r>>.
+\v 8 R©¡bb onlary oradan butun yer uzun©¡ yaydy. Onlar ©­©¡h©¡ri tikm©¡yi dayandyrdy.
+\v 9 Buna gor©¡ d©¡ o yerin adyna Babil|fn dedil©¡r, cunki orada R©¡bb butun dunyadaky adamlaryn dilini qary©­dyrdy v©¡ onlary butun yer uzun©¡ yaydy.
+\f 11:9 Babil -- bu soz ibrani dilind©¡ olan <<balal>> -- <<qary©­dyrmaq>> sozun©¡ b©¡nz©¡yir.
+\s Samdan Ybrama q©¡d©¡r olan n©¡sill©¡r
+\r (1 Sal. 1:24-27)
+\p
+\v 10 Samyn n©¡sil tarixc©¡si bel©¡dir: da©­qyndan iki il sonra Sam yuz ya©­ynda olanda o©£lu Arpak©­ad do©£uldu.
+\v 11 Arpak©­ad do©£ulandan sonra Sam be©­ yuz il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\p
+\v 12 Arpak©­ad otuz be©­ ya©­ynda olanda o©£lu ¨­elah do©£uldu.
+\v 13 ¨­elah do©£ulandan sonra Arpak©­ad dord yuz uc il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\p
+\v 14 ¨­elah otuz ya©­ynda olanda o©£lu Ever do©£uldu.
+\v 15 Ever do©£ulandan sonra ¨­elah dord yuz uc il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\p
+\v 16 Ever otuz dord ya©­ynda olanda o©£lu Peleq do©£uldu.
+\v 17 Peleq do©£ulandan sonra Ever dord yuz otuz il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\p
+\v 18 Peleq otuz ya©­ynda olanda o©£lu Reu do©£uldu.
+\v 19 Reu do©£ulandan sonra Peleq iki yuz doqquz il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\p
+\v 20 Reu otuz iki ya©­ynda olanda o©£lu Seruq do©£uldu.
+\v 21 Seruq do©£ulandan sonra Reu iki yuz yeddi il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\p
+\v 22 Seruq otuz ya©­ynda olanda o©£lu Naxor do©£uldu.
+\v 23 Naxor do©£ulandan sonra Seruq iki yuz il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\p
+\v 24 Naxor iyirmi doqquz ya©­ynda olanda o©£lu Terah do©£uldu.
+\v 25 Terah do©£ulandan sonra Naxor yuz on doqquz il ya©­ady. Onun coxlu o©£lu v©¡ qyzy oldu.
+\v 26 Terah yetmi©­ ya©­ynda olanda o©£ullary Ybram, Naxor v©¡ Haran do©£uldu.
+\p
+\v 27 Terahyn n©¡sil tarixc©¡si bel©¡dir: Terahdan Ybram, Naxor v©¡ Haran tor©¡di. Harandan Lut tor©¡di.
+\v 28 Haran atasy Terahyn sa©£ly©£ynda do©£uldu©£u olk©¡d©¡ -- Xaldeylil©¡rin Ur ©­©¡h©¡rind©¡ oldu.
+\v 29 Ybram v©¡ Naxor ozl©¡rin©¡ arvad aldylar. Ybramyn arvadynyn ady Saray, Naxorun arvadynyn ady is©¡ Milka idi. Milka v©¡ Yska Haranyn qyzlary idi.
+\v 30 Saray sonsuz idi, onun u©­a©£y olmurdu.
+\p
+\v 31 Terah o©£lu Ybramy, Haranyn o©£lu olan n©¡v©¡si Lutu, o©£lu Ybramyn arvady olan g©¡lini Sarayy ozu il©¡ goturdu v©¡ K©¡n'an torpa©£yna getm©¡k ucun Xaldeylil©¡rin Ur ©­©¡h©¡rind©¡n cyxdy. Onlar Xarana g©¡lib, orada m©¡sk©¡n saldylar.
+\p
+\v 32 Terah iki yuz be©­ il omur surub Xaranda oldu.
+\c 12
+\s Allahyn Ybrama ca©£yry©­y
+\p
+\v 1 R©¡bb Ybrama dedi: <<Oz torpa©£yndan, qohumlarynyn arasyndan, ata evind©¡n cyx, s©¡n©¡ gost©¡r©¡c©¡yim torpa©£a get.
+\v 2 S©¡nd©¡n boyuk bir mill©¡t tor©¡d©¡c©¡y©¡m, s©¡n©¡ xeyir-dua ver©¡c©¡y©¡m, adyny ucaldaca©£am v©¡ b©¡r©¡k©¡t qayna©£y olacaqsan.
+\v 3 S©¡n©¡ xeyir-dua ver©¡nl©¡r©¡ xeyir-dua ver©¡c©¡y©¡m, s©¡n©¡ l©¡'n©¡t ed©¡nl©¡ri l©¡'n©¡tl©¡y©¡c©¡y©¡m. Yer uzunun butun tayfalary s©¡nin vasit©¡nl©¡ xeyir-dua alacaq>>.
+\p
+\v 4 Ybram R©¡bbin ona soyl©¡diyi kimi oradan cyxdy. Lut da onunla birg©¡ getdi. Xarandan cyxdy©£y vaxt Ybram yetmi©­ be©­ ya©­ynda idi.
+\v 5 Ybram arvady Sarayy, qarda©­y o©£lu Lutu, Xaranda ©¡ld©¡ etdikl©¡ri butun ©¡mlaky v©¡ ozunun butun nok©¡rl©¡rini goturub K©¡n'an torpa©£yna t©¡r©¡f yola du©­du. Onlar K©¡n'an torpa©£yna g©¡ldil©¡r.
+\v 6 Ybram oradan kecib, ¨­ekem deyil©¡n yerd©¡ki More palydynyn yanyna catdy. O vaxt bu torpaqda K©¡n'anlylar ya©­ayyrdy.
+\v 7 R©¡bb Ybrama gorunub dedi: <<Bu torpa©£y s©¡nin n©¡slin©¡ ver©¡c©¡y©¡m>>. Ybram ona gorun©¡n R©¡bb©¡ orada bir qurbangah duz©¡ltdi.
+\v 8 Buradan Bet-Elin ©­©¡rqind©¡ yerl©¡©­©¡n da©£lyq yer©¡ t©¡r©¡f yola du©­du v©¡ burada cadyr qurdu. Cadyrdan q©¡rbd©¡ Bet-El, ©­©¡rqd©¡ is©¡ Ay ©­©¡h©¡ri idi. Ybram orada da R©¡bb©¡ bir qurbangah qurdu v©¡ R©¡bb©¡ sitayi©­ etdi.
+\v 9 Ybram t©¡dric©¡n c©¡nuba do©£ru h©¡r©¡k©¡t edirdi.
+\s Ybram Misird©¡
+\p
+\v 10 Bu torpaqda aclyq ba©­landy. Ybram muv©¡qq©¡ti qalmaq ucun Misir©¡ getdi, cunki olk©¡d©¡ boyuk aclyq hokm sururdu.
+\v 11 O, Misir©¡ yaxynla©­anda arvady Saraya dedi: <<Bax m©¡n bilir©¡m ki, s©¡n goz©¡l qadynsan.
+\v 12 Misirlil©¡r s©¡ni gorub dey©¡c©¡kl©¡r: <Bu onun arvadydyr>. Onda m©¡ni oldur©¡c©¡kl©¡r, s©¡ni is©¡ sa©£ buraxacaqlar.
+\v 13 B©¡lk©¡ s©¡n dey©¡s©¡n ki, m©¡nim bacymsan, onda s©¡nin xatirin©¡ m©¡niml©¡ yax©­y r©¡ftar ed©¡rl©¡r v©¡ m©¡n d©¡ sa©£ qalaram>>.
+\p
+\v 14 Ybram Misir©¡ g©¡lib catanda Misirlil©¡r onun arvadynyn cox goz©¡l oldu©£unu gordul©¡r.
+\v 15 Fir'onun ©¡'yanlary da qadyny gordul©¡r v©¡ onu fir'ona t©¡'rifl©¡dil©¡r. Qadyn fir'onun sarayyna aparyldy.
+\v 16 Onun xatirin©¡ fir'on Ybramla da yax©­y r©¡ftar etdi: Ybram qoyun-keci, mal-qara, erk©¡k v©¡ di©­i e©­©­©¡kl©¡r, qullar, qarava©­lar v©¡ d©¡v©¡l©¡r sahibi oldu.
+\p
+\v 17 Ancaq R©¡bb Ybramyn arvady Saraydan otru fir'onun v©¡ onun ev adamlarynyn ba©­yna boyuk f©¡lak©¡tl©¡r g©¡tirdi.
+\v 18 Fir'on Ybramy ca©£yryb dedi: <<Bu n©¡ i©­dir, m©¡nim ba©­yma g©¡tirdin? Bu qadynyn s©¡nin arvadyn oldu©£unu niy©¡ m©¡n©¡ bildirm©¡din?
+\v 19 N©¡ ucun <bu m©¡nim bacymdyr> dedin ki, m©¡n d©¡ onu ozum©¡ arvad olmaq ucun aldym? Yndi is©¡ arvadyny da gotur get>>.
+\v 20 Fir'on adamlara onlar bar©¡d©¡ gost©¡ri©­ verdi v©¡ Ybramla arvadyny sahib oldu©£u butun ©­eyl©¡rl©¡ birg©¡ yola saldylar.
+\c 13
+\s Lutun Ybramdan ayrylmasy
+\p
+\v 1 Ybram arvady v©¡ sahib oldu©£u butun ©­eyl©¡rl©¡ birg©¡ Misird©¡n cyxyb, Negev torpa©£yna getdi. Lut da onunla idi.
+\v 2 Ybram cox varlandy: onun coxlu surusu v©¡ qyzyl-gumu©­u oldu.
+\v 3 Negevd©¡n cyxyb bir yerd©¡n o biri yer©¡ kec©¡r©¡k Bet-El©¡ q©¡d©¡r -- Bet-Ell©¡ Ay ©­©¡h©¡ri arasynda ©¡vv©¡ll©¡r cadyr qurdu©£u yer©¡ getdi.
+\v 4 Ybram o vaxt duz©¡ltdiyi qurbangahyn yanyna catdy v©¡ orada R©¡bb©¡ sitayi©­ etdi.
+\p
+\v 5 Ybramla birlikd©¡ olan Lutun da qoyun-kecisi, mal-qarasy v©¡ cadyrlary var idi.
+\v 6 Birlikd©¡ ya©­amaq ucun yer onlara darlyq edirdi, cunki onlaryn maly cox idi v©¡ birg©¡ qala bilm©¡zdil©¡r.
+\v 7 Ybramyn surul©¡rinin cobanlary il©¡ Lutun surul©¡rinin cobanlary arasynda mubahis©¡ du©­du. O vaxt bu torpaqda K©¡n'anlylar v©¡ Perizlil©¡r ya©­ayyrdy.
+\v 8 Ybram Luta dedi: <<Qoy m©¡niml©¡ s©¡nin v©¡ cobanlarymla cobanlaryn arasynda mubahis©¡ olmasyn, cunki biz qohumuq.
+\v 9 Butun torpaqlar gozunun onund©¡ deyilmi? G©¡l ayrylaq. ¨¡g©¡r s©¡n sola gets©¡n, m©¡n sa©£a ged©¡c©¡y©¡m, s©¡n sa©£a gets©¡n, m©¡n sola ged©¡c©¡y©¡m>>.
+\v 10 Lut ba©­yny qaldyryb Yordan cayynyn k©¡naryndaky duz©¡nliyi gordu. O vaxt bu yer Misir torpa©£y kimi butunlukl©¡ Soara q©¡d©¡r suvarylyrdy v©¡ R©¡bbin ba©£y kimi idi. R©¡bb h©¡l©¡ Sodom v©¡ Homorrany m©¡hv etm©¡mi©­di.
+\v 11 Lut ozun©¡ Yordan cayynyn k©¡naryndaky duz©¡nliyi secdi. O, ©­©¡rq©¡ t©¡r©¡f h©¡r©¡k©¡t etdi. Bel©¡c©¡ onlar bir-birind©¡n ayryldy.
+\v 12 Ybram K©¡n'an torpa©£ynda qaldy, Lut is©¡ duz©¡nlikd©¡ki ©­©¡h©¡rl©¡rd©¡ ya©­ama©£a ba©­lady v©¡ Sodoma q©¡d©¡r oz cadyrlaryny qurdu.
+\v 13 Sodomun ©¡halisi cox poz©£un idi v©¡ R©¡bb©¡ qar©­y coxlu gunah edirdi.
+\p
+\v 14 Lut Ybramdan ayryldyqdan sonra R©¡bb Ybrama dedi: <<Ba©­yny qaldyryb dayandy©£yn yerd©¡n ©­imala, c©¡nuba, ©­©¡rq©¡ v©¡ q©¡rb©¡ t©¡r©¡f bax.
+\v 15 Gorduyun butun torpaqlary ©¡b©¡di olaraq s©¡n©¡ v©¡ n©¡slin©¡ ver©¡c©¡y©¡m.
+\v 16 N©¡slini yerin tozu q©¡d©¡r coxaldaca©£am. ¨¡g©¡r bir n©¡f©¡r yerin tozunu saya bil©¡rs©¡, s©¡nin n©¡slini d©¡ saya bil©¡r.
+\v 17 Qalx bu torpa©£y uzununa v©¡ enin©¡ dola©­, cunki M©¡n onu s©¡n©¡ verir©¡m>>.
+\v 18 Ybram cadyryny goturdu v©¡ g©¡lib Xevronda olan Mamre palydynyn yanynda m©¡sk©¡n saldy. O burada R©¡bb©¡ bir qurbangah duz©¡ltdi.
+\c 14
+\s Ybramyn Lutu xilas etm©¡si
+\p
+\v 1 Bu zaman ¨­inar pad©­ahy Amrafel, Ellasar pad©­ahy Aryok, Elam pad©­ahy Kedorlaomer v©¡ Qoyim pad©­ahy Tidal
+\v 2 Sodom pad©­ahy Beraya, Homorra pad©­ahy Bir©­aya, Adma pad©­ahy ¨­inava, Sevoyim pad©­ahy ¨­emever©¡, Soar pad©­ahy Belaya qar©­y muharib©¡y©¡ ba©­lady.
+\v 3 Bu son be©­ pad©­ah indi Duz d©¡nizi adlanan Siddim vadisind©¡ oz qo©­unlaryny birl©¡©­dirdi.
+\v 4 Onlar on iki il Kedorlaomerin ©¡sar©¡ti altynda qalmy©­, on ucuncu il is©¡ usyan etmi©­dil©¡r.
+\v 5 On dorduncu il Kedorlaomer v©¡ onunla birg©¡ olan pad©­ahlar g©¡lib A©­terot-Qarnayimd©¡ Refalylary, Hamda Zuzlulary, ¨­ave-Qiryatayimd©¡ Emlil©¡ri,
+\v 6 col k©¡naryndaky El-Parana q©¡d©¡r uzanan Seir da©£larynda Xorlulary qyrdylar.
+\v 7 Sonra geri qayydyb En-Mi©­pata, y©¡'ni Qade©­©¡ getdil©¡r. Butun Amaleq torpa©£ynyn ©¡halisini v©¡ Xaseson-Tamarda ya©­ayan Emorlulary qyrdylar.
+\v 8 Sodom pad©­ahy, Homorra pad©­ahy, Adma pad©­ahy, Sevoyim pad©­ahy, Soar pad©­ahy Bela Siddim vadisin©¡ g©¡lib,
+\v 9 Elam pad©­ahy Kedorlaomerl©¡, Qoyim pad©­ahy Tidalla, ¨­inar pad©­ahy Amrafell©¡, Ellasar pad©­ahy Aryokla doyu©­©¡ girdil©¡r: dord pad©­ah be©­ pad©­aha qar©­y idi.
+\v 10 Siddim vadisind©¡ qatranla dolu coxlu cuxur var idi. Sodom v©¡ Homorra pad©­ahlary doyu©­d©¡n qacanda oraya yyxyldylar, sa©£ qalanlar is©¡ da©£lara qacdylar.
+\v 11 Qalibl©¡r Sodom v©¡ Homorranyn butun ©¡mlakyny v©¡ azuq©¡sini goturub getdil©¡r.
+\v 12 Ybramyn qarda©­y o©£lu Lutu v©¡ onun ©¡mlakyny ozl©¡ri il©¡ apardylar, cunki o da Sodomda ya©­ayyrdy.
+\v 13 Doyu©­d©¡n sa©£ qurtaran bir n©¡f©¡r g©¡lib Ybrani Ybrama bunu x©¡b©¡r verdi. O, E©­kolun v©¡ Anerin qarda©­y Emorlu Mamrenin palydynyn yanynda ya©­ayyrdy. Onlar Ybramyn mutt©¡fiql©¡ri idi.
+\v 14 Ybram qohumu Lutun ©¡sir alyndy©£yny e©­id©¡nd©¡ evind©¡ do©£ulmu©­, doyu©­ t©¡'limi kecmi©­ uc yuz on s©¡kkiz nok©¡rini goturub du©­m©¡nl©¡ri Dana q©¡d©¡r t©¡'qib etdi.
+\v 15 Ozu v©¡ nok©¡rl©¡ri gec©¡ vaxty d©¡st©¡l©¡r©¡ bolunub, onlary qyrdylar v©¡ sa©£ qalanlary D©¡m©¡©­qin ©­imal t©¡r©¡find©¡ olan Xovaya q©¡d©¡r t©¡'qib etdil©¡r.
+\v 16 Ybram qar©¡t olunmu©­ butun ©¡mlaky, qarda©­y o©£lu Lutu v©¡ onun ©¡mlakyny, h©¡mcinin qadynlary v©¡ camaaty geri qaytardy.
+\s Melkisedeqin Ybrama xeyir-dua verm©¡si
+\p
+\v 17 Ybram Kedorlaomer v©¡ onunla olan pad©­ahlary m©¡©£lub edib qayydanda Sodom pad©­ahy <<Pad©­ah vadisi>> adlanan ¨­ave vadisind©¡ onun pi©­vazyna cyxdy.
+\p
+\v 18 Onda Salem pad©­ahy Melkisedeq cor©¡k v©¡ ©­©¡rab g©¡tirdi. O, Allah-Taalanyn kahini idi.
+\v 19 Melkisedeq Ybrama xeyir-dua verib dedi:
+\p <<Goy v©¡ yerin sahibi Allah-Taala
+\q Ybrama xeyir-dua versin.
+\q
+\v 20 Du©­m©¡nl©¡rini s©¡n©¡ t©¡slim ed©¡n
+\q Allah-Taalaya alqy©­ olsun>>.
+\p Ybram butun q©¡nim©¡tin onda birini Melkisedeq©¡ verdi.
+\p
+\v 21 Sodom pad©­ahy Ybrama dedi: <<Adamlarymy m©¡n©¡ ver, ©¡mlak is©¡ s©¡n©¡ qalsyn>>.
+\v 22 Ancaq Ybram Sodom pad©­ahyna dedi: <<¨¡ll©¡rimi goy v©¡ yerin sahibi Allah-Taala R©¡bbin d©¡rgahyna qaldyryram ki,
+\v 23 s©¡nin n©¡ bir ipini, n©¡ d©¡ bir caryq ba©£yny goturur©¡m, ta dem©¡y©¡s©¡n ki, m©¡n Ybramy varlandyrdym.
+\v 24 Nok©¡rl©¡rin yedikl©¡rind©¡n ba©­qa, h©¡r ©­ey s©¡nin olsun. Ust©¡lik m©¡niml©¡ ged©¡n adamlar -- Aner, E©­kol v©¡ Mamre oz paylaryny gotursun>>.
+\c 15
+\s Allahyn Ybramla ©¡hdi
+\p
+\v 1 Bir mudd©¡t sonra Ybrama goruntud©¡ R©¡bbin bu sozu nazil oldu: <<Ey Ybram, qorxma. S©¡nin qalxanyn M©¡n©¡m. Mukafatyn cox boyuk olacaq>>.
+\v 2 Ybram dedi: <<Ey Xudav©¡nd R©¡bb, m©¡n©¡ n©¡ ver©¡c©¡ks©¡n? M©¡nim ovladym yoxdur, evimin sahibi bu D©¡m©¡©­qli Eliezer olacaq>>.
+\v 3 Ybram sozun©¡ davam etdi: <<S©¡n m©¡n©¡ ovlad verm©¡diyin ucun evimin nok©¡ri m©¡nim varisim olacaq>>.
+\v 4 Ona R©¡bbin bu sozu nazil oldu: <<O s©¡nin varisin olmayacaq, oz belind©¡n g©¡l©¡n ovladyn s©¡nin varisin olacaq>>.
+\v 5 R©¡bb onu bayyra cyxaryb dedi: <<Goy©¡ bax, oradaky ulduzlary saya bil©¡rs©¡ns©¡, say>>. Yen©¡ dedi: <<N©¡slin o q©¡d©¡r olacaq>>.
+\v 6 Ybram R©¡bb©¡ iman etdi v©¡ R©¡bb bunu ona salehlik saydy.
+\p
+\v 7 R©¡bb Ybrama dedi: <<Bu torpa©£y s©¡n©¡ irs olaraq verm©¡k ucun s©¡ni Xaldeylil©¡rin Ur ©­©¡h©¡rind©¡n cyxaran M©¡n R©¡bb©¡m>>.
+\v 8 Ybram soru©­du: <<Ya Xudav©¡nd R©¡bb, onu irs olaraq alaca©£ymy nec©¡ bilim?>>
+\v 9 R©¡bb ona dedi: <<M©¡nim ucun bir ucya©­ly duy©¡, bir ucya©­ly keci, bir ucya©­ly qoc, h©¡mcinin bir qumru v©¡ bir goy©¡rcin balasy g©¡tir>>.
+\v 10 Ybram bunlaryn hamysyny goturub k©¡sdi v©¡ iki hiss©¡y©¡ ayyrdy, h©¡r hiss©¡ni o birinin qar©­ysyna qoydu, ancaq qu©­lary k©¡sm©¡di.
+\v 11 Yyrtycy qu©­lar c©¡md©¡kl©¡rin uz©¡rin©¡ ucub g©¡ldil©¡r, ancaq Ybram onlary qovdu.
+\p
+\v 12 Gun©¡©­ batan vaxt Ybrama d©¡rin yuxu g©¡ldi. Bird©¡n onun uz©¡rin©¡ d©¡h©­©¡t v©¡ qaty qaranlyq cokdu.
+\v 13 R©¡bb Ybrama dedi: <<Y©¡qin bil ki, n©¡slin yad olk©¡d©¡ q©¡rib olacaq, orada olan mill©¡t©¡ qulluq ed©¡c©¡k v©¡ onlara dord yuz il zulm edil©¡c©¡k.
+\v 14 Ancaq onlaryn qulluq ed©¡c©¡kl©¡ri xalqy c©¡zalandyraca©£am. Bundan sonra onlar boyuk ©¡mlakla oradan cyxacaqlar.
+\v 15 S©¡n is©¡ atalarynyn yanyna ged©¡c©¡ks©¡n, uzun omur sur©¡nd©¡n sonra ol©¡c©¡ks©¡n.
+\v 16 S©¡nin dorduncu n©¡slin buraya qayydacaq, cunki Emorlularyn gunah kasasy h©¡l©¡ dolmayyb>>.
+\p
+\v 17 Gun©¡©­ batyb qaranlyq du©­©¡nd©¡ tustu cyxan bir t©¡ndir v©¡ alovlanan m©¡©­'©¡l gorun©¡r©¡k parcalanmy©­ heyvanlaryn arasyndan kecdi.
+\v 18 O gun R©¡bb Ybramla ©¡hd ba©£layyb dedi: <<Misir cayyndan boyuk F©¡rat cayyna q©¡d©¡r uzanan bu torpaqlary --
+\v 19 Qenlil©¡rin, Qenizlil©¡rin, Qadmonlularyn,
+\v 20 Xetlil©¡rin, Perizlil©¡rin, Refalylaryn,
+\v 21 Emorlularyn, K©¡n'anlylaryn, Qirqa©­lylaryn v©¡ Yevuslularyn torpa©£yny M©¡n s©¡nin n©¡slin©¡ verir©¡m>>.
+\c 16
+\s H©¡c©¡r v©¡ Ysmail
+\p
+\v 1 Ybramyn arvady Sarayyn u©­a©£y olmurdu. Onun H©¡c©¡r adynda Misirli bir qarava©­y var idi.
+\v 2 Saray Ybrama dedi: <<Bax R©¡bb m©¡nim b©¡tnimi ba©£lady ki, u©­a©£ym olmasyn. Qarava©­ymla yaxynlyq et, qoy o m©¡nim ucun u©­aq do©£sun>>. Ybram Sarayyn sozun©¡ qulaq asdy.
+\v 3 Ybramyn arvady Saray qarava©­y Misirli H©¡c©¡ri goturub ©¡ri Ybrama arvad olmaq ucun verdi; bu ©¡hvalat Ybram K©¡n'an torpa©£ynda on il ya©­adyqdan sonra ba©­ verdi.
+\v 4 Ybram H©¡c©¡rl©¡ yaxynlyq etdi v©¡ H©¡c©¡r hamil©¡ oldu. H©¡c©¡r hamil©¡ oldu©£unu gor©¡nd©¡ xanymyna h©¡qar©¡tl©¡ baxma©£a ba©­lady.
+\v 5 Saray Ybrama dedi: <<M©¡nim t©¡hqir olunma©£yma s©¡n s©¡b©¡b oldun. M©¡n qarava©­ymy s©¡nin qoynuna verdim, o da hamil©¡ oldu©£unu gor©¡nd©¡ m©¡n©¡ h©¡qar©¡tl©¡ baxma©£a ba©­lady. Qoy s©¡ninl©¡ m©¡nim aramda R©¡bb hokm etsin>>.
+\v 6 Ybram Saraya dedi: <<Qarava©­yny s©¡nin ixtiyaryna verir©¡m, ona n©¡ ist©¡yirs©¡n, el©¡>>. Saray qarava©­y il©¡ s©¡rt r©¡ftar etm©¡y©¡ ba©­lady v©¡ qarava©­y onun yanyndan qacdy.
+\p
+\v 7 R©¡bbin m©¡l©¡yi ¨­ur yolundaky cold©¡ olan bula©£yn yanynda onu tapdy.
+\v 8 M©¡l©¡k ondan soru©­du: <<Ey Sarayyn qarava©­y H©¡c©¡r, haradan g©¡lib, haraya gedirs©¡n?>> H©¡c©¡r dedi: <<M©¡n xanymym Sarayyn yanyndan qacyram>>.
+\v 9 R©¡bbin m©¡l©¡yi ona dedi: <<Xanymynyn yanyna qayyt v©¡ ona tabe ol>>.
+\v 10 R©¡bbin m©¡l©¡yi sozun©¡ davam etdi: <<S©¡nin n©¡slini lap coxaldaca©£am, coxlu©£una gor©¡ sayy-hesaby bilinm©¡y©¡c©¡k>>.
+\v 11 Sonra R©¡bbin m©¡l©¡yi ona dedi:
+\q <<Bax s©¡n hamil©¡s©¡n,
+\q Bir o©£ul do©£acaqsan.
+\q Onun adyny Ysmail|fn qoyarsan,
+\f 16:11 Ysmail -- ibrani dilind©¡ <<Allah e©­idir>>.
+\q Cunki R©¡bb ©¡ziyy©¡t icind©¡ f©¡ryadyny e©­itdi.
+\q
+\v 12 O, insanlar arasynda
+\q V©¡h©­i e©­©­©¡k kimi olacaq:
+\q O hamyya,
+\q Hamy is©¡ ona qar©­y cyxacaq,
+\q Butun qarda©­lary il©¡ yola getm©¡y©¡r©¡k ya©­ayacaq>>.
+\p
+\v 13 H©¡c©¡r onunla dany©­an R©¡bb©¡ <<s©¡n m©¡ni gor©¡n Allahsan>> |fn dedi, cunki o soyl©¡mi©­di: <<Do©£rudan da, burada m©¡ni gor©¡n Allahy gordum>>.
+\f 16:13 Gor©¡n Allah -- ibrani m©¡tnind©¡ <<El-Roi>>.
+\v 14 Buna gor©¡ d©¡ h©¡min bulaq Beer-Laxay-Roi|fn adlanyr. O, Qade©­l©¡ Beredin arasynda yerl©¡©­ir.
+\f 16:14 Beer-Laxay-Roi -- ibrani dilind©¡ <<m©¡ni gor©¡n Var Olanyn bula©£y>>.
+\p
+\v 15 H©¡c©¡r Ybrama bir o©£ul do©£du v©¡ Ybram H©¡c©¡rd©¡n olan o©£lunun adyny Ysmail qoydu.
+\v 16 H©¡c©¡r ona Ysmaili do©£anda Ybramyn s©¡ks©¡n alty ya©­y var idi.
+\c 17
+\s ¨¡hdin r©¡mzi olan sunn©¡t
+\p
+\v 1 Ybram doxsan doqquz ya©­ynda olanda R©¡bb ona gorun©¡r©¡k dedi: <<Kulli-Yxtiyar Allah M©¡n©¡m. M©¡nim yolumla get v©¡ kamil ol.
+\v 2 ¨¡hdimi Ozuml©¡ s©¡nin aranda qoyaca©£am v©¡ n©¡slini lap coxaldaca©£am>>.
+\v 3 Ybram uzust©¡ du©­du. Allah onunla dany©­yb dedi:
+\v 4 <<M©¡n s©¡ninl©¡ ©¡hd ba©£lamy©­am, s©¡n coxlu mill©¡tin atasy olacaqsan.
+\v 5 Daha s©¡n©¡ Ybram deyilm©¡y©¡c©¡k, bu gund©¡n adyn Ybrahim olacaq|fn, cunki s©¡ni coxlu mill©¡tin atasy ed©¡c©¡y©¡m.
+\f 17:5 Ybram -- ibrani dilind©¡ <<ali ata>>, Ybrahim -- <<coxlarynyn atasy>>.
+\v 6 N©¡slini lap coxaldaca©£am, s©¡nd©¡n mill©¡tl©¡r tor©¡d©¡c©¡y©¡m v©¡ n©¡slind©¡n pad©­ahlar cyxacaq.
+\v 7 Ozuml©¡ s©¡nin v©¡ s©¡nd©¡n sonraky n©¡slinin arasynda ©¡b©¡di ©¡hd qoyuram ki, M©¡n s©¡nin v©¡ s©¡nd©¡n sonraky n©¡slinin Allahy olaca©£am.
+\v 8 S©¡n©¡ v©¡ s©¡nd©¡n sonraky n©¡slin©¡ q©¡rib kimi ya©­ady©£yn bu torpa©£y -- butun K©¡n'an torpa©£yny ©¡b©¡di mulk olaraq ver©¡c©¡y©¡m v©¡ onlaryn Allahy olaca©£am>>.
+\p
+\v 9 Sonra Allah Ybrahim©¡ dedi: <<S©¡n v©¡ s©¡nd©¡n sonraky ovladlaryn n©¡sill©¡r boyu ©¡hdim©¡ ©¡m©¡l edin.
+\v 10 M©¡nim s©¡ninl©¡ v©¡ s©¡nd©¡n sonraky n©¡slinl©¡ ba©£lady©£ym, sizin ©¡m©¡l ed©¡c©¡yiniz ©¡hdin ©¡lam©¡ti budur: qoy aranyzda olan butun ki©­il©¡r sunn©¡t olunsun.
+\v 11 Sunn©¡t ©¡tinizi k©¡sib atyn; bu M©¡niml©¡ sizin aranyzda olan ©¡hdin ©¡lam©¡ti olacaq.
+\v 12 Evinizd©¡ do©£ulmu©­ yaxud n©¡slinizd©¡n olmayyb bir yadellid©¡n satyn alynmy©­ ki©­i cinsind©¡n olan h©¡r u©­aq s©¡kkizinci gun sunn©¡t olunsun; bu, n©¡sild©¡n-n©¡sl©¡ davam etsin.
+\v 13 Evinizd©¡ do©£ulmu©­ yaxud satyn alynmy©­ h©¡r u©­aq mutl©¡q sunn©¡t olunmalydyr. Bel©¡c©¡ M©¡nim ©¡hdimin ©¡lam©¡ti ©¡b©¡di olaraq b©¡d©¡ninizd©¡ olacaq.
+\v 14 Sunn©¡t ©¡ti k©¡silm©¡mi©­ ki©­i cinsind©¡n olan h©¡r k©¡s xalqynyn arasyndan qovulacaq, cunki ©¡hdimi pozmu©­ olacaq>>.
+\p
+\v 15 Allah yen©¡ Ybrahim©¡ dedi: <<Arvadyn Saraya is©¡ artyq Saray dem©¡. Bundan sonra onun ady Sara olacaq|fn.
+\f 17:15 Sara -- ibrani dilind©¡ <<m©¡l©¡k©¡>>.
+\v 16 Ona xeyir-dua ver©¡c©¡y©¡m, ondan s©¡n©¡ bir o©£ul ver©¡c©¡y©¡m. Saraya xeyir-dua ver©¡c©¡y©¡m: o, mill©¡tl©¡rin anasy olacaq v©¡ xalqlaryn pad©­ahlary ondan do©£ulacaq>>.
+\v 17 Ybrahim uzust©¡ du©­du v©¡ gulub ur©¡yind©¡ dedi: <<Yuz ya©­ly adamyn o©£lu ola bil©¡rmi? Doxsan ya©­ynda olan Sara do©£acaqmy?>>
+\v 18 Sonra Ybrahim Allaha dedi: <<Ka©­ ki Ysmail S©¡nin onund©¡ xeyir-dua alaydy!>>
+\v 19 Allah is©¡ dedi: <<Xeyr, arvadyn Sara s©¡n©¡ bir o©£ul do©£acaq v©¡ adyny Yshaq qoyacaqsan. Onunla v©¡ ondan sonraky n©¡sli il©¡ ©¡hdimi ©¡b©¡di olaraq davam etdir©¡c©¡y©¡m.
+\v 20 Ysmail bar©¡d©¡ dediyin sozl©¡ri d©¡ e©­itdim. Ona xeyir-dua ver©¡c©¡y©¡m, onu b©¡h©¡rli ed©¡c©¡y©¡m, n©¡slini lap coxaldaca©£am. O, on iki ba©­cynyn atasy olacaq. Ondan boyuk bir mill©¡t tor©¡d©¡c©¡y©¡m.
+\v 21 ¨¡hdimi is©¡ g©¡l©¡n il bu vaxt Saranyn s©¡n©¡ do©£aca©£y Yshaqla davam etdir©¡c©¡y©¡m>>.
+\v 22 Allah Ybrahiml©¡ sohb©¡tini bitir©¡r©¡k ondan ayrylyb yuxary c©¡kildi.
+\p
+\v 23 Ybrahim o©£lu Ysmaili, evind©¡ do©£ulan butun nok©¡rl©¡ri, satyn aldy©£y h©¡r k©¡si -- oz evind©¡ ki©­i cinsind©¡n olan butun adamlary goturub h©¡min gun Allahyn ona dediyi kimi sunn©¡t ©¡tl©¡rini k©¡sdi.
+\v 24 Sunn©¡t ©¡ti k©¡sil©¡n vaxt Ybrahim doxsan doqquz ya©­ynda idi.
+\v 25 O©£lu Ysmail is©¡ sunn©¡t ©¡ti k©¡sil©¡n vaxt on uc ya©­ynda idi.
+\v 26 Ybrahim o©£lu Ysmaill©¡ birg©¡ h©¡min gun sunn©¡t olundu.
+\v 27 Onunla birg©¡ evd©¡ki butun ki©­il©¡r -- evind©¡ do©£ulan v©¡ yadellil©¡rd©¡n satyn alynmy©­ h©¡r k©¡s sunn©¡t olundu.
+\c 18
+\s Ybrahim©¡ o©£lu olaca©£y bar©¡d©¡ v©¡'d verilm©¡si
+\p
+\v 1 Mamre palydynyn yanynda R©¡bb Ybrahim©¡ gorundu; bu zaman o gunun istisind©¡ cadyryn gir©¡c©¡yind©¡ oturmu©­du.
+\v 2 O, ba©­yny qaldyryb baxanda qar©­ysynda uc adamyn dayandy©£yny gordu. Onlary gor©¡n kimi cadyryn gir©¡c©¡yind©¡n onlary qar©­ylama©£a qacdy v©¡ yer©¡ q©¡d©¡r ©¡yilib dedi:
+\v 3 <<Ey a©£am, ©¡g©¡r indi gozund©¡ lutf tapdymsa, qulunun yurdundan yan kecm©¡.
+\v 4 Yndi bir az su g©¡tir©¡rl©¡r, ayaqlarynyzy yuyub, a©£ac altynda dinc©¡l©¡rsiniz.
+\v 5 M©¡n is©¡ bir parca cor©¡k g©¡tir©¡r©¡m ki, canynyza quvv©¡t g©¡lsin. Ondan sonra ged©¡rsiniz, cunki siz qulunuzun yanyndan kecirdiniz>>. Onlar dedil©¡r: <<Dediyin kimi el©¡>>.
+\p
+\v 6 Ybrahim cadyra -- Saranyn yanyna qacyb dedi: <<Tez ol, uc sea naryn un goturub x©¡mir yo©£ur v©¡ kok©¡ bi©­ir>>.
+\v 7 Ybrahim mal-qaraya t©¡r©¡f qacdy. Oradan korp©¡ v©¡ yax©­y bir buzov goturub nok©¡rin©¡ verdi. Nok©¡r d©¡ onu hazyrlamaq ucun t©¡l©¡sdi.
+\v 8 Ybrahim k©¡smiyi, sudu v©¡ hazyrlady©£y buzovu goturub onlaryn qaba©£yna qoydu, ozu is©¡ a©£acyn altynda, onlaryn yanynda durdu. Onlar da yedil©¡r.
+\p
+\v 9 Sonra Ybrahim©¡ dedil©¡r: <<Arvadyn Sara haradadyr?>> O dedi: <<Burada cadyrdadyr>>.
+\v 10 Onlardan biri dedi: <<G©¡l©¡n il bu vaxt yen©¡ d©¡ s©¡nin yanyna g©¡l©¡c©¡y©¡m. Onda arvadyn Saranyn bir o©£lu olacaq>>. Sara onun arxasynda, cadyryn gir©¡c©¡yind©¡ durub qulaq asyrdy.
+\v 11 Ybrahim v©¡ Sara qocalyb ya©­a dolmu©­dular. Sara ayba©­ydan k©¡silmi©­di.
+\v 12 O, ur©¡yind©¡ gulub dedi: <<Qocaldy©£ym halda m©¡n©¡ bel©¡ ©­adlyq uz ver©¡ bil©¡rmi? A©£am da qocadyr>>.
+\v 13 R©¡bb Ybrahim©¡ dedi: <<Sara n©¡ ucun <qocaldyqdan sonra m©¡n u©­aq do©£a bil©¡r©¡mmi?> deyib guldu?
+\v 14 R©¡bb ucun c©¡tin bir ©­ey varmy? G©¡l©¡n il bu vaxt M©¡n yen©¡ s©¡nin yanynda olaca©£am v©¡ Saranyn bir o©£lu olacaq>>.
+\v 15 Sara qorxdu©£u ucun <<gulm©¡dim>> deyib inkar etdi. Ancaq R©¡bb dedi: <<Xeyr, guldun>>.
+\v 16 O adamlar qalxyb oradan Sodoma t©¡r©¡f baxdylar. Ybrahim onlary yola salmaq ucun onlarla birg©¡ getdi.
+\s Ybrahimin Sodom ucun yalvarmasy
+\p
+\v 17 O vaxt R©¡bb dedi: <<M©¡n ed©¡c©¡yim ©­eyi Ybrahimd©¡n gizl©¡d©¡c©¡y©¡mmi?
+\v 18 H©¡qiq©¡t©¡n, Ybrahimd©¡n boyuk v©¡ guclu bir mill©¡t tor©¡y©¡c©¡k, onun vasit©¡sil©¡ yer uzunun butun mill©¡tl©¡ri xeyir-dua alacaq.
+\v 19 Cunki M©¡n onu secdim ki, oz o©£luna v©¡ ozund©¡n sonraky n©¡slin©¡ saleh v©¡ ©¡dal©¡tli i©­l©¡r gorm©¡k ucun R©¡bbin yolu il©¡ getm©¡yi tap©­yrsyn. R©¡bb d©¡ Ybrahim bar©¡d©¡ dediyi sozu yerin©¡ yetirsin>>.
+\v 20 R©¡bb yen©¡ dedi: <<Sodom v©¡ Homorraya qar©­y qalxan f©¡ryad boyuk, oranyn adamlarynyn gunahy cox a©£yrdyr.
+\v 21 Buna gor©¡ d©¡ a©­a©£y enib baxaca©£am ki, M©¡n©¡ catan f©¡ryadyn do©£ru olub-olmady©£yny bilim>>.
+\p
+\v 22 O adamlar oradan donub Sodoma getdil©¡r, ancaq Ybrahim h©¡l©¡ d©¡ R©¡bbin onund©¡ dururdu.
+\v 23 Ybrahim yaxyn g©¡lib dedi: <<Do©£rudanmy, S©¡n salehi d©¡ gunahkarla birg©¡ m©¡hv ed©¡c©¡ks©¡n?
+\v 24 ¨¡g©¡r bu ©­©¡h©¡rd©¡ ©¡lli n©¡f©¡r saleh adam olsa, S©¡n yen©¡ d©¡ orany m©¡hv ed©¡c©¡ks©¡n? ¨¡lli n©¡f©¡r saleh adamyn xatirin©¡ bu yer©¡ r©¡hm etm©¡y©¡c©¡ks©¡n?
+\v 25 Axy S©¡n bunu el©¡m©¡zs©¡n, saleh adamy gunahkarla birg©¡ oldurm©¡zs©¡n. Saleh adamyn aqib©¡tini gunahkarynky kimi etm©¡zs©¡n, S©¡n bunu el©¡m©¡zs©¡n. Butun dunyanyn Hakimi bel©¡ ©¡dal©¡tsizlik etm©¡z>>.
+\v 26 R©¡bb dedi: <<¨¡g©¡r Sodom ©­©¡h©¡rind©¡ ©¡lli n©¡f©¡r saleh adam tapsam, onlaryn xatirin©¡ butun bu yer©¡ r©¡hm ed©¡c©¡y©¡m>>.
+\p
+\v 27 Ybrahim cavab verdi: <<M©¡n onund©¡ toz v©¡ kul kimi bir ©­ey olsam da, indi bunu R©¡bb©¡ soyl©¡m©¡y©¡ c©¡sar©¡t edir©¡m:
+\v 28 ©¡lli n©¡f©¡rd©¡n be©­ n©¡f©¡r az saleh adam tapylsa, be©­ n©¡f©¡r ©¡skik oldu©£u ucun butun ©­©¡h©¡ri m©¡hv ed©¡rs©¡nmi?>> R©¡bb dedi: <<¨¡g©¡r orada qyrx be©­ n©¡f©¡r tapsam, ©­©¡h©¡ri da©£ytmayaca©£am>>.
+\p
+\v 29 Ybrahim yen©¡ Onu dil©¡ tutub dedi: <<¨¡g©¡r orada qyrx n©¡f©¡r tapylsa, nec©¡?>> R©¡bb dedi: <<Qyrx n©¡f©¡rin d©¡ xatirin©¡ bunu etm©¡r©¡m>>.
+\p
+\v 30 Ybrahim dedi: <<M©¡n cox dany©­dy©£ym ucun R©¡bb q©¡z©¡bl©¡nm©¡sin: ©¡g©¡r orada otuz n©¡f©¡r tapylsa, nec©¡?>> R©¡bb dedi: <<¨¡g©¡r orada otuz n©¡f©¡r d©¡ tapylsa, bunu etm©¡r©¡m>>.
+\p
+\v 31 Ybrahim dedi: <<M©¡n yen©¡ d©¡ R©¡bb©¡ bunu soyl©¡m©¡yi c©¡sar©¡t edir©¡m: orada iyirmi n©¡f©¡r tapylsa, nec©¡?>> R©¡bb dedi: <<Yyirmi n©¡f©¡rin d©¡ xatirin©¡ orany m©¡hv etm©¡r©¡m>>.
+\p
+\v 32 Ybrahim dedi: <<Qoy R©¡bb q©¡z©¡bl©¡nm©¡sin ki, m©¡n son d©¡f©¡ dany©­aca©£am: orada on n©¡f©¡r tapylsa, nec©¡?>> R©¡bb dedi: <<On n©¡f©¡rin d©¡ xatirin©¡ orany m©¡hv etm©¡r©¡m>>.
+\p
+\v 33 R©¡bb Ybrahiml©¡ sohb©¡tini bitirib getdi. Ybrahim d©¡ oz yerin©¡ qayytdy.
+\c 19
+\s Sodom v©¡ Homorranyn m©¡hv olmasy
+\p
+\v 1 Ax©­am iki m©¡l©¡k Sodoma g©¡ldi. Lut ©­©¡h©¡rin darvazasy yanynda oturmu©­du. O, m©¡l©¡kl©¡ri gordu, qalxyb onlary qar©­ylady v©¡ yer©¡ q©¡d©¡r ©¡yilib dedi:
+\v 2 <<A©£alarym, qulunuzun evin©¡ girib gec©¡l©¡yin v©¡ ayaqlarynyzy yuyun. S©¡h©¡r qalxyb yolunuza davam ed©¡rsiniz>>. Onlar dedil©¡r: <<Yox, biz gec©¡ni ©­©¡h©¡r meydanynda kecir©¡c©¡yik>>.
+\v 3 Lut onlary cox dil©¡ tutdu, axyrda onlar Lutla birg©¡ onun evin©¡ getdil©¡r. Lut onlary qonaq edib mayasyz cor©¡kl©¡r bi©­irdi v©¡ onlar yedil©¡r.
+\v 4 Ancaq onlar yatmazdan ©¡vv©¡l cavandan tutmu©­ qocaya q©¡d©¡r Sodom ©­©¡h©¡rinin h©¡r m©¡h©¡ll©¡sind©¡n olan ki©­il©¡r evi ©¡hat©¡y©¡ aldylar.
+\v 5 Adamlar Lutu ca©£yryb ona dedil©¡r: <<Bu gec©¡ s©¡nin yanyna g©¡l©¡n adamlar haradadyr? Onlary bizim yanymyza g©¡tir ki, onlarla yaxynlyq ed©¡k>>.
+\v 6 Lut bayyra -- onlaryn yanyna cyxyb, arxasynca qapyny ortdu.
+\v 7 O dedi: <<Qarda©­larym, pislik etm©¡yin.
+\v 8 M©¡nim ©¡r©¡ getm©¡mi©­ iki qyzym var. Qyzlarymy sizin yanynyza g©¡tirim, onlara n©¡ ist©¡yirsiniz, edin. Ancaq bu adamlara toxunmayyn, cunki onlar m©¡nim evimin qonaqlarydyr>>.
+\v 9 Ki©­il©¡r <<Geri c©¡kil!>> qy©­qyryb dedil©¡r: <<Bu adam burada q©¡ribdir, ancaq a©£alyq edir. Yndi s©¡ninl©¡ onlardan da pis r©¡ftar ed©¡c©¡yik>>. Onlar Luta hucum edib qapyny qyrmaq ucun yaxynla©­dylar.
+\v 10 Onda ic©¡rid©¡ki m©¡l©¡kl©¡r ©¡ll©¡rini uzadyb Lutu evin icin©¡ -- oz yanlaryna saldylar v©¡ qapyny ba©£ladylar.
+\v 11 Evin qapysy arxasynda duran adamlary kicikd©¡n tutmu©­ boyuy©¡ q©¡d©¡r kor etdil©¡r. Bu s©¡b©¡bd©¡n adamlar qapyny tapa bilm©¡dil©¡r.
+\v 12 M©¡l©¡kl©¡r Luta dedil©¡r: <<Burada daha kimin var? Bu ©­©¡h©¡rd©¡ kur©¡k©¡nl©¡rin, o©£ullaryn, qyzlaryn -- n©¡slind©¡n olan h©¡r k©¡s varsa, hamysyny bu yerd©¡n cyxart,
+\v 13 cunki biz bu yeri m©¡hv ed©¡c©¡yik. Bu xalqyn ©¡leyhin©¡ qalxan f©¡ryad R©¡bb©¡ g©¡lib catmy©­dyr, buna gor©¡ d©¡ R©¡bb bizi gond©¡rib ki, onu m©¡hv ed©¡k>>.
+\v 14 Lut gedib, qyzlaryny almaq ist©¡y©¡n kur©¡k©¡nl©¡rin©¡ dedi: <<Qalxyb bu yerd©¡n cyxyn, cunki R©¡bb ©­©¡h©¡ri m©¡hv ed©¡c©¡k>>. Ancaq kur©¡k©¡nl©¡ri guman etdil©¡r ki, o zarafat edir.
+\p
+\v 15 S©¡h©¡r acylanda m©¡l©¡kl©¡r Lutu t©¡l©¡sdir©¡r©¡k dedil©¡r: <<Qalx yanyndaky arvadyny v©¡ iki qyzyny gotur get, yoxsa ©­©¡h©¡rd©¡kil©¡rin gunahlaryna gor©¡ m©¡hv olacaqsynyz>>.
+\v 16 Lut yava©­ t©¡rp©¡ndi. R©¡bb ona m©¡rh©¡m©¡t etdiyin©¡ gor©¡ h©¡min ©­©¡xsl©¡r onun, arvadynyn v©¡ iki qyzynyn ©¡lind©¡n tutub ©­©¡h©¡rd©¡n k©¡nara cyxartdylar.
+\v 17 Onlary cyxaran zaman m©¡l©¡kl©¡rd©¡n biri dedi: <<Oz canyny qurtar, arxana baxma. Bu duz©¡nliyin hec yerind©¡ qalma, da©£a qalx, yoxsa h©¡lak olarsan>>.
+\v 18 Lut onlara dedi: <<Aman, a©£am!
+\v 19 Yndi bu qulun s©¡nin gozund©¡ lutf tapdy v©¡ canymy xilas etm©¡kl©¡ m©¡n©¡ gost©¡rdiyin xeyirxahly©£yny coxaltdyn. Ancaq da©£a cata bilm©¡r©¡m, cunki b©¡la m©¡n©¡ d©¡ yeti©­©¡ bil©¡r v©¡ h©¡lak olaram.
+\v 20 Yaxynlyqda qaca bil©¡c©¡yim kicik bir ©­©¡h©¡r var. Qoy oraya qacyb canymy qurtarym. Axy o ©­©¡h©¡r kicikdir>>.
+\v 21 M©¡l©¡kl©¡rd©¡n biri Luta dedi: <<S©¡nin xatirin©¡ bunu da ed©¡r©¡m: dediyin ©­©¡h©¡ri da©£ytmaram.
+\v 22 Tez ol, oraya qac! S©¡n oraya catmamy©­ M©¡n bir ©­ey etm©¡y©¡c©¡y©¡m>>. Buna gor©¡ d©¡ o ©­©¡h©¡r Soar|fn adlandy.
+\f 19:22 Soar -- ibrani dilind©¡ <<kicik>>.
+\v 23 Gun©¡©­ do©£anda Lut Soara g©¡ldi.
+\p
+\v 24 R©¡bb Sodom v©¡ Homorranyn uz©¡rin©¡ goyd©¡n odlu kukurd ya©£dyrdy,
+\v 25 bu ©­©¡h©¡rl©¡ri, butun duz©¡nliyi, oranyn butun sakinl©¡rini v©¡ torpaqda bit©¡n h©¡r ©­eyi m©¡hv etdi.
+\v 26 Ancaq Lutun arvady donub geriy©¡ baxdy v©¡ duz sutununa cevrildi.
+\p
+\v 27 Ybrahim s©¡h©¡r erk©¡n qalxyb R©¡bbin onund©¡ durdu©£u yer©¡ getdi.
+\v 28 Oradan Sodom v©¡ Homorraya, butun duz©¡nliy©¡ baxdy. O, yerd©¡n ocaq tustusu kimi bir tustu qalxdy©£yny gordu.
+\p
+\v 29 Allah duz©¡nlikd©¡ki ©­©¡h©¡rl©¡ri m©¡hv etdiyi zaman Ybrahimi xatyrlady, buna gor©¡ d©¡ Lutun ya©­ady©£y ©­©¡h©¡rl©¡ri da©£ydark©¡n onu f©¡lak©¡t icind©¡n cyxartdy.
+\s Lut v©¡ onun qyzlary
+\p
+\v 30 Lut iki qyzy il©¡ birg©¡ Soardan cyxyb, da©£da ya©­ady, cunki Soarda ya©­amaqdan qorxurdu. O, iki qyzy il©¡ bir ma©£arada qaldy.
+\v 31 Onun boyuk qyzy kiciyin©¡ dedi: <<Atamyz qocalyb v©¡ bu dunyada insan ad©¡tin©¡ gor©¡ yanymyza girm©¡y©¡ bir ki©­i yoxdur.
+\v 32 G©¡l atamyza ©­©¡rab icir©¡k v©¡ onunla yataq ki, oz atamyzdan n©¡slimiz olsun>>.
+\v 33 Onlar o gec©¡ atalaryna ©­©¡rab icirdil©¡r. Boyuk qyz ic©¡ri girib, atasy il©¡ yatdy, atasy is©¡ onun n©¡ vaxt yatyb-durdu©£unu bilm©¡di.
+\v 34 O biri gun boyuk qyz kiciyin©¡ dedi: <<M©¡n dun©¡n gec©¡ atamla yatdym. G©¡l bu gec©¡ d©¡ ona ©­©¡rab icir©¡k v©¡ s©¡n d©¡ onunla yat ki, oz atamyzdan n©¡slimiz olsun>>.
+\v 35 O gec©¡ yen©¡ atalaryna ©­©¡rab icirdil©¡r. Kicik qyz qalxyb onunla yatdy, atasy is©¡ onun n©¡ vaxt yatyb-durdu©£unu bilm©¡di.
+\p
+\v 36 Lutun iki qyzy bel©¡c©¡ atalaryndan hamil©¡ oldu.
+\v 37 Boyuk qyz bir o©£ul do©£du v©¡ onun adyny Moav qoydu. O, indiki Moavlylaryn ©¡cdadydyr.
+\v 38 Kicik qyz da bir o©£ul do©£du v©¡ onun adyny Ben-Ammi qoydu. O, indiki Ammonlularyn ©¡cdadydyr.
+\c 20
+\s Ybrahim v©¡ Avimelek
+\p
+\v 1 Ybrahim Mamred©¡n Negev torpa©£yna kocdu v©¡ Qade©­l©¡ ¨­ur arasynda m©¡sk©¡n saldy. Sonra bir mudd©¡t Gerarda qaldy.
+\v 2 Ybrahim orada arvady Sara bar©¡sind©¡ <<bu m©¡nim bacymdyr>> soyl©¡di. Gerar pad©­ahy Avimelek adam gond©¡rib Sarany apardy.
+\v 3 Ancaq gec©¡ yuxuda Allah Avimelek©¡ gorunub dedi: <<Apardy©£yn qadyna gor©¡ s©¡n ol©¡c©¡ks©¡n, cunki o, bir n©¡f©¡rin arvadydyr>>.
+\v 4 Avimelek qadyna toxunmamy©­dy. O dedi: <<Ya R©¡bb, m©¡g©¡r s©¡n gunahsyz xalqy oldur©¡ bil©¡rs©¡n?
+\v 5 O adam m©¡n©¡ <bu m©¡nim bacymdyr> dem©¡dimi? Qadyn ozu d©¡ <o m©¡nim qarda©­ymdyr> dedi. M©¡n bunu sad©¡dillik v©¡ t©¡miz niyy©¡tl©¡ etdim>>.
+\v 6 Allah yuxuda dedi: <<M©¡n d©¡ bilir©¡m ki, s©¡n bunu sad©¡dillikl©¡ etdin. Buna gor©¡ d©¡ s©¡ni ona toxunma©£a qoymayaraq M©¡n©¡ qar©­y gunah etm©¡kd©¡n saxladym.
+\v 7 Yndi is©¡ qadyny ©¡rin©¡ qaytar, cunki o, pey©£©¡mb©¡rdir. S©¡nin ucun dua ed©¡r, salamat qalarsan. Ancaq qadyny qaytarmasan, ozun v©¡ butun n©¡slin hokm©¡n ol©¡c©¡k>>.
+\p
+\v 8 Avimelek s©¡h©¡r tezd©¡n qalxyb butun adamlaryny ca©£yrdy v©¡ bu sozl©¡ri onlaryn qar©­ysynda soyl©¡di. Adamlar cox qorxdular.
+\v 9 Avimelek Ybrahimi ca©£yryb ona dedi: <<Biz©¡ n©¡ etdin? S©¡n©¡ qar©­y n©¡ gunah etdim ki, ozumun v©¡ pad©­ahly©£ymyn uz©¡rin©¡ bu boyuk t©¡qsiri g©¡tirdin? M©¡n©¡ qar©­y nalayiq i©­l©¡r etdin>>.
+\v 10 Avimelek yen©¡ Ybrahim©¡ dedi: <<Bu i©­i gor©¡nd©¡ n©¡ du©­unurdun?>>
+\v 11 Ybrahim dedi: <<Du©­unurdum ki, burada Allah qorxusu yoxdur v©¡ arvadyma gor©¡ m©¡ni oldur©¡c©¡kl©¡r.
+\v 12 O, do©£rudan da, m©¡nim bacymdyr: atamyz birdir, ancaq anamyz ayrydyr. M©¡n onu arvad aldym.
+\v 13 Allah m©¡ni ata evimd©¡n qurb©¡t©¡ apardy©£y vaxt ona dedim: <M©¡n©¡ bu cur yax©­ylyq el©¡: ged©¡c©¡yimiz h©¡r yerd©¡ m©¡nim bar©¡md©¡ <<<bu m©¡nim qarda©­ymdyr>>> soyl©¡> >>.
+\p
+\v 14 Avimelek Ybrahim©¡ qoyun-keci, mal-qara, qullar v©¡ qarava©­lar verdi. Arvady Sarany da ona qaytardy.
+\v 15 Avimelek dedi: <<M©¡nim olk©¡m s©¡nin onund©¡dir: ist©¡diyin yerd©¡ ya©­aya bil©¡rs©¡n>>.
+\v 16 Sonra Saraya dedi: <<Bax qarda©­yna min parca gumu©­ verdim. Qoy bu gumu©­ s©¡nin yanyndakylara gunahsyzly©£yny gost©¡r©¡n bir subut olsun v©¡ h©¡r k©¡s s©¡nin gunahsyz oldu©£unu bilsin>>.
+\v 17 Ybrahim Allaha dua etdi, Allah da Avimelek©¡, onun arvadyna v©¡ cariy©¡l©¡rin©¡ ©­©¡fa verdi: onlaryn u©­aqlary oldu.
+\v 18 Cunki R©¡bb Ybrahimin arvady Saradan otru Avimelekin evind©¡ olan butun qadynlaryn b©¡tnini ba©£lamy©­dy.
+\c 21
+\s Yshaqyn do©£ulmasy
+\p
+\v 1 R©¡bb dediyi kimi Saraya n©¡z©¡r saldy v©¡ ona soyl©¡diyi sozu yerin©¡ yetirdi:
+\v 2 Sara hamil©¡ oldu v©¡ Ybrahimin qocalyq ca©£ynda -- Allahyn ona soyl©¡diyi vaxt bir o©£ul do©£du.
+\v 3 Ybrahim Saradan do©£ulan o©£luna Yshaq|fn adyny qoydu.
+\f 21:3 Yshaq -- ibrani dilind©¡ <<gulur>>.
+\v 4 Allahyn Ybrahim©¡ ©¡mr etdiyi kimi o, o©£lu Yshaqy do©£ulandan s©¡kkiz gun sonra sunn©¡t etdi.
+\v 5 Yshaq do©£ulanda Ybrahimin yuz ya©­y var idi.
+\v 6 Sara dedi: <<Allah m©¡nim uzumu guldurdu. Bunu e©­id©¡n h©¡r k©¡s m©¡niml©¡ birg©¡ gul©¡c©¡k>>.
+\v 7 O yen©¡ dedi: <<Kim Ybrahim©¡ dey©¡rdi ki, Sara u©­aq ©¡mizdir©¡c©¡k? Amma qocalyq ca©£ynda m©¡n ona bir o©£ul do©£mu©­am>>.
+\s H©¡c©¡r v©¡ Ysmailin evd©¡n qovulmasy
+\p
+\v 8 U©­aq boyuyub sudd©¡n k©¡sildi. Yshaqyn sudd©¡n k©¡sildiyi gun Ybrahim boyuk bir ziyaf©¡t verdi.
+\v 9 Sara gordu ki, Misirli H©¡c©¡rin Ybrahim©¡ do©£du©£u o©£lu ona gulur.
+\v 10 Sara Ybrahim©¡ dedi: <<Bu cariy©¡ni v©¡ onun o©£lunu qov. Bu cariy©¡nin o©£lu m©¡nim o©£lum Yshaqla birg©¡ varis olmayacaq>>.
+\v 11 Bu i©­ Ybrahimi cox narahat etdi, cunki Ysmail d©¡ onun o©£lu idi.
+\v 12 Allah Ybrahim©¡ dedi: <<U©­aqdan v©¡ cariy©¡nd©¡n otru narahat olma. Saranyn s©¡n©¡ soyl©¡diyi butun sozl©¡r©¡ qulaq as, cunki s©¡nin n©¡slinin varisi Yshaq olacaq.
+\v 13 Cariy©¡nin o©£lundan is©¡ bir mill©¡t tor©¡d©¡c©¡y©¡m, cunki o da s©¡nin n©¡slind©¡ndir>>.
+\p
+\v 14 Ybrahim s©¡h©¡r tezd©¡n qalxdy, cor©¡k v©¡ bir tuluq su goturub ciynin©¡ qoyaraq H©¡c©¡r©¡ verdi. U©­a©£y da ona verib, onu yola saldy. H©¡c©¡r gedib Beer-¨­eva colund©¡ dola©­dy.
+\v 15 Tuluqda su qurtardy. O, o©£lunu bir kolun altyna qoydu.
+\v 16 Sonra oradan bir ox m©¡saf©¡si q©¡d©¡r aralanyb uzaqda oturdu. <<O©£lumun olumunu gorm©¡yim>> dedi v©¡ u©­a©£yn qar©­ysynda oturub, honkur-honkur a©£lady.
+\p
+\v 17 Allah u©­a©£yn s©¡sini e©­itdi. Allahyn m©¡l©¡yi goyl©¡rd©¡n H©¡c©¡ri ca©£yryb dedi: <<S©¡n©¡ n©¡ olub, H©¡c©¡r? Qorxma, cunki u©­a©£yn oturdu©£u yerd©¡n Allah onun s©¡sini e©­itdi.
+\v 18 Qalx u©­a©£y qaldyr, onu quca©£yna gotur. M©¡n ondan boyuk bir mill©¡t tor©¡d©¡c©¡y©¡m>>.
+\v 19 Allah H©¡c©¡rin gozl©¡rini acdy v©¡ o, bir su quyusu gordu. Gedib tulu©£u su il©¡ dolduraraq u©­a©£a icirtdi.
+\v 20 Allah bu u©­aqla idi. O boyuyub, cold©¡ ya©­ama©£a ba©­lady v©¡ mahir oxatan oldu.
+\v 21 O, Paran colund©¡ m©¡sk©¡n saldy. Anasy ona Misir torpa©£yndan bir arvad aldy.
+\s Ybrahimin Avimelekl©¡ ©¡hdi
+\p
+\v 22 O zaman Avimelek v©¡ onun ordu ba©­cysy Pikol Ybrahim©¡ dedil©¡r: <<S©¡n n©¡ ets©¡n, Allah s©¡ninl©¡dir.
+\v 23 Yndi burada Allahyn haqqyna m©¡n©¡ and ic ki, n©¡ m©¡n©¡, n©¡ o©£luma, n©¡ d©¡ n©¡v©¡m©¡ x©¡yan©¡t ed©¡c©¡ks©¡n: m©¡n s©¡n©¡ sadiq oldu©£um kimi, s©¡n d©¡ m©¡n©¡ v©¡ qaldy©£yn torpa©£yn adamlaryna sadiq ol>>.
+\v 24 Ybrahim <<m©¡n and icir©¡m>> dedi.
+\p
+\v 25 Avimelekin adamlarynyn q©¡sb etdiyi su quyusundan otru Ybrahim Avimeleki m©¡z©¡mm©¡t etdi.
+\v 26 Avimelek dedi: <<Bilmir©¡m, bu i©­i kim etdi. S©¡n d©¡ m©¡n©¡ bildirm©¡din, m©¡n ancaq indi e©­idir©¡m>>.
+\v 27 Ybrahim qoyun-keci v©¡ mal-qara alyb, Avimelek©¡ verdi. Bel©¡c©¡ ikisi bir ©¡hd ba©£lady.
+\v 28 Ybrahim surusund©¡n yeddi di©­i quzunu ayyryb qoydu.
+\v 29 Avimelek Ybrahim©¡ dedi: <<Ayyryb qoydu©£un bu yeddi di©­i quzu n©¡ ucundur?>>
+\v 30 O dedi: <<Bu yeddi di©­i quzunu m©¡nd©¡n gotur ki, bu quyunu qazdy©£yma ©­©¡had©¡t olsun>>.
+\v 31 Buna gor©¡ d©¡ o burany Beer-¨­eva|fn adlandyrdy, cunki onlaryn ikisi d©¡ orada and icdi.
+\f 21:31 Beer-¨­eva -- ibrani dilind©¡ <<and quyusu>> yaxud <<yeddi quyu>>.
+\v 32 Bel©¡c©¡ Beer-¨­evada ©¡hd ba©£ladylar. Sonra Avimelek v©¡ onun ordu ba©­cysy Pikol qalxyb Fili©­tlil©¡rin olk©¡sin©¡ qayytdylar.
+\v 33 Ybrahim Beer-¨­evada bir yul©£un a©£acy ©¡kdi v©¡ orada ©¡b©¡di Allah olan R©¡bb©¡ sitayi©­ etdi.
+\v 34 Ybrahim Fili©­tlil©¡rin olk©¡sind©¡ uzun mudd©¡t qaldy.
+\c 22
+\s Ybrahimin syna©£a c©¡kilm©¡si
+\p
+\v 1 Bir mudd©¡t sonra Allah Ybrahimi syna©£a c©¡kdi. O <<Ey Ybrahim!>> dey©¡ ca©£yrdy. Ybrahim <<Buradayam!>> dedi.
+\v 2 Allah dedi: <<Sevdiyin yegan©¡ o©£lun Yshaqy gotur v©¡ Moriya torpa©£yna get. Orada s©¡n©¡ gost©¡r©¡c©¡yim bir da©£da o©£lunu yandyrma qurbany olaraq t©¡qdim et>>.
+\v 3 Ybrahim s©¡h©¡r tezd©¡n qalxdy v©¡ e©­©­©¡yini palanlady. Ozu il©¡ iki nok©¡rini v©¡ o©£lu Yshaqy goturdu. O, yandyrma qurbany ucun odun yardy v©¡ qalxyb Allahyn dediyi yer©¡ yollandy.
+\v 4 Ybrahim ucuncu gun ba©­yny qaldyryb uzaqdan o yeri gordu.
+\v 5 O, nok©¡rl©¡rin©¡ dedi: <<Siz e©­©­©¡kl©¡ birlikd©¡ burada qalyn, m©¡n u©­aqla oraya ged©¡c©¡y©¡m. S©¡cd©¡ edib, yanynyza qayydaryq>>.
+\p
+\v 6 Ybrahim yandyrma qurbany ucun odun goturub o©£lu Yshaqyn kur©¡yin©¡ qoydu, odu v©¡ byca©£y is©¡ ozu goturdu. Onlar birlikd©¡ getdil©¡r.
+\v 7 Yshaq atasy Ybrahimi ca©£yrdy: <<Ay ata!>> O cavab verdi: <<Buradayam, o©£lum>>. Yshaq dedi: <<Od v©¡ odun var, b©¡s yandyrma qurbany olacaq quzu haradadyr?>>
+\v 8 Ybrahim dedi: <<O©£lum, yandyrma qurbany olacaq quzunu Allah Ozu hazyrlayacaq>>. Onlar birlikd©¡ getdil©¡r.
+\p
+\v 9 Sonra Allahyn Ybrahim©¡ gost©¡rdiyi yer©¡ g©¡ldil©¡r. Ybrahim orada bir qurbangah duz©¡ldib odunlary duzdu v©¡ o©£lu Yshaqyn ©¡l-qolunu ba©£layyb qurbangaha, odunlaryn ustun©¡ qoydu.
+\v 10 Ybrahim ©¡lini uzadyb o©£lunun ba©­yny k©¡sm©¡k ucun byca©£y goturdu.
+\v 11 R©¡bbin M©¡l©¡yi goyl©¡rd©¡n onu ca©£yrdy: <<Ybrahim, Ybrahim!>> O <<M©¡n buradayam!>> dedi.
+\v 12 M©¡l©¡k dedi: <<U©­a©£a ©¡l qaldyrma v©¡ ona bir ©­ey etm©¡. Yndi bildim ki, s©¡n Allahdan qorxursan; oz yegan©¡ o©£lunu M©¡nd©¡n ©¡sirg©¡m©¡din>>.
+\v 13 Ybrahim ba©­yny qaldyryb baxdy v©¡ arxasynda buynuzlary kollu©£a ili©­mi©­ bir qoc gordu. Ybrahim gedib qocu goturdu v©¡ o©£lunun ©¡v©¡zin©¡ yandyrma qurbany olaraq t©¡qdim etdi.
+\v 14 Ybrahim o yeri Yahve-Yre|fn adlandyrdy; buna gor©¡ d©¡ indiy©¡ q©¡d©¡r bel©¡ deyilir: <<R©¡bbin da©£ynda hazyrlanacaq>>.
+\f 22:14 Yahve-Yre -- ibrani dilind©¡ <<R©¡bb hazyrlayar>>.
+\p
+\v 15 R©¡bbin M©¡l©¡yi yen©¡ goyl©¡rd©¡n Ybrahimi ca©£yryb dedi: 
+\v 16 <<R©¡bb b©¡yan edir: <Oz varly©£yma and icir©¡m ki, s©¡n bu i©­i etdiyin©¡ v©¡ yegan©¡ o©£lunu ©¡sirg©¡m©¡diyin©¡ gor©¡
+\v 17 M©¡n s©¡n©¡ boyuk xeyir-dua ver©¡c©¡y©¡m, n©¡slini goyd©¡ki ulduzlar v©¡ d©¡niz k©¡naryndaky qum q©¡d©¡r artyryb coxaldaca©£am. S©¡nin n©¡slin oz du©­m©¡nl©¡rinin ©­©¡h©¡rl©¡rin©¡ sahib olacaq.
+\v 18 Dunyanyn butun mill©¡tl©¡ri s©¡nin n©¡slinin vasit©¡sil©¡ xeyir-dua alacaq, cunki s©¡n M©¡nim sozum©¡ qulaq asdyn>>.
+\v 19 Sonra Ybrahim oz nok©¡rl©¡rinin yanyna qayytdy v©¡ onlar qalxyb Beer-¨­evaya getdil©¡r. Ybrahim Beer-¨­evada sakin oldu.
+\s Naxorun n©¡sli
+\p
+\v 20 Bir mudd©¡t sonra Ybrahim©¡ x©¡b©¡r verib soyl©¡dil©¡r: <<Budur, Milka qarda©­yn Naxora o©£ullar do©£du:
+\v 21 ilk o©£lu Us, onun qarda©­y Buz, Aramyn atasy olan Qemuel,
+\v 22 Kesed, Xazo, Pilda©­, Ydlaf v©¡ Betuel>>.
+\v 23 Betueld©¡n Rivqa tor©¡di. Bu s©¡kkiz ovlady Milka Ybrahimin qarda©­y Naxora do©£du.
+\v 24 Onun ady Reuma olan cariy©¡si d©¡ Tebahy, Qahamy, Taxa©­y v©¡ Maakany do©£du.
+\c 23
+\s Saranyn olumu
+\p
+\v 1 Sara yuz iyirmi yeddi il ya©­ady; o bu q©¡d©¡r omur surdu.
+\v 2 Sara K©¡n'an torpa©£ynda olan Qiryat-Arbada, y©¡'ni Xevronda oldu. Ybrahim yas tutub a©£lamaqdan otru Saranyn c©¡s©¡dinin yanyna getdi.
+\v 3 Ybrahim c©¡s©¡din yanyndan gedib, Xetlil©¡r©¡ dedi:
+\v 4 <<M©¡n sizin aranyzda q©¡rib v©¡ qona©£am. Yanynyzda q©¡bir duz©¡ltm©¡k ucun m©¡n©¡ torpaq sah©¡si satyn ki, oz olumu goturub orada basdyrym>>.
+\v 5 Xetlil©¡r Ybrahim©¡ cavab verdil©¡r:
+\v 6 <<Ey a©£amyz, biz©¡ qulaq as: s©¡n aramyzda Allahyn qoydu©£u bir ba©­cysan, oz olunu d©¡ q©¡birl©¡rimizin ©¡n yax©­ysynda basdyr; olunu basdyrmaq ucun bizd©¡n hec k©¡s q©¡brini s©¡nd©¡n ©¡sirg©¡m©¡z>>.
+\v 7 Ybrahim qalxyb o olk©¡nin xalqy olan Xetlil©¡r©¡ t©¡'zim etdi.
+\v 8 Sonra onlarla dany©­yb dedi: <<¨¡g©¡r siz m©¡nim olumu basdyrma©£a razysynyzsa, m©¡n©¡ qulaq asyn: m©¡nim ucun Sohar o©£lu Efrondan xahi©­ edin ki,
+\v 9 tarlasynyn qurtaraca©£ynda ona m©¡xsus olan Maxpela ma©£arasyny m©¡n©¡ satsyn, yanynyzda q©¡bir duz©¡ltm©¡k ucun onu tam d©¡y©¡ri il©¡ m©¡n©¡ versin>>.
+\p
+\v 10 Efron Xetlil©¡rin arasynda oturmu©­du. Xetli Efron ©­©¡h©¡r darvazasynyn yanyna yy©£ylan butun Xetlil©¡rin onund©¡ Ybrahim©¡ bel©¡ cavab verdi:
+\v 11 <<Yox, a©£am, m©¡n©¡ qulaq as: m©¡n tarlany v©¡ orada olan ma©£arany s©¡n©¡ verir©¡m, oz xalqymyn adamlary onund©¡ onu s©¡n©¡ verir©¡m; get olunu basdyr>>.
+\p
+\v 12 Ybrahim o olk©¡nin xalqyna t©¡'zim etdi.
+\v 13 Sonra o olk©¡nin xalqynyn yanynda Efrona bel©¡ dedi: <<Xahi©­ edir©¡m, m©¡n©¡ qulaq as: tarlanyn d©¡y©¡rini verir©¡m, onu m©¡nd©¡n gotur, qoy m©¡n d©¡ oz olumu orada basdyrym>>.
+\v 14 Efron Ybrahim©¡ cavab verdi:
+\v 15 <<Ay a©£am, m©¡n©¡ qulaq as: torpa©£yn qiym©¡ti dord yuz ©­ekel gumu©­dur; m©¡niml©¡ s©¡nin aranda bu n©¡dir? G©¡tir, olunu basdyr>>.
+\v 16 Ybrahim Efronun sozunu q©¡bul edib, Xetlil©¡rin yanynda Efronun dediyi kimi tacirl©¡rin t©¡r©¡zi da©­lary il©¡ dord yuz ©­ekel gumu©­ c©¡kdi.
+\p
+\v 17 Bel©¡c©¡ Mamre qar©­ysyndaky Maxpelada olan Efronun tarlasy v©¡ oradaky ma©£ara, tarlada v©¡ onun ©¡razisind©¡ olan butun a©£aclar
+\v 18 Xetlil©¡rin onund©¡ -- ©­©¡h©¡r darvazasynda yy©£ylanlaryn qar©­ysynda Ybrahimin mulku oldu.
+\p
+\v 19 Bundan sonra Ybrahim arvady Sarany K©¡n'an torpa©£ynda olan Mamre, y©¡'ni Xevron qar©­ysyndaky Maxpela tarlasynyn ma©£arasynda basdyrdy.
+\v 20 Bel©¡c©¡ Xetlil©¡r tarlany v©¡ orada olan ma©£arany q©¡bir duz©¡ltm©¡k ucun Ybrahim©¡ mulk verdil©¡r.
+\c 24
+\s Yshaq v©¡ Rivqa
+\p
+\v 1 Ybrahim qocalyb ya©­a dolmu©­du. R©¡bb h©¡r ©­eyd©¡ ona xeyir-dua vermi©­di.
+\v 2 Bir gun Ybrahim evind©¡ butun i©­l©¡ri idar©¡ ed©¡n qulba©­yna dedi: <<¨¡lini budumun altyna qoyub
+\v 3 goyun v©¡ yerin Allahy R©¡bbin adyna m©¡n©¡ and ic ki, o©£luma aralarynda ya©­ady©£ym K©¡n'anlylaryn qyzlaryndan arvad almayacaqsan,
+\v 4 ancaq m©¡nim olk©¡m©¡, qohumlarymyn yanyna gedib, o©£lum Yshaq ucun arvad alacaqsan>>.
+\v 5 Nok©¡r ona dedi: <<B©¡lk©¡ qyz m©¡niml©¡ birg©¡ bu olk©¡y©¡ g©¡lm©¡y©¡ razy olmady? Onda o©£lunu s©¡nin cyxdy©£yn olk©¡y©¡ aparymmy?>>
+\v 6 Ybrahim ona dedi: <<Bax o©£lumu oraya aparma.
+\v 7 M©¡ni atamyn evind©¡n v©¡ do©£uldu©£um yerd©¡n cyxaran, m©¡niml©¡ dany©­an v©¡ and ic©¡r©¡k <bu torpa©£y s©¡nin n©¡slin©¡ ver©¡c©¡y©¡m> dey©¡n goyl©¡rin Allahy R©¡bb Oz m©¡l©¡yini s©¡nin onund©¡ gond©¡r©¡c©¡k v©¡ s©¡n oradan o©£luma arvad alyb g©¡tir©¡c©¡ks©¡n.
+\v 8 ¨¡g©¡r o qadyn s©¡ninl©¡ g©¡lm©¡k ist©¡m©¡s©¡, s©¡n bu anddan azad olursan. Ancaq m©¡nim o©£lumu oraya aparma>>.
+\v 9 Nok©¡r ©¡lini a©£asy Ybrahimin budu altyna qoyub bu i©­©¡ gor©¡ ona and icdi.
+\p
+\v 10 Nok©¡r a©£asyndan on d©¡v©¡ v©¡ ©¡n yax©­y h©¡diyy©¡l©¡r goturub getdi v©¡ Aram-Naharayim©¡,|fn Naxorun ya©­ady©£y ©­©¡h©¡r©¡ g©¡ldi.
+\f 24:10 Aram-Naharayim -- Mesopotamiya.
+\v 11 Ax©­am qadynlar su c©¡km©¡k ucun cyxdyqlary zaman onun d©¡v©¡l©¡ri ©­©¡h©¡rin k©¡narynda olan su quyusunun yanynda dayandy.
+\v 12 Sonra dua etdi: <<Ya R©¡bb, a©£am Ybrahimin Allahy, yalvaryram, bu gun i©­imi avand el©¡ v©¡ a©£am Ybrahim©¡ xeyirxahlyq gost©¡r.
+\v 13 M©¡n bu bula©£yn yanynda dururam; ©­©¡h©¡r sakinl©¡rinin qyzlary su c©¡km©¡k ucun buraya g©¡lirl©¡r.
+\v 14 Qoy el©¡ olsun ki, m©¡nim <xahi©­ edir©¡m, s©¡h©¡ngini endir, su icim> dey©¡c©¡yim v©¡ m©¡n©¡ <ozun d©¡ ic v©¡ d©¡v©¡l©¡rin©¡ d©¡ verim> dey©¡c©¡k qyz qulun Yshaq ucun t©¡'yin etdiyin arvad olsun; bundan bil©¡r©¡m ki, a©£ama xeyirxahlyq edirs©¡n>>.
+\p
+\v 15 O, duasyny bitirm©¡mi©­di ki, Ybrahimin qarda©­y Naxorun arvady Milkadan do©£ulan o©£lu Betuelin qyzy Rivqa ciynind©¡ s©¡h©¡ng g©¡ldi.
+\v 16 Qyz gorunu©­c©¡ cox goz©¡l idi v©¡ h©¡l©¡ bakir©¡ idi. O, bula©£a endi v©¡ s©¡h©¡ngini doldurub yuxary qalxdy.
+\v 17 Nok©¡r onun qaba©£yna qacyb dedi: <<Xahi©­ edir©¡m, s©¡h©¡ngind©¡n m©¡n©¡ bir az su ver, icim>>.
+\v 18 Qyz dedi: <<A©£am, buyur ic>>. Qyz tez s©¡h©¡ngini ©¡li ustun©¡ endirdi v©¡ ona su verdi.
+\v 19 Ona su ver©¡nd©¡n sonra dedi: <<D©¡v©¡l©¡rin ucun d©¡ su c©¡kim, icib doysunlar>>.
+\v 20 Qyz tez s©¡h©¡ngini t©¡kn©¡y©¡ bo©­altdy, su c©¡km©¡k ucun c©¡ld quyunun yanyna qacdy v©¡ nok©¡rin butun d©¡v©¡l©¡ri ucun su c©¡kdi.
+\v 21 O adam sakit duraraq diqq©¡tl©¡ qyza baxyrdy ki, R©¡bbin onun yoluna xeyir-dua verib-verm©¡diyini bilsin.
+\p
+\v 22 D©¡v©¡l©¡r su icib qurtaranda o adam c©¡kisi bir beqa olan qyzyl burun halqasy, qyzyn qollary ucun c©¡kisi on ©­ekel olan iki bil©¡rzik goturub dedi:
+\v 23 <<M©¡n©¡ de gorum, s©¡n kimin qyzysan? Atanyn evind©¡ biz©¡ gec©¡l©¡m©¡k ucun yer tapylarmy?>>
+\v 24 Qyz ona dedi: <<M©¡n Milkanyn Naxora do©£du©£u Betuelin qyzyyam>>.
+\v 25 Yen©¡ dedi: <<Bizd©¡ saman da, yem d©¡ coxdur v©¡ gec©¡l©¡m©¡y©¡ yer d©¡ var>>.
+\v 26 O adam ©¡yilib R©¡bb©¡ s©¡cd©¡ etdi.
+\v 27 Sonra dedi: <<A©£am Ybrahimin Allahy R©¡bb©¡ alqy©­ olsun ki, xeyirxahly©£yny v©¡ s©¡daq©¡tini a©£amdan ©¡sirg©¡m©¡di: R©¡bb m©¡ni birba©­ a©£amyn qarda©­ynyn evin©¡ g©¡tirdi>>.
+\p
+\v 28 Qyz qacyb, anasynyn evind©¡ bu bar©¡d©¡ dany©­dy.
+\v 29 Rivqanyn bir qarda©­y var idi, ady Lavan idi. Lavan cyxyb o adamyn yanyna -- bula©£a qacdy.
+\v 30 O, bacysynyn burun halqasyny v©¡ qollaryndaky bil©¡rziyi gor©¡nd©¡, bacysy Rivqanyn <<bu adam m©¡niml©¡ bel©¡ dany©­dy>> sozl©¡rini e©­id©¡nd©¡ o adamyn yanyna g©¡ldi. O, bulaq ba©­ynda d©¡v©¡l©¡rin yanynda dayanmy©­dy.
+\v 31 Lavan dedi: <<Ey R©¡bbin xeyir-dua verdiyi adam, ic©¡ri gir. N©¡ ucun bayyrda durursan? M©¡n s©¡n©¡ otaq v©¡ d©¡v©¡l©¡rin©¡ yer hazyrlamy©­am>>.
+\v 32 O adam ev©¡ girdi. Lavan d©¡v©¡l©¡rin yukunu bo©­altdy, onlara saman v©¡ yem verdi, o adama v©¡ onunla birg©¡ olanlara ayaqlaryny yumaq ucun su verdi.
+\v 33 Onlaryn qaba©£yna yem©¡k g©¡tirildi, ancaq h©¡min adam dedi: <<M©¡qs©¡dimi soyl©¡m©¡yinc©¡ yem©¡y©¡c©¡y©¡m>>. Lavan dedi: <<Soyl©¡>>.
+\p
+\v 34 O dedi: <<M©¡n Ybrahimin nok©¡riy©¡m.
+\v 35 R©¡bb a©£ama coxlu xeyir-dua verdi: onu varlandyrdy, ona qoyun-keci, mal-qara, qyzyl-gumu©­, qullar, qarava©­lar, d©¡v©¡l©¡r v©¡ e©­©­©¡kl©¡r verdi.
+\v 36 A©£amyn arvady Sara da qoca ik©¡n a©£ama bir o©£ul do©£du. A©£am ozun©¡ m©¡xsus olan h©¡r ©­eyi ona verdi.
+\v 37 Sonra da m©¡ni and icdir©¡r©¡k dedi: <Olk©¡l©¡rind©¡ ya©­ady©£ym K©¡n'anlylaryn qyzlaryndan o©£luma arvad alma,
+\v 38 ancaq atamyn evin©¡ -- qohumlarymyn yanyna gedib, oradan o©£luma bir arvad al>.
+\v 39 M©¡n a©£ama dedim: <B©¡lk©¡ o qadyn m©¡niml©¡ g©¡lm©¡di>.
+\v 40 O m©¡n©¡ dedi: <Yolunu getdiyim R©¡bb s©¡ninl©¡ Oz m©¡l©¡yini gond©¡r©¡c©¡k, o da s©¡n©¡ yol acacaq v©¡ qohumlarymyn arasyndan -- atamyn evind©¡n o©£luma bir arvad alacaqsan.
+\v 41 Qohumlarymyn yanyna getdiyin zaman icdiyin anddan azad olacaqsan: ©¡g©¡r o qyzy s©¡n©¡ verm©¡s©¡l©¡r, icdiyin anddan azad olacaqsan>.
+\p
+\v 42 M©¡n d©¡ bu gun bula©£yn yanyna g©¡lib dua etdim: <<Ey a©£am Ybrahimin Allahy R©¡bb, yalvaryram, getdiyim yolu ac.
+\v 43 Yndi m©¡n bula©£yn yanynda dururam; su c©¡km©¡y©¡ g©¡l©¡n v©¡ m©¡nim ona <<<xahi©­ edir©¡m, m©¡n©¡ s©¡h©¡ngind©¡n bir az su ver, icim>>> dey©¡c©¡yim,
+\v 44 onun da m©¡n©¡ <<<s©¡n d©¡ ic, d©¡v©¡l©¡rin©¡ d©¡ gedib su c©¡kim>>> soyl©¡y©¡c©¡k qyz a©£amyn o©£lu ucun R©¡bbin t©¡'yin etdiyi arvad olsun>.
+\v 45 M©¡n ur©¡yimd©¡ dua etm©¡yi qurtarmamy©­dym ki, Rivqa s©¡h©¡ngi ciynind©¡ g©¡ldi v©¡ bula©£a enib su c©¡kdi. Ona dedim: <Xahi©­ edir©¡m, m©¡n©¡ su ver>.
+\v 46 O tez s©¡h©¡ngini ciynind©¡n endirib dedi: <S©¡n ic, gedim d©¡v©¡l©¡rin©¡ d©¡ su verim>. M©¡n icdim, o is©¡ d©¡v©¡l©¡r©¡ su verdi.
+\v 47 Ondan soru©­dum: <S©¡n kimin qyzysan?> O dedi: <Milkanyn Naxora do©£du©£u Betuelin qyzyyam>. M©¡n d©¡ onun burnuna halqa v©¡ qollaryna bil©¡rzikl©¡r taxdym.
+\v 48 Sonra ©¡yilib R©¡bb©¡ s©¡cd©¡ etdim. A©£amyn qarda©­y qyzyny o©£luna almaq ucun m©¡ni birba©­ buraya g©¡tir©¡n a©£am Ybrahimin Allahy R©¡bb©¡ ©­ukur etdim.
+\v 49 Yndi m©¡n©¡ deyin gorum, siz a©£ama xeyirxahlyq v©¡ s©¡daq©¡t gost©¡rm©¡k ist©¡yirsiniz ya yox? Bunu m©¡n©¡ bildirin ki, m©¡n d©¡ n©¡ ed©¡c©¡yimi bilim>>.
+\p
+\v 50 Lavan v©¡ Betuel ona bel©¡ cavab verdil©¡r: <<Bu i©­ Allahdan oldu; s©¡n©¡ n©¡ yax©­y, n©¡ d©¡ pis soz dey©¡ bil©¡rik.
+\v 51 Bax Rivqa qar©­yndadyr: onu goturub get v©¡ qoy o, R©¡bbin soyl©¡diyi kimi a©£anyn o©£luna arvad olsun>>.
+\v 52 Ybrahimin nok©¡ri onlaryn sozl©¡rini e©­id©¡nd©¡ yer©¡ qapanyb R©¡bb©¡ s©¡cd©¡ etdi.
+\v 53 Nok©¡r qyzyl-gumu©­ ©­eyl©¡r v©¡ paltarlar cyxaryb Rivqaya verdi. Onun qarda©­yna v©¡ anasyna da qiym©¡tli ©­eyl©¡r ba©£y©­lady.
+\v 54 Ozu v©¡ onunla birg©¡ olan adamlar yeyib-icdil©¡r v©¡ orada gec©¡l©¡dil©¡r. S©¡h©¡r qalxanda nok©¡r dedi: <<M©¡ni a©£amyn yanyna gond©¡rin>>.
+\v 55 Qyzyn qarda©­y il©¡ anasy dedil©¡r: <<Qoy qyz biziml©¡ hec olmasa on gun qalsyn, sonra ged©¡r>>.
+\v 56 Nok©¡r onlara dedi: <<Yndi ki R©¡bb m©¡n©¡ yol acdy, m©¡ni gecikdirm©¡yin, buraxyn a©£amyn yanyna gedim>>.
+\v 57 Onlar dedil©¡r: <<Qoy qyzy ca©£yryb oz dilind©¡n e©­id©¡k>>.
+\v 58 Rivqany ca©£yryb ona dedil©¡r: <<Bu adamla gedirs©¡nmi?>> O da <<gedir©¡m>> dedi.
+\v 59 Onlar bacylary Rivqany, onun day©¡sini, Ybrahimin nok©¡rini v©¡ onunla olan adamlary yola saldylar.
+\v 60 Rivqaya xeyir-dua verib dedil©¡r:
+\q <<Ey bacymyz,
+\q Minl©¡rl©¡, on minl©¡rl©¡ ovlada ana olasan!
+\q Qoy n©¡slin ya©£ylaryn yurduna sahib olsun!>>
+\p
+\v 61 Rivqa v©¡ qulluqculary qalxyb d©¡v©¡l©¡r©¡ mindil©¡r v©¡ o adamla birg©¡ getdil©¡r. Bel©¡likl©¡, nok©¡r Rivqany goturub getdi.
+\p
+\v 62 Yshaq Beer-Laxay-Roi yolu il©¡ g©¡ldi, cunki o, Negev torpa©£ynda ya©­ayyrdy.
+\v 63 Ax©­am du©­©¡nd©¡ Yshaq bir q©¡d©¡r du©­unm©¡k ucun colluy©¡ getdi. O, ba©­yny qaldyryb baxanda gordu ki, d©¡v©¡l©¡r g©¡lir.
+\v 64 Rivqa da ba©­yny qaldyryb Yshaqy gor©¡nd©¡ d©¡v©¡d©¡n du©­du.
+\v 65 O, nok©¡rd©¡n soru©­du: <<Bizi qar©­ylamaq ucun colluy©¡ g©¡l©¡n bu adam kimdir?>> Nok©¡r <<a©£amdyr>> dedi. Rivqa rub©¡ndini uzun©¡ c©¡kib ortundu.
+\p
+\v 66 Nok©¡r ba©­ vermi©­ butun i©­l©¡r bar©¡d©¡ Yshaqa dany©­dy.
+\v 67 Yshaq Rivqany anasy Saranyn ya©­ady©£y cadyra apardy v©¡ Rivqa onun arvady oldu. Yshaq onu sevdi v©¡ anasynyn olumund©¡n sonra onunla t©¡s©¡lli tapdy.
+\c 25
+\s Ybrahimin olumu
+\p
+\v 1 Ybrahim ba©­qa bir arvad aldy. Onun ady Qetura idi.
+\v 2 Qetura ona bunlary do©£du: Zimran, Yoq©­an, Medan, Midyan, Y©­baq v©¡ ¨­uah.
+\v 3 Yoq©­andan S©¡ba v©¡ Dedan tor©¡di. Dedanyn n©¡sill©¡ri: A©­©­urlular, Letu©­lular, Leumlular.
+\v 4 Midyanyn o©£ullary: Efa, Efer, Xanok, Avida v©¡ Eldaa. Bunlaryn hamysy Qeturanyn ovladlarydyr.
+\v 5 Ybrahim ozun©¡ m©¡xsus olan h©¡r ©­eyi Yshaqa verdi.
+\v 6 Cariy©¡l©¡rinin o©£ullaryna is©¡ h©¡diyy©¡l©¡r verdi. Sa©£ly©£ynda onlary o©£lu Yshaqyn yanyndan ©­©¡rq torpa©£yna t©¡r©¡f gond©¡rdi.
+\p
+\v 7 Ybrahim yuz yetmi©­ be©­ il omur surdu.
+\v 8 O, uzun omur sur©¡r©¡k h©¡yatdan doymu©­ halda olub ©¡cdadlaryna qo©­uldu.
+\v 9 O©£ullary Yshaq v©¡ Ysmail onu Mamre qar©­ysynda olan Maxpela ma©£arasynda, Xetli Sohar o©£lu Efronun tarlasynda basdyrdylar.
+\v 10 O tarlany Ybrahim Xetlil©¡rd©¡n satyn almy©­dy. Ybrahim v©¡ arvady Sara orada basdyryldy.
+\v 11 Allah Ybrahimin olumund©¡n sonra o©£lu Yshaqa xeyir-dua verdi. Yshaq Beer-Laxay-Roid©¡ ya©­ayyrdy.
+\s Ysmailin o©£ullary
+\r (1 Sal. 1:28-31)
+\p
+\v 12 Saranyn qarava©­y Misirli H©¡c©¡rin Ybrahim©¡ do©£du©£u Ysmailin n©¡sil tarixc©¡si bel©¡dir:
+\v 13 do©£ulma syrasyna gor©¡ Ysmailin o©£ullarynyn adlary bel©¡dir: Ysmailin ilk o©£lu Nevayot, Qedar, Adbeel, Mivsam,
+\v 14 Mi©­ma, Duma, Massa,
+\v 15 Xadad, Tema, Yetur, Nafi©­ v©¡ Qedma;
+\v 16 Ysmailin o©£ullary bunlardyr, k©¡ndl©¡ri v©¡ obalary il©¡ birg©¡ onlaryn adlary bel©¡dir. Onlar oz tayfalarynyn on iki ba©­cysy idi.
+\v 17 Ysmail yuz otuz yeddi il omur surdu. O, omrunu ba©­a vurdu v©¡ olub ©¡cdadlaryna qo©­uldu.
+\v 18 Ysmailin n©¡sill©¡ri Xaviladan ¨­ura q©¡d©¡r olan ©¡razid©¡ m©¡sk©¡n saldy. ¨­ur A©­©­ura ged©¡rk©¡n Misirin qar©­ysyndadyr. Onlar qarda©­larynyn ya©­ady©£y yerin qar©­ysynda yerl©¡©­mi©­di.
+\s Yaqub v©¡ Esav
+\p
+\v 19 Ybrahimin o©£lu Yshaqyn tarixc©¡si bel©¡dir: Ybrahimdan Yshaq tor©¡di.
+\v 20 Yshaq Paddan-Aramdan Aramly Lavanyn bacysy, Aramly Betuelin qyzy Rivqany arvad alanda qyrx ya©­ynda idi.
+\v 21 Yshaq arvady ucun R©¡bb©¡ yalvardy, cunki o, sonsuz idi. R©¡bb Yshaqyn yalvary©­yny e©­itdi: onun arvady Rivqa hamil©¡ oldu.
+\v 22 Rivqanyn b©¡tnind©¡ki u©­aqlar carpy©­ma©£a ba©­lady. O da <<Niy©¡ bu i©­ ba©­yma g©¡ldi?>> deyib bu bar©¡d©¡ R©¡bd©¡n soru©­ma©£a getdi.
+\v 23 R©¡bb ona dedi:
+\q <<S©¡nin b©¡tnind©¡ iki mill©¡t var,
+\q S©¡nin qarnyndan iki xalq cyxacaq.
+\q Bir xalq o biri xalqdan guclu olacaq,
+\q Boyuyu kiciyin©¡ qulluq ed©¡c©¡k>>.
+\m
+\v 24 Rivqanyn do©£maq vaxty catanda m©¡'lum oldu ki, onun b©¡tnind©¡ ©¡kizl©¡r var.
+\v 25 Ylk do©£ulan u©­a©£yn butun d©¡risi qyrmyzy v©¡ tuklu cubb©¡ kimi idi. Onda onun adyny Esav|fn qoydular.
+\f 25:25 Esav -- ibrani dilind©¡ <<tuklu>>.
+\v 26 Ondan sonra qarda©­y do©£uldu. O, ©¡li il©¡ Esavyn topu©£undan tutmu©­du. Onun adyny Yaqub|fn qoydular. Onlaryn do©£uldu©£u vaxt Yshaq altmy©­ ya©­ynda idi.
+\f 25:26 Yaqub -- ibrani dilind©¡ <<topuq tutan>>.
+\p
+\v 27 U©­aqlar boyudu. Esav mahir ovcu v©¡ col adamy oldu. Yaqub is©¡ cadyrlarda ya©­ayan mulayim bir adam oldu.
+\v 28 Yshaq Esavy sevirdi, cunki onun ovlady©£y heyvanlar Yshaqyn xo©­una g©¡lirdi. Rivqa is©¡ Yaqubu sevirdi.
+\p
+\v 29 Bir gun Yaqub ©­orba bi©­irirdi. Esav is©¡ cold©¡n yor©£un g©¡ldi.
+\v 30 Esav Yaquba dedi: <<Bu qyrmyzy ©­orbadan bir az ver, yeyim, cunki acmy©­am>>. Buna gor©¡ d©¡ ona Edom|fn ady verildi.
+\f 25:30 Edom -- ibrani dilind©¡ <<qyrmyzy>>.
+\v 31 Yaqub dedi: <<¨¡vv©¡lc©¡ ilk o©£ulluq haqqyny m©¡n©¡ sat>>.
+\v 32 Esav dedi: <<Bir halda ki m©¡n acyndan olur©¡m, ilk o©£ulluq haqqy n©¡yim©¡ lazymdyr?>>
+\v 33 Yaqub dedi: <<¨¡vv©¡lc©¡ m©¡n©¡ and ic>>. Esav ona and icdi v©¡ ilk o©£ulluq haqqyny Yaquba satdy.
+\v 34 Yaqub Esava cor©¡k v©¡ qyrmyzy lobya ©­orbasy verdi. Esav yeyib-icdi v©¡ sonra qalxyb getdi. Bel©¡c©¡ Esav ilk o©£ulluq haqqyna e'tinasyzlyq etdi.
+\c 26
+\s Yshaq v©¡ Avimelek
+\p
+\v 1 Ybrahimin ya©­ady©£y dovrd©¡ olan aclyqdan ba©­qa, olk©¡d©¡ daha bir aclyq oldu. Yshaq Gerara, Fili©­tlil©¡rin pad©­ahy Avimelekin yanyna getdi.
+\v 2 R©¡bb ona gorunub dedi: <<Misir©¡ getm©¡, s©¡n©¡ soyl©¡diyim olk©¡d©¡ m©¡sk©¡n sal,
+\v 3 bu torpaqda qal. M©¡n s©¡ninl©¡ olaca©£am v©¡ s©¡n©¡ xeyir-dua verib butun bu olk©¡l©¡ri s©¡n©¡ v©¡ n©¡slin©¡ ver©¡c©¡y©¡m; atan Ybrahim©¡ icdiyim andy yerin©¡ yetir©¡c©¡y©¡m.
+\v 4 N©¡slini goyd©¡ki ulduzlar q©¡d©¡r coxaldaca©£am v©¡ butun bu olk©¡l©¡ri n©¡slin©¡ ver©¡c©¡y©¡m. Yer uzunun butun mill©¡tl©¡ri s©¡nin n©¡slin vasit©¡sil©¡ xeyir-dua alacaq.
+\v 5 Cunki Ybrahim sozum©¡ qulaq asyb M©¡nim buyru©£uma, ©¡mrl©¡rim©¡, qanunlaryma v©¡ t©¡'liml©¡rim©¡ ©¡m©¡l etdi>>.
+\p
+\v 6 Yshaq da Gerarda ya©­ady.
+\v 7 O olk©¡nin sakinl©¡ri Yshaqyn arvady bar©¡d©¡ soru©­anda <<bu m©¡nim bacymdyr>> dedi, cunki <<m©¡nim arvadymdyr>> dem©¡y©¡ qorxdu. Oz-ozun©¡ dedi: <<Yoxsa Rivqadan otru bu yerin adamlary m©¡ni oldur©¡rl©¡r>>. Rivqa gorunu©­c©¡ cox goz©¡l idi.
+\v 8 Yshaq orada uzun mudd©¡t qaldy. Bir gun Fili©­tlil©¡rin pad©­ahy Avimelek p©¡nc©¡r©¡d©¡n baxyb gordu ki, Yshaq arvady Rivqany ©¡zizl©¡yir.
+\v 9 Avimelek Yshaqy ca©£yryb dedi: <<O ki s©¡nin arvadyndyr. B©¡s niy©¡ onun bar©¡sind©¡ <bu m©¡nim bacymdyr> dedin?>> Yshaq ona dedi: <<Cunki ist©¡m©¡dim ki, ondan otru olum>>.
+\v 10 Avimelek dedi: <<Bu n©¡ i©­dir ba©­ymyza g©¡tirdin? Az qalmy©­dy ki, xalqdan biri s©¡nin arvadynla yatsyn. Bel©¡c©¡ bizi gunaha batyracaqdyn>>.
+\v 11 Sonra Avimelek <<bu adama v©¡ onun arvadyna toxunan mutl©¡q oldurul©¡c©¡k>> dey©¡ butun xalqa e'lan etdi.
+\p
+\v 12 Yshaq o torpaqda toxum ©¡kdi v©¡ o il yuz qat m©¡hsul aldy. Bel©¡c©¡ R©¡bb ona xeyir-dua verdi.
+\v 13 Bu ©­©¡xs boyuk adam oldu. Cox boyuk adam olana q©¡d©¡r get-ged©¡ yuks©¡ldi.
+\v 14 Onun coxlu qoyun-kecisi, mal-qarasy v©¡ xidm©¡tcil©¡ri oldu©£una gor©¡ Fili©­tlil©¡r ona paxyllyq etm©¡y©¡ ba©­lady.
+\v 15 Atasy Ybrahimin dovrund©¡ atasynyn qullarynyn qazdy©£y butun quyulary Fili©­tlil©¡r qapayyb torpaqla doldurmu©­dular.
+\v 16 Avimelek Yshaqa dedi: <<Yanymyzdan get, cunki bizd©¡n cox guclu oldun>>.
+\v 17 Yshaq oradan getdi, Gerar vadisind©¡ m©¡sk©¡n saldy v©¡ orada qaldy.
+\p
+\v 18 Yshaq atasy Ybrahimin dovrund©¡ qazylmy©­ su quyularyny yen©¡ qazdy, cunki Fili©­tlil©¡r Ybrahimin olumund©¡n sonra onlary qapamy©­dylar. O, atasynyn qoydu©£u adlary yen©¡ onlara verdi.
+\v 19 Yshaqyn qullary vadid©¡ torpa©£y qazdylar v©¡ bir icm©¡li su quyusu tapdylar.
+\v 20 Gerar cobanlary <<su bizimdir>> deyib Yshaqyn cobanlary il©¡ mubahis©¡ etdil©¡r. O, quyunun adyny Eseq|fn qoydu, cunki onun ustund©¡ mubahis©¡ etmi©­dil©¡r.
+\f 26:20 Eseq -- ibrani dilind©¡ <<mubahis©¡>>.
+\v 21 Onlar ba©­qa bir quyu qazdylar. Onun ucun d©¡ mubahis©¡ etdil©¡r. Yshaq bu quyunun adyny Sitna|fn qoydu.
+\f 26:21 Sitna -- ibrani dilind©¡ <<du©­m©¡ncilik>>.
+\v 22 Yshaq oradan kocub, ba©­qa bir quyu qazdy. Ancaq onun ucun mubahis©¡ etm©¡dil©¡r, buna gor©¡ d©¡ Yshaq onun adyny Rexovot|fn qoyub dedi: <<Yndi R©¡bb biz©¡ geni©­lik verdi v©¡ biz bu torpaqda coxalaca©£yq>>.
+\f 26:22 Rexovot -- ibrani dilind©¡ <<geni©­lik>>.
+\p
+\v 23 Yshaq oradan Beer-¨­evaya getdi.
+\v 24 O gec©¡ R©¡bb ona gorunub dedi: <<M©¡n atan Ybrahimin Allahyyam. Qorxma, cunki M©¡n s©¡ninl©¡y©¡m. Qulum Ybrahim©¡ gor©¡ s©¡n©¡ xeyir-dua ver©¡c©¡y©¡m v©¡ n©¡slini coxaldaca©£am>>.
+\v 25 Yshaq orada bir qurbangah duz©¡ltdi v©¡ R©¡bb©¡ sitayi©­ etdi. O ozun©¡ cadyr qurdu. Yshaqyn qullary orada bir quyu qazdylar.
+\p
+\v 26 O zaman Avimelek m©¡sl©¡h©¡tcisi Axuzzat, ordu ba©­cysy Pikol il©¡ birg©¡ Gerardan Yshaqyn ya©­ady©£y torpa©£a g©¡ldi.
+\v 27 Yshaq onlara dedi: <<N©¡ ucun yanyma g©¡lmisiniz? Sizin ki m©¡nd©¡n acy©£ynyz g©¡lirdi v©¡ m©¡ni yanynyzdan qovdunuz>>.
+\v 28 Onlar dedil©¡r: <<Biz gorduk ki, R©¡bb, do©£rudan da, s©¡ninl©¡dir. Yndi ist©¡yirik ki, s©¡ninl©¡ bizim aramyzda and olsun.
+\v 29 G©¡l ©¡hd ba©£layaq ki, biz s©¡n©¡ toxunmady©£ymyz v©¡ yalnyz yax©­ylyq edib sa©£-salamat yola saldy©£ymyz kimi, s©¡n d©¡ biz©¡ hec bir pislik etm©¡y©¡c©¡ks©¡n. Yndi s©¡n R©¡bbin xeyir-dua verdiyi adamsan>>.
+\v 30 Yshaq onlara ziyaf©¡t verdi v©¡ onlar yeyib-icdil©¡r.
+\v 31 S©¡h©¡r tezd©¡n qalxyb, bir-birl©¡rin©¡ and icdil©¡r. Yshaq onlary yola saldy v©¡ onlar sa©£-salamat onun yanyndan getdil©¡r.
+\v 32 O gun Yshaqyn qullary g©¡ldil©¡r v©¡ qazdyqlary quyu bar©¡d©¡ ona bildir©¡r©¡k <<su tapdyq>> dedil©¡r.
+\v 33 Yshaq bu quyunun adyny ¨­iva|fn qoydu, buna gor©¡ d©¡ ©­©¡h©¡rin ady bu gun©¡ q©¡d©¡r Beer-¨­evadyr.
+\f 26:33 ¨­iva -- ibrani dilind©¡ <<and>>.
+\s Esavyn arvadlary
+\p
+\v 34 Esav qyrx ya©­ynda olanda Xetli Beerinin qyzy Yehuditi v©¡ Xetli Elonun qyzy Basmaty arvad aldy.
+\v 35 Onlar Yshaqa v©¡ Rivqaya ur©¡k acysy oldu.
+\c 27
+\s Yshaqyn Yaquba xeyir-dua verm©¡si
+\p
+\v 1 Yshaq qocalyb gozl©¡ri gorm©¡y©¡nd©¡ boyuk o©£lu Esavy yanyna ca©£yryb dedi: <<Ey o©£lum>>. Esav ona <<m©¡n buradayam>> dedi.
+\v 2 Yshaq dedi: <<M©¡n artyq qocalmy©­am, bu gun-sabah ol©¡c©¡y©¡m.
+\v 3 Yndi silahyny, yayyny v©¡ oxdanyny gotur, colluy©¡ get v©¡ m©¡nim ucun heyvan ovla.
+\v 4 Sonra da m©¡n©¡ xo©­lady©£ym l©¡zz©¡tli yem©¡yi hazyrla v©¡ g©¡tir ki, yeyim. Onda olm©¡mi©­d©¡n qabaq m©¡n s©¡n©¡ xeyir-dua ver©¡r©¡m>>.
+\p
+\v 5 Yshaq o©£lu Esavla dany©­ark©¡n Rivqa e©­idirdi. Esav heyvan ovlayyb g©¡tirm©¡k ucun colluy©¡ getdi.
+\v 6 Rivqa o©£lu Yaquba bel©¡ dedi: <<Bax m©¡n e©­itdim ki, atan qarda©­yn Esava bu sozl©¡ri dedi:
+\v 7 <M©¡nim ucun ov ©¡ti g©¡tir, m©¡n©¡ l©¡zz©¡tli yem©¡k hazyrla ki, yeyim. Sonra s©¡n©¡ olumumd©¡n qabaq R©¡bbin huzurunda xeyir-dua ver©¡r©¡m>.
+\v 8 O©£lum, indi s©¡n©¡ ©¡mr ed©¡c©¡yim sozl©¡r©¡ qulaq as:
+\v 9 bu saat suruy©¡ gedib oradan m©¡n©¡ iki yax©­y o©£laq g©¡tir. Onlardan atanyn xo©­lady©£y kimi l©¡zz©¡tli yem©¡k hazyrlayaca©£am.
+\v 10 S©¡n d©¡ onu yem©¡si ucun atana aparacaqsan ki, olumund©¡n qabaq s©¡n©¡ xeyir-dua versin>>.
+\v 11 Yaqub anasy Rivqaya dedi: <<Qarda©­ym Esav tuklu bir adamdyr, m©¡n is©¡ tuksuz©¡m.
+\v 12 Bird©¡n atam m©¡n©¡ ©¡lini surt©¡r v©¡ m©¡n onun n©¡z©¡rind©¡ yalancy olaram. Onda uz©¡rim©¡ xeyir-dua yox, l©¡'n©¡t g©¡tir©¡r©¡m>>.
+\p
+\v 13 Anasy ona dedi: <<S©¡n©¡ olunacaq l©¡'n©¡t m©¡n©¡ g©¡lsin, o©£lum. Ancaq sozum©¡ qulaq as: get, dediyim ©­eyi m©¡n©¡ g©¡tir>>.
+\v 14 Yaqub gedib o©£laqlary goturdu v©¡ anasyna g©¡tirdi, anasy da onun atasynyn xo©­lady©£y kimi l©¡zz©¡tli yem©¡k hazyrlady.
+\v 15 Rivqa boyuk o©£lu Esavyn evd©¡ saxlady©£y ©¡n goz©¡l paltaryny goturub kicik o©£lu Yaquba geyindirdi.
+\v 16 Onun ©¡ll©¡rin©¡ v©¡ boynunun tuksuz yerin©¡ o©£laq d©¡ril©¡ri ba©£lady.
+\v 17 Sonra hazyrlady©£y l©¡zz©¡tli yem©¡yi v©¡ cor©¡yi o©£lu Yaqubun ©¡lin©¡ verdi.
+\p
+\v 18 Yaqub atasynyn yanyna g©¡lib dedi: <<Ay ata>>. Atasy dedi: <<M©¡n buradayam. S©¡n kims©¡n, o©£lum?>>
+\v 19 Yaqub atasyna dedi: <<S©¡nin ilk o©£lun Esavam. Dediyin kimi el©¡dim. Qalx otur v©¡ g©¡tirdiyim ov ©¡tind©¡n ye ki, m©¡n©¡ xeyir-dua ver©¡s©¡n>>.
+\v 20 Yshaq o©£luna dedi: <<Nec©¡ oldu ki, bel©¡ tez ov tapdyn, o©£lum?>> O dedi: <<S©¡nin Allahyn R©¡bb m©¡n©¡ u©£ur verdi>>.
+\v 21 Yshaq Yaquba dedi: <<Yaxyn g©¡l, o©£lum, ©¡limi s©¡n©¡ surtub bilim ki, do©£rudanmy, o©£lum Esavsan ya yox?>>
+\v 22 Yaqub atasy Yshaqa yaxynla©­dy. Yshaq ©¡lini ona surtub dedi: <<S©¡s Yaqubun s©¡sidir, ancaq ©¡ll©¡r Esavyn ©¡ll©¡ridir>>.
+\v 23 Yshaq onu tanymady, cunki onun ©¡ll©¡ri qarda©­y Esavyn ©¡ll©¡ri kimi tuklu idi. Yshaq Yaquba xeyir-dua verdi.
+\v 24 O soru©­du: <<Do©£rudanmy, s©¡n o©£lum Esavsan?>> Yaqub dedi: <<B©¡li>>.
+\v 25 Yshaq dedi: <<O©£lum, g©¡tirdiyin ov ©¡tini qaba©£yma qoy, yeyim, sonra da s©¡n©¡ xeyir-dua ver©¡r©¡m>>. Yaqub yem©¡yi onun qaba©£yna qoydu v©¡ o yedi, Yaqub ona ©­©¡rab g©¡tirdi v©¡ o icdi.
+\v 26 Atasy Yshaq Yaquba dedi: <<O©£lum, indi yaxynla©­, atany op>>.
+\v 27 O yaxynla©­yb atasyny opdu. Yshaq onun paltarynyn qoxusunu hiss etdi v©¡ ona xeyir-dua verib dedi:
+\q <<Bax o©£lumun qoxusu
+\q R©¡bbin xeyir-dua verdiyi
+\q Colun qoxusu kimidir.
+\q
+\v 28 Allah s©¡n©¡ goyl©¡rin ©­ehini,
+\q Torpa©£yn ©­ir©¡sini,
+\q Bol bu©£da v©¡ coxlu t©¡z©¡ ©­©¡rab versin.
+\q
+\v 29 Xalqlar s©¡n©¡ qulluq etsin,
+\q Umm©¡tl©¡r s©¡n©¡ ba©­ ©¡ysin.
+\q Oz qarda©­laryna a©£a ol,
+\q Ananyn o©£ullary s©¡n©¡ ba©­ ©¡ysin.
+\q S©¡n©¡ l©¡'n©¡t ed©¡nl©¡r©¡ l©¡'n©¡t g©¡lsin,
+\q S©¡n©¡ xeyir-dua ver©¡nl©¡r xeyir-dua alsyn>>.
+\s Yshaqyn Esava xeyir-dua verm©¡si
+\p
+\v 30 Yshaq Yaquba xeyir-dua verib qurtarandan sonra Yaqub atasy Yshaqyn yanyndan cyxar-cyxmaz qarda©­y Esav ovdan qayytdy.
+\v 31 Esav da l©¡zz©¡tli yem©¡k hazyrlayyb atasyna g©¡tirdi v©¡ ona dedi: <<Atam qalxyb o©£lunun g©¡tirdiyi ov ©¡tind©¡n yesin v©¡ m©¡n©¡ xeyir-dua versin>>.
+\v 32 Atasy Yshaq ondan soru©­du: <<S©¡n kims©¡n?>> O cavab verdi: <<M©¡n ilk o©£lun Esavam>>.
+\v 33 Yshaqyn canyna b©¡rk titr©¡tm©¡ du©­du v©¡ o dedi: <<B©¡s onda heyvan ovlayyb m©¡n©¡ g©¡tir©¡n kim idi? S©¡n g©¡lm©¡mi©­d©¡n qabaq h©¡r ©­eyd©¡n yedim v©¡ ona xeyir-dua verdim. Xeyir-dua da onunku oldu>>.
+\v 34 Esav atasynyn sozl©¡rini e©­id©¡nd©¡ ucadan v©¡ acy s©¡sl©¡ f©¡ryad edib dedi: <<Ay ata, m©¡n©¡ d©¡ xeyir-dua ver>>.
+\v 35 Yshaq dedi: <<Qarda©­yn hiyl©¡ il©¡ g©¡lib s©¡nin xeyir-duany aldy>>.
+\v 36 Esav dedi: <<Onu nahaq yer©¡ Yaqub ca©£yrmyrlar ki? Bununla ikinci d©¡f©¡dir ki, m©¡ni aldadyr: ©¡vv©¡l ilk o©£ulluq haqqymy, indi d©¡ xeyir-duamy aldy>>. Sonra soru©­du: <<B©¡s m©¡n©¡ xeyir-dua saxlamamysan?>>
+\v 37 Yshaq Esava cavab verdi: <<Onu s©¡n©¡ a©£a etdim, butun qarda©­laryny ona qul olaraq verdim, bu©£da v©¡ t©¡z©¡ ©­©¡rabla onu t©¡'min etdim. B©¡s s©¡n©¡ n©¡ edim, o©£lum?>>
+\v 38 Esav atasyna dedi: <<S©¡nd©¡ yalnyz bir xeyir-dua varmy, ata? M©¡n©¡ d©¡ xeyir-dua ver, ata>>. Esav honkurub a©£lady.
+\v 39 Atasy Yshaq ona bel©¡ cavab verdi:
+\q <<Ya©­ady©£yn yer torpa©£yn ©­ir©¡sind©¡n,
+\q Yuxaryda goyl©¡rin ©­ehind©¡n uzaq olacaq.
+\q
+\v 40 Qylyncynla ya©­ayyb
+\q Qarda©­yna qulluq ed©¡c©¡ks©¡n.
+\q Amma azad olmaq ist©¡y©¡nd©¡
+\q Onun boyunduru©£unu
+\q Boynundan qyryb atacaqsan>>.
+\m
+\v 41 Atasy Yaquba xeyir-dua verdiyin©¡ gor©¡ Esav qarda©­yna nifr©¡t etdi. O oz-ozun©¡ dedi: <<Atamyn mat©¡m gunl©¡ri yaxynla©­yr. O zaman qarda©­ym Yaqubu oldur©¡r©¡m>>.
+\v 42 Boyuk o©£lu Esavyn dediyi sozl©¡r Rivqanyn qula©£yna catdy. Buna gor©¡ d©¡ x©¡b©¡r gond©¡rib kicik o©£lu Yaqubu ca©£yrdy v©¡ ona dedi: <<Bax qarda©­yn Esav s©¡ni oldurm©¡kl©¡ qisas almaq ist©¡yir.
+\v 43 O©£lum, indi sozum©¡ qulaq as: qalxyb Xarana, qarda©­ym Lavanyn yanyna qac.
+\v 44 Qarda©­ynyn hirsi soyuyana q©¡d©¡r bir mudd©¡t Lavanyn yanynda qal.
+\v 45 S©¡n©¡ qar©­y q©¡z©¡bi son©¡nd©¡, ona el©¡diyini unudanda x©¡b©¡r gond©¡rib s©¡ni oradan ca©£yraram. N©¡ ucun bir gund©¡ ikinizd©¡n d©¡ m©¡hrum olum?>>
+\v 46 Sonra Rivqa Yshaqa dedi: <<Xetli qyzlaryn ©¡lind©¡n h©¡yatymdan bezdim. ¨¡g©¡r Yaqub da bel©¡c©¡ bu olk©¡nin qyzlaryndan -- Xetli qyzlardan ozun©¡ arvad alsa, daha m©¡n niy©¡ ya©­ayyram?>>
+\c 28
+\s Yshaqyn Yaqubu Lavanyn yanyna gond©¡rm©¡si
+\p
+\v 1 Yshaq Yaqubu ca©£yryb ona xeyir-dua verdi v©¡ x©¡b©¡rdarlyq ed©¡r©¡k dedi: <<K©¡n'an qyzlaryndan arvad alma.
+\v 2 Qalxyb Paddan-Arama, ana baban Betuelin evin©¡ get. Oradan dayyn Lavanyn qyzlaryndan ozun©¡ arvad al.
+\v 3 Kulli-Yxtiyar Allah s©¡n©¡ xeyir-dua versin, s©¡ni b©¡h©¡rli edib n©¡slini coxaltsyn, s©¡nd©¡n coxlu xalqlar tor©¡sin;
+\v 4 Ybrahimin xeyir-duasyny s©¡n©¡ v©¡ s©¡ninl©¡ birg©¡ n©¡slin©¡ versin ki, Allahyn Ybrahim©¡ verdiyi torpa©£y -- q©¡rib kimi ya©­ady©£yn torpa©£y irs olaraq alasan>>.
+\v 5 Yshaq Yaqubu yola saldy. O, Paddan-Arama, Yaqubla Esavyn anasy Rivqanyn qarda©­y Aramly Betuel o©£lu Lavanyn yanyna getdi.
+\s Esavyn ucuncu arvady
+\p
+\v 6 Esav gordu ki, Yshaq Yaquba xeyir-dua verdi v©¡ ozun©¡ arvad almaq ucun onu Paddan-Arama gond©¡rdi; h©¡m d©¡ ona xeyir-dua ver©¡n zaman <<K©¡n'an qyzlaryndan arvad alma>> deyib x©¡b©¡rdarlyq etdi.
+\v 7 Yaqub da ata-anasyna qulaq asyb Paddan-Arama getdi.
+\v 8 Esav gordu ki, K©¡n'an qyzlary atasy Yshaqyn xo©­una g©¡lmir.
+\v 9 Esav Ysmailin yanyna getdi. O, Ybrahim o©£lu Ysmailin qyzy Maxalaty arvadlarynyn ustun©¡ arvad aldy. Maxalat Nevayotun bacysy idi.
+\s Yaqubun Bet-Eld©¡ yuxu gorm©¡si
+\p
+\v 10 Yaqub Beer-¨­evadan cyxyb, Xarana t©¡r©¡f getdi.
+\v 11 Bir yer©¡ catyb, orada gec©¡l©¡di, cunki gun©¡©­ batmy©­dy. O torpaqdan bir da©­ goturub ba©­ynyn altyna qoydu v©¡ orada yatdy.
+\v 12 O, yuxuda gordu ki, yerin uz©¡rind©¡ bir n©¡rdivan durmu©­ v©¡ onun ba©­y goyl©¡r©¡ catmy©­dyr. Allahyn m©¡l©¡kl©¡ri onunla cyxyb-du©­urdul©¡r.
+\v 13 R©¡bb n©¡rdivanyn ustund©¡ durub deyirdi: <<M©¡n baban Ybrahimin v©¡ Yshaqyn Allahy R©¡bb©¡m. Ustund©¡ yatdy©£yn torpa©£y s©¡n©¡ v©¡ n©¡slin©¡ ver©¡c©¡y©¡m.
+\v 14 S©¡nin n©¡slin yerin tozu kimi cox olacaq, q©¡rb©¡, ©­©¡rq©¡, ©­imala v©¡ c©¡nuba yayylacaq. Yer uzunun butun q©¡bil©¡l©¡ri s©¡nin v©¡ n©¡slinin vasit©¡sil©¡ xeyir-dua alacaq.
+\v 15 M©¡n h©¡mi©­©¡ s©¡ninl©¡y©¡m, ged©¡c©¡yin h©¡r yerd©¡ s©¡ni qoruyaca©£am v©¡ bu torpa©£a qaytaraca©£am. Dediyimi ed©¡n©¡ q©¡d©¡r s©¡ni t©¡rk etm©¡y©¡c©¡y©¡m>>.
+\v 16 Yaqub yuxusundan oyanyb dedi: <<Do©£rudan da, Allah buradadyr. M©¡n is©¡ bunu bilmirdim>>.
+\v 17 Sonra qorxub dedi: <<Bu yer nec©¡ d©¡ qorxuludur. Bu, Allahyn evind©¡n ba©­qa bir ©­ey ola bilm©¡z, bura goyl©¡rin qapysydyr>>.
+\p
+\v 18 Yaqub s©¡h©¡r tezd©¡n qalxdy. O, ba©­ynyn altyna qoydu©£u da©­y goturub sutun kimi qoydu v©¡ ustun©¡ zeytun ya©£y tokdu.
+\v 19 O yerin adyny Bet-El|fn qoydu, ancaq ©¡vv©¡lc©¡ ©­©¡h©¡rin ady Luz idi.
+\f 28:19 Bet-El -- ibrani dilind©¡ <<Allahyn evi>>.
+\v 20 Yaqub ©¡hd edib dedi: <<¨¡g©¡r Allah m©¡niml©¡ olsa, getdiyim bu yolda m©¡ni qorusa, m©¡n©¡ yem©¡k ucun cor©¡k v©¡ geym©¡k ucun paltar vers©¡,
+\v 21 sa©£-salamat atamyn evin©¡ dons©¡m, o zaman R©¡bb m©¡n©¡ Allah olacaq.
+\v 22 Sutun kimi qoydu©£um bu da©­ da Allahyn evi olacaq. Ay Allah, m©¡n©¡ ver©¡c©¡yin h©¡r ©­eyin onda birini S©¡n©¡ ver©¡c©¡y©¡m>>.
+\c 29
+\s Yaqubun Paddan-Arama g©¡li©­i
+\p
+\v 1 Yaqub yoluna davam ed©¡r©¡k ©­©¡rq xalqlarynyn torpa©£yna getdi.
+\v 2 O gordu ki, collukd©¡ bir quyu var v©¡ onun yanynda uc qoyun surusu yatyb, cunki quyudan o surul©¡r©¡ su verirdil©¡r. Quyunun a©£zynda boyuk bir da©­ var idi.
+\v 3 Butun surul©¡r oraya yy©£ylyrdy. Adamlar da©­y quyunun a©£zyndan yuvarlayyb qoyunlara su verir v©¡ yen©¡ da©­y yerin©¡ -- quyunun ustun©¡ qoyurdular.
+\p
+\v 4 Yaqub onlardan soru©­du: <<Ey qarda©­lar, haradansynyz?>> Onlar dedil©¡r: <<Biz Xarandanyq>>.
+\v 5 Yaqub onlara dedi: <<Naxorun n©¡v©¡si Lavany tanyyyrsynyzmy?>> Onlar dedil©¡r: <<Tanyyyryq>>.
+\v 6 Yaqub onlardan soru©­du: <<O, sa©£-salamatdyrmy?>> Onlar dedil©¡r: <<B©¡li, sa©£-salamatdyr. Odur, qyzy R©¡hil©¡ d©¡ qoyunlarla g©¡lir>>.
+\v 7 Yaqub dedi: <<H©¡l©¡ ax©­ama cox vaxt var, surul©¡rin yy©£ylma vaxty deyil. Qoyunlara su verin, sonra aparyb otaryn>>.
+\v 8 Onlar dedil©¡r: <<Butun surul©¡r yy©£ylmayynca v©¡ da©­ quyunun a©£zyndan yuvarlanmayynca bunu ed©¡ bilm©¡rik, ancaq onda qoyunlara su ver©¡ bil©¡rik>>.
+\p
+\v 9 Yaqub onlarla dany©­ark©¡n R©¡hil©¡ atasynyn qoyunlary il©¡ g©¡ldi, cunki o, coban idi.
+\v 10 Yaqub dayysy Lavanyn qyzy R©¡hil©¡ni v©¡ dayysy Lavanyn qoyunlaryny gor©¡nd©¡ yaxynla©­yb da©­y quyunun a©£zyndan yuvarlady v©¡ dayysy Lavanyn qoyunlaryna su verdi.
+\v 11 Yaqub R©¡hil©¡ni opdu v©¡ honkurtu il©¡ a©£lady.
+\v 12 Yaqub atasynyn qohumlaryndan v©¡ Rivqanyn o©£lu oldu©£unu R©¡hil©¡y©¡ bildirdi. R©¡hil©¡ d©¡ qacyb atasyna dany©­dy.
+\p
+\v 13 Lavan bacysy o©£lu Yaqubun g©¡ldiyini e©­id©¡nd©¡ onu qar©­ylama©£a qacdy. Onu qucaqlayyb opdu v©¡ evin©¡ g©¡tirdi. Yaqub h©¡r ©­eyi Lavana dany©­dy.
+\v 14 Lavan ona dedi: <<S©¡n, do©£rudan da, m©¡nim sumuyumd©¡n, m©¡nim ©¡timd©¡ns©¡n>>. Yaqub onun yanynda bir ay qaldy.
+\s Yaqubun Leany v©¡ R©¡hil©¡ni arvad almasy
+\p
+\v 15 Lavan Yaquba dedi: <<M©¡g©¡r qohum oldu©£un ucun m©¡n©¡ havayy xidm©¡t ed©¡c©¡ks©¡n? M©¡n©¡ soyl©¡, haqqyn n©¡ olsun?>>
+\v 16 Lavanyn iki qyzy var idi: boyuyunun ady Lea, kiciyininki R©¡hil©¡ idi.
+\v 17 Leanyn gozl©¡ri z©¡if gorurdu, R©¡hil©¡ is©¡ cox goz©¡l v©¡ qam©¡tli idi.
+\v 18 Yaqub R©¡hil©¡y©¡ vuruldu v©¡ dedi: <<Kicik qyzyn R©¡hil©¡ ucun s©¡n©¡ yeddi il xidm©¡t ed©¡r©¡m>>.
+\v 19 Lavan dedi: <<Onu s©¡n©¡ verm©¡k ba©­qa adama verm©¡kd©¡n daha yax©­ydyr. Yanymda qal>>.
+\v 20 Yaqub R©¡hil©¡y©¡ gor©¡ yeddi il xidm©¡t etdi. Onu sevdiyi ucun bu mudd©¡t gozun©¡ bir nec©¡ gun kimi gorundu.
+\p
+\v 21 Yaqub Lavana dedi: <<Vaxtym catdy; indi arvadymy m©¡n©¡ ver ki, onun yanyna girim>>.
+\v 22 Lavan o torpa©£yn butun adamlaryny toplady v©¡ bir ziyaf©¡t verdi.
+\v 23 Gec©¡ qyzy Leany goturub Yaqubun yanyna apardy. Yaqub onun yanyna girdi.
+\v 24 Lavan oz qarava©­y Zilpany Leaya qulluqcu olmaq ucun verdi.
+\v 25 S©¡h©¡r m©¡'lum oldu ki, bu, Leadyr. Yaqub Lavana dedi: <<N©¡ ucun m©¡niml©¡ bel©¡ r©¡ftar etdin? S©¡nin yanynda R©¡hil©¡ ucun xidm©¡t etm©¡dimmi? B©¡s m©¡ni niy©¡ aldatdyn?>>
+\v 26 Lavan dedi: <<Bizim yerd©¡ kicik qyzy boyuyund©¡n ©¡vv©¡l ©¡r©¡ verm©¡k olmaz.
+\v 27 Bu h©¡ft©¡ni bitir, onu da s©¡n©¡ ver©¡rik. Onun ucun d©¡ yanymda daha yeddi il xidm©¡t etm©¡lis©¡n>>.
+\v 28 Yaqub bel©¡ d©¡ etdi: o h©¡ft©¡ni bitirdi. Lavan da qyzy R©¡hil©¡ni ona arvad olmaq ucun verdi.
+\v 29 Oz qarava©­y Bilhany da qyzy R©¡hil©¡y©¡ qulluqcu olmaq ucun verdi.
+\v 30 Yaqub R©¡hil©¡nin d©¡ yanyna girdi. R©¡hil©¡ni Leadan da cox sevdi. O, Lavanyn yanynda daha yeddi il xidm©¡t etdi.
+\s Yaqubun ovladlary
+\p
+\v 31 R©¡bb Leanyn sevilm©¡diyini gorub, onun b©¡tnini acdy. R©¡hil©¡ is©¡ sonsuz idi.
+\v 32 Lea hamil©¡ olub bir o©£ul do©£du v©¡ onun adyny Ruven|fn qoyaraq dedi: <<Y©¡qin R©¡bb m©¡nim fa©£yrly©£ymy gordu. Yndi ©¡rim m©¡ni sev©¡c©¡k>>.
+\f 29:32 Ruven -- ibrani dilind©¡ <<baxyn, bir o©£ul>>.
+\v 33 O yen©¡ hamil©¡ olub bir o©£ul do©£du v©¡ dedi: <<R©¡bb sevilm©¡diyimi e©­idib, m©¡n©¡ bunu da verdi>>. Onun da adyny ¨­imeon|fn qoydu.
+\f 29:33 ¨­imeon -- ibrani dilind©¡ <<e©­itm©¡k>>.
+\v 34 Lea yen©¡ hamil©¡ olub bir o©£ul do©£du v©¡ dedi: <<Yndi bu d©¡f©¡ ©¡rim m©¡n©¡ ba©£lanacaq, cunki ona uc o©£ul do©£dum>>. Buna gor©¡ d©¡ adyny Levi|fn qoydu.
+\f 29:34 Levi -- ibrani dilind©¡ <<ba©£lanma>>.
+\v 35 O yen©¡ hamil©¡ olub bir o©£ul do©£du v©¡ dedi: <<Bu d©¡f©¡ R©¡bbi m©¡dh ed©¡c©¡y©¡m>>. Buna gor©¡ d©¡ onun adyny Y©¡huda|fn qoydu. Sonra o, bir mudd©¡t do©£mady.
+\f 29:35 Y©¡huda -- ibrani dilind©¡ <<m©¡dh edilmi©­>>.
+\c 30
+\p
+\v 1 R©¡hil©¡ Yaquba u©­aq do©£mady©£yny gor©¡nd©¡ bacysyna h©¡s©¡d apardy v©¡ ©¡rin©¡ dedi: <<M©¡n©¡ u©­aq ver, yoxsa ol©¡r©¡m>>.
+\v 2 Yaqubun R©¡hil©¡y©¡ q©¡z©¡bi alovlandy v©¡ o dedi: <<M©¡g©¡r m©¡n s©¡nin b©¡tnin©¡ b©¡h©¡r verm©¡y©¡n Allaham?>>
+\v 3 R©¡hil©¡ dedi: <<Qarava©­ym Bilhany gotur v©¡ yanyna gir. Qoy o, dizl©¡rimin ustun©¡ bir u©­aq do©£sun v©¡ ondan u©­aqlarym olsun>>.
+\v 4 R©¡hil©¡ qarava©­y Bilhany ona arvad olmaq ucun verdi v©¡ Yaqub onun yanyna girdi.
+\v 5 Bilha hamil©¡ olub Yaquba bir o©£ul do©£du.
+\v 6 R©¡hil©¡ dedi: <<Allah m©¡ni haqly cyxartdy v©¡ s©¡simi e©­idib m©¡n©¡ bir o©£ul verdi>>. Buna gor©¡ d©¡ onun adyny Dan|fn qoydu.
+\f 30:6 Dan -- ibrani dilind©¡ <<hokm etdi>>.
+\v 7 R©¡hil©¡nin qarava©­y Bilha yen©¡ hamil©¡ olub Yaquba ikinci o©£ul do©£du.
+\v 8 R©¡hil©¡ dedi: <<Bacymla guclu mubariz©¡y©¡ giri©­ib ona ustun g©¡ldim>>. O, u©­a©£yn adyny Naftali|fn qoydu.
+\f 30:8 Naftali -- ibrani dilind©¡ <<m©¡nim mubariz©¡m>>.
+\p
+\v 9 Lea daha do©£mady©£yna gor©¡ qarava©­y Zilpany goturub Yaquba arvad olmaq ucun verdi.
+\v 10 Leanyn qarava©­y Zilpa Yaquba bir o©£ul do©£du.
+\v 11 Lea <<u©£ur qazandym>> deyib onun adyny Qad|fn qoydu.
+\f 30:11 Qad -- ibrani dilind©¡ <<u©£ur>>.
+\v 12 Leanyn qarava©­y Zilpa Yaquba ikinci o©£ul do©£du.
+\v 13 Lea dedi: <<Xo©­b©¡xt©¡m, cunki qadynlar m©¡ni b©¡xtiyar sayacaqlar>>. O, u©­a©£yn adyny A©­er|fn qoydu.
+\f 30:13 A©­er -- ibrani dilind©¡ <<xo©­b©¡xt>>.
+\p
+\v 14 Ruven bu©£da bicini vaxty gedib tarlada m©¡h©¡bb©¡t otlary tapdy v©¡ onlary anasy Leaya g©¡tirdi. R©¡hil©¡ Leaya dedi: <<O©£lunun m©¡h©¡bb©¡t otlaryndan m©¡n©¡ d©¡ ver>>.
+\v 15 Lea ona dedi: <<¨¡rimi ©¡limd©¡n aldy©£yn b©¡s deyilmi? Yndi d©¡ o©£lumun m©¡h©¡bb©¡t otlaryny almaq ist©¡yirs©¡n?>> R©¡hil©¡ dedi: <<El©¡ is©¡ qoy ©¡rim o©£lunun m©¡h©¡bb©¡t otlarynyn ©¡v©¡zind©¡ bu gec©¡ s©¡ninl©¡ yatsyn>>.
+\v 16 Yaqub ax©­am cold©¡n g©¡l©¡nd©¡ Lea onu qar©­ylama©£a cyxyb dedi: <<M©¡nim yanyma gir, cunki s©¡ni o©£lumun m©¡h©¡bb©¡t otlary il©¡ satyn almy©­am>>. Yaqub o gec©¡ onunla yatdy.
+\v 17 Allah Leany e©­itdi v©¡ o hamil©¡ olub Yaquba be©­inci o©£lunu do©£du.
+\v 18 Lea dedi: <<Allah haqqymy verdi, cunki qulluqcumu ©¡rim©¡ verdim>>. O, u©­a©£yn adyny Yssakar|fn qoydu.
+\f 30:18 Yssakar -- ibrani dilind©¡ <<haqq verilsin>>.
+\v 19 Lea yen©¡ hamil©¡ olub Yaquba altyncy o©£lunu do©£du.
+\v 20 O dedi: <<Allah m©¡n©¡ yax©­y bir h©¡diyy©¡ verdi, bu d©¡f©¡ ©¡rim m©¡niml©¡ qalacaq, cunki ona alty o©£ul do©£dum>>. O, u©­a©£yn adyny Zevulun|fn qoydu.
+\f 30:20 Zevulun -- ibrani dilind©¡ <<qalmaq yeri>>.
+\v 21 Sonra bir qyz do©£ub, adyny Dina qoydu.
+\p
+\v 22 Allah R©¡hil©¡ni yada salyb onu da e©­itdi v©¡ b©¡tnini acdy.
+\v 23 O hamil©¡ olub bir o©£ul do©£du v©¡ dedi: <<Allah x©¡cal©¡timi goturdu>>.
+\v 24 O <<R©¡bb m©¡n©¡ bir o©£ul da artyrsyn>> deyib, u©­a©£yn adyny Yusif|fn qoydu.
+\f 30:24 Yusif -- ibrani dilind©¡ <<artyrsyn>>.
+\s Yaqubun surul©¡r©¡ sahib olmasy
+\p
+\v 25 R©¡hil©¡ Yusifi do©£andan sonra Yaqub Lavana dedi: <<M©¡ni gond©¡r, oz torpa©£yma v©¡ olk©¡m©¡ gedim.
+\v 26 ¨¡v©¡zind©¡ s©¡n©¡ xidm©¡t etdiyim arvadlarymy v©¡ u©­aqlarymy da ver, gedim, cunki s©¡n©¡ nec©¡ xidm©¡t etdiyimi yax©­y bilirs©¡n>>.
+\v 27 Lavan ona dedi: <<¨¡g©¡r indi s©¡nin gozund©¡ lutf tapdymsa, yanymda qal, cunki baxycylyq edib s©¡n©¡ gor©¡ R©¡bbin m©¡n©¡ xeyir-dua verdiyini gordum>>.
+\v 28 Sonra dedi: <<Haqqyny m©¡n©¡ t©¡'yin et, verim>>.
+\v 29 Yaqub ona dedi: <<S©¡n©¡ nec©¡ xidm©¡t etdiyimi v©¡ m©¡niml©¡ olan surul©¡rini nec©¡ saxlady©£ymy bilirs©¡n.
+\v 30 Cunki m©¡n g©¡lm©¡mi©­d©¡n ©¡vv©¡l s©¡nin malyn az idi, sonra is©¡ xeyli coxaldy; R©¡bb m©¡nim g©¡li©­iml©¡ s©¡n©¡ xeyir-dua verdi. B©¡s m©¡n oz ail©¡m ucun n©¡ vaxt caly©­aca©£am?>>
+\v 31 Lavan dedi: <<S©¡n©¡ n©¡ verim?>> Yaqub dedi: <<M©¡n©¡ hec n©¡ verm©¡. ¨¡g©¡r bunu ets©¡n, yen©¡ s©¡nin surunu qoruyub ona baxaram:
+\v 32 qoy bu gun s©¡nin butun surul©¡rinin icind©¡n kecib, qoyunlar arasyndan h©¡r xally, zolaqly qoyunu v©¡ qara quzunu, kecil©¡r arasyndan h©¡r zolaqly v©¡ xally kecini ayyrym; haqqym da bu olsun.
+\v 33 Bundan sonra qar©­ynda olan haqqym ucun g©¡ldikd©¡ duzluyum m©¡nim bar©¡md©¡ ©­©¡had©¡t ed©¡c©¡k. Qoy kecil©¡rd©¡n xally v©¡ zolaqly olmayany, quzulardan da qara olmayany o©£urlanmy©­ sayylsyn>>.
+\v 34 Lavan dedi: <<Yax©­y, qoy dediyin kimi olsun>>.
+\v 35 Amma o h©¡min gun alab©¡z©¡k v©¡ xally t©¡k©¡l©¡ri, butun zolaqly v©¡ xally kecil©¡ri, a©£ kecil©¡ri v©¡ butun qara quzulary ayyryb o©£ullarynyn ixtiyaryna verdi.
+\v 36 Sonra ozu Yaqubdan uc gunluk yol q©¡d©¡r uzaqla©­dy. Yaqub is©¡ Lavanyn qalan surusunu otaryrdy.
+\p
+\v 37 Yaqub a©£caqovaq, badam v©¡ cinar a©£acyndan duz©¡ldilmi©­ t©¡z©¡ cubuqlar goturdu v©¡ cubuqlaryn qaby©£yny soyub a©£ r©¡ngli ici uz©¡ cyxana q©¡d©¡r zolaqlar acdy.
+\v 38 Sonra qaby©£yny soydu©£u cubuqlary surul©¡rin su icm©¡k ucun g©¡ldikl©¡ri t©¡kn©¡l©¡r©¡, heyvanlaryn qaba©£yna qoydu. Onlar g©¡lib su ic©¡nd©¡ doll©¡nirdi.
+\v 39 Bel©¡c©¡ heyvanlar cubuqlaryn qaba©£ynda doll©¡nirdi v©¡ surul©¡rd©¡ alab©¡z©¡k, xally v©¡ zolaqly heyvanlar do©£ulurdu.
+\v 40 Yaqub quzulary ayyryrdy v©¡ surunun uzunu Lavanyn surusund©¡ olan butun alab©¡z©¡k v©¡ qara heyvanlara t©¡r©¡f tuturdu. O oz surusunu ayryca qoydu v©¡ onlary Lavanyn surusun©¡ qatmady.
+\v 41 H©¡r d©¡f©¡ surunun quvv©¡tli heyvanlary doll©¡ndikl©¡ri zaman Yaqub t©¡kn©¡l©¡r©¡, surunun gozl©¡ri onun©¡ cubuqlar qoyurdu ki, cubuqlar arasynda doll©¡nsinl©¡r.
+\v 42 Ancaq heyvanlar z©¡if olanda onlary qoymazdy. Bel©¡c©¡ z©¡if heyvanlar Lavanyn, quvv©¡tli heyvanlar is©¡ Yaqubun oldu.
+\v 43 Bu adam cox varlandy: onun coxlu surusu, qarava©­y, qulu, d©¡v©¡si v©¡ e©­©­©¡yi oldu.
+\c 31
+\s Yaqubun Lavandan qacmasy
+\p
+\v 1 Yaqub Lavanyn o©£ullarynyn bu sozl©¡ri dedikl©¡rini e©­itdi: <<Yaqub atamyza m©¡xsus olan h©¡r ©­ey©¡ sahib oldu, butun bu var-dovl©¡ti atamyza m©¡xsus olan ©¡mlakdan ©¡ld©¡ etdi>>.
+\v 2 Yaqub Lavanyn ona munasib©¡tini gordu, o da Yaqubla ©¡vv©¡lki kimi r©¡ftar etmirdi.
+\v 3 R©¡bb Yaquba dedi: <<Atalarynyn olk©¡sin©¡, oz qohumlarynyn yanyna qayyt. M©¡n s©¡ninl©¡ olaca©£am>>.
+\v 4 Yaqub x©¡b©¡r gond©¡rib R©¡hil©¡ni v©¡ Leany coll©¡r©¡ -- surusunu otardy©£y yer©¡ ca©£yrdy.
+\v 5 Yaqub onlara dedi: <<M©¡n atanyzyn munasib©¡tini gorur©¡m ki, m©¡niml©¡ ©¡vv©¡lki kimi r©¡ftar etmir. Ancaq atamyn Allahy m©¡niml©¡dir.
+\v 6 Siz bilirsiniz ki, var gucuml©¡ atanyza xidm©¡t etmi©­©¡m.
+\v 7 Atanyz m©¡ni aldatdy v©¡ haqqymy on d©¡f©¡ d©¡yi©­dirdi, amma Allah onu m©¡n©¡ pislik etm©¡y©¡ qoymady.
+\v 8 O, <xally heyvanlar s©¡nin haqqyn olacaq> dey©¡nd©¡ butun surud©¡ xally heyvanlar do©£uldu. <S©¡nin haqqyn alab©¡z©¡k heyvanlar olacaq> dey©¡nd©¡ is©¡ butun surud©¡ alab©¡z©¡k heyvanlar do©£uldu.
+\v 9 Bel©¡c©¡ Allah atanyzyn surusunu alyb m©¡n©¡ verdi.
+\v 10 Surunun doll©¡ndiyi vaxt yuxuda ba©­ymy qaldyryb gordum ki, surud©¡ki heyvanlarla cutl©¡©­©¡n t©¡k©¡l©¡r alab©¡z©¡k, xally v©¡ l©¡k©¡lidir.
+\v 11 Yuxuda Allahyn m©¡l©¡yi m©¡n©¡ dedi: <Yaqub!> <M©¡n buradayam!> dey©¡ cavab verdim.
+\v 12 O dedi: <Yndi ba©­yny qaldyr, gor ki, surud©¡ki heyvanlarla cutl©¡©­©¡n butun t©¡k©¡l©¡r alab©¡z©¡k, xally v©¡ l©¡k©¡lidir, cunki Lavanyn s©¡n©¡ etdiyi h©¡r ©­eyi gordum.
+\v 13 M©¡n Bet-Eld©¡ s©¡n©¡ gorun©¡n Allaham. Orada bir sutun qoyub m©¡sh etdin v©¡ M©¡nim onumd©¡ ©¡hd etdin. Yndi qalxyb bu torpaqdan get v©¡ do©£uldu©£un torpa©£a qayyt> >>.
+\p
+\v 14 R©¡hil©¡ v©¡ Lea ona cavab verdil©¡r: <<M©¡g©¡r atamyzyn mulkund©¡ bir payymyz ya mirasymyz var?
+\v 15 M©¡g©¡r o bizi ozg©¡ hesab etmir? Axy o bizi satyb, bizim ucun od©¡nmi©­ pulu da x©¡rcl©¡di.
+\v 16 Buna gor©¡ d©¡ Allahyn atamyzdan aldy©£y butun o var-dovl©¡t bizim v©¡ u©­aqlarymyzyndyr. Yndi s©¡n d©¡ Allahyn soyl©¡diyi ©­eyl©¡rin hamysyna ©¡m©¡l et>>.
+\p
+\v 17 Onda Yaqub qalxyb u©­aqlaryny v©¡ arvadlaryny d©¡v©¡l©¡r©¡ mindirdi.
+\v 18 Butun surusunu, qazandy©£y butun var-dovl©¡tini, Paddan-Aramda ©¡ld©¡ etdiyi oz surusunu surdu ki, K©¡n'an torpa©£yna, atasy Yshaqyn yanyna getsin.
+\v 19 Lavan qoyunlaryny qyrxma©£a ged©¡nd©¡ R©¡hil©¡ atasyna m©¡xsus olan ev butl©¡rini o©£urlady.
+\v 20 Yaqub qacdy©£yny bildirm©¡m©¡kl©¡ Aramly Lavany aldatdy.
+\v 21 Bel©¡c©¡ ozun©¡ m©¡xsus olan h©¡r ©­eyi goturub qacdy. O, F©¡rat cayyny kecib, Gilead da©£lyq bolg©¡sin©¡ yon©¡ldi.
+\s Lavanyn Yaqubu t©¡'qib etm©¡si
+\p
+\v 22 Yaqubun qacdy©£y Lavana ucuncu gun bildirildi.
+\v 23 O, qohumlaryny ozu il©¡ goturub, yeddi gun onu t©¡'qib etdi v©¡ Gilead da©£lyq bolg©¡sind©¡ Yaquba catdy.
+\v 24 Allah gec©¡ yuxusunda Lavana gorunub dedi: <<Ozunu gozl©¡, Yaquba n©¡ yax©­y, n©¡ d©¡ pis soz de>>.
+\p
+\v 25 Lavan Yaquba catdy. Yaqub da©£da cadyr qurmu©­du. Lavan qohumlary il©¡ birg©¡ Gilead da©£ynda cadyr qurdu.
+\v 26 Lavan Yaquba dedi: <<Niy©¡ bel©¡ etdin? M©¡nd©¡n gizlic©¡ qacdyn v©¡ qyzlarymy muharib©¡ ©¡sirl©¡ri kimi apardyn.
+\v 27 N©¡ ucun gizlic©¡ qacyb m©¡ni aldatdyn? M©¡n©¡ bunu bildirm©¡din ki, s©¡ni sevincl©¡, mahny oxumaqla, d©¡f v©¡ lira calmaqla yola salym.
+\v 28 M©¡ni n©¡v©¡l©¡riml©¡ qyzlarymy opm©¡y©¡ qoymadyn; a©£ylsyzcasyna r©¡ftar etmis©¡n.
+\v 29 Siz©¡ pislik ed©¡ bil©¡rdim, ancaq atanyzyn Allahy dun©¡n gec©¡ m©¡n©¡ bel©¡ soyl©¡di: <Ozunu gozl©¡, Yaquba n©¡ yax©­y, n©¡ d©¡ pis soz de>.
+\v 30 Yndi atanyn evi ucun b©¡rk daryxdy©£yna gor©¡ cyxyb gedirs©¡n. B©¡s but allahlarymy niy©¡ o©£urlayyb aparyrsan?>>
+\v 31 Yaqub Lavana cavab verdi: <<Qorxub du©­undum ki, qyzlaryny zorla m©¡nd©¡n alarsan.
+\v 32 But allahlaryny is©¡ kimin yanynda tapsan, o, sa©£ qalmayacaq. Qohumlarymyzyn onund©¡ yoxlayyb m©¡nd©¡ n©¡yini tapsan, ozun©¡ gotur>>. Ancaq Yaqub R©¡hil©¡nin onlary o©£urlady©£yny bilmirdi.
+\p
+\v 33 Lavan Yaqubun, Leanyn v©¡ iki qarava©­yn cadyryna girdi, ancaq but allahlary tapmady. O, Leanyn cadyryndan cyxyb, R©¡hil©¡nin cadyryna girdi.
+\v 34 R©¡hil©¡ ev butl©¡rini gotur©¡r©¡k d©¡v©¡nin y©¡h©¡rin©¡ qoyub, onlaryn ustund©¡ oturmu©­du. Lavan butun cadyry yoxlady, ancaq onlary tapmady.
+\v 35 R©¡hil©¡ atasyna dedi: <<Huzurunda qalxa bilm©¡diyim ucun a©£am q©¡z©¡bl©¡nm©¡sin, cunki qadyn ad©¡tin©¡ mubt©¡layam>>. Lavan axtardy, ancaq ev butl©¡rini tapmady.
+\p
+\v 36 Yaqub q©¡z©¡bl©¡nib Lavanla mubahis©¡ etdi. O, Lavana soyl©¡di: <<Gunahym v©¡ t©¡qsirim n©¡dir ki, m©¡ni bel©¡ t©¡'qib edirs©¡n?
+\v 37 Butun ©­eyl©¡rimi yoxladyn, butun ev ©­eyl©¡rind©¡n n©¡ tapdyn? Tapdy©£yn ©­eyi m©¡nim qohumlarymyn v©¡ oz qohumlarynyn qaba©£yna qoy ki, ikimizin arasynda ©­©¡had©¡t olsun.
+\v 38 Ot©¡n iyirmi il s©¡nin yanynda i©­l©¡dim, qoyunlaryn v©¡ kecil©¡rin balalaryny salmadylar, surul©¡rind©¡ki qoclaryny yem©¡dim.
+\v 39 V©¡h©­i heyvanlaryn parcalady©£y heyvany s©¡nin yanyna g©¡tirm©¡zdim, z©¡r©¡rini ozum c©¡k©¡rdim. Yst©¡r gunduz, ist©¡rs©¡ d©¡ gec©¡ o©£urlanan h©¡r heyvany m©¡nd©¡n t©¡l©¡b ed©¡rdin.
+\v 40 Gunduzun istisi, gec©¡nin soyu©£u m©¡ni ©¡ld©¡n salardy, yuxum gozumd©¡n tokul©¡rdi.
+\v 41 Yyirmi il s©¡nin evind©¡ qaldym: iki qyzyn ucun on dord il v©¡ surun ucun alty il s©¡n©¡ xidm©¡t etdim. S©¡n is©¡ on d©¡f©¡ haqqymy d©¡yi©­dirdin.
+\v 42 Atamyn v©¡ Ybrahimin Allahy, Yshaqyn sitayi©­ etdiyi Allah m©¡niml©¡ olmasaydy, indi y©¡qin m©¡ni ©¡libo©­ yola salardyn. Allah ©¡zabymy v©¡ ©¡limin z©¡hm©¡tini gordu, dun©¡n gec©¡ s©¡n©¡ x©¡b©¡rdarlyq etdi>>.
+\v 43 Lavan Yaquba bel©¡ cavab verdi: <<Qyzlar m©¡nim qyzlarym, u©­aqlar m©¡nim u©­aqlarym, surul©¡r m©¡nim surul©¡rim v©¡ s©¡nin gorduyun h©¡r ©­ey m©¡nimdir. Bu gun qyzlaryma yaxud onlaryn do©£duqlary u©­aqlara n©¡ ed©¡ bil©¡r©¡m?
+\v 44 Yndi g©¡l bir-birimiz©¡ ©¡hd ed©¡k ki, s©¡ninl©¡ m©¡nim aramda ©­ahid olsun>>.
+\v 45 Yaqub bir da©­ goturub sutun kimi qoydu.
+\v 46 O oz qohumlaryna dedi: <<Da©­ yy©£yn>>. Onlar da©­lary goturub bir qalaq duz©¡ltdil©¡r v©¡ o qala©£yn yanynda yeyib-icdil©¡r.
+\v 47 Lavan onun adyny Yeqar-Sahaduta|fn qoydu, Yaqub is©¡ onun adyny Qaled|fn qoydu.
+\f 31:47 Yeqar-Sahaduta -- arami dilind©¡ <<©­©¡had©¡t da©­ qala©£y>>.
+\f 31:47 Qaled -- ibrani dilind©¡ <<©­©¡had©¡t da©­ qala©£y>>.
+\v 48 Lavan dedi: <<Bu qalaq bu gun m©¡niml©¡ s©¡nin aranda ©­ahiddir>>. Buna gor©¡ d©¡ onun ady Qaleddir.
+\v 49 Ona h©¡m d©¡ Mispa|fn deyildi, cunki Lavan demi©­di: <<Bir-birimizd©¡n ayrylan zaman qoy R©¡bb s©¡ninl©¡ m©¡nim aramda goz©¡tci olsun.
+\f 31:49 Mispa -- ibrani dilind©¡ <<goz©¡tci qull©¡si>>. 
+\v 50 Soz ver ki, qyzlarymy incitm©¡y©¡c©¡ks©¡n v©¡ onlaryn ustun©¡ arvad almayacaqsan. Bil ki, bizim aramyzda bir n©¡f©¡r ©­ahid olmasa da, Allah aramyzda ©­ahiddir>>.
+\v 51 Lavan yen©¡ Yaquba dedi: <<Bax bu da oz aramyzda duz©¡ltdiyim qalaq v©¡ sutun!
+\v 52 Bu qalaq v©¡ sutun ©­ahid olsunlar ki, n©¡ m©¡n s©¡nin t©¡r©¡fin©¡ -- qala©£yn o tayyna ged©¡c©¡y©¡m, n©¡ d©¡ s©¡n pislik etm©¡k ucun m©¡nim t©¡r©¡fim©¡ -- qala©£yn v©¡ sutunun bu tayyna g©¡l©¡c©¡ks©¡n.
+\v 53 Qoy Ybrahimin, Naxorun v©¡ onlaryn atalarynyn Allahy aramyzda hokm etsin!>> Yaqub atasy Yshaqyn sitayi©­ etdiyi Allaha and icdi.
+\v 54 Sonra Yaqub o da©£da qurban k©¡sdi v©¡ qohumlaryny cor©¡k yem©¡y©¡ ca©£yrdy. Onlar cor©¡k yedil©¡r v©¡ da©£da gec©¡l©¡dil©¡r.
+\v 55 Lavan s©¡h©¡r tezd©¡n qalxyb n©¡v©¡l©¡rini v©¡ qyzlaryny opdu, onlara xeyir-dua verdi. Sonra oz yerin©¡ qayytdy.
+\c 32
+\s Yaqubun Esavla goru©­©¡ hazyrla©­masy
+\p
+\v 1 Yaqub yoluna davam etdi. Allahyn m©¡l©¡kl©¡ri ona rast g©¡ldi.
+\v 2 Yaqub onlary gor©¡nd©¡ dedi: <<Bu, Allahyn ordugahydyr>>. O yerin adyny Maxanayim|fn qoydu.
+\f 32:2 Maxanayim -- ibrani dilind©¡ <<iki ordugah>>.
+\p
+\v 3 Yaqub ozund©¡n qabaq Edom colun©¡, Seir torpa©£yna, qarda©­y Esavyn yanyna qasidl©¡r gond©¡rdi.
+\v 4 Onlara bu ©¡mri verdi: <<A©£am Esava soyl©¡yin ki, qulun Yaqub bel©¡ deyir: <M©¡n Lavanyn yanynda qalyb indiy©¡ q©¡d©¡r ya©­adym>.
+\v 5 Mal-qaram, e©­©­©¡kl©¡rim, qoyun-kecim, qullarym v©¡ qarava©­larym oldu. M©¡n a©£ama x©¡b©¡r verm©¡k ucun yanyna qasidl©¡r gond©¡rdim ki, s©¡nin gozund©¡ lutf tapym>>.
+\v 6 Qasidl©¡r Yaqubun yanyna qayydyb dedil©¡r: <<Qarda©­yn Esavyn yanyna getdik. Ozu d©¡ s©¡ni qar©­ylamaq ucun g©¡lir v©¡ yanynda dord yuz n©¡f©¡r var>>.
+\v 7 Yaqub cox qorxub h©¡y©¡canlandy. Yanynda olan adamlary, qoyun-kecini, mal-qarany v©¡ d©¡v©¡l©¡ri iki d©¡st©¡y©¡ ayyryb dedi:
+\v 8 <<¨¡g©¡r Esav bir d©¡st©¡y©¡ hucum edib onlary qyrsa, arxada qalan d©¡st©¡ qaca bilsin>>.
+\p
+\v 9 Sonra Yaqub dedi: <<Ey babam Ybrahimin Allahy, atam Yshaqyn Allahy R©¡bb, S©¡n m©¡n©¡ demi©­din: <Oz olk©¡n©¡ v©¡ qohumlarynyn yanyna qayyt. M©¡n s©¡n©¡ yax©­ylyq ed©¡c©¡y©¡m>.
+\v 10 Quluna gost©¡rdiyin butun xeyirxahly©£a v©¡ s©¡daq©¡t©¡ layiq deyil©¡m; bu Yordan cayyny t©¡kc©¡ d©¡y©¡n©¡yiml©¡ kecdim, indi is©¡ iki d©¡st©¡ kocum var.
+\v 11 Yalvaryram, m©¡ni qarda©­ym Esavyn ©¡lind©¡n qurtar. Cunki onun g©¡lib m©¡ni, u©­aqlarymla analaryny oldurm©¡sind©¡n qorxuram.
+\v 12 S©¡n dedin: <Hokm©¡n s©¡n©¡ yax©­ylyq ed©¡c©¡y©¡m, n©¡slini saysyz-hesabsyz d©¡niz qumu q©¡d©¡r coxaldaca©£am> >>.
+\p
+\v 13 Yaqub o gec©¡ni orada kecirtdi. Ozund©¡ olan h©¡r ©­eyd©¡n qarda©­y Esava h©¡diyy©¡ olaraq
+\v 14 iki yuz keci, iyirmi t©¡k©¡, iki yuz qoyun, iyirmi qoc,
+\v 15 balalary il©¡ birg©¡ otuz sa©£mal d©¡v©¡, qyrx in©¡k, on bu©£a, iyirmi di©­i v©¡ on erk©¡k e©­©­©¡k goturdu.
+\v 16 Surul©¡ri ayry-ayry qullaryna tap©­yrdy v©¡ onlara dedi: <<M©¡nim qaba©£ymda gedin v©¡ bir suru il©¡ o biri suru arasynda m©¡saf©¡ saxlayyn>>.
+\v 17 Yaqub birinci qula ©¡mr edib dedi: <<Qarda©­ym Esav s©¡n©¡ rast g©¡lib <Kimin adamysan, hara gedirs©¡n, qaba©£yndaky bu heyvanlar kimindir?> dey©¡ soru©­anda
+\v 18 ona soyl©¡: <Bunlar qulun Yaqubundur, bu da a©£am Esava gond©¡rilmi©­ h©¡diyy©¡l©¡rdir. Ozu d©¡ bizim dalymyzca g©¡lir> >>.
+\v 19 Sonra o, ikinci, ucuncu quluna v©¡ surul©¡rin dalynca ged©¡n h©¡r k©¡s©¡ ©¡mr edib dedi:
+\v 20 <<Esava rast g©¡l©¡nd©¡ ona eyni sozl©¡ri soyl©¡yin: <Qulun Yaqub da dalymyzca g©¡lir> >>. Cunki o oz-ozun©¡ deyirdi: <<¨¡vv©¡lc©¡ qaba©£ymda gond©¡rdiyim h©¡diyy©¡l©¡rl©¡ onu r©¡hm©¡ g©¡tir©¡r©¡m, sonra onunla goru©­©¡r©¡m. B©¡lk©¡ onda m©¡ni q©¡bul ed©¡r>>.
+\v 21 H©¡diyy©¡l©¡r Yaqubun qaba©£ynda getdi, o is©¡ gec©¡ni du©­©¡rg©¡d©¡ yatdy.
+\s Yaqubun Allahla rastla©­masy
+\p
+\v 22 Yaqub gec©¡ qalxyb iki arvadyny, iki cariy©¡sini v©¡ on bir u©­a©£yny gotur©¡r©¡k Yabboq cayynyn kecidind©¡n kecdi.
+\v 23 Onlary goturub cayy kecirtdi v©¡ ozun©¡ m©¡xsus ©­eyl©¡ri d©¡ kecirtdi.
+\v 24 Sonra Yaqub t©¡k qaldy. Dan yeri sokul©¡n©¡ q©¡d©¡r bir ¨­©¡xs onunla gul©¡©­di.
+\v 25 Yaquba ustun g©¡l©¡ bilm©¡diyini gorub, onun budunun oyna©£yna z©¡rb©¡ vurdu. O ¨­©¡xsl©¡ gul©¡©­©¡rk©¡n Yaqubun budunda oyna©£y z©¡d©¡l©¡ndi.
+\v 26 O ¨­©¡xs dedi: <<Burax, gedim, cunki s©¡h©¡r acylyr>>. Yaqub dedi: <<M©¡n©¡ xeyir-dua verm©¡s©¡n, s©¡ni buraxmaram>>.
+\v 27 O ¨­©¡xs soru©­du: <<Adyn n©¡dir?>> O dedi: <<Yaqub>>.
+\v 28 O ¨­©¡xs dedi: <<Artyq s©¡n©¡ Yaqub deyil, Ysrail|fn deyil©¡c©¡k, cunki s©¡n Allahla v©¡ insanlarla gul©¡©­ib ustun g©¡lmis©¡n>>.
+\f 32:28 Ysrail -- ibrani dilind©¡ <<Allahla gul©¡©­©¡n>>.
+\v 29 Yaqub soru©­du: <<Xahi©­ edir©¡m, adyny soyl©¡>>. O dedi: <<Adymy niy©¡ soru©­ursan?>> O ¨­©¡xs orada Yaquba xeyir-dua verdi.
+\v 30 Yaqub o yerin adyny Peniel|fn qoydu, cunki demi©­di: <<Allahy uz-uz©¡ gordum v©¡ salamat qaldym>>.
+\f 32:30 Peniel -- ibrani dilind©¡ <<Allahyn uzu>>.
+\v 31 Yaqub Penield©¡n kec©¡nd©¡ gun©¡©­ do©£du. O, bir budundan axsayyrdy.
+\v 32 Ona gor©¡ bu gun©¡ q©¡d©¡r d©¡ Ysraillil©¡r bud oyna©£ynyn uz©¡rind©¡ki v©¡t©¡rl©¡ri yem©¡zl©¡r. Cunki gul©¡©­©¡n ¨­©¡xs Yaqubun bud oyna©£ynyn v©¡t©¡rin©¡ toxunmu©­du.
+\c 33
+\s Yaqubun Esavla goru©­u
+\p
+\v 1 Yaqub ba©­yny qaldyryb gordu ki, Esav dord yuz n©¡f©¡r adamla birlikd©¡ g©¡lir. O, Leanyn, R©¡hil©¡nin v©¡ iki cariy©¡sinin u©­aqlaryny ayyrdy:
+\v 2 cariy©¡l©¡rl©¡ onlaryn u©­aqlaryny qaba©£a, Lea il©¡ onun u©­aqlaryny ortaya, R©¡hil©¡ il©¡ Yusifi is©¡ arxaya qoydu.
+\v 3 Ozu is©¡ onlaryn qaba©£yna kecdi v©¡ qarda©­yna yaxynla©­anda yeddi d©¡f©¡ yer©¡ ©¡yildi.
+\v 4 Esav Yaqubu qar©­ylamaq ucun qacyb onu qucaqlady v©¡ boynuna sarylyb opdu. Onlar a©£la©­dylar.
+\v 5 Esav ba©­yny qaldyryb qadynlary v©¡ u©­aqlary gor©¡nd©¡ dedi: <<Bunlar s©¡nin n©¡yindir?>> Yaqub dedi: <<Allahyn s©¡nin quluna lutf etdiyi u©­aqlardyr>>.
+\v 6 ¨¡vv©¡l cariy©¡l©¡rl©¡ u©­aqlary yaxynla©­yb t©¡'zim etdil©¡r,
+\v 7 sonra Lea il©¡ u©­aqlary yaxynla©­yb t©¡'zim etdil©¡r, axyrda is©¡ Yusifl©¡ R©¡hil©¡ yaxynla©­yb t©¡'zim etdil©¡r.
+\v 8 Esav soru©­du: <<Rast g©¡ldiyim o biri d©¡st©¡ni n©¡ ucun gond©¡rmi©­din?>> Yaqub dedi: <<A©£amyn gozund©¡ lutf tapmaq ucun>>.
+\v 9 Esav dedi: <<M©¡nim surum coxdur, qarda©­ym, s©¡nd©¡ olan s©¡nin olsun>>.
+\v 10 Yaqub dedi: <<Yox, xahi©­ edir©¡m, indi gozund©¡ lutf tapdymsa, m©¡nd©¡n bu h©¡diyy©¡l©¡ri gotur. Cunki s©¡nin uzunu gor©¡nd©¡ Allahyn uzunu gormu©­ sandym, m©¡n©¡ qar©­y cox xeyirxah oldun.
+\v 11 Xahi©­ edir©¡m, s©¡n©¡ g©¡tiril©¡n h©¡diyy©¡l©¡ri gotur. Cunki Allah m©¡n©¡ lutf etdi v©¡ indi m©¡nim h©¡r ©­eyim var>>. Yaqub t©¡'kid etdikd©¡n sonra Esav h©¡diyy©¡l©¡ri goturdu.
+\p
+\v 12 Esav dedi: <<Koc edib ged©¡k. M©¡n sizin qaba©£ynyzda ged©¡c©¡y©¡m>>.
+\v 13 Yaqub ona dedi: <<A©£am bilir ki, u©­aqlar z©¡ifdir, yanymda olan qoyun-keci v©¡ mal-qara da sa©£maldyr. Surul©¡ri bir gun b©¡rk surs©¡l©¡r, hamysy t©¡l©¡f olar.
+\v 14 Xahi©­ edir©¡m, a©£am qulundan qabaqda getsin, m©¡n is©¡ a©£amyn yanyna, Seir©¡ catana q©¡d©¡r qaba©£ymda olan surul©¡rin v©¡ u©­aqlaryn yeri©­in©¡ gor©¡ yava©­ sur©¡c©¡y©¡m>>.
+\v 15 Esav dedi: <<M©¡niml©¡ olan adamlaryn b©¡'zisini s©¡ninl©¡ qalmaq ucun qoyum>>. Yaqub dedi: <<Bu n©¡y©¡ lazymdyr? M©¡n ancaq a©£amyn gozund©¡ lutf tapmaq ist©¡yir©¡m>>.
+\v 16 Esav o gun yola du©­ub Seir©¡ qayytdy.
+\v 17 Yaqub Sukkota kocub, ozun©¡ ev tikdi v©¡ surusun©¡ a©£yllar duz©¡ltdi. Ona gor©¡ d©¡ bu yerin adyny Sukkot|fn qoydular.
+\f 33:17 Sukkot -- ibrani dilind©¡ <<a©£yllar>> yaxud <<cardaqlar>>.
+\p
+\v 18 Yaqub Paddan-Aramdan qayytdyqdan sonra sa©£-salamat K©¡n'an torpa©£ynda olan ¨­ekem ©­©¡h©¡rin©¡ g©¡ldi v©¡ ©­©¡h©¡rin qar©­ysynda m©¡sk©¡n saldy.
+\v 19 O, cadyrlaryny qurdu©£u tarla sah©¡sini ¨­ekemin atasy Xamorun o©£ullaryndan yuz parca gumu©­l©¡ satyn aldy.
+\v 20 Yaqub orada bir qurbangah qurub, adyny El-Elohe-Ysrail|fn qoydu.
+\f 33:20 El-Elohe-Ysrail -- ibrani dilind©¡ <<Allah, Ysrailin Allahy>>.
+\c 34
+\s Dinanyn rusvaycyly©£y
+\p
+\v 1 Leanyn Yaquba do©£du©£u qyzy Dina o olk©¡nin qyzlaryny gorm©¡y©¡ cyxdy.
+\v 2 O olk©¡nin a©£asy Xivli Xamorun o©£lu ¨­ekem onu gordu. Qyzy aparyb onunla yatdy v©¡ onu zorlady.
+\v 3 Onun ur©¡yi Yaqubun qyzy Dinaya ba©£landy. ¨­ekem qyzy sevdi v©¡ onunla xo©­ r©¡ftar etdi.
+\v 4 ¨­ekem atasy Xamora dedi: <<Bu qyzy m©¡n©¡ arvad al>>.
+\p
+\v 5 Yaqub qyzy Dinanyn zorlandy©£yny e©­itdi, ancaq o©£ullary cold©¡ surul©¡rinin yanynda olduqlary ucun onlar g©¡l©¡n©¡ q©¡d©¡r susdu.
+\v 6 ¨­ekemin atasy Xamor Yaqubla dany©­maq ucun onun yanyna getdi.
+\v 7 Yaqubun o©£ullary bunu e©­idib collukd©¡n g©¡ldil©¡r. Onlar m©¡'yus oldular v©¡ b©¡rk q©¡z©¡bl©¡ndil©¡r. Cunki ¨­ekem Yaqubun qyzy il©¡ yatmaqla Ysraili rusvay etmi©­di, bel©¡ i©­ etm©¡k olmazdy.
+\p
+\v 8 Xamor onlara bel©¡ dedi: <<O©£lum ¨­ekemin ur©¡yi qyzynyza ba©£lanyb. Xahi©­ edir©¡m, qyzy ona arvad olmaq ucun ver©¡siniz.
+\v 9 Biziml©¡ qohum olun: oz qyzlarynyzy biz©¡ arvad verin, bizim qyzlarymyzy ozunuz©¡ alyn.
+\v 10 Biziml©¡ qalyn, olk©¡ d©¡ sizin ixtiyarynyzdadyr: burada ya©­ayyn, ticar©¡t edin v©¡ mulk sahibi olun>>.
+\v 11 ¨­ekem qyzyn atasyna v©¡ qarda©­laryna dedi: <<Sizin gozunuzd©¡ lutf tapmaq ucun m©¡nd©¡n n©¡ ist©¡s©¡niz, ver©¡r©¡m.
+\v 12 M©¡nd©¡n coxlu ba©­lyq v©¡ h©¡diyy©¡l©¡r ist©¡yin, soyl©¡diyiniz h©¡r ©­eyi ver©¡r©¡m. Ancaq qyzy arvad olmaq ucun m©¡n©¡ verin>>.
+\v 13 Yaqubun o©£ullary ¨­ekem©¡ v©¡ onun atasy Xamora hiyl©¡ il©¡ cavab verdil©¡r, cunki ¨­ekem bacylary Dinany zorlamy©­dy.
+\v 14 Onlara dedil©¡r: <<Biz bunu ed©¡ bilm©¡rik, bacymyzy sunn©¡tsiz bir adama ©¡r©¡ ver©¡ bilm©¡rik. Bu bizim ucun rusvaycylyq olar.
+\v 15 Ancaq bir ©­©¡rtl©¡ sizinl©¡ razy oluruq: butun ki©­il©¡riniz sunn©¡t edilib bizim kimi olsalar,
+\v 16 oz qyzlarymyzy siz©¡ ©¡r©¡ ver©¡rik, sizin qyzlarynyzy ozumuz©¡ alaryq v©¡ sizinl©¡ ya©­ayyb bir xalq olaryq.
+\v 17 ¨¡g©¡r biz©¡ qulaq asmasanyz v©¡ sunn©¡t olunmasanyz, qyzymyzy goturub ged©¡c©¡yik>>.
+\p
+\v 18 Onlaryn sozl©¡ri Xamorun v©¡ o©£lu ¨­ekemin xo©­una g©¡ldi.
+\v 19 Cavan o©£lan bu i©­i d©¡rhal etdi, cunki Yaqubun qyzy cox xo©­una g©¡lmi©­di. ¨­ekem atasynyn evind©¡ ©¡n horm©¡tli adam idi.
+\v 20 Xamor v©¡ o©£lu ¨­ekem oz ©­©¡h©¡rl©¡rinin darvazasyna g©¡ldil©¡r v©¡ ©­©¡h©¡rin adamlaryna bel©¡ dedil©¡r:
+\v 21 <<Bu adamlar biziml©¡ s©¡mimidir. Qoy bu olk©¡d©¡ ya©­asynlar v©¡ ticar©¡t etsinl©¡r. Bu olk©¡ onlar ucun kifay©¡t q©¡d©¡r geni©­dir. Onlaryn qyzlaryny ozumuz©¡ arvad alaryq, oz qyzlarymyzy da onlara ©¡r©¡ ver©¡rik.
+\v 22 Bu adamlar yalnyz bir ©­©¡rtl©¡ biziml©¡ ya©­ama©£a v©¡ bir xalq olma©£a razy olurlar ki, bizim d©¡ butun ki©­il©¡rimiz onlar kimi sunn©¡t olunsun.
+\v 23 Onlaryn surul©¡ri, mulkl©¡ri v©¡ heyvanlary bizim olmayacaqmy? G©¡lin onlarla razyla©­aq v©¡ onlar biziml©¡ ya©­asyn>>.
+\v 24 ¨­©¡h©¡rin butun sakinl©¡ri Xamora v©¡ o©£lu ¨­ekem©¡ qulaq asdylar: ©­©¡h©¡r ©¡halisind©¡n olan butun ki©­il©¡r sunn©¡t olundu.
+\p
+\v 25 Ucuncu gun onlar h©¡l©¡ d©¡ a©£ry c©¡k©¡n zaman Dinanyn qarda©­lary -- Yaqubun iki o©£lu ¨­imeon v©¡ Levi qylynclaryny goturub mane©¡siz ©­©¡h©¡r©¡ girdil©¡r v©¡ butun ki©­il©¡ri qylyncdan kecirtdil©¡r.
+\v 26 Xamoru v©¡ o©£lu ¨­ekemi d©¡ oldurdul©¡r. Dinany ¨­ekemin evind©¡n goturub getdil©¡r.
+\v 27 Yaqubun o©£ullary ol©¡nl©¡rin yanyna g©¡ldil©¡r v©¡ ©­©¡h©¡ri qar©¡t etdil©¡r, cunki bacylaryny zorlamy©­dylar.
+\v 28 Onlaryn qoyun-kecil©¡rini, mal-qaralaryny, e©­©­©¡kl©¡rini, ©­©¡h©¡rd©¡ v©¡ cold©¡ olan h©¡r ©­eyi goturdul©¡r.
+\v 29 Butun mallaryny, u©­aqlaryny v©¡ qadynlaryny ©¡sir apardylar, onlaryn evl©¡rind©¡ olan h©¡r ©­eyi qar©¡t etdil©¡r.
+\v 30 Yaqub ¨­imeona v©¡ Leviy©¡ dedi: <<Olk©¡d©¡ ya©­ayan K©¡n'anlylarda v©¡ Perizlil©¡rd©¡ m©¡n©¡ qar©­y nifr©¡t oyadyb m©¡ni b©¡laya saldynyz. Biz sayca azyq, ©¡g©¡r birl©¡©­ib bizi qyrsalar, ozum d©¡ ail©¡ml©¡ birg©¡ h©¡lak olaca©£am>>.
+\v 31 Amma onlar dedil©¡r: <<B©¡s bizim bacymyzla bir fahi©­©¡ kimi r©¡ftar etm©¡k olarmy?>>
+\c 35
+\s Yaqubun Bet-El©¡ qayytmasy
+\p
+\v 1 Allah Yaquba dedi: <<Qalxyb Bet-El©¡ get v©¡ orada qal. Qarda©­yn Esavyn ©¡lind©¡n qacanda s©¡n©¡ gorun©¡n Allaha orada bir qurbangah duz©¡lt>>.
+\v 2 Yaqub ail©¡sin©¡ v©¡ onunla olanlaryn hamysyna dedi: <<Yanynyzda olan ozg©¡ but allahlaryny atyn v©¡ ozunuzu pak edib, paltarlarynyzy d©¡yi©­in.
+\v 3 Qalxyb Bet-El©¡ ged©¡k. D©¡rdli gunumd©¡ m©¡n©¡ cavab ver©¡n v©¡ getdiyim yolda m©¡niml©¡ olan Allaha orada bir qurbangah duz©¡ld©¡c©¡y©¡m>>.
+\v 4 Onlar yanlarynda olan butun ozg©¡ but allahlaryny v©¡ qulaqlaryndaky syr©£alary Yaquba verdil©¡r. Yaqub bunlary ¨­ekem yaxynly©£ynda olan palydyn altynda basdyrdy.
+\v 5 Onlar yola du©­dul©¡r. Allah ©¡traf ©­©¡h©¡rl©¡rin sakinl©¡rini d©¡h©­©¡t©¡ salmy©­dy v©¡ buna gor©¡ d©¡ onlar Yaqubun o©£ullaryny t©¡'qib etm©¡dil©¡r.
+\p
+\v 6 Yaqub yanyndaky butun adamlarla birg©¡ K©¡n'an torpa©£ynda olan Luza, y©¡'ni Bet-El©¡ g©¡ldi.
+\v 7 Burada bir qurbangah duz©¡ldib, o yerin adyny El-Bet-El|fn qoydu, cunki qarda©­ynyn ©¡lind©¡n qacanda Allah Ozunu orada Yaquba zahir etmi©­di.
+\f 35:7 El-Bet-El -- ibrani dilind©¡ <<Bet-Elin Allahy>>.
+\p
+\v 8 Rivqanyn day©¡si Devora oldu. Onu Bet-Elin a©­a©£ysynda olan palydyn altynda basdyrdylar. Oranyn adyny Allon-Bakut|fn qoydular.
+\f 35:8 Allon-Bakut -- ibrani dilind©¡ <<a©£la©­ma palydy>>.
+\p
+\v 9 Yaqub Paddan-Aramdan qayydanda Allah yen©¡ Yaquba gorundu v©¡ ona xeyir-dua verdi.
+\v 10 Allah ona dedi: <<S©¡nin adyn Yaqubdur. Artyq adyn Yaqub ca©£yrylmayacaq, bundan sonra adyn Ysrail olacaq>>. Allah onun adyny Ysrail qoydu
+\v 11 v©¡ ona dedi: <<Kulli-Yxtiyar Allah M©¡n©¡m. Qoy n©¡slin artyb coxalsyn. S©¡nd©¡n bir mill©¡t v©¡ mill©¡tl©¡r yy©£yny tor©¡y©¡c©¡k, s©¡nin n©¡slind©¡n coxlu pad©­ahlar cyxacaq.
+\v 12 Ybrahim©¡ v©¡ Yshaqa verdiyim torpa©£y s©¡n©¡ ver©¡c©¡y©¡m. S©¡nd©¡n sonra da onu s©¡nin n©¡slin©¡ ver©¡c©¡y©¡m>>.
+\v 13 Allah Yaqubla dany©­dy©£y yerd©¡ onun yanyndan yuxary c©¡kildi.
+\v 14 Yaqub Allahyn onunla dany©­dy©£y yerd©¡ bir sutun qoydu, ustun©¡ maye t©¡qdimi s©¡pdi v©¡ sonra uz©¡rin©¡ zeytun ya©£y tokdu.
+\v 15 Yaqub Allahyn onunla dany©­dy©£y yerin adyny Bet-El qoydu.
+\s R©¡hil©¡nin v©¡ Yshaqyn olumu
+\p
+\v 16 Onlar Bet-Eld©¡n yola du©­dul©¡r. Efrata catana yaxyn R©¡hil©¡ do©£du. Onun do©£u©­u a©£yr oldu.
+\v 17 Do©£u©­ zamany a©£ry c©¡k©¡nd©¡ mamaca ona dedi: <<Qorxma, yen©¡ d©¡ bir o©£lun oldu>>.
+\v 18 O, olum aya©£ynda can ver©¡rk©¡n o©£lunun adyny Ben-Oni|fn qoydu, ancaq atasy onun adyny Binyamin|fn qoydu.
+\f 35:18 Ben-Oni -- ibrani dilind©¡ <<k©¡d©¡rimin o©£lu>>.
+\f 35:18 Binyamin -- ibrani dilind©¡ <<sa©£ ©¡limin o©£lu>>.
+\v 19 R©¡hil©¡ oldu v©¡ Efrata, y©¡'ni Bet-Lexem©¡ ged©¡n yolda basdyryldy.
+\v 20 Yaqub onun q©¡bri ustun©¡ bir da©­ qoydu. O bu gun©¡ q©¡d©¡r R©¡hil©¡nin ba©­da©­ydyr.
+\p
+\v 21 Ysrail yola du©­du v©¡ Eder qull©¡sinin o biri t©¡r©¡find©¡ cadyr qurdu.
+\v 22 Ysrail bu olk©¡d©¡ ya©­ayanda Ruven gedib atasynyn cariy©¡si Bilha il©¡ yatdy. Ysrail bunu e©­itdi.
+\p
+\v 23 Yaqubun on iki o©£lu var idi. Leanyn o©£ullary: Yaqubun ilk o©£lu Ruven, ¨­imeon, Levi, Y©¡huda, Yssakar v©¡ Zevulun.
+\v 24 R©¡hil©¡nin o©£ullary: Yusif v©¡ Binyamin.
+\v 25 R©¡hil©¡nin qulluqcusu Bilhanyn o©£ullary: Dan v©¡ Naftali.
+\v 26 Leanyn qulluqcusu Zilpanyn o©£ullary: Qad v©¡ A©­er. Yaqubun Paddan-Aramda do©£ulan o©£ullary bunlardyr.
+\p
+\v 27 Yaqub Qiryat-Arbada, y©¡'ni Xevronda olan Mamrey©¡, atasy Yshaqyn yanyna g©¡ldi. Ybrahim v©¡ Yshaq Mamred©¡ q©¡rib idil©¡r.
+\v 28 Yshaq yuz s©¡ks©¡n il omur surdu.
+\v 29 O qocalyb ya©­a dolaraq canyny tap©­yrdy v©¡ olub ©¡cdadlaryna qo©­uldu. O©£ullary Esav v©¡ Yaqub onu basdyrdylar.
+\c 36
+\s Esavyn n©¡sli
+\r (1 Sal. 1:34-37)
+\p
+\v 1 Esavyn, y©¡'ni Edomun tarixc©¡si bel©¡dir:
+\v 2 Esav K©¡n'an qyzlaryndan Xetli Elonun qyzy Adany, Xivli Siveonun qyzy Ananyn qyzy Oholivamany,
+\v 3 h©¡mcinin Ysmailin qyzy, Nevayotun bacysy Basmaty arvad aldy.
+\v 4 Ada Esava Elifazy do©£du, Basmat is©¡ Reueli do©£du.
+\v 5 Oholivama Yeu©­u, Yalamy v©¡ Qorahy do©£du; Esavyn K©¡n'an torpa©£ynda do©£ulan o©£ullary bunlardyr.
+\p
+\v 6 Esav arvadlaryny, o©£ullaryny, qyzlaryny, evind©¡ki adamlaryn hamysyny, surul©¡rini, butun heyvanlaryny v©¡ K©¡n'an torpa©£ynda qazandy©£y butun var-dovl©¡ti goturub qarda©­y Yaqubun yanyndan ba©­qa bir torpa©£a getdi.
+\v 7 Cunki ©¡mlaklary cox oldu©£una gor©¡ bir yerd©¡ ya©­aya bilm©¡dil©¡r; surul©¡ri cox oldu©£u ucun qaldyqlary torpa©£a sy©£myrdylar.
+\v 8 Esav, y©¡'ni Edom Seir da©£ynda m©¡sk©¡n saldy.
+\p
+\v 9 Edomlularyn ©¡cdady Esavyn Seir da©£yndaky tarixc©¡si bel©¡dir:
+\v 10 Esavyn o©£ullarynyn adlary bel©¡dir: Esavyn arvady Adanyn o©£lu Elifaz, Esavyn arvady Basmatyn o©£lu Reuel.
+\v 11 Elifazyn o©£ullary: Teman, Omar, Sefo, Qatam v©¡ Qenaz.
+\v 12 Timna Esavyn o©£lu Elifazyn cariy©¡si idi. O, Elifaza Amaleqi do©£du. Esavyn arvady Adanyn n©¡v©¡l©¡ri bunlardyr.
+\v 13 Reuelin o©£ullary bunlardyr: Naxat, Zerah, ¨­amma v©¡ Mizza; bunlar Esavyn arvady Basmatyn n©¡v©¡l©¡ridir.
+\v 14 Esavyn arvady Siveon qyzy Ana qyzy Oholivamanyn o©£ullary bunlardyr: o, Esava Yeu©­u, Yalamy v©¡ Qorahy do©£du.
+\p
+\v 15 Esav o©£ullarynyn ba©­cylary bunlardyr: Esavyn ilk o©£lu Elifazyn o©£ullary: ba©­cy Teman, ba©­cy Omar, ba©­cy Sefo, ba©­cy Qenaz,
+\v 16 ba©­cy Qorah, ba©­cy Qatam, ba©­cy Amaleq. Edom torpa©£ynda Elifazdan olan ba©­cylar bunlardyr; onlar Adanyn n©¡v©¡l©¡ridir.
+\v 17 Esavyn o©£lu Reuelin o©£ullary bunlardyr: ba©­cy Naxat, ba©­cy Zerah, ba©­cy ¨­amma, ba©­cy Mizza. Edom torpa©£ynda Reueld©¡n olan ba©­cylar bunlardyr; onlar Esavyn arvady Basmatyn n©¡v©¡l©¡ridir.
+\v 18 Esavyn arvady Oholivamanyn o©£ullary bunlardyr: ba©­cy Yeu©­, ba©­cy Yalam, ba©­cy Qorah; onlar Esavyn arvady Ana qyzy Oholivamanyn n©¡slind©¡n olan ba©­cylardyr.
+\v 19 Bunlar Esavyn, y©¡'ni Edomun o©£ullarydyr, bunlar da onlaryn ba©­cylarydyr.
+\s Seirin n©¡sli
+\r (1 Sal. 1:38-41)
+\p
+\v 20 Olk©¡d©¡ ya©­ayan Xorlu Seirin o©£ullary bunlardyr: Lotan, ¨­oval, Siveon, Ana,
+\v 21 Di©­on, Eser v©¡ Di©­an. Edom torpa©£ynda ba©­cylyq ed©¡n Xorlu Seirin o©£ullary bunlardyr.
+\p
+\v 22 Lotanyn o©£ullary Xori v©¡ Hemam, Lotanyn bacysy Timna.
+\v 23 ¨­ovalyn o©£ullary bunlardyr: Alvan, Manaxat, Eval, ¨­efo v©¡ Onam.
+\v 24 Siveonun o©£ullary bunlardyr: Ayya v©¡ Ana; atasy Siveonun e©­©­©¡kl©¡rini otarark©¡n cold©¡ isti bulaqlar tapan Ana budur.
+\v 25 Ananyn ovladlary bunlardyr: Di©­on v©¡ Ananyn qyzy Oholivama.
+\v 26 Di©­onun o©£ullary bunlardyr: Xemdan, E©­ban, Ytran v©¡ Keran.
+\v 27 Eserin o©£ullary bunlardyr: Bilhan, Zaavan v©¡ Aqan.
+\v 28 Di©­anyn o©£ullary bunlardyr: Us v©¡ Aran.
+\p
+\v 29 Xorlulardan olan ba©­cylar bunlardyr: ba©­cy Lotan, ba©­cy ¨­oval, ba©­cy Siveon, ba©­cy Ana,
+\v 30 ba©­cy Di©­on, ba©­cy Eser, ba©­cy Di©­an; Seir torpa©£ynda q©¡bil©¡l©¡rin©¡ gor©¡ Xorlu ba©­cylar bunlardyr.
+\s Edomun pad©­ahlary v©¡ ba©­cylary
+\r (1 Sal. 1:43-54)
+\p
+\v 31 Ysraillil©¡r©¡ bir k©¡s pad©­ahlyq etm©¡zd©¡n ©¡vv©¡l Edom olk©¡sind©¡ pad©­ahlyq ed©¡n adamlar bunlardyr:
+\v 32 Edomda Beorun o©£lu Bela pad©­ah oldu. Onun ©­©¡h©¡ri Dinhava idi.
+\v 33 Bela oldu v©¡ onun yerin©¡ Bosradan olan Zerah o©£lu Yovav pad©­ah oldu.
+\v 34 Yovav oldu v©¡ onun yerin©¡ Temanlylaryn torpa©£yndan olan Xu©­am pad©­ah oldu.
+\v 35 Xu©­am oldu v©¡ onun yerin©¡ Moav colund©¡ Midyanlylary qyran Bedad o©£lu Hadad pad©­ah oldu. Onun ©­©¡h©¡ri Avit idi.
+\v 36 Hadad oldu v©¡ onun yerin©¡ Masreqadan olan Samla pad©­ah oldu.
+\v 37 Samla oldu v©¡ onun yerin©¡ Rexovot-Hannahardan olan ¨­aul pad©­ah oldu.
+\v 38 ¨­aul oldu v©¡ onun yerin©¡ Akborun o©£lu Baal-Xanan pad©­ah oldu.
+\v 39 Akborun o©£lu Baal-Xanan oldu v©¡ onun yerin©¡ Hadar pad©­ah oldu. Onun ©­©¡h©¡ri Pau idi. Onun arvadynyn ady Me-Zahav qyzy Matred qyzy Mehetevel idi.
+\p
+\v 40 Esavyn n©¡slind©¡n olan ba©­cylaryn q©¡bil©¡l©¡rin©¡ v©¡ yerl©¡rin©¡ gor©¡ adlary bel©¡dir: ba©­cy Timna, ba©­cy Alva, ba©­cy Yetet,
+\v 41 ba©­cy Oholivama, ba©­cy Ela, ba©­cy Pinon,
+\v 42 ba©­cy Qenaz, ba©­cy Teman, ba©­cy Mivsar,
+\v 43 ba©­cy Maqdiel, ba©­cy Yram; sahib olduqlary olk©¡d©¡ ya©­adyqlary yerl©¡r©¡ gor©¡ Edom ba©­cylary bunlardyr. Esav da Edomlularyn ©¡cdadydyr.
+\c 37
+\s Yusifin yuxulary
+\p
+\v 1 Yaqub atasynyn q©¡rib oldu©£u K©¡n'an torpa©£ynda ya©­ady.
+\v 2 Yaqubun tarixc©¡si bel©¡dir:
+\p Yusif on yeddi ya©­ynda bir g©¡nc idi. O oz qarda©­lary -- atalarynyn arvadlary Bilhanyn v©¡ Zilpanyn o©£ullary il©¡ birlikd©¡ suru otaryrdy. Yusif onlaryn pis i©­l©¡ri bar©¡d©¡ x©¡b©¡rl©¡ri atasyna catdyryrdy.
+\v 3 Ysrail Yusifi butun o©£ullaryndan cox sevirdi, cunki Yusif onun qocalyq ca©£ynyn o©£lu idi. O, Yusif©¡ alab©¡z©¡k paltar tikdirdi.
+\v 4 Qarda©­lary gordul©¡r ki, atalary onlardan cox Yusifi sevir. Buna gor©¡ d©¡ ona nifr©¡t etdil©¡r v©¡ onunla yax©­y r©¡ftar etm©¡dil©¡r.
+\p
+\v 5 Bir d©¡f©¡ Yusif yuxu gordu v©¡ onu qarda©­laryna dany©­dy. Bundan sonra ona daha cox nifr©¡t etm©¡y©¡ ba©­ladylar.
+\v 6 Yusif onlara dedi: <<Gorduyum bu yuxuya qulaq asyn:
+\v 7 biz z©¡minin ortasynda d©¡rz ba©£layyrdyq; m©¡nim d©¡rzim qalxyb dik durdu, sizin d©¡rzl©¡riniz is©¡ m©¡nim d©¡rzimi ©¡hat©¡y©¡ alyb ona s©¡cd©¡ etdil©¡r>>.
+\v 8 Qarda©­lary ona dedil©¡r: <<Do©£rudanmy, s©¡n biz©¡ pad©­ah olacaqsan, hokmranlyq ed©¡c©¡ks©¡n?>> Onlar yuxularyna v©¡ sozl©¡rin©¡ gor©¡ Yusif©¡ daha cox nifr©¡t etdil©¡r.
+\p
+\v 9 Yusif ba©­qa bir yuxu gordu v©¡ onu qarda©­laryna dany©­yb dedi: <<Yen©¡ bir yuxu gordum; gordum ki, gun©¡©­, ay v©¡ on bir ulduz m©¡n©¡ s©¡cd©¡ edir>>.
+\v 10 O, yuxusunu atasyna v©¡ qarda©­laryna dany©­anda atasy onu danlayyb dedi: <<Bu gorduyun yuxu n©¡ dem©¡kdir? Do©£rudanmy, m©¡n, anan v©¡ qarda©­laryn yer©¡ ©¡yilib s©¡n©¡ t©¡'zim etm©¡k ucun g©¡l©¡c©¡yik?>>
+\v 11 Qarda©­lary ona paxyllyq etdil©¡r, atasy is©¡ bu sozu yadda saxlady.
+\s Qarda©­larynyn Yusifi satmasy
+\p
+\v 12 Bir gun Yusifin qarda©­lary atalarynyn surusunu otarmaq ucun ¨­ekem©¡ getdil©¡r.
+\v 13 Ysrail Yusif©¡ dedi: <<Qarda©­laryn ¨­ekemd©¡ suru otaryrlar. G©¡l s©¡ni d©¡ onlaryn yanyna gond©¡rim>>. O, atasyna dedi: <<Getm©¡y©¡ hazyram>>.
+\v 14 Ysrail yen©¡ ona dedi: <<Get bax, qarda©­laryn yax©­ydyrmy, suru salamatdyrmy? Sonra m©¡n©¡ x©¡b©¡r g©¡tir>>. Bel©¡c©¡ onu Xevron vadisind©¡n yola saldy.
+\p Yusif g©¡lib ¨­ekem©¡ catdy.
+\v 15 Cold©¡ dola©­ark©¡n bir n©¡f©¡r ona rast g©¡ldi. Bu adam <<N©¡ axtaryrsan?>> dey©¡ ondan soru©­du.
+\v 16 O dedi: <<M©¡n qarda©­larymy axtaryram. M©¡n©¡ de gorum, onlar surunu harada otaryrlar?>>
+\v 17 Bu adam dedi: <<Buradan getdil©¡r, cunki m©¡n onlaryn <Dotana ged©¡k> sozl©¡rini e©­itdim>>. Yusif qarda©­larynyn dalynca du©­du v©¡ onlary Dotanda tapdy.
+\p
+\v 18 Qarda©­lary onu uzaqdan gordul©¡r. Yusif onlaryn yanyna catmamy©­ onu oldurm©¡k q©¡raryna g©¡ldil©¡r.
+\v 19 Qarda©­lar bir-birl©¡rin©¡ dedil©¡r: <<Budur, yuxu gor©¡nimiz g©¡lir.
+\v 20 Yndi g©¡lin onu oldurub bir quyuya ataq, sonra da dey©¡k ki, v©¡h©­i heyvan onu parcalady. Onda gor©¡rik, yuxulary nec©¡ cin cyxyr>>.
+\v 21 Ruven bunu e©­idib, Yusifi onlaryn ©¡lind©¡n qurtarmaq ucun dedi: <<G©¡lin ona toxunmayaq>>.
+\v 22 Ruven onlara <<qan tokm©¡yin, onu cold©¡ olan bu quyuya atyn, ancaq ona toxunmayyn>> dedi. Bunu ona gor©¡ deyirdi ki, Yusifi qarda©­larynyn ©¡lind©¡n qurtaryb atasynyn yanyna qaytarsyn.
+\v 23 Yusif qarda©­larynyn yanyna catanda onlar Yusifin ©¡ynin©¡ geydiyi alab©¡z©¡k paltary dartyb cyxartdylar.
+\v 24 Ozunu d©¡ goturub quyuya atdylar. Quyu bo©­ idi, orada su yox idi.
+\p
+\v 25 Qarda©­lar cor©¡k yem©¡k ucun oturdular. Onlar ba©­laryny qaldyranda gordul©¡r ki, Gileaddan Ysmaillil©¡rin bir karvany g©¡lir. Onlaryn d©¡v©¡l©¡ri ©¡dviyyat, balzam v©¡ ©¡triyyatla yukl©¡nmi©­di v©¡ bunlary Misir©¡ aparyrdylar.
+\v 26 Y©¡huda qarda©­laryna dedi: <<¨¡g©¡r qarda©­ymyzy oldurub q©¡tli ort-basdyr ets©¡k, bunun n©¡ xeyri olar?
+\v 27 G©¡lin onu Ysmaillil©¡r©¡ sataq v©¡ ona toxunmayaq, cunki qarda©­ymyzdyr, biz eyni qandanyq>>. Qarda©­lary onun sozu il©¡ razyla©­dylar.
+\v 28 Oradan Midyan tacirl©¡ri kec©¡nd©¡ Yusifi quyudan cyxaryb Ysmaillil©¡r©¡ iyirmi gumu©­©¡ satdylar. Onlar da Yusifi Misir©¡ apardylar.
+\p
+\v 29 Ruven quyuya t©¡r©¡f qayydyb gordu ki, Yusif orada yoxdur. O, paltaryny cyrdy.
+\v 30 Sonra qarda©­larynyn yanyna qayydyb dedi: <<U©­aq yoxdur, b©¡s m©¡n n©¡ edim?>>
+\v 31 Onlar Yusifin paltaryny goturdul©¡r v©¡ bir keci k©¡sib paltary qana batyrdylar.
+\v 32 Sonra qarda©­lar bu alab©¡z©¡k paltary goturub atalaryna g©¡tirdil©¡r v©¡ dedil©¡r: <<Biz bunu tapdyq: gor, o©£lunun paltarydyr ya yox?>>
+\v 33 O, paltary tanyyyb dedi: <<Bu, o©£lumun paltarydyr; y©¡qin onu v©¡h©­i bir heyvan yeyib, Yusif, h©¡qiq©¡t©¡n, parcalanyb>>.
+\v 34 Yaqub oz paltaryny cyrdy v©¡ belin©¡ cul ba©£lady; o, uzun mudd©¡t o©£lu ucun yas tutdu.
+\v 35 Butun o©£ullary v©¡ qyzlary ona t©¡s©¡lli verm©¡k ucun yy©£y©­dy, ancaq o t©¡s©¡lli tapmaq ist©¡m©¡yib dedi: <<K©¡d©¡rl©¡ o©£lumun yanyna -- olul©¡r diyaryna en©¡c©¡y©¡m>>. Bel©¡c©¡ atasy onun ucun a©£lady.
+\p
+\v 36 Midyanlylar is©¡ Yusifi Misird©¡ fir'onun bir ©¡'yanyna -- onun ke©­ikcil©¡r r©¡isi olan Potifara satdylar.
+\c 38
+\s Y©¡huda v©¡ Tamar
+\p
+\v 1 O zaman Y©¡huda qarda©­laryndan ayrylaraq Xira adly Adullamly bir adamyn yanyna gedib m©¡sk©¡n saldy.
+\v 2 Y©¡huda orada ¨­ua adly K©¡n'anly bir adamyn qyzyny gordu. Y©¡huda qyzy arvad alyb, yanyna girdi.
+\v 3 Qadyn hamil©¡ olub bir o©£lan do©£du v©¡ Y©¡huda onun adyny Er qoydu.
+\v 4 Qadyn yen©¡ hamil©¡ olub bir o©£lan do©£du v©¡ adyny Onan qoydu.
+\v 5 Sonra yen©¡ d©¡ bir o©£lan do©£ub, adyny ¨­ela qoydu. Qadyn onu do©£du©£u zaman Y©¡huda Kezivd©¡ idi.
+\p
+\v 6 Y©¡huda ilk o©£lu Er ucun bir arvad aldy, onun ady Tamar idi.
+\v 7 Y©¡hudanyn ilk o©£lu Er R©¡bbin gozund©¡ pis idi v©¡ R©¡bb onu oldurdu.
+\v 8 Y©¡huda Onana dedi: <<Qarda©­yn arvadynyn yanyna gir, oz qayynlyq v©¡zif©¡ni yerin©¡ yetirib qarda©­yn ucun n©¡sil yeti©­dir>>.
+\v 9 Onan bilirdi ki, bu n©¡sil ona m©¡xsus olmayacaq. Buna gor©¡ d©¡ qarda©­y arvadynyn yanyna gir©¡nd©¡ toxumunu yer©¡ tok©¡rdi ki, qarda©­y ucun n©¡sil yeti©­dirm©¡sin.
+\v 10 Onun etdiyi bu i©­ R©¡bbin gozund©¡ pis oldu v©¡ R©¡bb onu da oldurdu.
+\v 11 Y©¡huda g©¡lini Tamara dedi: <<Atanyn evin©¡ qayyt, o©£lum ¨­ela boyuy©¡n©¡ q©¡d©¡r dul olaraq qal>>. Y©¡huda fikirl©¡©­di ki, ¨­ela da qarda©­lary kimi ol©¡ bil©¡r. Tamar gedib atasynyn evind©¡ qaldy.
+\p
+\v 12 Uzun mudd©¡td©¡n sonra ¨­uanyn qyzy olan Y©¡hudanyn arvady oldu. Y©¡huda mat©¡m qurtarandan sonra dostu Adullamly Xira il©¡ birlikd©¡ Timnata surusunu qyrxanlaryn yanyna getdi.
+\v 13 Tamara bildirdil©¡r: <<Bax qaynatan surusunu qyrxmaq ucun Timnata g©¡lir>>.
+\v 14 Tamar dulluq paltaryny ©¡ynind©¡n cyxaryb rub©¡nd ortdu v©¡ burunub, Timnata ged©¡n yolda olan Enayim darvazasynyn yanynda oturdu. Cunki o gorurdu ki, ¨­ela boyuyub, o is©¡ h©¡l©¡ d©¡ ¨­elaya ©¡r©¡ verilm©¡yib.
+\p
+\v 15 Y©¡huda onu gor©¡nd©¡ el©¡ bildi ki, bir fahi©­©¡ qadyndyr, cunki uzunu ortmu©­du.
+\v 16 Y©¡huda yolunu ona t©¡r©¡f salyb dedi: <<Ycaz©¡ ver, s©¡nin yanyna girim>>. Ancaq onun oz g©¡lini oldu©£unu bilm©¡di. Qadyn dedi: <<Yanyma girm©¡k ucun m©¡n©¡ n©¡ verirs©¡n?>>
+\v 17 Y©¡huda dedi: <<Surud©¡n bir o©£laq gond©¡r©¡r©¡m>>. O dedi: <<Onu gond©¡r©¡n©¡ q©¡d©¡r m©¡n©¡ girov olaraq bir ©­ey ver©¡rs©¡nmi?>>
+\v 18 Y©¡huda soru©­du: <<Girov olaraq s©¡n©¡ n©¡ verim?>> Qadyn dedi: <<Oz mohurunu, qaytanyny v©¡ ©¡lind©¡ olan ©¡sany>>. Y©¡huda bunlary qadyna verib, yanyna girdi. Qadyn ondan hamil©¡ qaldy.
+\v 19 Sonra Tamar qalxyb getdi v©¡ rub©¡ndini goturub dulluq paltaryny geydi.
+\p
+\v 20 Y©¡huda qadyndan girovunu almaq ucun Adullamly dostunun vasit©¡sil©¡ o©£la©£y gond©¡rdi. Ancaq o, qadyny tapmady.
+\v 21 Qadynyn oldu©£u yerin adamlaryndan soru©­du: <<Enayimd©¡ yol k©¡narynda olan fahi©­©¡ haradadyr?>> Onlar dedil©¡r: <<Burada fahi©­©¡ yoxdur>>.
+\v 22 O, Y©¡hudanyn yanyna qayydyb dedi: <<Onu tapa bilm©¡dim. O yerin adamlary da <burada fahi©­©¡ yoxdur> dedil©¡r>>.
+\v 23 Y©¡huda dedi: <<Qoy bu ©­eyl©¡r onunku olsun, ancaq biz bu i©­d©¡n rusvay olmayaq. Bax m©¡n bu o©£la©£y ona gond©¡rdim, amma s©¡n onu tapmadyn>>.
+\p
+\v 24 Bundan t©¡xmin©¡n uc ay sonra Y©¡hudaya bildirdil©¡r: <<G©¡linin Tamar zina edib, h©¡m d©¡ bu zinadan hamil©¡ qalyb>>. Y©¡huda dedi: <<Onu cyxaryb yandyryn>>.
+\v 25 O bayyra cyxaryldy©£y zaman qaynatasyna x©¡b©¡r gond©¡rib dedi: <<M©¡n bu ©­eyl©¡rin sahibi olan adamdan hamil©¡ qaldym>>. Sonra dedi: <<Bax gor, bu mohur, qaytan v©¡ ©¡sa kimindir?>>
+\v 26 Y©¡huda bunlary tanyyyb dedi: <<O m©¡nd©¡n haqlydyr, cunki onu o©£lum ¨­elaya verm©¡dim>>. Y©¡huda onunla bir daha yaxynlyq etm©¡di.
+\p
+\v 27 Tamar do©£anda m©¡'lum oldu ki, b©¡tnind©¡ ©¡kiz var.
+\v 28 Do©£u©­ vaxty bir u©­aq ©¡lini cyxartdy. Mamaca goturub onun ©¡lin©¡ qyrmyzy ip ba©£lady v©¡ dedi: <<¨¡vv©¡lc©¡ bu do©£uldu>>.
+\v 29 Ancaq o u©­aq ©¡lini geri c©¡kdi v©¡ qarda©­y birinci do©£uldu. Mamaca dedi: <<Ozun©¡ nec©¡ de©­ik acdyn?>> Buna gor©¡ d©¡ onun adyny Peres|fn qoydular.
+\f 38:29 Peres -- ibrani dilind©¡ <<de©­ik acmaq>>.
+\v 30 Ondan sonra ©¡lind©¡ qyrmyzy ip olan qarda©­y do©£uldu. Onun adyny Zerah|fn qoydular.
+\f 38:30 Zerah -- ibrani dilind©¡ <<qyrmyzy>>.
+\c 39
+\s Yusif v©¡ Potifaryn arvady
+\p
+\v 1 Yusif Misir©¡ aparyldy. Fir'onun bir ©¡'yany -- ke©­ikcil©¡r r©¡isi Misirli Potifar onu oraya g©¡tirmi©­ Ysmaillil©¡rd©¡n satyn aldy.
+\v 2 R©¡bb Yusifl©¡ idi v©¡ o, i©­l©¡rind©¡ u©£ur qazanyrdy. Yusif Misirli a©£asynyn evind©¡ qalyrdy.
+\v 3 A©£asy gordu ki, R©¡bb onunladyr v©¡ etdiyi h©¡r i©­d©¡ ona u©£ur verir.
+\p
+\v 4 Yusif a©£asynyn gozund©¡ lutf tapdy v©¡ onun ©­©¡xsi xidm©¡tcisi oldu. A©£asy Yusifi evin©¡ n©¡zar©¡tci t©¡'yin etdi v©¡ ozun©¡ m©¡xsus olan h©¡r ©­eyi onun ixtiyaryna verdi.
+\v 5 Evinin v©¡ ozun©¡ m©¡xsus olan h©¡r ©­eyin ixtiyaryny ona ver©¡n vaxtdan b©¡ri R©¡bb Yusif©¡ gor©¡ Misirlinin evin©¡ b©¡r©¡k©¡t verdi, evind©¡, tarlasynda v©¡ ozun©¡ m©¡xsus olan h©¡r ©­eyd©¡ R©¡bbin b©¡r©¡k©¡ti gorundu.
+\v 6 A©£asy ozun©¡ m©¡xsus olan h©¡r ©­eyi Yusifin ixtiyaryna vermi©­di, yediyi yem©¡kd©¡n ba©­qa, evind©¡ olan hec n©¡d©¡n x©¡b©¡ri yox idi. Yusif goz©¡l v©¡ yara©­yqly idi.
+\p
+\v 7 Bir mudd©¡t sonra a©£asynyn arvadynyn Yusif©¡ gozu du©­ub dedi: <<G©¡l m©¡niml©¡ yat>>.
+\v 8 Ancaq Yusif bundan imtina edib, a©£asynyn arvadyna dedi: <<M©¡n burada olark©¡n a©£am evind©¡ n©¡ oldu©£unu bilmir v©¡ ozun©¡ m©¡xsus olan h©¡r ©­eyi m©¡nim ixtiyaryma verib.
+\v 9 Bu evd©¡ o m©¡nd©¡n boyuk deyil v©¡ s©¡nd©¡n ba©­qa hec bir ©­eyi m©¡nd©¡n ©¡sirg©¡m©¡di, cunki s©¡n onun arvadysan. B©¡s m©¡n nec©¡ bu boyuk pisliyi edib Allahyn onund©¡ gunaha bata bil©¡r©¡m?>>
+\v 10 Qadyn h©¡r gun bunu Yusif©¡ deyirdi, Yusif is©¡ onunla yatma©£a, h©¡tta birg©¡ olma©£a razy olmurdu.
+\p
+\v 11 Bir gun Yusif oz i©­ini gorm©¡k ucun ev©¡ girdi. Yc©¡rid©¡ ev adamlaryndan hec k©¡s yox idi.
+\v 12 Qadyn <<M©¡niml©¡ yat!>> deyib onun paltaryndan tutdu. Yusif paltaryny onun ©¡lind©¡ qoyub qacdy v©¡ bayyra cyxdy.
+\v 13 Qadyn onun paltarlaryny ©¡lind©¡ qoyub qacdy©£yny gor©¡nd©¡
+\v 14 ev adamlaryny ca©£yryb dedi: <<Baxyn, a©£anyz bu Ybranini bizi t©¡hqir etm©¡k ucun yanymyza g©¡tirib. O m©¡niml©¡ yatmaq ucun yanyma g©¡ldi, m©¡n is©¡ ucadan qy©­qyrdym.
+\v 15 O, s©¡simi ucaldyb qy©­qyrdy©£ymy gor©¡nd©¡ paltaryny yanymda qoyub qacdy v©¡ bayyra cyxdy>>.
+\v 16 Yusifin a©£asy ev©¡ g©¡l©¡n©¡ q©¡d©¡r qadyn onun paltaryny ozund©¡ saxlady.
+\v 17 Sonra ©¡rin©¡ d©¡ bu sozl©¡ri soyl©¡yib dedi: <<Biz©¡ g©¡tirdiyin bu Ybrani qul m©¡ni t©¡hqir etm©¡k ucun yanyma g©¡ldi.
+\v 18 S©¡simi ucaldyb qy©­qyrdy©£ym zaman paltaryny yanymda qoyub bayyra qacdy>>.
+\p
+\v 19 Yusifin a©£asy arvadynyn <<s©¡nin qulun m©¡niml©¡ bel©¡ r©¡ftar etdi>> sozl©¡rini e©­id©¡nd©¡ b©¡rk q©¡z©¡bl©¡ndi.
+\v 20 A©£asy Yusifi goturub pad©­ahyn m©¡hbuslarynyn saxlanyldy©£y zindana t©¡hvil verdi. Yusif zindanda qaldy.
+\v 21 Ancaq R©¡bb Yusifl©¡ idi v©¡ ona xeyirxahlyq gost©¡rdi. O, zindanyn ba©­ n©¡zar©¡tcisinin gozund©¡ lutf tapdy.
+\v 22 Zindanyn ba©­ n©¡zar©¡tcisi zindanda olan butun m©¡hbuslary Yusifin ixtiyaryna verdi. Orada gorul©¡n h©¡r i©­©¡ o ba©­cylyq edirdi.
+\v 23 Zindanyn ba©­ n©¡zar©¡tcisi Yusifin ixtiyarynda olan hec n©¡y©¡ n©¡zar©¡t etmirdi, cunki R©¡bb Yusifl©¡ idi v©¡ etdiyi h©¡r i©­d©¡ ona u©£ur verirdi.
+\c 40
+\s Yusifin m©¡hbuslaryn yuxusunu yozmasy
+\p
+\v 1 Bir mudd©¡t sonra Misir pad©­ahynyn saqisi v©¡ cor©¡kcisi a©£alary Misir pad©­ahyna qar©­y gunah etdil©¡r.
+\v 2 Fir'on bu iki ©¡'yanyna -- ba©­ saqiy©¡ v©¡ ba©­ cor©¡kciy©¡ b©¡rk q©¡z©¡bl©¡ndi
+\v 3 v©¡ onlary ke©­ikcil©¡r r©¡isinin evind©¡ -- Yusifin m©¡hbus oldu©£u zindanda saxlady.
+\v 4 Ke©­ikcil©¡r r©¡isi Yusifi onlara xidm©¡tci t©¡'yin etdi v©¡ Yusif d©¡ onlara xidm©¡t etdi. Onlar bir mudd©¡t zindanda qaldylar.
+\p
+\v 5 Bir gun Misir pad©­ahynyn zindanda m©¡hbus olan saqisi v©¡ cor©¡kcisi yuxu gordul©¡r. H©¡r ikisi bir gec©¡d©¡ muxt©¡lif m©¡'naly yuxular gordu.
+\v 6 S©¡h©¡r Yusif onlaryn yanyna g©¡ldi v©¡ k©¡d©¡rli olduqlaryny gordu.
+\v 7 Yusif onunla birg©¡ a©£asynyn evind©¡, zindanda olan fir'on ©¡'yanlaryndan soru©­du: <<Niy©¡ bu gun uzunuz k©¡d©¡rlidir?>>
+\v 8 Onlar Yusif©¡ dedil©¡r: <<Yuxu gormu©­uk, ancaq onu yozan yoxdur>>. Yusif onlara dedi: <<Yuxu yozmaq Allahyn i©­i deyilmi? Onu m©¡n©¡ dany©­yn>>.
+\p
+\v 9 Ba©­ saqi yuxusunu Yusif©¡ dany©­yb dedi: <<Yuxumda gordum ki, onumd©¡ bir uzum t©¡n©¡yi var.
+\v 10 T©¡n©¡kd©¡ uc budaq var idi. Onlarda tumurcuqlar gorunub cic©¡k acdy v©¡ salxymlar yeti©­di.
+\v 11 Fir'onun piyal©¡si m©¡nim ©¡limd©¡ idi. Uzuml©¡ri goturub fir'onun piyal©¡sin©¡ syxdym v©¡ piyal©¡ni fir'ona verdim>>.
+\v 12 Yusif ona dedi: <<Onun yozmasy bel©¡dir: uc budaq uc gundur.
+\v 13 Uc gund©¡n sonra fir'on s©¡ni yuks©¡ld©¡c©¡k. S©¡n d©¡ onun saqisi oldu©£un vaxtdaky kimi, ©¡vv©¡lki qaydaya gor©¡ fir'onun piyal©¡sini ©¡lin©¡ ver©¡c©¡ks©¡n.
+\v 14 Ancaq s©¡nin v©¡ziyy©¡tin yax©­yla©­anda m©¡ni yadyna sal v©¡ xeyirxahlyq gost©¡r. Haqqymda fir'ona dany©­yb m©¡ni bu yerd©¡n cyxart.
+\v 15 Do©£rudan da, m©¡n Ybranil©¡rin torpa©£yndan o©£urlanmy©­am v©¡ burada da zindana salynma©£a layiq bir i©­ gorm©¡mi©­©¡m>>.
+\p
+\v 16 Ba©­ cor©¡kci Yusifin yuxunu yax©­yly©£a yozdu©£unu gorub, ona dedi: <<M©¡n is©¡ yuxuda gordum ki, ba©­ymyn ustund©¡ uc s©¡b©¡t a©£ cor©¡k var.
+\v 17 ¨¡n ustd©¡ki s©¡b©¡td©¡ cor©¡kcinin fir'on ucun bi©­irdiyi h©¡r cur cor©¡k var. Qu©­lar ba©­ymyn ustund©¡ki s©¡b©¡td©¡n onlary yeyirdi>>.
+\v 18 Yusif bel©¡ cavab verdi: <<Onun yozmasy bel©¡dir: uc s©¡b©¡t uc gundur.
+\v 19 Uc gun ©¡rzind©¡ fir'on s©¡nin ba©­yny b©¡d©¡nind©¡n ayyracaq, ozunu d©¡ a©£acdan asacaq v©¡ qu©­lar s©¡nin ©¡tini did©¡c©¡k>>.
+\p
+\v 20 Ucuncu gun -- fir'onun ad gunu o butun ©¡'yanlaryna ziyaf©¡t verdi. Ba©­ saqini v©¡ ba©­ cor©¡kcini ©¡'yanlarynyn onun©¡ cyxartdy.
+\v 21 Ba©­ saqini saqiliyin©¡ qaytardy v©¡ o, piyal©¡ni fir'onun ©¡lin©¡ verdi,
+\v 22 ba©­ cor©¡kcini is©¡ asdyrdy; h©¡r ©­ey Yusifin yozdu©£u kimi oldu.
+\v 23 Ancaq ba©­ saqi Yusifi yada salmady v©¡ onu unutdu.
+\c 41
+\s Fir'onun yuxulary
+\p
+\v 1 Yki il kec©¡nd©¡n sonra fir'on bel©¡ bir yuxu gordu: o, Nil cayynyn sahilind©¡ dayanmy©­dy.
+\v 2 Caydan b©¡sl©¡nmi©­ v©¡ kok olan yeddi in©¡k cyxdy. Onlar qamy©­lyq icind©¡ otlama©£a ba©­lady.
+\v 3 Onlardan sonra haldan du©­mu©­ v©¡ aryq olan ba©­qa yeddi in©¡k Nil cayyndan cyxdy. Onlar cayyn sahilind©¡ki in©¡kl©¡rin yanynda dayandylar.
+\v 4 Haldan du©­mu©­ v©¡ aryq in©¡kl©¡r b©¡sl©¡nmi©­ v©¡ kok olan yeddi in©¡yi yedil©¡r. Onda fir'on yuxudan oyandy.
+\p
+\v 5 Sonra yatyb ikinci d©¡f©¡ bu yuxunu gordu: bir saplaqdan yeddi dolu v©¡ yax©­y sunbul cyxdy.
+\v 6 Onlardan sonra is©¡ cylyz v©¡ ©­©¡rq kul©¡yind©¡n yanmy©­ yeddi sunbul bitdi.
+\v 7 Cylyz sunbull©¡r yeddi boyuk v©¡ dolu sunbulu uddular. Onda fir'on oyandy; bu bir yuxu idi.
+\p
+\v 8 S©¡h©¡ri gun onun ur©¡yi narahat oldu. O x©¡b©¡r gond©¡rib Misirin butun sehrbazlaryny v©¡ mudrikl©¡rini ca©£yrdy. Fir'on onlara oz yuxusunu dany©­dy, ancaq onlaryn arasynda fir'onun yuxusunu yozan bir adam tapylmady.
+\p
+\v 9 Ba©­ saqi fir'ona bel©¡ soyl©¡di: <<M©¡n bu gun oz gunahymy yadyma saldym:
+\v 10 bir d©¡f©¡ fir'on qullaryna q©¡z©¡bl©¡ndi v©¡ m©¡niml©¡ ba©­ cor©¡kcini zindana, ke©­ikcil©¡r r©¡isinin evin©¡ saldy.
+\v 11 Biz bir gec©¡ yuxu gorduk, h©¡r birimiz muxt©¡lif m©¡'naly yuxular gorduk.
+\v 12 Orada biziml©¡ birg©¡ ke©­ikcil©¡r r©¡isinin qulu olan bir Ybrani g©¡nc var idi. Biz ona dany©­dyq, o da yuxularymyzy yozdu, h©¡r birimiz©¡ yuxusunun m©¡'nasyny izah etdi.
+\v 13 O biz©¡ nec©¡ yozmu©­dusa, el©¡ d©¡ oldu: m©¡n oz v©¡zif©¡m©¡ qaytaryldym, ba©­ cor©¡kci is©¡ asyldy>>.
+\p
+\v 14 Fir'on x©¡b©¡r gond©¡rib Yusifi ca©£yrdy. Onu tez zindandan cyxartdylar. O, ba©­yny qyrxyb paltarlaryny d©¡yi©­di v©¡ fir'onun huzuruna g©¡ldi.
+\v 15 Fir'on Yusif©¡ dedi: <<Bir yuxu gormu©­©¡m, ancaq onu yozan yoxdur. M©¡n s©¡nin bar©¡nd©¡ e©­itmi©­©¡m ki, yuxulary e©­idib yoza bilirs©¡n>>.
+\v 16 Yusif fir'ona cavab verdi: <<Bu m©¡nd©¡n deyil, Allah fir'onun xeyrin©¡ cavab ver©¡c©¡k>>.
+\v 17 Fir'on Yusif©¡ dedi: <<Yuxumda gordum ki, Nil cayynyn sahilind©¡ durmu©­am.
+\v 18 Caydan kok v©¡ b©¡sl©¡nmi©­ yeddi in©¡k cyxdy. Onlar qamy©­lyq icind©¡ otlama©£a ba©­lady.
+\v 19 Onlardan sonra halsyz, cox cylyz v©¡ aryq olan ba©­qa yeddi in©¡k cyxdy. Butun Misir olk©¡sind©¡ bunlar kimi cylyz in©¡k gorm©¡mi©­©¡m.
+\v 20 Aryq v©¡ cylyz in©¡kl©¡r ©¡vv©¡lki yeddi kok in©¡yi yedil©¡r.
+\v 21 Kok in©¡kl©¡r onlaryn qarynlaryna girdikl©¡rin©¡ baxmayaraq, bu bilinmirdi, onlar ©¡vv©¡lki kimi aryq idi. Onda oyandym.
+\v 22 Yen©¡ yuxumda gordum ki, bir saplaqdan yeddi dolu v©¡ boyuk sunbul cyxdy.
+\v 23 Onlardan sonra sol©£un, cylyz v©¡ ©­©¡rq kul©¡yind©¡n yanmy©­ yeddi sunbul bitdi.
+\v 24 Cylyz sunbull©¡r yeddi dolu sunbulu uddular; bunlary sehrbazlara dany©­dym, ancaq m©¡n©¡ cavab ver©¡n tapylmady>>.
+\p
+\v 25 Yusif fir'ona dedi: <<Fir'onun yuxularynyn m©¡'nasy eynidir. Allah etm©¡k ist©¡diyi i©­i fir'ona bildirdi.
+\v 26 Yeddi b©¡sl©¡nmi©­ in©¡k yeddi ildir, yeddi dolu sunbul d©¡ yeddi ildir; yuxularyn m©¡'nasy eynidir.
+\v 27 Onlardan sonra cyxan yeddi aryq, cylyz in©¡k v©¡ ©­©¡rq kul©¡yind©¡n yanmy©­ bo©­ yeddi sunbul d©¡ yeddi ildir; yeddi il aclyq olacaq.
+\v 28 Fir'ona dem©¡k ist©¡diyim sozl©¡r bunlardyr. Allah etm©¡k ist©¡diyi i©­i fir'ona gost©¡rdi.
+\v 29 Butun Misir torpa©£ynda yeddi il boyuk bolluq olacaq.
+\v 30 Bundan sonra yeddi il aclyq olacaq. Misir olk©¡sind©¡ olan butun bolluq yaddan cyxacaq v©¡ aclyq olk©¡ni ©¡ld©¡n salacaq.
+\v 31 Olk©¡d©¡ki bolluq ondan sonra g©¡l©¡n aclyq uzund©¡n gorunm©¡y©¡c©¡k, cunki aclyq cox a©£yr olacaq.
+\v 32 Fir'on yuxunu iki d©¡f©¡ gorub, cunki Allah bel©¡ q©¡rara g©¡lmi©­dir v©¡ tezlikl©¡ bu i©­i gor©¡c©¡k.
+\v 33 Buna gor©¡ d©¡ fir'on a©£ylly v©¡ mudrik bir adam axtarsyn, onu Misir olk©¡sin©¡ ba©­cy t©¡'yin etsin.
+\v 34 Fir'on olk©¡d©¡ m©¡'murlar qoyma©£y ©¡mr etsin v©¡ yeddi il bolluq zamany Misir torpa©£ynyn m©¡hsullarynyn be©­d©¡ birini yy©£syn.
+\v 35 Qoy onlar u©£urlu olan bu ill©¡rin butun m©¡hsullaryny toplasynlar. Taxyly is©¡ azuq©¡ olaraq ©­©¡h©¡rl©¡rd©¡ fir'onun n©¡zar©¡ti altynda yy©£yb saxlasynlar.
+\v 36 Bu azuq©¡ Misir torpa©£yna g©¡l©¡n yeddi il aclyq dovru ucun ehtiyat olacaq, ta ki olk©¡ ©¡halisi aclyqdan qyrylmasyn>>.
+\s Yusifin Misird©¡ ba©­cy olmasy
+\p
+\v 37 Bu sozl©¡r fir'onun v©¡ onun ©¡'yanlarynyn xo©­una g©¡ldi.
+\v 38 Fir'on ©¡'yanlaryna dedi: <<Bu adam kimi Allahyn Ruhuna malik olan bir k©¡s tapa bil©¡c©¡yikmi?>>
+\v 39 Sonra fir'on Yusif©¡ dedi: <<Yndi ki Allah s©¡n©¡ butun bu ©­eyl©¡ri bildirdi, dem©¡li, s©¡nin kimi a©£ylly v©¡ mudrik adam yoxdur.
+\v 40 S©¡n m©¡nim saray adamlaryma ba©­cylyq ed©¡c©¡ks©¡n v©¡ butun xalqym s©¡nin ©¡mrinl©¡ idar©¡ olunacaq. M©¡n yalnyz taxtda s©¡nd©¡n boyuk olaca©£am>>.
+\v 41 Fir'on yen©¡ Yusif©¡ dedi: <<S©¡ni butun Misir olk©¡sin©¡ ba©­cy t©¡'yin edir©¡m>>.
+\v 42 Fir'on oz mohurunu barma©£yndan cyxaryb Yusifin barma©£yna taxdy, ona inc©¡ k©¡tan paltar geyindirdi v©¡ boynuna qyzyl z©¡ncir asdy.
+\v 43 Fir'on ©¡mr etdi ki, onu ozunun ikinci arabasyna mindirsinl©¡r v©¡ qar©­ysynda <<Diz cokun!>> deyib ba©£yrsynlar. Bel©¡c©¡ o, Yusifi butun Misir olk©¡sin©¡ ba©­cy qoydu.
+\v 44 Fir'on Yusif©¡ dedi: <<M©¡n fir'onam. Butun Misir olk©¡sind©¡ hec k©¡s s©¡nsiz ©¡lini yaxud aya©£yny t©¡rp©¡tm©¡y©¡c©¡k>>.
+\v 45 Fir'on Yusifin adyny Safnat-Paneah qoydu v©¡ On ©­©¡h©¡rinin kahini Poti-Feranyn qyzy Asnaty ona arvad olmaq ucun verdi. Yusif butun Misir olk©¡sini g©¡zm©¡y©¡ cyxdy.
+\p
+\v 46 Misir pad©­ahy fir'onun huzurunda olark©¡n Yusif otuz ya©­ynda idi. Yusif fir'onun huzurundan cyxyb, butun Misir olk©¡sini dola©­dy.
+\v 47 Yeddi bolluq ilind©¡ torpaq qucaq-qucaq m©¡hsul verdi.
+\v 48 Yusif yeddi ild©¡ Misir torpa©£ynda yy©£ylmy©­ butun m©¡hsulu toplady. O, m©¡hsulu ©­©¡h©¡rl©¡r©¡ qoydu. H©¡r ©­©¡h©¡rin ©¡trafynda olan tarlada yeti©­©¡n m©¡hsulu o ©­©¡h©¡rd©¡ saxlady.
+\v 49 Yusif d©¡niz qumu q©¡d©¡r cox taxyl yy©£dy v©¡ daha onu hesablamady, cunki sayy-hesaby yox idi.
+\p
+\v 50 Aclyq ill©¡rind©¡n qabaq Yusifin iki o©£lu oldu; onlary Yusif©¡ On kahini Poti-Feranyn qyzy Asnat do©£du.
+\v 51 Yusif ilk o©£lunun adyny Mena©­©­e|fn qoydu, cunki demi©­di: <<Allah butun z©¡hm©¡timi v©¡ atamyn evind©¡kil©¡rin hamysyny m©¡n©¡ unutdurdu>>.
+\f 41:51 Mena©­©­e -- ibrani dilind©¡ <<unutduran>>.
+\v 52 Ykinci o©£lunun adyny Efrayim|fn qoydu, cunki demi©­di: <<Allah ©¡ziyy©¡t c©¡kdiyim torpaqda m©¡ni b©¡h©¡rli etdi>>.
+\f 41:52 Efrayim -- ibrani dilind©¡ <<b©¡h©¡rli>>.
+\p
+\v 53 Misir torpa©£ynda yeddi il bolluq qurtardy.
+\v 54 Yusifin soyl©¡diyi kimi yeddi il aclyq ba©­lady. Butun olk©¡l©¡rd©¡ aclyq oldu, lakin Misir torpa©£ynyn h©¡r yerind©¡ ©¡rzaq var idi.
+\v 55 Butun Misir ©¡halisi aclyq c©¡k©¡nd©¡ cor©¡k ucun fir'ona f©¡ryad etdi. Fir'on butun Misirlil©¡r©¡ dedi: <<Yusifin yanyna gedin, onun dediyini edin>>.
+\v 56 Butun yer uzund©¡ aclyq oldu. Yusif m©¡hsul olan butun anbarlary acyb, Misirlil©¡r©¡ taxyl satyrdy. Misir torpa©£ynda aclyq gucl©¡ndi.
+\v 57 Butun olk©¡l©¡rin adamlary taxyl almaq ucun Misir©¡, Yusifin yanyna g©¡lirdil©¡r, cunki butun yer uzund©¡ ©­idd©¡tli aclyq idi.
+\c 42
+\s Yusifin qarda©­larynyn Misir©¡ getm©¡si
+\p
+\v 1 Yaqub oyr©¡ndi ki, Misird©¡ taxyl var. O oz o©£ullaryna dedi: <<N©¡ ucun bir-biriniz©¡ baxyrsynyz?>>
+\v 2 Yen©¡ dedi: <<M©¡n e©­itdim ki, Misird©¡ taxyl var, gedib oradan bizim ucun taxyl alyn ki, olm©¡yib ya©­ayaq>>.
+\v 3 Yusifin on qarda©­y taxyl almaq ucun Misir©¡ getdi.
+\v 4 Ancaq Yaqub Yusifin qarda©­y Binyamini qarda©­lary il©¡ birg©¡ gond©¡rm©¡di, cunki fikirl©¡©­irdi ki, onun ba©­yna bir f©¡lak©¡t g©¡l©¡ bil©¡r.
+\v 5 Taxyl alma©£a g©¡l©¡nl©¡r arasynda Ysrailin o©£ullary da var idi, cunki K©¡n'an torpa©£ynda da aclyq hokm sururdu.
+\p
+\v 6 Yusif olk©¡nin ba©­cysy idi v©¡ olk©¡nin butun ©¡halisin©¡ d©¡ taxyly ozu satyrdy. Yusifin qarda©­lary g©¡lib onun onund©¡ uzl©¡rini yer©¡ qoyub s©¡cd©¡ etdil©¡r.
+\v 7 Yusif qarda©­laryny gorub tanydy, ancaq onlarla yad adam kimi r©¡ftar ed©¡r©¡k s©¡rt dany©­dy. Yusif onlardan soru©­du: <<Haradan g©¡lirsiniz?>> Onlar dedil©¡r: <<¨¡rzaq almaq ucun K©¡n'an torpa©£yndan g©¡lirik>>.
+\p
+\v 8 Yusif qarda©­laryny tanydy, amma onlar Yusifi tanymadylar.
+\v 9 Yusif qarda©­lary bar©¡d©¡ gorduyu yuxulary xatyrlayyb, onlara dedi: <<Siz casussunuz, olk©¡nin z©¡if yerl©¡rini oyr©¡nm©¡k ucun g©¡lmisiniz>>.
+\v 10 Qarda©­lary ona dedil©¡r: <<Xeyr, ey a©£amyz, qullaryn yalnyz ©¡rzaq almaq ucun g©¡libl©¡r.
+\v 11 Biz hamymyz bir adamyn o©£ullaryyyq. Biz t©¡miz adamlaryq, qullaryn casus deyil>>.
+\v 12 Ancaq Yusif onlara dedi: <<Xeyr, siz olk©¡nin z©¡if yerl©¡rini oyr©¡nm©¡k ucun g©¡lmisiniz>>.
+\v 13 Onlar dedil©¡r: <<Biz qullaryn on iki qarda©­yq v©¡ K©¡n'an torpa©£ynda bir adamyn o©£ullaryyyq. Kicik qarda©­ymyz indi atamyzyn yanyndadyr, bir qarda©­ymyz is©¡ yoxa cyxyb>>.
+\v 14 Yusif onlara dedi: <<H©¡r ©­ey m©¡n dediyim kimidir: siz casussunuz,
+\v 15 ancaq m©¡n sizi bel©¡ yoxlayaca©£am: fir'onun canyna and olsun ki, kicik qarda©­ynyz buraya g©¡lm©¡s©¡, siz buradan ged©¡ bilm©¡y©¡c©¡ksiniz.
+\v 16 Aranyzdan bir n©¡f©¡ri gond©¡rin ki, qarda©­ynyzy g©¡tirsin, siz is©¡ burada saxlanacaqsynyz. Onda sizin duz deyib-dem©¡diyiniz bilin©¡c©¡k. Yoxsa fir'onun canyna and olsun ki, siz casussunuz>>.
+\v 17 Yusif uc gun onlary zindanda saxlady.
+\p
+\v 18 Ucuncu gun Yusif onlara dedi: <<Dediyim©¡ ©¡m©¡l edib canynyzy qurtaryn, cunki m©¡n Allahdan qorxuram.
+\v 19 ¨¡g©¡r siz t©¡miz adamsynyzsa, qoy qarda©­larynyzdan biri h©¡bs olundu©£unuz yerd©¡ qalsyn, siz is©¡ gedib, ail©¡l©¡rinizi aclyqdan qurtarmaq ucun taxyl aparyn.
+\v 20 Sonra kicik qarda©­ynyzy m©¡nim yanyma g©¡tirin. Bel©¡c©¡ duz dediyinizi bil©¡c©¡y©¡m v©¡ canynyzy qurtaracaqsynyz>>. Qarda©­lar bel©¡ d©¡ etdil©¡r.
+\v 21 Onlar bir-birl©¡rin©¡ dedil©¡r: <<Do©£rudan da, biz qarda©­ymyzyn qar©­ysynda t©¡qsirkaryq. O biz©¡ yalvardy©£y vaxt c©¡kdiyi ©¡ziyy©¡ti gorduk, ancaq ona qulaq asmadyq. Buna gor©¡ d©¡ ba©­ymyza bu b©¡la g©¡ldi>>.
+\v 22 Ruven onlara bel©¡ cavab verdi: <<M©¡n dem©¡dimmi u©­a©£a pislik etm©¡yin, lakin siz m©¡n©¡ qulaq asmadynyz. Yndi is©¡ onun qanyna gor©¡ c©¡za c©¡kirik>>.
+\v 23 Qarda©­lary Yusifin onlary ba©­a du©­duyunu bilmirdil©¡r, cunki onlar t©¡rcum©¡ci vasit©¡sil©¡ dany©­yrdylar.
+\v 24 Yusif onlaryn yanyndan k©¡nara c©¡kilib a©£lady. Sonra qarda©­larynyn yanyna qayydyb onlarla sohb©¡t etdi. Aralaryndan ¨­imeonu goturub qarda©­larynyn gozu qaba©£ynda onun ©¡l-qolunu ba©£lady.
+\v 25 Yusif ©¡mr etdi ki, onlaryn cuvallary taxylla doldurulsun, h©¡r birinin verdiyi pul da oz cuvalyna qoyulsun v©¡ onlara yol ucun azuq©¡ verilsin. Bel©¡ d©¡ edildi.
+\p
+\v 26 Qarda©­lar taxyllaryny e©­©­©¡kl©¡rinin belin©¡ yukl©¡yib, oradan getdil©¡r.
+\v 27 Onlardan biri gec©¡l©¡diyi yerd©¡ e©­©­©¡yin©¡ yem verm©¡k ucun cuvalyny acanda oz pulunu gordu: pul cuvalyn a©£zynda idi.
+\v 28 O, qarda©­laryna dedi: <<Pulum ozum©¡ qaytarylyb, budur, o, cuvalymyn icind©¡dir>>. Qarda©­laryn ur©¡yi h©¡y©¡cana du©­du v©¡ onlar qorxa-qorxa bir-birl©¡rin©¡ dedil©¡r: <<Allah bizim ba©­ymyza n©¡ i©­ g©¡tirdi?>>
+\v 29 Onlar K©¡n'an torpa©£yna, atalary Yaqubun yanyna g©¡ldil©¡r v©¡ ba©­laryna g©¡l©¡n butun hadis©¡l©¡ri ona dany©­yb dedil©¡r:
+\v 30 <<O olk©¡nin ba©­cysy olan adam biziml©¡ s©¡rt dany©­dy, bizi olk©¡y©¡ g©¡l©¡n casuslar hesab etdi.
+\v 31 Ona dedik: <Biz t©¡miz adamlaryq, casus deyilik.
+\v 32 Biz bir atanyn o©£ullary, on iki qarda©­yq. Bir qarda©­ymyz yoxa cyxyb, biri d©¡ indi K©¡n'an torpa©£ynda atamyzyn yanyndadyr>.
+\v 33 O olk©¡nin ba©­cysy olan adam biz©¡ dedi: <Sizin t©¡miz adam oldu©£unuzu bundan bil©¡c©¡y©¡m: qarda©­larynyzdan birini yanymda qoyub, ail©¡l©¡rinizi aclyqdan qurtarmaq ucun taxyl goturub gedin.
+\v 34 Sonra kicik qarda©­ynyzy yanyma g©¡tirin. O zaman sizin casus deyil, t©¡miz adam oldu©£unuzu bil©¡c©¡y©¡m. Onda qarda©­ynyzy siz©¡ t©¡hvil ver©¡c©¡y©¡m v©¡ olk©¡d©¡ alver ed©¡ bil©¡rsiniz> >>.
+\p
+\v 35 Qarda©­lar cuvallaryny bo©­aldark©¡n gordul©¡r ki, h©¡r k©¡sin cuvalynda pul kis©¡si var. Ozl©¡ri v©¡ onlaryn atasy pul kis©¡l©¡rini gor©¡nd©¡ qorxdular.
+\v 36 Atalary Yaqub onlara dedi: <<Siz m©¡ni ovladsyz qoydunuz. Yusif yox, ¨­imeon yox, Binyamini d©¡ aparacaqsynyz. Butun bunlary m©¡nim ba©­yma g©¡tirm©¡k ist©¡yirsiniz>>.
+\v 37 Ruven atasyna bel©¡ dedi: <<¨¡g©¡r onu s©¡nin yanyna g©¡tirm©¡s©¡m, iki o©£lumu oldur©¡rs©¡n. Onu m©¡nim ixtiyaryma ver, m©¡n d©¡ onu qaytaryb yanyna g©¡tir©¡c©¡y©¡m>>.
+\p
+\v 38 Yaqub dedi: <<O©£lum sizinl©¡ getm©¡y©¡c©¡k, cunki onun qarda©­y olub v©¡ t©¡k qalyb. ¨¡g©¡r getdiyiniz yolda onun ba©­yna bir i©­ g©¡ls©¡, m©¡nim a©£ sacly ba©­ymy k©¡d©¡r icind©¡ olul©¡r diyaryna endir©¡c©¡ksiniz>>.
+\c 43
+\s Misir©¡ ikinci s©¡f©¡r
+\p
+\v 1 K©¡n'an torpa©£ynda aclyq gucl©¡nmi©­di.
+\v 2 Qarda©­laryn Misird©¡n g©¡tirdiyi bu©£da yeyilib tuk©¡n©¡nd©¡ atalary onlara dedi: <<Yen©¡ gedib, biz©¡ bir az ©¡rzaq alyn>>.
+\p
+\v 3 Y©¡huda ona bel©¡ soyl©¡di: <<O adam biz©¡ ciddi x©¡b©¡rdarlyq edib dedi ki, ©¡g©¡r qarda©­ynyz sizinl©¡ g©¡lm©¡s©¡, gozum©¡ gorunm©¡yin.
+\v 4 ¨¡g©¡r s©¡n qarda©­ymyzy biziml©¡ gond©¡rs©¡n, gedib ©¡rzaq alaryq.
+\v 5 Ancaq onu gond©¡rm©¡s©¡n, getm©¡y©¡c©¡yik, cunki o adam biz©¡ dedi ki, qarda©­ynyz sizinl©¡ g©¡lm©¡s©¡, gozum©¡ gorunm©¡yin>>.
+\v 6 Ysrail dedi: <<Niy©¡ o adama daha bir qarda©­ynyz oldu©£unu bildirib m©¡n©¡ pislik etdiniz?>>
+\v 7 Onlar dedil©¡r: <<O adam ozumuz v©¡ ail©¡miz bar©¡d©¡ d©¡f©¡l©¡rl©¡ biz©¡ bel©¡ suallar verdi: <Yndi atanyz sa©£dyrmy? Ba©­qa qarda©­larynyz varmy?> Biz d©¡ onun bu suallaryna cavab verdik. A©£lymyza g©¡l©¡rdi ki, o biz©¡ <qarda©­ynyzy g©¡tirin> dey©¡c©¡k?>>
+\v 8 Sonra Y©¡huda atasy Ysrail©¡ dedi: <<U©­a©£y m©¡niml©¡ gond©¡r ki, qalxyb ged©¡k. S©¡n d©¡, biz d©¡, u©­aqlarymyz da olm©¡yib sa©£ qalaryq.
+\v 9 M©¡n ona zamin dururam, onu m©¡nd©¡n t©¡l©¡b ed©¡rs©¡n. ¨¡g©¡r onu s©¡nin yanyna g©¡tirib qar©­ynda dayandyrmasam, omrum boyu onund©¡ t©¡qsirkar olaca©£am.
+\v 10 Cunki biz gecikm©¡s©¡ydik, indi ikinci d©¡f©¡ gedib-qayydardyq>>.
+\p
+\v 11 Atalary Ysrail onlara dedi: <<¨¡g©¡r bel©¡dirs©¡, bunu edin: torbalarynyzda bu torpa©£yn ©¡n yax©­y m©¡hsullaryndan o adama h©¡diyy©¡ olaraq bir q©¡d©¡r balzam, bal, ©¡dviyyat, ©¡triyyat, pust©¡ v©¡ badam goturun.
+\v 12 Ozunuzl©¡ iki qat artyq pul goturun. Cuvallarynyzyn icind©¡ geri qaytarylmy©­ pulu oz ©¡ll©¡rinizl©¡ aparyb verin, b©¡lk©¡ bir s©¡hv olub.
+\v 13 Qarda©­larynyzy goturub gedin v©¡ o adamyn yanyna qayydyn.
+\v 14 Kulli-Yxtiyar Allah o adamda siz©¡ qar©­y m©¡rh©¡m©¡t oyandyrsyn, o da dig©¡r qarda©­ynyzy v©¡ Binyamini siz©¡ t©¡hvil versin. M©¡n u©­aqlarymdan m©¡hrum olaca©£amsa, qoy olum>>.
+\p
+\v 15 Qarda©­lar ozl©¡ri il©¡ h©¡diyy©¡ v©¡ iki qat artyq pul goturdul©¡r. Binyamini d©¡ goturub qalxdylar v©¡ Misir©¡ g©¡lib, Yusifin onund©¡ durdular.
+\v 16 Yusif Binyamini onlarla b©¡rab©¡r gor©¡nd©¡ oz ev n©¡zar©¡tcisin©¡ dedi: <<Bu adamlary ev©¡ apar v©¡ heyvan k©¡sib hazyrla, cunki onlar m©¡niml©¡ nahar ed©¡c©¡kl©¡r>>.
+\v 17 O adam Yusifin dediyin©¡ ©¡m©¡l etdi: bu adamlary Yusifin evin©¡ apardy.
+\v 18 Bu adamlar Yusifin evin©¡ aparyldyqlary ucun qorxub dedil©¡r: <<Kec©¡n d©¡f©¡ cuvallarymyzda geri qaytarylmy©­ pul ustund©¡ bizi aparyrlar. O ist©¡yir ki, biz©¡ qar©­y b©¡han©¡ tapyb ustumuz©¡ du©­sun, bizi ozun©¡ qul etsin v©¡ e©­©­©¡kl©¡rimizi alsyn>>.
+\v 19 Onlar Yusifin ev n©¡zar©¡tcisin©¡ yaxynla©­dylar v©¡ evin astanasynda ona bel©¡ soyl©¡dil©¡r:
+\v 20 <<Ey a©£amyz, kec©¡n d©¡f©¡ biz ©¡rzaq almaq ucun g©¡lmi©­dik.
+\v 21 Ancaq gec©¡l©¡diyimiz yer©¡ catdy©£ymyz zaman cuvallarymyzy acyb gorduk ki, h©¡r birimizin pulu c©¡kisi ©¡skik olmayaraq cuvalymyzyn icind©¡dir. Yndi onu oz ©¡ll©¡rimizl©¡ geri qaytaryryq.
+\v 22 ¨¡rzaq almaq ucun ozumuzl©¡ ba©­qa pul da g©¡tirmi©­ik. O pulu is©¡ cuvallarymyza kimin qoydu©£unu bilmirik>>.
+\v 23 Ev n©¡zar©¡tcisi dedi: <<Narahat olmayyn, qorxmayyn. Ozunuzun v©¡ atanyzyn Allahy siz©¡ cuvallarynyzda x©¡zin©¡ verdi. Pulunuz m©¡n©¡ g©¡lib catdy>>. Sonra ¨­imeonu onlaryn yanyna g©¡tirdi.
+\v 24 O adam qarda©­lary Yusifin evin©¡ g©¡tirdi. Ayaqlaryny yumaq ucun onlara su verdi v©¡ e©­©­©¡kl©¡rin©¡ yem verdi.
+\v 25 Qarda©­lar Yusif nahara g©¡l©¡n©¡ q©¡d©¡r h©¡diyy©¡ni hazyrladylar, cunki orada yem©¡k yey©¡c©¡kl©¡rini e©­itdil©¡r.
+\p
+\v 26 Yusif ev©¡ g©¡l©¡nd©¡ onlar h©¡diyy©¡ni ota©£a g©¡tirib t©¡qdim etdil©¡r, onun onund©¡ yer©¡ q©¡d©¡r ©¡yilib s©¡cd©¡ etdil©¡r.
+\v 27 Yusif onlaryn kefini soru©­ub dedi: <<O dediyiniz qoca atanyz salamatdyrmy? H©¡l©¡ d©¡ ya©­ayyrmy?>>
+\v 28 Onlar dedil©¡r: <<S©¡nin qulun atamyz salamatdyr, h©¡l©¡ d©¡ ya©­ayyr>>. Onlar Yusif©¡ ©¡yilib s©¡cd©¡ etdil©¡r.
+\p
+\v 29 Yusif ba©­yny qaldyranda oz anasynyn o©£lu olan qarda©­y Binyamini gorub dedi: <<M©¡n©¡ soyl©¡diyiniz kicik qarda©­ynyz budurmu?>> Sonra Binyamin©¡ dedi: <<Ey o©£lum, Allah s©¡n©¡ lutf etsin>>.
+\v 30 Yusif t©¡l©¡sik oradan cyxdy, cunki qarda©­yny gor©¡nd©¡ ur©¡yi syzyldady, onu a©£lamaq tutdu v©¡ ota©£a girib, orada a©£lady.
+\v 31 Sonra uzunu yuyub cyxdy, ozun©¡ g©¡lib dedi: <<Yem©¡k g©¡tirin>>.
+\v 32 Yem©¡yi ona ayryca, qarda©­laryna ayryca, onunla birg©¡ yey©¡n Misirlil©¡r©¡ is©¡ ayryca qoydular, cunki Misirlil©¡r Ybranil©¡rl©¡ birg©¡ yem©¡k yem©¡zdil©¡r; bu, Misirlil©¡r ucun iyr©¡nc bir ©­ey idi.
+\v 33 Yusifin gost©¡ri©­in©¡ ©¡sas©¡n qarda©­lar boyuk-kicikliyin©¡ gor©¡ onun huzurunda oturdular. Onlar bir-birl©¡rin©¡ baxyb ca©­dylar.
+\v 34 Yusifin onund©¡ki yem©¡kl©¡rd©¡n onlara pay ayryldy. Ancaq Binyaminin payy onlaryn h©¡r birinin payyndan be©­ qat artyq idi. Onlar yeyib-icdil©¡r v©¡ onunla b©¡rab©¡r xo©­ vaxt kecirdil©¡r.
+\c 44
+\s Yusifin itmi©­ kasasy
+\p
+\v 1 Yusif oz ev n©¡zar©¡tcisin©¡ ©¡mr edib dedi: <<Bu adamlaryn cuvallaryny gucl©¡ri catana q©¡d©¡r ©¡rzaqla doldur v©¡ h©¡r k©¡sin pulunu oz cuvalynyn a©£zyna qoy.
+\v 2 Kiciyinin cuvalynyn a©£zyna is©¡ m©¡nim gumu©­ kasamy v©¡ taxyl ©¡v©¡zin©¡ veril©¡n pulu qoy>>. O, Yusifin dediyi soz©¡ ©¡m©¡l etdi.
+\v 3 S©¡h©¡r acylanda bu adamlary e©­©­©¡kl©¡ri il©¡ birg©¡ yola saldylar.
+\v 4 Onlar h©¡l©¡ ©­©¡h©¡rd©¡n uzaqla©­mamy©­dy ki, Yusif oz ev n©¡zar©¡tcisin©¡ dedi: <<Qalx o adamlaryn dalynca get v©¡ onlara catdy©£yn zaman bel©¡ soyl©¡: <N©¡ ucun yax©­yly©£a pislikl©¡ cavab verdiniz?
+\v 5 Bu kasa a©£amyn icdiyi v©¡ onunla baxycylyq etdiyi kasa deyilmi? Siz cox pis i©­ tutdunuz> >>.
+\p
+\v 6 Ev n©¡zar©¡tcisi onlara catdy v©¡ bu sozl©¡ri soyl©¡di.
+\v 7 Qarda©­lar ona dedil©¡r: <<N©¡ ucun a©£am bel©¡ sozl©¡r soyl©¡yir? Bu i©­ qullaryndan uzaq olsun.
+\v 8 Biz cuvalymyzyn icind©¡ tapdy©£ymyz pulu K©¡n'an torpa©£yndan s©¡n©¡ geri qaytardyq. A©£anyn evind©¡n nec©¡ qyzyl yaxud gumu©­ o©£urlaya bil©¡rik?
+\v 9 Qoy bu ©­ey qullaryndan kimd©¡ tapylsa, o adam oldurulsun v©¡ biz d©¡ a©£amyza qul olaq>>.
+\v 10 O dedi: <<Yax©­y, qoy siz dey©¡n kimi olsun: bu kimin yanynda tapylsa, o m©¡n©¡ qul olsun, qalanlarynyz is©¡ t©¡qsirkar olmayacaqsynyz>>.
+\v 11 Onlaryn h©¡r biri t©¡l©¡sik cuvalyny yer©¡ endirdi v©¡ cuvalynyn a©£zyny acdy.
+\v 12 Ev n©¡zar©¡tcisi boyukd©¡n ba©­layyb kiciy©¡ q©¡d©¡r onlary axtardy v©¡ kasa Binyaminin cuvalyndan tapyldy.
+\v 13 Qarda©­lar paltarlaryny cyrdylar v©¡ h©¡r biri e©­©­©¡yini yukl©¡yib ©­©¡h©¡r©¡ qayytdy.
+\p
+\v 14 Y©¡huda qarda©­lary il©¡ birg©¡ Yusifin evin©¡ g©¡ldi. O h©¡l©¡ d©¡ orada idi. Onlar Yusifin onund©¡ yer©¡ qapandylar.
+\v 15 Yusif onlara dedi: <<Bu n©¡ i©­dir, gormusunuz? Guman etm©¡diniz ki, m©¡nim kimi bir adam baxycylyq ed©¡ bil©¡r?>>
+\v 16 Y©¡huda dedi: <<A©£ama n©¡ deyim, n©¡ soyl©¡yim? Ozumuzu nec©¡ t©¡miz©¡ cyxara bil©¡rik? Allah oz qullarynda t©¡qsir gordu. Yndi biz d©¡, yanynda kasa tapylan adam da a©£amyzyn quluyuq>>.
+\v 17 O dedi: <<Yox, m©¡n bel©¡ etm©¡y©¡c©¡y©¡m. Yalnyz yanynda kasa tapylan adam m©¡n©¡ qul olacaq, siz is©¡ sa©£-salamat atanyzyn yanyna gedin>>.
+\p
+\v 18 Y©¡huda ona yaxynla©­yb dedi: <<Ey a©£am, xahi©­ edir©¡m ki, qulunun dediyi sozl©¡r©¡ qulaq as v©¡ quluna qar©­y q©¡z©¡bin alovlanmasyn, cunki s©¡n fir'on kimi bir adamsan.
+\v 19 O zaman a©£am qullaryndan <Sizin atanyz yaxud qarda©­ynyz varmy?> dey©¡ soru©­anda
+\v 20 biz a©£amyza soyl©¡mi©­dik: <Bizim bir qoca atamyz v©¡ onun da ixtiyar ca©£ynda do©£ulan bir kicik u©­a©£y var. Onun bir qarda©­y oldu, anasyndan do©£ulan yalnyz o qaldy. Atasy onu cox sevir>.
+\v 21 S©¡n qullaryna demi©­din: <Onu m©¡nim yanyma g©¡tirin ki, oz gozuml©¡ gorum>.
+\v 22 Biz d©¡ a©£amyza demi©­dik: <U©­aq atasyndan ayryla bilm©¡z, cunki atasyndan ayrylsa, atasy ol©¡r>.
+\v 23 Amma s©¡n qullaryna demi©­din: <¨¡g©¡r kicik qarda©­ynyz sizinl©¡ g©¡lm©¡s©¡, bir daha gozum©¡ gorunm©¡yin>.
+\v 24 S©¡nin qulun atamyn yanyna g©¡ldiyimiz zaman a©£amyzyn sozl©¡rini ona catdyrdyq.
+\v 25 Atamyz dedi: <Yen©¡ gedin, biz©¡ bir az ©¡rzaq alyb g©¡tirin>.
+\v 26 Biz dedik: <Ged©¡ bilm©¡rik. Kicik qarda©­ymyz biziml©¡ gets©¡, ged©¡rik, kicik qarda©­ymyz biziml©¡ getm©¡s©¡, o adamyn gozun©¡ gorun©¡ bilm©¡rik>.
+\v 27 S©¡nin qulun atam biz©¡ dedi: <Bilirsiniz ki, arvadym m©¡n©¡ iki o©£ul do©£du.
+\v 28 Bir o©£lum yanymdan getdi v©¡ dedim ki, onu y©¡qin v©¡h©­i bir heyvan parcalayyb; indiy©¡ q©¡d©¡r o o©£lumu gorm©¡mi©­©¡m.
+\v 29 Bu o©£lumu da yanymdan aparsanyz v©¡ onun ba©­yna bir i©­ g©¡ls©¡, a©£ sacly ba©­ymy k©¡d©¡r icind©¡ olul©¡r diyaryna endir©¡c©¡ksiniz>.
+\v 30 Yndi s©¡nin qulun atamyn yanyna qayytdy©£ym zaman u©­aq biziml©¡ olmasa v©¡ ur©¡yi butun sevgisi il©¡ u©­a©£a ba©£lanan atamyz 
+\v 31 onu gorm©¡s©¡, ol©¡r. Onda biz qullaryn, qulun atamyzyn a©£ sacly ba©­yny k©¡d©¡r icind©¡ olul©¡r diyaryna endir©¡rik.
+\v 32 M©¡n qulun, atama u©­aq ucun zamin durub dedim: <¨¡g©¡r onu s©¡nin yanyna g©¡tirm©¡s©¡m, atamyn onund©¡ omrum boyu t©¡qsirkar olaca©£am>.
+\v 33 Yndi xahi©­ edir©¡m, qoy u©­a©£yn ©¡v©¡zin©¡ m©¡n a©£ama qul olmaq ucun qalym, u©­aq is©¡ qarda©­larymla birg©¡ getsin.
+\v 34 Cunki o m©¡niml©¡ olmasa, nec©¡ atamyn yanyna ged©¡ bil©¡r©¡m? Onda m©¡n atamyn ba©­yna f©¡lak©¡t g©¡ldiyini gor©¡r©¡m>>.
+\c 45
+\s Yusifin ozunu tanytmasy
+\p
+\v 1 Yusif yanynda duranlaryn hamysynyn onund©¡ ozunu saxlaya bilm©¡yib qy©­qyrdy: <<Hamyny yanymdan cyxaryn>>. Yusif ozunu qarda©­laryna tanytdy©£y zaman yanynda hec k©¡s yox idi.
+\v 2 O honkurub a©£lady. Misirlil©¡r v©¡ fir'onun saray adamlary e©­itdil©¡r.
+\p
+\v 3 Yusif qarda©­laryna dedi: <<M©¡n Yusif©¡m. Atam h©¡l©¡ sa©£dyrmy?>> Qarda©­lary ona cavab verm©¡dil©¡r, cunki ca©­yb qalmy©­dylar.
+\v 4 Yusif qarda©­laryna dedi: <<M©¡n©¡ yaxyn g©¡lin>>. Onlar yaxyn g©¡ldil©¡r. Yusif dedi: <<Misir©¡ satdy©£ynyz qarda©­ynyz Yusif m©¡n©¡m.
+\v 5 Yndi m©¡ni buraya satdy©£ynyz ucun k©¡d©¡rl©¡nm©¡yin v©¡ t©¡©¡ssufl©¡nm©¡yin, cunki Allah h©¡yatynyzy qorumaq ucun m©¡ni sizd©¡n qabaq buraya gond©¡rdi.
+\v 6 Artyq iki ildir ki, olk©¡d©¡ aclyqdyr, h©¡l©¡ be©­ il d©¡ ©¡kin-bicin olmayacaq.
+\v 7 Allah m©¡ni sizd©¡n qabaq buraya gond©¡rdi ki, sizi yer uzund©¡ saxlasyn v©¡ boyuk bir qurtulu©­la h©¡yatynyzy qorusun.
+\v 8 Ona gor©¡ d©¡ m©¡ni buraya gond©¡r©¡n siz deyilsiniz, Allahdyr. O m©¡ni fir'ona ata, onun butun saray adamlaryna a©£a, butun Misir olk©¡sin©¡ is©¡ ba©­cy etdi.
+\v 9 Tez atamyn yanyna gedib ona soyl©¡yin ki, o©£lun Yusif bel©¡ deyir: <Allah m©¡ni butun Misir olk©¡sin©¡ a©£a etdi. Daha durma, yanyma g©¡l.
+\v 10 Qo©­en vilay©¡tind©¡ ya©­ayarsan. Ozun, o©£ullaryn, n©¡v©¡l©¡rin, qoyun-kecin, mal-qaran -- s©¡nin h©¡r ©­eyin m©¡n©¡ yaxyn olar.
+\v 11 Orada s©¡nin qay©£yna qalaram, cunki daha be©­ il aclyq olacaq. Yoxsa ozun, ail©¡n v©¡ butun yaxyn adamlaryn yoxsulluq c©¡k©¡c©¡k>.
+\v 12 Yndi sizin v©¡ qarda©­ym Binyaminin gozl©¡ri gorur ki, bu sozl©¡ri diliml©¡ siz©¡ deyir©¡m.
+\v 13 Misird©¡ sahib oldu©£um boyuk izz©¡ti v©¡ butun gordukl©¡rinizi atama bildirin v©¡ tezlikl©¡ atamy buraya g©¡tirin>>.
+\v 14 Yusif qarda©­y Binyaminin boynuna sarylyb a©£lady, Binyamin d©¡ onun boynuna sarylyb a©£lady.
+\v 15 Yusif butun qarda©­laryny opdu v©¡ onlaryn boynuna sarylyb a©£lady. Bundan sonra qarda©­lary onunla sohb©¡t etdil©¡r.
+\p
+\v 16 Yusifin qarda©­larynyn g©¡lm©¡si bar©¡d©¡ fir'onun sarayyna x©¡b©¡r catdy. Bu x©¡b©¡r fir'onun v©¡ onun ©¡'yanlarynyn xo©­una g©¡ldi.
+\v 17 Fir'on Yusif©¡ dedi: <<Qarda©­laryna soyl©¡ ki, bel©¡ etsinl©¡r: heyvanlarynyzy yukl©¡yin v©¡ yola du©­ub K©¡n'an torpa©£yna gedin.
+\v 18 Atanyzy v©¡ ev adamlarynyzy goturub yanyma g©¡lin. Siz©¡ Misir olk©¡sind©¡ ©¡n yax©­y torpa©£y ver©¡c©¡y©¡m, torpa©£yn ©­ir©¡sini yey©¡c©¡ksiniz.
+\v 19 S©¡n©¡ is©¡ ©¡mr olunur ki, onlara soyl©¡y©¡s©¡n: <Bel©¡ edin: arvad-u©­a©£ynyz ucun Misir olk©¡sind©¡ ozunuz©¡ arabalar alyn v©¡ atanyzy g©¡tirib g©¡lin>.
+\v 20 Orada qalan ©­eyl©¡rinizd©¡ gozunuz qalmasyn, cunki butun Misir torpa©£ynyn ©¡n yax©­y ©­eyl©¡ri sizindir>>.
+\p
+\v 21 Ysrailin o©£ullary bel©¡ d©¡ etdil©¡r. Yusif fir'onun ©¡mri il©¡ onlara arabalar v©¡ yol ucun azuq©¡ verdi.
+\v 22 Onlaryn h©¡r birin©¡ bir d©¡st d©¡yi©­ik paltar verdi, Binyamin©¡ is©¡ uc yuz parca gumu©­ v©¡ be©­ d©¡st d©¡yi©­ik paltar verdi.
+\v 23 Yusif atasy ucun Misirin ©¡n yax©­y ©­eyl©¡ri il©¡ yukl©¡nmi©­ on e©­©­©¡k, yol ucun taxyl, cor©¡k v©¡ azuq©¡ yukl©¡nmi©­ on di©­i e©­©­©¡k gond©¡rdi.
+\v 24 O, qarda©­laryny yola saldy v©¡ onlar getdil©¡r. Yusif onlara dedi: <<Yolda dava etm©¡yin>>.
+\v 25 Onlar Misird©¡n cyxyb, K©¡n'an torpa©£yna, atalary Yaqubun yanyna g©¡ldil©¡r.
+\v 26 Ona h©¡r ©­eyi dany©­yb dedil©¡r: <<Yusif sa©£-salamatdyr, ozu d©¡ butun Misir olk©¡sin©¡ ba©­cylyq edir>>. Yaqub heyr©¡tl©¡nib qaldy v©¡ onlara inanmady.
+\v 27 Qarda©­lar Yusifin onlara dediyi butun sozl©¡ri ona soyl©¡dil©¡r. Onu aparmaq ucun Yusifin gond©¡rdiyi arabalary gor©¡nd©¡ atalary Yaqubun ur©¡yi ruhlandy.
+\v 28 Ysrail dedi: <<Yndi inandym ki, o©£lum Yusif sa©£-salamatdyr. Qoy olm©¡mi©­d©¡n qabaq gedib onu gorum>>.
+\c 46
+\s Yaqubun Misir©¡ getm©¡si
+\p
+\v 1 Ysrail ozun©¡ m©¡xsus h©¡r ©­eyi il©¡ birg©¡ yola cyxdy. Beer-¨­evaya g©¡lib, atasy Yshaqyn Allahyna qurbanlar k©¡sdi.
+\v 2 Gec©¡ goruntul©¡rind©¡ Allah Ysraili ca©£yrdy: <<Yaqub! Yaqub!>> Yaqub cavab verdi: <<M©¡n buradayam>>.
+\v 3 Allah dedi: <<M©¡n Allaham, atanyn Allahyyam. Misir©¡ getm©¡kd©¡n qorxma, cunki orada s©¡nd©¡n boyuk bir mill©¡t tor©¡d©¡c©¡y©¡m>>.
+\v 4 M©¡n d©¡ s©¡ninl©¡ birg©¡ Misir©¡ ged©¡c©¡y©¡m. S©¡ni yen©¡ oradan cyxaraca©£am. Yusif oz ©¡li il©¡ s©¡nin gozl©¡rini ba©£layacaq>>.
+\p
+\v 5 Yaqub Beer-¨­evadan cyxdy. Ysrailin o©£ullary atalary Yaqubu v©¡ arvad-u©­aqlaryny fir'onun Yaqubu aparmaq ucun gond©¡rdiyi arabalara mindirdil©¡r.
+\v 6 Yaqub v©¡ onun butun ovladlary heyvanlaryny v©¡ K©¡n'an torpa©£ynda ©¡ld©¡ etdikl©¡ri h©¡r ©­eyi goturub Misir©¡ g©¡ldil©¡r.
+\v 7 O ozu il©¡ birg©¡ o©£ullaryny v©¡ qyzlaryny, o©£ul n©¡v©¡l©¡rini v©¡ qyz n©¡v©¡l©¡rini -- butun ovladlaryny Misir©¡ g©¡tirdi.
+\p
+\v 8 Ysrailin Misir©¡ g©¡l©¡n o©£ullarynyn -- Yaqubla o©£ullarynyn adlary bel©¡dir:
+\p Yaqubun ilk o©£lu Ruven.
+\v 9 Ruvenin o©£ullary: Xanok, Pallu, Xesron v©¡ Karmi.
+\v 10 ¨­imeonun o©£ullary: Yemuel, Yamin, Oxad, Yakin, Sohar v©¡ bir K©¡n'anly qadyndan do©£ulan ¨­aul.
+\v 11 Levinin o©£ullary: Ger©­on, Qohat v©¡ Merari.
+\v 12 Y©¡hudanyn o©£ullary: Er, Onan, ¨­ela, Peres v©¡ Zerah. Ancaq Er v©¡ Onan K©¡n'an olk©¡sind©¡ oldul©¡r. Peresin o©£ullary: Xesron v©¡ Xamul.
+\v 13 Yssakaryn o©£ullary: Tola, Puvva, Yov v©¡ ¨­imron.
+\v 14 Zevulunun o©£ullary: Sered, Elon v©¡ Yaxleel.
+\v 15 Bunlar Yaqubun Leadan do©£ulan ovladlarydyr. Lea onlary v©¡ qyzy Dinany Paddan-Aramda do©£du. Yaqubun o©£ul v©¡ qyz ovladlary c©¡mi otuz uc n©¡f©¡r idi.
+\p
+\v 16 Qadyn o©£ullary: Sifyon, Haqqi, ¨­uni, Esbon, Eri, Arodi v©¡ Areli.
+\v 17 A©­erin o©£ullary: Ymna, Y©­va, Y©­vi, Beria v©¡ onlaryn bacysy Serah. Berianyn o©£ullary: Xever v©¡ Malkiel.
+\v 18 Bunlar Lavanyn qyzy Leaya verdiyi Zilpadan do©£ulan Yaqub ovladlarydyr. Onlar on alty n©¡f©¡r idi.
+\p
+\v 19 Yaqubun arvady R©¡hil©¡nin o©£ullary: Yusif v©¡ Binyamin.
+\v 20 Yusifin Misird©¡ On ©­©¡h©¡rinin kahini Poti-Feranyn qyzy Asnatdan Mena©­©­e v©¡ Efrayim adly iki o©£lu oldu.
+\v 21 Binyaminin o©£ullary: Bela, Beker, A©­bel, Gera, Naaman, Exi, Ro©­, Muppim, Xuppim v©¡ Ard.
+\v 22 Bunlar Yaqubun R©¡hil©¡d©¡n do©£ulan ovladlarydyr. Onlar on dord n©¡f©¡r idi.
+\p
+\v 23 Danyn o©£lu Xu©­im.
+\v 24 Naftalinin o©£ullary: Yaxseel, Quni, Yeser, ¨­illem.
+\v 25 Bunlar Lavanyn qyzy R©¡hil©¡y©¡ verdiyi Bilhadan do©£ulan Yaqub ovladlarydyr. Onlar c©¡mi yeddi n©¡f©¡r idi.
+\s Yaqub o©£ullarynyn Qo©­end©¡ sakin olmasy
+\p
+\v 26 Yaqubun o©£ullarynyn arvadlaryndan ba©­qa, Yaqubun n©¡slind©¡n olan v©¡ onunla Misir©¡ g©¡l©¡n ovladlary altmy©­ alty n©¡f©¡r idi.
+\v 27 Yusifin Misird©¡ do©£ulan iki o©£lu il©¡ birlikd©¡ Misir©¡ koc©¡n Yaqubun ail©¡sind©¡ yetmi©­ n©¡f©¡r var idi.
+\p
+\v 28 Yaqub Qo©­en yoluna b©¡l©¡dcilik etm©¡k ucun ozund©¡n ©¡vv©¡l Y©¡hudany Yusifin yanyna gond©¡rdi. Onlar Qo©­en torpa©£yna gir©¡nd©¡
+\v 29 Yusif arabasyny hazyrlayyb Qo©­en©¡ atasy Ysraili qar©­ylama©£a getdi. Ozunu atasyna tanytdyryb onun boynuna saryldy v©¡ uzun mudd©¡t onu qucaqlayyb a©£lady.
+\v 30 Ysrail Yusif©¡ dedi: <<Yndi ol©¡ bil©¡r©¡m, cunki uzunu gordum. S©¡n sa©£-salamatsanmy©­>>.
+\v 31 Yusif qarda©­laryna v©¡ atasynyn ail©¡sin©¡ dedi: <<Qoy gedim fir'ona x©¡b©¡r verim ki, K©¡n'an torpa©£ynda ya©­ayan qarda©­larymla atamyn ail©¡si yanyma g©¡libl©¡r.
+\v 32 Onlar suru sahibi olan cobanlardyr. Ona gor©¡ d©¡ qoyun-kecil©¡ri, mal-qaralary v©¡ butun ©­eyl©¡ri il©¡ birlikd©¡ g©¡libl©¡r.
+\v 33 Fir'on sizi ca©£yryb <N©¡ i©­in sahibisiniz?> dey©¡ soru©­sa,
+\v 34 deyin: <Atalarymyz kimi biz d©¡ u©­aqlyqdan b©¡ri heyvandarlyqla m©¡©­©£uluq>. Bel©¡ deyin ki, qoy sizi Qo©­en vilay©¡tind©¡ yerl©¡©­dirsin, cunki Misirlil©¡r cobanlardan iyr©¡nirl©¡r>>.
+\c 47
+\p
+\v 1 Yusif fir'onun yanyna daxil olub dedi: <<K©¡n'an torpa©£yndan atam v©¡ qarda©­larym qoyun-kecil©¡ri, mal-qaralary v©¡ ozl©¡rin©¡ m©¡xsus h©¡r ©­eyl©¡ri il©¡ birg©¡ buraya g©¡libl©¡r v©¡ indi Qo©­en vilay©¡tind©¡dirl©¡r>>.
+\v 2 Sonra qarda©­lary arasyndan be©­ini goturub fir'onun huzuruna g©¡tirdi.
+\v 3 Fir'on Yusifin qarda©­laryna dedi: <<N©¡ i©­in sahibisiniz?>> Onlar fir'ona dedil©¡r: <<Biz qullaryn, atalarymyz kimi cobanyq.
+\v 4 Bu olk©¡y©¡ muv©¡qq©¡ti ya©­amaq ucun g©¡lmi©­ik, cunki K©¡n'an torpa©£ynda d©¡h©­©¡tli aclyq hokm surur. Surul©¡rimiz ucun otlaq yox idi. Yndi xahi©­ edirik ki, Qo©­en vilay©¡tind©¡ ya©­ama©£a izin ver©¡siniz>>.
+\v 5 Fir'on Yusif©¡ dedi: <<Atanla qarda©­laryn yanyna g©¡libl©¡r.
+\v 6 Misir torpa©£y s©¡nin onund©¡dir: atanla qarda©­laryny bu torpa©£yn ©¡n yax©­y yerl©¡rind©¡ yerl©¡©­dir. Qoy Qo©­en vilay©¡tind©¡ ya©­asynlar. Aralarynda hansy bacaryqlydyrsa, onu m©¡nim surul©¡rim©¡ coban qoy>>.
+\p
+\v 7 Yusif atasy Yaqubu goturub fir'onun huzuruna g©¡tirdi. Yaqub fir'ona xeyir-dua verdi.
+\v 8 Fir'on Yaqubdan soru©­du: <<Nec©¡ ya©­yn var?>>
+\v 9 Yaqub fir'ona cavab verdi: <<Omrumun yuz otuz ilini qurb©¡td©¡ kecirdim, amma omrum az v©¡ a©£yr oldu, atalarymyn qurb©¡td©¡ki omru q©¡d©¡r uzun olmady>>.
+\v 10 Sonra fir'ona xeyir-dua verib, onun huzurundan cyxdy.
+\p
+\v 11 Yusif atasy il©¡ qarda©­laryny Misird©¡ yerl©¡©­dirdi v©¡ fir'onun ©¡mrin©¡ ©¡sas©¡n onlara olk©¡nin ©¡n yax©­y yerind©¡ -- Ramses bolg©¡sind©¡ mulk verdi.
+\v 12 Bundan ©¡lav©¡, Yusif atasyna, qarda©­laryna v©¡ atasynyn ail©¡sin©¡ malik olduqlary u©­aqlaryn sayyna gor©¡ cor©¡k saxlady.
+\s Aclyq
+\p
+\v 13 Aclyq getdikc©¡ o q©¡d©¡r gucl©¡ndi ki, hec bir olk©¡d©¡ cor©¡k tapylmady. Misir v©¡ K©¡n'an olk©¡l©¡rinin ©¡halisini aclyq taq©¡td©¡n salmy©­dy.
+\v 14 Yusif satdy©£y taxylyn ©¡v©¡zind©¡ Misir v©¡ K©¡n'an olk©¡l©¡rind©¡ yy©£ylan butun pullary toplayyb, fir'onun sarayyna apardy.
+\v 15 Misir v©¡ K©¡n'an olk©¡l©¡rind©¡ pul qurtaranda butun Misirlil©¡r Yusifin yanyna g©¡lib dedil©¡r: <<Biz©¡ cor©¡k ver. G©¡r©¡k qar©­ynda ol©¡k? Axy pulumuz qurtaryb>>.
+\v 16 Yusif dedi: <<Onda heyvanlarynyzy verin. ¨¡g©¡r pulunuz qurtarybsa, heyvanlarynyzy verin, onlaryn ©¡v©¡zin©¡ siz©¡ cor©¡k ver©¡r©¡m>>.
+\v 17 Onlar heyvanlaryny Yusif ucun g©¡tirdil©¡r. Yusif d©¡ atlaryn, qoyun-keci v©¡ mal-qara surul©¡rinin, e©­©­©¡kl©¡rin ©¡v©¡zin©¡ onlara cor©¡k verdi. H©¡min il onlary heyvanlary ©¡v©¡zin©¡ verdiyi cor©¡kl©¡ saxlady.
+\p
+\v 18 Yl ba©­a catanda ikinci il yen©¡ onun yanyna g©¡lib dedil©¡r: <<A©£amyzdan gizli deyil ki, pulumuz qurtaryb, heyvan surul©¡rimiz d©¡ a©£amyzyndyr. A©£amyzyn huzurunda canymyz v©¡ torpaqlarymyzdan ba©­qa bir ©­eyimiz qalmady.
+\v 19 N©¡ ucun gozunun onund©¡ torpa©£ymyzla b©¡rab©¡r m©¡hv olaq? Bizi v©¡ torpaqlarymyzy cor©¡k ©¡v©¡zin©¡ satyn al. Qoy fir'on bizim d©¡, torpaqlarymyzyn da sahibi olsun. Toxum ver ki, olm©¡yib ya©­aya bil©¡k, h©¡m d©¡ torpa©£ymyz s©¡hraya cevrilm©¡sin>>.
+\p
+\v 20 Bel©¡likl©¡, Yusif Misirin butun torpaqlaryny fir'on ucun satyn aldy. Butun Misirlil©¡r oz z©¡mil©¡rini satdylar, cunki aclyqdan ©¡zab c©¡kirdil©¡r. Butun torpaqlar fir'onun oldu.
+\v 21 Yusif Misir ©¡razisinin bir ucundan o biri ucuna q©¡d©¡r butun ©¡halisini ©­©¡h©¡rl©¡r©¡ kocurdu.
+\v 22 Yalnyz kahinl©¡rin torpa©£yny satyn almady, cunki onlar fir'ondan m©¡vacib alyr v©¡ fir'onun verdiyi m©¡vacibl©¡ dolanyrdylar. Buna gor©¡ d©¡ torpaqlaryny satmadylar.
+\p
+\v 23 Yusif xalqa dedi: <<Sizi d©¡, torpaqlarynyzy da fir'on ucun satyn almy©­am. Alyn, bu sizin toxumunuz, torpa©£y ©¡kin.
+\v 24 M©¡hsul yy©£ylanda onun be©­d©¡ birini fir'ona verin. Be©­d©¡ dordunu is©¡ toxumluq olaraq istifad©¡ edin. H©¡m ozunuz, h©¡m kulf©¡tiniz, h©¡m d©¡ ovladlarynyz yesin>>.
+\p
+\v 25 Xalq is©¡ dedi: <<S©¡n bizim canymyzy qurtardyn. Qoy a©£amyzyn gozund©¡ lutf tapaq, biz fir'onun kol©¡si oluruq>>.
+\v 26 Yusif m©¡hsulun be©­d©¡ birinin fir'ona verilm©¡si bar©¡d©¡ Misird©¡ bir torpaq qanunu qoydu. Bu qanun bu gun©¡ q©¡d©¡r quvv©¡d©¡dir. Yalnyz kahinl©¡rin torpaqlary fir'ona verilm©¡di.
+\s Ysrailin son sozu
+\p
+\v 27 Ysrailin n©¡sli Misird©¡ki Qo©­en vilay©¡tind©¡ ya©­ayaraq orada mulk sahibi oldu. Onlar artaraq coxaldylar.
+\v 28 Yaqub Misir torpa©£ynda on yeddi il ya©­ady. O, yuz qyrx yeddi il omur surdu.
+\v 29 Ysrailin ol©¡c©¡yi gun yaxynla©­anda o©£lu Yusifi ca©£yryb dedi: <<¨¡g©¡r gozund©¡ lutf tapmy©­amsa, ©¡lini budumun altyna qoy v©¡ and ic ki, xeyirxahlyq v©¡ s©¡daq©¡t gost©¡rib, m©¡ni Misird©¡ basdyrmayacaqsan,
+\v 30 ancaq atalarymla birg©¡ uyumaq ucun ol©¡nd©¡ m©¡ni Misird©¡n aparyb, onlaryn m©¡qb©¡r©¡sind©¡ basdyracaqsan>>. Yusif dedi: <<Dediyin kimi ed©¡r©¡m>>.
+\v 31 Atasy dedi: <<M©¡n©¡ and ic>>. O da and icdi. Ysrail yata©£ynyn ba©­yna soyk©¡nib Allaha s©¡cd©¡ etdi.
+\c 48
+\s Yaqubun Efrayim©¡ v©¡ Mena©­©­ey©¡ xeyir-dua verm©¡si
+\p
+\v 1 Bir mudd©¡t sonra Yusif©¡ dedil©¡r: <<Atan x©¡st©¡dir>>. O, iki o©£lunu -- Mena©­©­e v©¡ Efrayimi ozu il©¡ goturdu.
+\v 2 Yaquba x©¡b©¡r verib dedil©¡r: <<Budur, o©£lun Yusif yanyna g©¡lir>>. Ysrail gucunu toplayyb yata©£y ustund©¡ oturdu.
+\v 3 Yaqub Yusif©¡ dedi: <<Kulli-Yxtiyar Allah K©¡n'an torpa©£ynda olan Luzda m©¡n©¡ gorundu v©¡ xeyir-dua verdi.
+\v 4 O m©¡n©¡ bel©¡ dedi: <Bax M©¡n s©¡ni b©¡h©¡rli edib n©¡slini coxaldaca©£am, s©¡nd©¡n coxlu xalqlar tor©¡d©¡c©¡y©¡m. S©¡nd©¡n sonra bu torpa©£y ovladlaryna ©¡b©¡di olaraq mulk ver©¡c©¡y©¡m>.
+\v 5 Yndi s©¡nin yanyna, Misir©¡ g©¡lm©¡zd©¡n ©¡vv©¡l Misir torpa©£ynda do©£ulan iki o©£lun da m©¡nimdir: Efrayim v©¡ Mena©­©­e Ruvenl©¡ ¨­imeon kimi m©¡nimki olacaq.
+\v 6 Onlardan sonra s©¡nin ucun do©£ulan u©­aqlar is©¡ s©¡ninki olacaq, oz miras torpaqlarynda qarda©­larynyn adlary il©¡ qeyd olunacaq.
+\v 7 M©¡n Paddandan g©¡l©¡nd©¡ K©¡n'an torpa©£ynda Efrata yaxyn yerd©¡ R©¡hil©¡ yanymdaca oldu. Onu el©¡ orada -- Efrat yolunda, y©¡'ni Bet-Lexemd©¡ basdyrdym>>.
+\p
+\v 8 Ysrail Yusifin o©£ullaryny gorub dedi: <<Bunlar kimdir?>>
+\v 9 Yusif atasyna dedi: <<Allahyn burada m©¡n©¡ verdiyi o©£ullarymdyr>>. Ysrail dedi: <<Onlary yanyma g©¡tir, xeyir-dua verim>>.
+\v 10 Ysrail artyq qocalmy©­, gozl©¡ri z©¡ifl©¡mi©­di v©¡ gor©¡ bilmirdi. O, n©¡v©¡l©¡rini ozun©¡ yaxynla©­dyrdy v©¡ opub qucaqlady.
+\v 11 Sonra Ysrail Yusif©¡ dedi: <<Du©­unmurdum ki, uzunu bir d©¡ gor©¡r©¡m, amma Allah m©¡n©¡ s©¡nin ovladlaryny da gost©¡rdi>>.
+\v 12 Yusif ovladlaryny atasynyn dizl©¡ri yanyndan k©¡nara c©¡kib, onun qar©­ysynda uzunu yer©¡ qoyaraq s©¡cd©¡ etdi.
+\v 13 Sonra o©£ullaryny goturub Efrayimi sa©£ ©¡li il©¡ Ysrailin sol t©¡r©¡fin©¡, Mena©­©­eni is©¡ sol ©¡li il©¡ Ysrailin sa©£ t©¡r©¡fin©¡ c©¡k©¡r©¡k ona yaxynla©­dyrdy.
+\v 14 Ysrail ©¡ll©¡rini carpaz uzatdy: sa©£ ©¡lini kicik olan Efrayimin, sol ©¡lini is©¡ Mena©­©­enin ba©­yna qoydu. Mena©­©­e ilk o©£ul oldu©£una baxmayaraq, Ysrail ©¡ll©¡rini q©¡sd©¡n d©¡yi©­di.
+\v 15 Ysrail Yusif©¡ xeyir-dua ver©¡r©¡k bel©¡ dedi:
+\q <<Atalarym Ybrahimin, Yshaqyn xidm©¡t etdiyi Allah,
+\q Bu gun©¡ q©¡d©¡r m©¡nim qay©£yma qalan Allah,
+\q
+\v 16 M©¡ni butun pislikl©¡rd©¡n xilas ed©¡n m©¡l©¡k
+\q Qoy bu u©­aqlara da xeyir-dua versin!
+\q Onlar M©¡nim adymla,
+\q Atalarym Ybrahim v©¡ Yshaqyn
+\q Ady il©¡ ca©£yrylsyn,
+\q Yer uzund©¡ coxaldyqca coxalsyn!>>
+\p
+\v 17 Yusif atasynyn sa©£ ©¡lini Efrayimin ba©­yna qoydu©£unu gordu v©¡ bu onun xo©­una g©¡lm©¡di. O, atasynyn ©¡lini Efrayimin ba©­yndan goturub, Mena©­©­enin ba©­yna qoymaq ist©¡di.
+\v 18 Buna gor©¡ d©¡ atasyna dedi: <<Ata, ilk o©£ul Mena©­©­edir, sa©£ ©¡lini onun ba©­yna qoy. Bel©¡ duz deyil>>.
+\v 19 Lakin atasy ist©¡m©¡yib dedi: <<Bilir©¡m, o©£lum, bilir©¡m. Mena©­©­enin n©¡slind©¡n d©¡ boyuk bir xalq olacaq. Amma kicik qarda©­yndan daha boyuk bir xalq tor©¡y©¡c©¡k, onun n©¡slind©¡n coxlu mill©¡tl©¡r yaranacaq>>.
+\v 20 O gun Ysrail n©¡v©¡l©¡rin©¡ xeyir-dua ver©¡r©¡k dedi:
+\q <<Ysrail n©¡sli
+\q <Qoy Allah s©¡ni
+\q Efrayim v©¡ Mena©­©­e kimi etsin>
+\q Dey©¡r©¡k sizin adynyzla
+\q Xeyir-dua ver©¡c©¡k>>.
+\p Yaqub bel©¡c©¡ Efrayimi Mena©­©­ed©¡n ustun tutdu.
+\v 21 Ysrail Yusif©¡ dedi: <<Artyq m©¡n olur©¡m, amma Allah sizinl©¡ olacaq, sizi atalarynyzyn torpa©£yna qaytaracaq.
+\v 22 S©¡n©¡ qarda©­laryndan bir pay da artyq olaraq ¨­ekemi verir©¡m. Onu m©¡n Emorlularyn ©¡lind©¡n qylyncym v©¡ kamanymla almy©­am>>.
+\c 49
+\s Yaqubun o©£ullaryna xeyir-duasy
+\p
+\v 1 Yaqub o©£ullaryny ca©£yryb dedi: <<Yanyma topla©­yn, g©¡l©¡c©¡kd©¡ ba©­ynyza g©¡l©¡nl©¡ri siz©¡ soyl©¡yim:
+\q
+\v 2 Ey Yaqub o©£ullary, yy©£ylyb e©­idin,
+\q Atanyz Ysrail©¡ qulaq asyn:
+\q
+\v 3 Ey Ruven, ilk o©£lum,
+\q Gucumun v©¡ qudr©¡timin m©¡nb©¡yi s©¡ns©¡n.
+\q L©¡yaq©¡tin hamydan ustundur,
+\q Quvv©¡tin hamydan coxdur.
+\q
+\v 4 Amma s©¡n su kimi oynaqsan,
+\q Artyq ustun olmayacaqsan.
+\q Cunki ata yata©£yna girdin,
+\q Do©­©¡yimi murdar edib,
+\q Oraya cyxdyn.
+\b
+\q
+\v 5 ¨­imeonla Levi qarda©­dyr,
+\q Q©¡ddarlyq qylynclary il©¡ silahlanyblar.
+\q
+\v 6 Ey q©¡lbim, onlaryn m©¡clisin©¡ getm©¡,
+\q Ey ©­©¡r©¡fim, onlaryn toplantysynda olma.
+\q Cunki onlar q©¡z©¡bl©¡n©¡nd©¡ q©¡tl etdil©¡r,
+\q ¨¡yl©¡n©¡nd©¡ okuzl©¡ri ©­ik©¡st etdil©¡r.
+\q
+\v 7 L©¡'n©¡t olsun v©¡h©­i q©¡z©¡bl©¡rin©¡,
+\q L©¡'n©¡t olsun q©¡ddar hidd©¡tl©¡rin©¡.
+\q Onlary Yaqubda ayyraca©£am,
+\q Ysrail©¡ s©¡p©¡l©¡y©¡c©¡y©¡m.
+\q
+\v 8 Y©¡huda, qarda©­laryn s©¡ni m©¡dh ed©¡c©¡k,
+\q Du©­m©¡nl©¡rin boynu ©¡lind©¡ olacaq,
+\q Atanyn o©£ullary onund©¡ s©¡cd©¡ ed©¡c©¡k.
+\q
+\v 9 Y©¡huda bir aslan balasydyr,
+\q Ey o©£lum, s©¡n ©­ikara cyxanda
+\q Bir ©­ir kimi yer©¡ ©¡yilirs©¡n,
+\q Di©­i aslan kimi torpa©£a yatyrsan.
+\q Kim s©¡ni yerind©¡n qaldyra bil©¡r?
+\q
+\v 10 Pad©­ahlyq ©¡sasy
+\q Y©¡hudanyn ©¡lind©¡n getm©¡y©¡c©¡k,
+\q Hokmdarlyq ©¡sasy onun n©¡slind©¡n itm©¡y©¡c©¡k;
+\q O vaxta q©¡d©¡r ki ©¡sanyn Sahibi|fn g©¡l©¡c©¡k.
+\f 49:10 ¨¡sanyn Sahibi -- ibrani m©¡tnind©¡ <<¨­ilo>> sozu olub, m©¡'nasy tam aydyn deyil.
+\q Onda xalqlar ona ita©¡t ed©¡c©¡k.
+\q
+\v 11 E©­©­©¡yini t©¡n©¡y©¡,
+\q Ula©£yny ©¡n secm©¡ bir t©¡n©¡y©¡ ba©£layacaq.
+\q Paltaryny ©­©¡rabda,
+\q Koyn©¡yini uzumun qyzyl qanynda yuyacaq.
+\q
+\v 12 Gozl©¡ri ©­©¡rabdan da parlaq olacaq,
+\q Di©­l©¡ri sudd©¡n d©¡ a©£ olacaq.
+\b
+\q
+\v 13 Zevulun is©¡ d©¡niz k©¡narynda ya©­ayacaq,
+\q Ora g©¡mil©¡rin limany olacaq,
+\q ¨¡razisi Sidonun yanynad©¡k uzanacaq.
+\b
+\q
+\v 14 Qoyun a©£yllary arasynda yatan Yssakar
+\q Bir quvv©¡tli ula©£a ox©­ar.
+\q
+\v 15 O, yax©­y v©¡ rahat olan yer,
+\q Bir s©¡faly olk©¡ gors©¡,
+\q Ciynini yuk da©­ymaq ucun ©¡y©¡r,
+\q Nok©¡rcilik ed©¡r.
+\b
+\q
+\v 16 Dan Ysrail q©¡bil©¡l©¡rind©¡n biri olub,
+\q Oz xalqyna hokm ed©¡c©¡k.
+\q
+\v 17 Dan yol ustund©¡ bir ilan,
+\q Cy©£yrda bir gurz©¡ olacaq;
+\q El©¡ bir gurz©¡ ki atyn topu©£undan sancyr,
+\q Suvarisi arxasy ust©¡ yyxylyr.
+\q
+\v 18 Ya R©¡bb! M©¡n S©¡nin xilasyny gozl©¡yir©¡m.
+\b
+\q
+\v 19 Qad talancy basqynyna ducar olacaq,
+\q Lakin onlary topu©£undan vuracaq.
+\b
+\q
+\v 20 A©­erd©¡n z©¡ngin ne'm©¡tl©¡r g©¡l©¡c©¡k,
+\q ¨­ahan©¡ l©¡zz©¡tli yem©¡kl©¡r yetir©¡c©¡k.
+\b
+\q
+\v 21 Naftali azad edilmi©­ bir maraldyr,
+\q Ondan goz©¡l balalar do©£ulacaq.
+\b
+\q
+\v 22 Yusif barly bir a©£ac,
+\q Ce©­m©¡ k©¡narynda meyv©¡li bir a©£acdyr,
+\q Budaqlary divaryn ustund©¡n a©­ar.
+\q
+\v 23 Oxcular ona guclu hucum etdil©¡r,
+\q Du©­m©¡ncilik edib ustun©¡ ox ya©£dyrdylar.
+\q
+\v 24 Amma Yaqubun qudr©¡tli Allahy --
+\q Ysrailin Da©­y v©¡ Cobany olan 
+\q Allahyn say©¡sind©¡ 
+\q Onun kamany mohk©¡m,
+\q Qollary quvv©¡tli oldu.
+\q
+\v 25 S©¡n©¡ kom©¡k ed©¡n
+\q Atanyn Allahydyr,
+\q S©¡n©¡ xeyir-dua ver©¡n
+\q Kulli-Yxtiyardyr.
+\q Yuxaryda goyl©¡rin b©¡r©¡k©¡ti il©¡,
+\q D©¡rinlikd©¡ olan
+\q Su m©¡nb©¡l©¡rinin b©¡r©¡k©¡ti il©¡,
+\q Do©­l©¡rin v©¡ b©¡tnl©¡rin b©¡r©¡k©¡ti il©¡
+\q S©¡n©¡ xeyir-dua ver©¡c©¡k.
+\q
+\v 26 Atanyn xeyir-duasy 
+\q Atalarymyn xeyir-duasyndan daha ucadyr;
+\q ¨¡b©¡di qalan t©¡p©¡l©¡rin
+\q Zirv©¡sin©¡ catar.
+\q Qoy xeyir-dualarym
+\q Yusifin -- qarda©­lar arasynda
+\q Ba©­cy olanyn ustund©¡ olsun.
+\b
+\q
+\v 27 Binyamin acgoz bir qurddur,
+\q S©¡h©¡r ovunu yey©¡r,
+\q Ax©­am q©¡nim©¡t paylar>>.
+\p
+\v 28 Bunlaryn hamysy Ysrailin on iki q©¡bil©¡sidir. Atalary onlara xeyir-dua ver©¡rk©¡n bu sozl©¡ri soyl©¡di v©¡ h©¡r birin©¡ xeyir-dua verdi.
+\s Yaqubun olumu
+\p
+\v 29 Sonra Yaqub o©£ullaryna v©¡siyy©¡t edib dedi: <<M©¡n olub ©¡cdadlaryma qo©­ulaca©£am. M©¡ni atalarymyn yanynda -- Xetli Efronun tarlasynda olan ma©£arada basdyryn.
+\v 30 O ma©£ara K©¡n'an torpa©£ynda olan Mamre qar©­ysyndaky Maxpela tarlasyndadyr. Ybrahim o ma©£arany q©¡bir duz©¡ltm©¡k ucun Xetli Efrondan tarlasy il©¡ birlikd©¡ satyn almy©­dy.
+\v 31 Ybrahiml©¡ arvady Sara v©¡ Yshaqla arvady Rivqa orada basdyrylmy©­dy. M©¡n Leany da orada basdyrdym.
+\v 32 H©¡min tarla il©¡ oradaky ma©£ara Xetlil©¡rd©¡n satyn alynyb>>.
+\v 33 Yaqub o©£ullaryna v©¡siyy©¡t edib qurtaranda ayaqlaryny yata©£yna yy©£araq son d©¡f©¡ n©¡f©¡s aldy v©¡ olub ©¡cdadlaryna qo©­uldu.
+\c 50
+\s Yaqubun d©¡fni
+\p
+\v 1 Yusif ozunu atasynyn ustun©¡ atdy v©¡ a©£layaraq onu opdu.
+\v 2 Sonra h©¡kim xidm©¡tcil©¡rin©¡ atasynyn meyidini mumiyalama©£y ©¡mr etdi. H©¡kiml©¡r Ysraili mumiyaladylar.
+\v 3 Bu i©­ qyrx gun©¡ goruldu, cunki mumiyalamaq ucun qyrx gun lazym idi. Misirlil©¡r yetmi©­ gun Ysrail ucun yas tutdular.
+\p
+\v 4 Yas gunl©¡ri qurtarandan sonra Yusif fir'onun saray adamlaryna muraci©¡t edib dedi: <<¨¡g©¡r gozunuzd©¡ lutf tapmy©­amsa, fir'ona soyl©¡yin ki,
+\v 5 atam m©¡ni and icdirib demi©­di: <M©¡n can ust©¡y©¡m. K©¡n'an torpa©£ynda ozum ucun q©¡bir qazmy©­am, m©¡ni orada basdyr>. Yndi qoy o m©¡n©¡ izin versin ki, gedib atamy basdyrym v©¡ qayydym>>.
+\v 6 Fir'on dedi: <<Get, atanyn s©¡n©¡ and icdirdiyi kimi onu basdyr>>.
+\v 7 Bel©¡likl©¡, Yusif atasyny basdyrma©£a getdi. Fir'onun butun ©¡'yanlary, sarayyn v©¡ Misirin butun a©£saqqallary,
+\v 8 Yusifin butun ev adamlary, qarda©­lary v©¡ atasynyn ev adamlary onu mu©­ayi©¡t etdil©¡r. Qo©­en vilay©¡tind©¡ yalnyz u©­aqlaryny, qoyun-kecil©¡rini v©¡ mal-qaralaryny qoydular.
+\v 9 Onlarla birg©¡ atlylar v©¡ arabalar da yola cyxmy©­dy, ona gor©¡ d©¡ d©¡st©¡ cox boyuk idi.
+\v 10 Onlar Yordan cayynyn yaxynly©£yndaky Atad xyrmanyna catanda boyuk a©£la©­ma il©¡ mat©¡m qurdular. Yusif atasy ucun yeddi gun yas tutdu.
+\v 11 O olk©¡nin ©¡halisi olan K©¡n'anlylar Atad xyrmanyndaky yasy gor©¡nd©¡ dedil©¡r: <<Gor Misirlil©¡r nec©¡ boyuk mat©¡ml©¡ yas tuturlar>>. Ona gor©¡ d©¡ Yordan cayynyn yaxynly©£yndaky bu yer©¡ Avel-Misrayim|fn ady verildi.
+\f 50:11 Avel-Misrayim -- ibrani dilind©¡ <<Misirlil©¡rin yasy>>.
+\p
+\v 12 Yaqubun o©£ullary atasynyn v©¡siyy©¡tini ©¡mr etdiyi kimi yerin©¡ yetirdil©¡r.
+\v 13 Onu K©¡n'an olk©¡sin©¡ g©¡tirib, Mamre yaxynly©£yndaky Maxpela tarlasynda olan ma©£arada basdyrdylar. Ybrahim bir vaxt h©¡min ma©£arany q©¡bir duz©¡ltm©¡k ucun tarla il©¡ birlikd©¡ Xetli Efrondan satyn almy©­dy.
+\v 14 Yusif atasyny d©¡fn etdikd©¡n sonra h©¡m ozu, h©¡m qarda©­lary, h©¡m d©¡ onunla birlikd©¡ atasynyn d©¡fnin©¡ g©¡l©¡nl©¡rin hamysy Misir©¡ qayytdy.
+\s Yusifin qarda©­lary il©¡ mehriban r©¡ftary
+\p
+\v 15 Atalary ol©¡nd©¡n sonra Yusifin qarda©­lary oz aralarynda dedil©¡r: <<B©¡lk©¡ Yusif biz©¡ qar©­y kin saxlayyr. ¨¡g©¡r ona etdiyimiz pisliy©¡ gor©¡ bizd©¡n qisas alarsa, n©¡ ed©¡rik?>>
+\v 16 Buna gor©¡ d©¡ Yusif©¡ x©¡b©¡r gond©¡rdil©¡r: <<Atan olumund©¡n qabaq biz©¡ v©¡siyy©¡t etdi ki, gedib Yusif©¡ bel©¡ deyin:
+\v 17 <Bax s©¡nd©¡n xahi©­im budur ki, qarda©­larynyn gunahyny v©¡ t©¡qsirini ba©£y©­layasan. Axy onlar s©¡n©¡ pislik edibl©¡r>. Xahi©­ edirik, s©¡n atanyn Allahynyn qullary olan biz qarda©­larynyn gunahyny ba©£y©­la>>. Bu sozl©¡r Yusif©¡ catanda o a©£lady.
+\v 18 Sonra qarda©­lary ozl©¡ri Yusifin yanyna gedib, onund©¡ yer©¡ qapandylar v©¡ dedil©¡r: <<Biz s©¡nin qullarynyq>>.
+\v 19 Yusif onlara dedi: <<M©¡g©¡r m©¡n Allaham ki, m©¡nd©¡n qorxursunuz?
+\v 20 Baxyn siz m©¡n©¡ qar©­y pis fikr©¡ du©­dunuz, lakin Allah onu yax©­y i©­©¡ cevirdi ki, bu gun gorduyunuzu etsin v©¡ coxlu adamyn h©¡yatyny qorusun.
+\v 21 Daha qorxmayyn, m©¡n h©¡m sizi, h©¡m d©¡ ovladlarynyzy saxlayaca©£am>>. Yusif onlara ur©¡kl©¡rinc©¡ olan sozl©¡rl©¡ t©¡s©¡lli verdi.
+\s Yusifin olumu
+\p
+\v 22 Yusifin v©¡ atasynyn n©¡sli Misird©¡ sakin oldu. Yusif yuz on il omur surdu.
+\v 23 O, Efrayimin uc n©¡sil ovladlaryny gordu. Mena©­©­enin o©£lu Makirin ovladlary da Yusifin yanynda do©£uldu.
+\v 24 Bir gun Yusif qarda©­laryna dedi: <<M©¡n olur©¡m, amma Allah mutl©¡q siz©¡ n©¡z©¡r salacaq. O sizi bu olk©¡d©¡n Ybrahim©¡, Yshaqa v©¡ Yaquba and icdiyi torpa©£a aparacaq>>.
+\v 25 Sonra Yusif Ysrailin ovladlaryny and icdirib dedi: <<Allah mutl©¡q siz©¡ n©¡z©¡r salacaq. Ged©¡n zaman m©¡nim sumukl©¡rimi d©¡ buradan cyxaryn>>.
+\p
+\v 26 Yusif yuz on ya©­ynda oldu. Onu Misird©¡ mumiyalayyb bir tabuta qoydular.
+\z 
+
+
+74
+

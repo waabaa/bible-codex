@@ -1,0 +1,149 @@
+[
+  {
+    "code": "A0_AZER",
+    "language": "az-Latn",
+    "title": "Müqəddəs Kitab (Azərbaycan)",
+    "description": "Azərbaycan dilіндегі Müqəddəs Kitab 표준역",
+    "copyright_notice": "© Azərbaycan Bibliya Cəmiyyəti"
+  },
+  {
+    "code": "A0_AZER_back",
+    "language": "az-Latn",
+    "title": "Müqəddəs Kitab (Azərbaycan, 이전판)",
+    "description": "Müqəddəs Kitab 구판 백업",
+    "copyright_notice": "© Azərbaycan Bibliya Cəmiyyəti"
+  },
+  {
+    "code": "C0_GB",
+    "language": "zh-CN",
+    "title": "和合本 (Simplified)",
+    "description": "중국어 간체 和合本",
+    "copyright_notice": "© 中国基督教两会 / Bible Society"
+  },
+  {
+    "code": "C1_B5",
+    "language": "zh-TW",
+    "title": "和合本 (Traditional)",
+    "description": "중국어 번체 和合本",
+    "copyright_notice": "© 香港圣经公会"
+  },
+  {
+    "code": "E0_NIV",
+    "language": "en-US",
+    "title": "New International Version (2011)",
+    "description": "NIV 2011 Edition",
+    "copyright_notice": "© Biblica"
+  },
+  {
+    "code": "E1_KJV",
+    "language": "en-US",
+    "title": "King James Version",
+    "description": "Authorized Version 1611 (Public Domain)",
+    "copyright_notice": "Public Domain"
+  },
+  {
+    "code": "E2_NASB",
+    "language": "en-US",
+    "title": "New American Standard Bible (1995)",
+    "description": "NASB 1995 Update",
+    "copyright_notice": "© 1995 The Lockman Foundation"
+  },
+  {
+    "code": "E2_NASB_OLD",
+    "language": "en-US",
+    "title": "New American Standard Bible (1977)",
+    "description": "NASB 1977 Edition",
+    "copyright_notice": "© 1977 The Lockman Foundation"
+  },
+  {
+    "code": "H0_RHV",
+    "language": "ko-KR",
+    "title": "개역한글",
+    "description": "대한성서공회 개역한글",
+    "copyright_notice": "© 대한성서공회"
+  },
+  {
+    "code": "H1_GAE",
+    "language": "ko-KR",
+    "title": "개역개정",
+    "description": "대한성서공회 개역개정 4판",
+    "copyright_notice": "© 대한성서공회"
+  },
+  {
+    "code": "H2_SAE",
+    "language": "ko-KR",
+    "title": "새번역",
+    "description": "표준새번역",
+    "copyright_notice": "© 대한성서공회"
+  },
+  {
+    "code": "H2_SAENEW",
+    "language": "ko-KR",
+    "title": "새번역(개정판)",
+    "description": "표준새번역 개정판",
+    "copyright_notice": "© 대한성서공회"
+  },
+  {
+    "code": "H3_COGNEW",
+    "language": "ko-KR",
+    "title": "공동번역 성서(개정판)",
+    "description": "천주교·개신교 공동번역 개정판",
+    "copyright_notice": "© 한국천주교중앙협의회 / 대한성서공회"
+  },
+  {
+    "code": "H4_FOOTNOTE",
+    "language": "ko-KR",
+    "title": "공동번역 성서 각주",
+    "description": "공동번역 개정판 각주/대조 자료",
+    "copyright_notice": "© 한국천주교중앙협의회 / 대한성서공회"
+  },
+  {
+    "code": "H6_HKJV",
+    "language": "ko-KR",
+    "title": "킹제임스 흠정역",
+    "description": "말씀보존학회 흠정역",
+    "copyright_notice": "© 말씀보존학회"
+  },
+  {
+    "code": "H7_HDB",
+    "language": "ko-KR",
+    "title": "현대인의 성경",
+    "description": "Korean Living Bible",
+    "copyright_notice": "© Biblica / 아가페출판사"
+  },
+  {
+    "code": "H7_HDB_OLD",
+    "language": "ko-KR",
+    "title": "현대인의 성경(구판)",
+    "description": "현대인의 성경 구판",
+    "copyright_notice": "© Biblica / 아가페출판사"
+  },
+  {
+    "code": "J0_KSNKI",
+    "language": "ja-JP",
+    "title": "聖書 新改訳",
+    "description": "일본어 신개역성서",
+    "copyright_notice": "© 新日本聖書刊行会"
+  },
+  {
+    "code": "J1_KKUG",
+    "language": "ja-JP",
+    "title": "聖書 口語訳",
+    "description": "일본어 구어역",
+    "copyright_notice": "© 日本聖書協会"
+  },
+  {
+    "code": "J2_KSNKD",
+    "language": "ja-JP",
+    "title": "聖書 新共同訳",
+    "description": "일본어 신공동역",
+    "copyright_notice": "© 日本聖書協会"
+  },
+  {
+    "code": "R0_RUSSIA",
+    "language": "ru-RU",
+    "title": "Синодальный перевод",
+    "description": "러시아어 Synodal Bible",
+    "copyright_notice": "© Российское Библейское Общество"
+  }
+]

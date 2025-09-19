@@ -1,0 +1,658 @@
+JOS 01:01 R©¡bbin qulu Musanyn olumund©¡n sonra R©¡bb Musanyn xidm©¡tcisi Nun o©£lu Ye©­uaya bel©¡ dedi:
+JOS 01:02 "Qulum Musa oldu. Yndi qalx, s©¡n v©¡ butun bu xalq Yordan cayyny kecib Ysrail ovladlaryna ver©¡c©¡yim torpa©£a gedin.
+JOS 01:03 Musaya dediyim kimi q©¡d©¡m qoyaca©£ynyz h©¡r yeri siz©¡ vermi©­©¡m.
+JOS 01:04 Bu s©¡hra il©¡ Livandan boyuk caya -- F©¡rat cayyna q©¡d©¡r, Xetlil©¡rin butun olk©¡si v©¡ gunbatan t©¡r©¡fd©¡n is©¡ Boyuk d©¡niz©¡ q©¡d©¡r yer sizin torpaqlarynyz olacaq.
+JOS 01:05 Butun omrun boyu hec k©¡s s©¡n©¡ qar©­y cyxa bilm©¡y©¡c©¡k. Musa il©¡ oldu©£um kimi, s©¡ninl©¡ d©¡ olaca©£am, s©¡ni atmayaca©£am v©¡ t©¡rk etm©¡y©¡c©¡y©¡m.
+JOS 01:06 C©¡sar©¡tli v©¡ mohk©¡m ol, cunki atalaryna verm©¡k ucun and icdiyim bu torpa©£y bu xalqa irs olaraq s©¡n ver©¡c©¡ks©¡n.
+JOS 01:07 Qulum Musanyn s©¡n©¡ tap©­yrdy©£y qanuna tam v©¡ d©¡qiq ©¡m©¡l etm©¡k ucun c©¡sar©¡tli v©¡ cox mohk©¡m ol. Ondan n©¡ sa©£a, n©¡ d©¡ sola don ki, hara kets©¡n, u©£ur qazanasan.
+JOS 01:08 Bu Qanun kitabynyn sozl©¡ri dilind©¡n du©­m©¡sin, orada yazylan h©¡r ©­ey©¡ d©¡qiq ©¡m©¡l etm©¡k ucun gec©¡-gunduz onun uz©¡rind©¡ du©­un. Onda yolun u©£urlu olacaq v©¡ muv©¡ff©¡qiyy©¡t qazanacaqsan.
+JOS 01:09 S©¡n©¡ c©¡sar©¡tli v©¡ mohk©¡m olma©£y ©¡mr ed©¡n M©¡n deyil©¡mmi? Qorxma v©¡ ruhdan du©­m©¡, cunki Allahyn R©¡bb ged©¡c©¡yin h©¡r yerd©¡ s©¡ninl©¡dir".
+JOS 01:10 Ye©­ua xalqyn m©¡'murlaryna ©¡mr edib dedi:
+JOS 01:11 "Ordugahy g©¡zin v©¡ xalqa ©¡mr edib deyin: <<Ozunuz©¡ azuq©¡ hazyrlayyn, cunki uc gun©¡ Yordan cayyny kecib Allahynyz R©¡bbin siz©¡ mulk olaraq verdiyi torpa©£a gir©¡r©¡k oraya sahib olacaqsynyz>>.
+JOS 01:12 Ye©­ua Ruvenlil©¡r©¡, Qatlylara, Mena©­©­e q©¡bil©¡sinin yarysyna bel©¡ dedi:
+JOS 01:13 "Yadynyza salyn ki, R©¡bbin qulu Musa siz©¡ bel©¡ v©¡siyy©¡t etmi©­di: <<Allahynyz R©¡bb rahatly©£ynyz ucun bu torpa©£y siz©¡ verdi>>.
+JOS 01:14 Arvadlarynyz, u©­aqlarynyz, surul©¡riniz Yordan cayynyn bu tayynda Musanyn siz©¡ verdiyi torpaqda qalsyn. Ancaq siz -- butun igid adamlary silahlanyb qarda©­larynyzyn qaba©£ynda o taya kecin.
+JOS 01:15 R©¡bb siz©¡ rahatlyq verdiyi kimi soyda©­larynyza da rahatlyq ver©¡n©¡ q©¡d©¡r v©¡ Allahynyz R©¡bbin verdiyi torpa©£a sahib olana q©¡d©¡r onlara kom©¡k edin. Sonra siz R©¡bbin qulu Musanyn Yordan cayynyn ©­©¡rqind©¡ siz©¡ mulk olaraq verdiyi torpa©£a qayydyb oraya sahib ola bil©¡rsiniz".
+JOS 01:16 Onlar da Ye©­uaya cavab verib dedil©¡r: "Biz©¡ h©¡r n©¡ buyursan, ed©¡c©¡yik, hara gond©¡rs©¡n, ged©¡c©¡yik.
+JOS 01:17 H©¡r i©­d©¡ Musaya nec©¡ qulaq asyrdyqsa, s©¡n©¡ d©¡ el©¡ qulaq asaca©£yq. Qoy Allahyn R©¡bb Musa il©¡ oldu©£u kimi s©¡ninl©¡ d©¡ olsun.
+JOS 01:18 S©¡nin ©¡mrl©¡rin©¡ qar©­y cyxan, buyurdu©£un h©¡r soz©¡ qulaq asmayan h©¡r k©¡s oldurul©¡c©¡k. Yalnyz s©¡n c©¡sar©¡tli v©¡ mohk©¡m ol".
+JOS 02:01 Nun o©£lu Ye©­ua ¨­ittimd©¡n iki ki©­ini casusluq etm©¡y©¡ gizli gond©¡rib dedi: "Gedin oranyn torpa©£yny v©¡ Yerixonu gozd©¡n kecirin". Onlar getdil©¡r v©¡ Raxav adly bir fahi©­©¡nin evin©¡ girib orada qaldylar.
+JOS 02:02 Yerixo pad©­ahyna "budur, bu gec©¡ torpa©£ymyzy gozd©¡n kecirm©¡k ucun Ysrail ovladlaryndan buraya adamlar g©¡ldi" dey©¡ bildirildi.
+JOS 02:03 Yerixo pad©­ahy Raxava x©¡b©¡r gond©¡rib dedi: "S©¡nin yanyna g©¡lib, evin©¡ gir©¡n adamlary cyxart, cunki onlar torpa©£ymyzyn h©¡r t©¡r©¡fini gozd©¡n kecirm©¡y©¡ g©¡libl©¡r".
+JOS 02:04 Raxav is©¡ o iki ki©­ini gizl©¡tmi©­di. O dedi: "Do©£rusu, yanyma adamlar g©¡lmi©­di, amma haradan olduqlaryny bilmirdim.
+JOS 02:05 Qaranlyq du©­©¡nd©¡, darvaza ba©£lananda o adamlar cyxdylar. Bilmir©¡m hara getdil©¡r. Tez dallarynca qacyn ki, onlary tuta bil©¡siniz".
+JOS 02:06 Lakin qadyn onlary dama cyxaryb damda s©¡rdiyi k©¡tan lifl©¡rin arasynda gizl©¡tmi©­di.
+JOS 02:07 Pad©­ahyn gond©¡rdiyi adamlar casuslary t©¡'qib etm©¡k ucun Yordan cayynyn kecidin©¡ q©¡d©¡r yol boyu qacdylar. T©¡'qibcil©¡r bayyra cyxan kimi darvazalar ba©£landy.
+JOS 02:08 Casuslar yatmazdan ©¡vv©¡l qadyn dama -- onlaryn yanyna cyxdy.
+JOS 02:09 O bu adamlara dedi: "M©¡n bilir©¡m ki, R©¡bb bu torpa©£y siz©¡ verib. Siz bizi d©¡h©­©¡t©¡ saldynyz v©¡ bu torpa©£yn butun sakinl©¡ri sizin qar©­ynyzda ©¡sirl©¡r.
+JOS 02:10 Cunki Misird©¡n cyxdy©£ynyz zaman R©¡bb Qyrmyzy d©¡nizin sularyny qar©­ynyzda nec©¡ qurutdu©£unu v©¡ Yordan cayynyn o tayynda m©¡hv etdiyiniz iki Emor pad©­ahy Sixonla Oqa n©¡ etdiyinizi e©­itmi©­ik.
+JOS 02:11 Biz bunlary e©­id©¡nd©¡ ur©¡yimiz qorxuya du©­du v©¡ vahim©¡nizd©¡n hec kimin taq©¡ti qalmady; cunki Allahynyz R©¡bb yuxaryda goyun v©¡ a©­a©£yda yerin Allahydyr.
+JOS 02:12 Yndi rica edir©¡m, R©¡bb©¡ and icin ki, siz©¡ xeyirxahlyq etdiyim ucun siz d©¡ m©¡n©¡ v©¡ atamyn kulf©¡tin©¡ xeyirxahlyq ed©¡c©¡ksiniz. M©¡n©¡ e'tibarly bir ni©­an©¡ verin ki,
+JOS 02:13 atamy, anamy, qarda©­larymy, bacylarymy, onlaryn yanynda olan h©¡r k©¡si sa©£ qoyacaqsynyz v©¡ canymyzy olumd©¡n qurtaracaqsynyz".
+JOS 02:14 Adamlar is©¡ ona dedil©¡r: "¨¡g©¡r bu i©­imizin ustunu acmasanyz, qoy bu canymyz siz©¡ f©¡da olsun. R©¡bb bu torpa©£y biz©¡ ver©¡n vaxt s©¡n©¡ xeyirxahlyq v©¡ s©¡daq©¡t gost©¡r©¡rik".
+JOS 02:15 O vaxt qadyn onlary k©¡ndirl©¡ p©¡nc©¡r©¡d©¡n a©­a©£y endirdi, cunki onun evi ©­©¡h©¡rin qala divarynda idi v©¡ o, divaryn icind©¡ ya©­ayyrdy.
+JOS 02:16 Qadyn onlara dedi: "Da©£a gedin ki, t©¡'qibcil©¡r siz©¡ catmasynlar, onlar qayydana q©¡d©¡r uc gun orada gizl©¡nin, sonra yolunuza davam ed©¡rsiniz".
+JOS 02:17 Bu adamlar da ona dedil©¡r: "S©¡nin biz©¡ icdirdiyin bu anddan bu yolla gunahsyz olaca©£yq.
+JOS 02:18 Bu torpa©£a g©¡ldiyimiz vaxt bizi du©­urduyun p©¡nc©¡r©¡y©¡ bu al qyrmyzy ipi ba©£layarsan. Atany, anany, qarda©­laryny v©¡ atanyn butun qohumlaryny yanyna -- oz evin ©¡ toplayarsan.
+JOS 02:19 ¨¡g©¡r s©¡nin evinin qapysyndan kim bayyra cyxarsa, qany oz ba©­yna don©¡c©¡k v©¡ biz buna gunahkar olmayaca©£yq. ¨¡g©¡r s©¡ninl©¡ birg©¡ evind©¡ olan bir kims©¡y©¡ toxunularsa, qoy onun qany bizim ba©­ymyza donsun.
+JOS 02:20 Ancaq bu i©­imizin ustunu acmaq ist©¡s©¡n, onda s©¡nin biz©¡ icdirdiyin anddan t©¡qsirimiz olmaz".
+JOS 02:21 Raxav dedi: "Nec©¡ deyirsiniz, el©¡ d©¡ olsun". Sonra onlary yola saldy v©¡ onlar getdil©¡r. Raxav al qyrmyzy ipi p©¡nc©¡r©¡y©¡ ba©£lady.
+JOS 02:22 Bu iki adam getdi. Da©£a catyb t©¡'qibcil©¡r qayydana q©¡d©¡r uc gun orada qaldylar. T©¡'qibcil©¡r butun yol boyu onlary axtardylar, ancaq tapmadylar.
+JOS 02:23 O iki ki©­i is©¡ geri donub da©£dan endi, cayy kec©¡r©¡k Nun o©£lu Ye©­uanyn yanyna g©¡ldi v©¡ ba©­laryna g©¡l©¡n h©¡r ©­eyi ona n©¡ql etdi.
+JOS 02:24 Onlar Ye©­uaya dedil©¡r: "H©¡qiq©¡t©¡n, R©¡bb butun o torpa©£y biz©¡ t©¡slim edib, o torpa©£yn butun sakinl©¡ri d©¡ qar©­ymyzda qorxu icind©¡ ©¡sirl©¡r".
+JOS 03:01 Ye©­ua s©¡h©¡r erk©¡n qalxdy; onunla birg©¡ butun Ysrail ovladlary ¨­ittimd©¡n ir©¡lil©¡y©¡r©¡k, Yordan cayyna q©¡d©¡r g©¡ldil©¡r. Onlar cayy kecm©¡zd©¡n ©¡vv©¡l orada qaldylar.
+JOS 03:02 Ucuncu gunun sonunda m©¡'murlar ordugahy g©¡zdil©¡r.
+JOS 03:03 Xalqa ©¡mr edib dedil©¡r: "Allahynyz R©¡bbin ¨¡hd sandy©£yny Levilil©¡rd©¡n olan kahinl©¡rin da©­ydy©£yny gor©¡nd©¡ siz d©¡ yerinizd©¡n ir©¡lil©¡y©¡r©¡k onun ardynca gedin.
+JOS 03:04 Ancaq sizinl©¡ onun arasynda iki min qulaca q©¡d©¡r m©¡saf©¡ olmalydyr. Ona yaxynla©­mayyn ki, hansy yolla ged©¡c©¡yinizi bil©¡siniz, cunki siz ©¡vv©¡ll©¡r hec vaxt bu yoldan kecm©¡misiniz".
+JOS 03:05 Ye©­ua xalqa dedi: "Ozunuzu t©¡qdis edin, cunki sabah R©¡bb aranyzda mo'cuz©¡l©¡r gost©¡r©¡c©¡k".
+JOS 03:06 Kahinl©¡r©¡ is©¡ Ye©­ua bel©¡ dedi: "¨¡hd sandy©£yny goturun v©¡ xalqyn onund©¡ gedin". Onlar da ¨¡hd sandy©£yny goturub, xalqyn onund©¡ getdil©¡r.
+JOS 03:07 R©¡bb Ye©­uaya dedi: "Bu gun M©¡n s©¡ni butun Ysraillil©¡rin gozund©¡ ucaltma©£a ba©­layaca©£am ki, onlar Musa il©¡ oldu©£um kimi s©¡ninl©¡ d©¡ oldu©£umu bilsinl©¡r.
+JOS 03:08 S©¡n is©¡ ¨¡hd sandy©£yny da©­yyan kahinl©¡r©¡ ©¡mr edib dey©¡c©¡ks©¡n: <<Siz Yordan cayynyn k©¡naryna catanda Yordan cayyna girib dayanyn>> ".
+JOS 03:09 Ye©­ua Ysrail ovladlaryna dedi: "Buraya yaxynla©­yn v©¡ Allahynyz R©¡bbin sozl©¡rini e©­idin".
+JOS 03:10 Ye©­ua dedi: "Var olan Allahyn aranyzda olmasyny buradan bil©¡c©¡ksiniz ki, O sizin onunuzd©¡n hokm©¡n K©¡n'anlylary, Xetlil©¡ri, Xivlil©¡ri, Perizlil©¡ri, Qirqa©­lylary, Emorlulary v©¡ Yevuslulary qovacaqdyr.
+JOS 03:11 Budur, butun yer uzunun Xudav©¡ndinin ¨¡hd sandy©£y sizin onunuzd©¡n kecib Yordan cayyna gir©¡c©¡k.
+JOS 03:12 Yndi is©¡ ozunuz©¡ h©¡r q©¡bil©¡d©¡n bir adam olmaqla Ysrail q©¡bil©¡l©¡rind©¡n on iki adam goturun.
+JOS 03:13 Butun yer uzunun Xudav©¡ndi R©¡bbin sandy©£yny da©­yyan kahinl©¡rin ayaqlary Yordan cayynyn sularyna d©¡y©¡n kimi cayyn sulary k©¡sil©¡c©¡k; yuxarydan axan sular yy©£yn halynda dayanacaqdyr".
+JOS 03:14 Xalq cadyrlaryndan cyxyb Yordan cayyny kecm©¡k ucun ir©¡lil©¡yirdi v©¡ ¨¡hd sandy©£yny da©­yyan kahinl©¡r xalqyn onund©¡ gedirdil©¡r.
+JOS 03:15 Bicin ©¡rzind©¡ Yordan cayynyn sulary da©­yb sahill©¡ri basyrdy. Sandy©£y da©­yyan kahinl©¡r Yordana gir©¡nd©¡ v©¡ onlaryn ayaqlary cayyn sularyna d©¡y©¡nd©¡
+JOS 03:16 yuxarydan axan sular cox uzaqda Sartan yanynda olan Adam ©­©¡h©¡rind©¡ yy©£yn halynda dayanyb qalxdy; Arava d©¡nizin©¡, y©¡'ni Duz d©¡nizin©¡ axan sular tamamil©¡ k©¡sildi. Xalq cayy Yerixonun qar©­ysyndan kecdi.
+JOS 03:17 R©¡bbin ¨¡hd sandy©£yny da©­yyan kahinl©¡r is©¡ Yordan cayynyn ortasynda quru yerd©¡ mohk©¡m durmu©­dular. Butun Ysraillil©¡r Yordan cayyny tamamil©¡ kec©¡n©¡ q©¡d©¡r quru yerd©¡ gedirdil©¡r.
+JOS 04:01 Butun mill©¡t tamamil©¡ Yordan cayyny kec©¡nd©¡n sonra R©¡bb Ye©­uaya dedi:
+JOS 04:02 "H©¡r q©¡bil©¡d©¡n bir adam olmaqla ozunuz©¡ xalqdan on iki adam goturun.
+JOS 04:03 Onlara ©¡mr et ki, buradan, Yordan cayynyn ortasyndan, kahinl©¡rin ayaqlarynyn mohk©¡m durdu©£u yerd©¡n on iki da©­ gotursunl©¡r; bu da©­lary aparyb bu gec©¡ qaldy©£ynyz yerd©¡ qoyun".
+JOS 04:04 Ye©­ua h©¡r q©¡bil©¡d©¡n bir adam olmaqla Ysrail ovladlaryn arasyndan secdiyi on iki adamy ca©£yrdy.
+JOS 04:05 Ye©­ua onlara dedi: "Allahynyz R©¡bbin sandy©£y onund©¡n Yordan cayynyn ortasyna kecib Ysrail q©¡bil©¡l©¡rinin sayyna gor©¡ h©¡r©¡niz ciyniniz©¡ bir da©­ goturun.
+JOS 04:06 Qoy bu sizin aranyzda bir ©¡lam©¡t olsun. Sizd©¡n sonra ovladlarynyz sizd©¡n <<Bu da©­lar n©¡dir?>> dey©¡r©¡k soru©­anda
+JOS 04:07 onlara bel©¡ dey©¡rsiniz: <<Yordan cayynyn sulary R©¡bbin ¨¡hd sandy©£ynyn onund©¡ k©¡sildi. ¨¡hd sandy©£yny Yordan cayyndan kecir©¡nd©¡ Yordan cayynyn sulary k©¡silmi©­di>>. Bu da©­lar Ysrail ovladlaryna ©¡b©¡di bir xatir©¡ olacaq".
+JOS 04:08 Ysraillil©¡r Ye©­uanyn ©¡mr etdiyi kimi etdil©¡r v©¡ R©¡bbin Ye©­uaya dediyi kimi Ysrail q©¡bil©¡l©¡rinin sayyna gor©¡ Yordan cayynyn ortasyndan on iki da©­ goturdul©¡r, ozl©¡ri il©¡ gec©¡ qalacaqlary yer©¡ aparyb onlary orada yer©¡ qoydular.
+JOS 04:09 Sonra Ye©­ua Yordan cayynyn ortasynda ¨¡hd sandy©£yny da©­yyan kahinl©¡rin ayaqlarynyn mohk©¡m durdu©£u yer©¡ on iki da©­ qoydu; onlar bu gun©¡ q©¡d©¡r oradadyr.
+JOS 04:10 Musanyn Ye©­uaya dediyi kimi xalqa dem©¡k ucun R©¡bbin Ye©­uaya ©¡mr etdiyi ©­eyl©¡r qurtarana q©¡d©¡r sandy©£y da©­yyan kahinl©¡r Yordan cayynyn ortasynda dayandylar; xalq is©¡ t©¡l©¡s©¡r©¡k cayy kecdi.
+JOS 04:11 Xalq cayy kecib qurtarandan sonra R©¡bbin sandy©£y v©¡ kahinl©¡r xalqyn onun©¡ kecdil©¡r.
+JOS 04:12 Ruvenlil©¡r, Qatlylar v©¡ Mena©­©­e q©¡bil©¡sinin yarysy Musanyn onlara dediyi kimi silahlanaraq Ysrail ovladlarynyn onund©¡ cayy kecdi.
+JOS 04:13 Doyu©­ ucun silahlanmy©­ qyrx min©¡ yaxyn adam R©¡bbin onund©¡ Yerixo duz©¡nlikl©¡rin©¡ kecdil©¡r.
+JOS 04:14 O gun R©¡bb Ye©­uany butun Ysrail xaqynyn gozund©¡ ucaltdy; onlar da Musadan c©¡kindiyi kimi Ye©­uadan da onun omru boyu c©¡kindil©¡r.
+JOS 04:15 R©¡bb Ye©­uaya soyl©¡yib dedi:
+JOS 04:16 "¨­©¡had©¡t sandy©£yny da©­yyan kahinl©¡r©¡ ©¡mr et ki, Yordan cayyndan cyxsynlar".
+JOS 04:17 Ye©­ua da kahinl©¡r©¡ "Yordan cayyndan cyxyn!" dey©¡ ©¡mr etdi.
+JOS 04:18 R©¡bbin ¨¡hd sandy©£yny da©­yyan kahinl©¡r Yordan cayynyn ortasyndan cyxanda kahinl©¡rin ayaqlary quru torpa©£a d©¡y©¡n kimi Yordan cayynyn sulary oz yerin©¡ qayytdy. Yen©¡ ©¡vv©¡lki kimi butun sular da©­yb sahill©¡ri basdy.
+JOS 04:19 Birinci ayyn onuncu gunund©¡ xalq Yordan cayyndan cyxyb Yerixonun ©­©¡rq s©¡rh©¡dind©¡ olan Qilqalda ordugah qurdu.
+JOS 04:20 Ye©­ua Yordan cayyndan goturulmu©­ h©¡min on iki da©­y Qilqalda qoydu.
+JOS 04:21 O, Ysrail ovladlaryna dedi: "Sonra ovladlarynyz atalaryndan <<Bu da©­lar n©¡y©¡ gor©¡dir?>> deyib soru©­anda
+JOS 04:22 ovladlarynyza b©¡yan edin: <<Ysraillil©¡r Yordan cayyny quru yer uz©¡rind©¡ kecib>>.
+JOS 04:23 Cunki Allahynyz R©¡bb biz kec©¡n©¡ q©¡d©¡r qar©­ymyzda qurutdu©£u Qyrmyzy d©¡niz kimi Yordan cayynyn sularyny da siz kec©¡n©¡ q©¡d©¡r qar©­ymyzda qurutdu ki,
+JOS 04:24 yer uzunun butun xalqlary R©¡bbin ©¡linin qudr©¡tli oldu©£unu bilsin v©¡ siz d©¡ butun omurunuz boyu R©¡bd©¡n qorxasynyz".
+JOS 05:01 Yordan cayynyn q©¡rb t©¡r©¡find©¡ olan butun Emorlularyn pad©­ahlary v©¡ d©¡niz k©¡narynda ya©­ayan butun K©¡n'an pad©­ahlary biz Yordan cayyny kec©¡rk©¡n, R©¡bbin Ysrail ovladlarynyn qar©­ysynda sulary nec©¡ qurutdu©£unu e©­id©¡rk©¡n ur©¡kl©¡ri qorxuya du©­du. Ysrail ovladlarynyn vahim©¡sind©¡n onlarda taq©¡t qalmady.
+JOS 05:02 O zaman R©¡bb Ye©­uaya dedi: "Ozun ucun caxmaq da©­yndan bycaqlar duz©¡lt v©¡ Ysrail ovladlaryny ikinci d©¡f©¡ s©¡n sunn©¡t et".
+JOS 05:03 Ye©­ua ozu ucun caxmaq da©­yndan bycaqlar duz©¡ldib Giveat-Haaralotda Ysrail ovladlaryny sunn©¡t etdi.
+JOS 05:04 Ye©­uanyn sunn©¡t etm©¡sinin s©¡b©¡bi budur: butun doyu©­ qabiliyy©¡ti olanlar Misird©¡n cyxandan sonra s©¡hrada -- yolda oldul©¡r.
+JOS 05:05 Cyxan xalqyn hamysy sunn©¡tli idi; ancaq Misird©¡n cyxandan sonra s©¡hrada -- yolda do©£ulanlaryn hec biri sunn©¡t olunmamy©­dy.
+JOS 05:06 Misird©¡n cyxan doyu©­ qabiliyy©¡ti olan adamlaryn hamysy olub qurtarana q©¡d©¡r Ysrail ovladlary qyrx il s©¡hrada dola©­dy; cunki onlar R©¡bbin sozun©¡ qulaq asmamy©­dy. R©¡bb biz©¡ verm©¡k ucun atalarymyza and icdiyi sud v©¡ bal axan torpa©£y ita©¡tsizl©¡r©¡ gost©¡rm©¡m©¡k ucun d©¡ and icdi.
+JOS 05:07 Bunun ©¡v©¡zin©¡ R©¡bb onlaryn ovladlaryny yeti©­dirdi v©¡ Ye©­ua onlary sunn©¡t etdi; cunki onlar sunn©¡tsiz idil©¡r v©¡ yolda onlary hec kim sunn©¡t etm©¡mi©­di.
+JOS 05:08 Butun Ysraillil©¡rin sunn©¡t olunmasy qurtardyqdan sonra onlar sa©£alana q©¡d©¡r ordugahda oz yerl©¡rind©¡ qaldylar.
+JOS 05:09 R©¡bb Ye©­uaya dedi: "Misir rusvaycyly©£yny bu gun uz©¡rinizd©¡n atdym". Ona gor©¡ d©¡ bu gun©¡ q©¡d©¡r o yerin adyna Qilqal deyilir.
+JOS 05:10 Ysrail ovladlary Qilqalda ordugah qurdular. Ayyn on dordu ax©­am vaxty Yerixo duz©¡nlikl©¡rind©¡ Pasxa bayramy kecirdil©¡r.
+JOS 05:11 Pasxanyn ert©¡si gunu -- h©¡min o gun bu torpa©£yn b©¡hr©¡sind©¡n olan mayasyz cor©¡k v©¡ qovur©£a yedil©¡r.
+JOS 05:12 Onlar o torpa©£yn b©¡hr©¡sind©¡n yedikl©¡ri gunun s©¡h©¡ri mannanyn tokulm©¡si k©¡sildi. Artyq Ysrail ovladlarynyn mannasy yox idi v©¡ o il K©¡n'an torpa©£ynyn m©¡hsullary il©¡ dolandylar.
+JOS 05:13 Ye©­ua Yerixo yaxynly©£ynda olanda ba©­yny qaldyryb baxdy v©¡ ©¡lind©¡ siyrilmi©­ qylync olan bir ©­©¡xsi qar©­ysynda gordu. Ye©­ua onun yanyna g©¡lib "S©¡n bizim t©¡r©¡fd©¡ns©¡n, yoxsa du©­m©¡nl©¡rimiz t©¡r©¡fd©¡n?" dey©¡ soru©­du.
+JOS 05:14 O dedi: "Xeyr, m©¡n R©¡bbin ordusunun ba©­cysyyam, indi g©¡lmi©­©¡m". Ye©­ua uzust©¡ yer©¡ yyxyldy v©¡ ona s©¡cd©¡ edib dedi: "A©£amyn quluna n©¡ sozu var?"
+JOS 05:15 R©¡bbin ordusunun ba©­cysy Ye©­uaya dedi: "Cary©£yny aya©£yndan cyxart, cunki ustund©¡ durdu©£un yer muq©¡dd©¡sdir". Ye©­ua bel©¡ d©¡ etdi.
+JOS 06:01 Ysrail ovladlarynyn qorxusundan Yerixonu b©¡rk-b©¡rk ba©£lamy©­dylar. Oraya girib-cyxan yox idi.
+JOS 06:02 R©¡bb Ye©­uaya dedi: "Bax Yerixonu, onlaryn pad©­ahyny, igid adamlaryny s©¡n©¡ t©¡slim edir©¡m.
+JOS 06:03 Siz -- butun doyu©­cul©¡r ©­©¡h©¡rin ©¡trafyna bir d©¡f©¡ dolanyn; alty gun bel©¡ edin.
+JOS 06:04 Sandy©£yn qar©­ysynda yeddi kahin qoc buynuzundan olan yeddi ©­eypur da©­ysyn. Yeddinci gun ©­©¡h©¡ri yeddi d©¡f©¡ dolanyn v©¡ kahinl©¡r ©­eypurlary calsynlar.
+JOS 06:05 Onlar qoc buynuzundan olan ©­eypuru uzun-uzady caldyqlary v©¡ siz ©­eypurun s©¡sini e©­itdiyiniz vaxt butun xalq gur s©¡sl©¡ ba©£yrsyn. Onda ©­©¡h©¡rin qala divarlary yer©¡ cok©¡c©¡k v©¡ xalqyn h©¡r biri dayandy©£y yerd©¡n ©­©¡h©¡r©¡ qalxsyn".
+JOS 06:06 Nun o©£lu Ye©­ua kahinl©¡ri ca©£yryb onlara dedi: "¨¡hd sandy©£yny goturun, R©¡bbin sandy©£y qar©­ysynda yeddi kahin qoc buynuzundan olan yeddi ©­eypur da©­ysyn".
+JOS 06:07 Xalqa is©¡ dedi: "Gedin ©­©¡h©¡ri dolanyn, silahly adamlar is©¡ R©¡bbin sandy©£y onund©¡ getsinl©¡r".
+JOS 06:08 Ye©­uanyn xalqa dediyi kimi R©¡bbin onund©¡ qoc buynuzundan olan yeddi ©­eypuru da©­yyan yeddi kahin kecib ©­eypurlary caldylar. R©¡bbin ¨¡hd sandy©£y da onlaryn ardynca aparyldy.
+JOS 06:09 Silahly adamlar ©­eypurlary calan kahinl©¡rin qar©­ysynda gedirdil©¡r, kahinl©¡r ©­eypurlary cala-cala ged©¡rk©¡n arxada olan d©¡st©¡ sandy©£yn ardynca gedirdi.
+JOS 06:10 Ye©­ua xalqa ©¡mr edib dedi: "Siz©¡ <<cy©£yryn>> dey©¡c©¡yim gun©¡ q©¡d©¡r cy©£yrmayyn, s©¡sinizi e©­itdirm©¡yin v©¡ a©£zynyzdan bir soz cyxartmayyn, ancaq m©¡n dey©¡n vaxt cy©£yryn".
+JOS 06:11 Xalq R©¡bbin sandy©£yny bir d©¡f©¡ ©­©¡h©¡rin ©¡trafyna dolandyrdy; sonra ordugaha g©¡ldil©¡r v©¡ orada gec©¡l©¡dil©¡r.
+JOS 06:12 Ye©­ua s©¡h©¡r erk©¡n qalxdy. Kahinl©¡r d©¡ R©¡bbin sandy©£yny goturdul©¡r.
+JOS 06:13 Qoc buynuzundan olan yeddi ©­eypuru da©­yyan yeddi kahin R©¡bbin sandy©£y onund©¡ gedirdi v©¡ ©­eypurlary calyrdylar; silahly adamlar onlaryn qar©­ysynda gedirdi. Kahinl©¡r ©­eypurlary cala-cala gedir, arxa d©¡st©¡ R©¡bbin sandy©£ynyn ardynca gedirdi.
+JOS 06:14 Onlar ikinci gun d©¡ ©­©¡h©¡ri bir d©¡f©¡ dolandylar v©¡ ordugaha qayytdylar; alty gun bel©¡ etdil©¡r.
+JOS 06:15 Yeddinci gun tezd©¡n dan yeri sokul©¡nd©¡ qalxyb ©­©¡h©¡ri yeddi d©¡f©¡ bu qayda il©¡ dolandylar. Ancaq yeddinci gun ©­©¡h©¡ri yeddi d©¡f©¡ dolandylar.
+JOS 06:16 Yeddinci d©¡f©¡ dolanan zaman kahinl©¡r ©­eypurlary calanda Ye©­ua xalqa dedi: "Cy©£yryn, cunki R©¡bb ©­©¡h©¡ri siz©¡ verdi.
+JOS 06:17 ¨­©¡h©¡r m©¡hv edilm©¡y©¡ h©¡sr olunmu©­dur v©¡ onda olan h©¡r ©­ey R©¡bb©¡ t©¡qdim olunmalydyr. Yalnyz fahi©­©¡ Raxav v©¡ onunla birg©¡ evd©¡ olanlaryn hamysy sa©£ qalmalydyr, cunki o gond©¡rdiyimiz elcil©¡ri gizl©¡tmi©­di.
+JOS 06:18 Lakin siz m©¡hv edilm©¡y©¡ h©¡sr olunmu©­ ©­eyl©¡rd©¡n c©¡kinin ki, hec n©¡ goturm©¡y©¡siniz. ¨¡g©¡r bir ©­ey goturs©¡niz, onda siz d©¡ m©¡hv edilm©¡y©¡ h©¡sr olunacaqsynyz v©¡ bununla da Ysrail ordugahyny m©¡hv edilm©¡y©¡ h©¡sr etm©¡kl©¡ b©¡laya salarsynyz.
+JOS 06:19 Ancaq butun qyzyl v©¡ gumu©­, tunc v©¡ d©¡mir ©¡©­yalar R©¡bb©¡ m©¡xsus oldu©£una gor©¡ R©¡bbin x©¡zin©¡sin©¡ daxil olacaq".
+JOS 06:20 Xalq cy©£yrdy v©¡ kahinl©¡r ©­eypur caldylar. Xalq ©­eypur s©¡sini e©­id©¡nd©¡ ucadan cy©£yrdy. Onda qala divarlary yer©¡ cokdu v©¡ xalqyn h©¡r biri dayandy©£y yerd©¡n ir©¡lil©¡y©¡r©¡k ©­©¡h©¡ri aldy.
+JOS 06:21 Onlar ki©­ini, qadyny, cavany, qocany, mal-qarany, qoyun-quzunu, e©­©­©¡yi v©¡ ©­©¡h©¡rd©¡ olanlaryn hamysyny qylyncdan kecirib tamamil©¡ m©¡hv etdil©¡r.
+JOS 06:22 Ye©­ua olk©¡ni gozd©¡n kecir©¡n o iki n©¡f©¡r casusa tap©­yrmy©­dy: "Fahi©­©¡ qadynyn evin©¡ girin, ona and icdiyiniz kimi qadyny v©¡ onun yanyndakylaryn hamysyny evd©¡n cyxaryn".
+JOS 06:23 O zaman h©¡min casus cavanlar qadynyn evin©¡ g©¡ldil©¡r; Raxavy, atasyny, anasyny, qarda©­laryny, onun yanynda olan h©¡r k©¡si, butun qohumlaryny evd©¡n cyxartdylar v©¡ onlary Ysrail ordugahyndan k©¡nar yerd©¡ qoydular.
+JOS 06:24 ¨­©¡h©¡r©¡ v©¡ orada olan h©¡r ©­ey©¡ od vurub yandyrdylar; yalnyz qyzyl-gumu©­u, mis v©¡ d©¡mir ©¡©­yalary R©¡bbin evinin x©¡zin©¡sin©¡ qoydular.
+JOS 06:25 Ancaq Ye©­ua fahi©­©¡ Raxavy, onun atasynyn kulf©¡tini v©¡ onun yanynda olan h©¡r k©¡si sa©£ buraxdy; qadyn bu gun©¡ q©¡d©¡r d©¡ Ysraillil©¡rin arasynda ya©­ayyr, cunki Yerixonu gozd©¡n kecirm©¡k ucun Ye©­uanyn gond©¡rdiyi elcil©¡ri yanynda gizl©¡tmi©­di.
+JOS 06:26 Ye©­ua o vaxt xalqa and verib x©¡b©¡rdarlyq etdi: "Bu ©­©¡h©¡ri -- Yerixonu kim b©¡rpa ets©¡, qoy R©¡bbin onund©¡ l©¡'n©¡t©¡ g©¡lsin. Bunu ed©¡n h©¡min ©­©¡xs onun bunovr©¡sini ilk o©£lunun cany bahasyna qoyacaq v©¡ kicik o©£lunun cany bahasyna is©¡ onun qapylaryny yerin©¡ vuracaq.
+JOS 06:27 R©¡bb Ye©­ua il©¡ idi v©¡ onun ©­ohr©¡ti butun olk©¡y©¡ yayyldy.
+JOS 07:01 Amma Ysrail ovladlary m©¡hv edilm©¡y©¡ h©¡sr olunmu©­ ©­eyl©¡r©¡ munasib©¡td©¡ x©¡yan©¡t etdil©¡r. Cunki Y©¡huda q©¡bil©¡sind©¡n Zerah o©£lu Zavdi o©£lu K©¡rmi o©£lu Akan m©¡hv edilm©¡y©¡ h©¡sr olunmu©­ ©­eyl©¡rd©¡n goturdu. Ona gor©¡ d©¡ R©¡bbin q©¡z©¡bi Ysrail ovladlaryna qar©­y alovlandy.
+JOS 07:02 Ye©­ua Yerixodan Bet-Elin ©­©¡rqind©¡, Bet-Avenin yanynda olan Ay ©­©¡h©¡rin©¡ adamlar gond©¡rib onlara dedi: "Gedin, olk©¡ni gozd©¡n kecirin". Adamlar cyxyb Ayy gozd©¡n kecirdil©¡r.
+JOS 07:03 Onlar Ye©­uanyn yanyna qayydyb dedil©¡r: "Butun xalq getm©¡sin, ancaq iki, ya uc min n©¡f©¡r©¡ q©¡d©¡r adam gedib Ayy m©¡hv etsin. Butun xalqy oraya gond©¡rib yorma, cunki onlar azdyr".
+JOS 07:04 Bel©¡likl©¡, oraya xalqyn uc min n©¡f©¡r©¡ q©¡d©¡ri getdi, lakin onlar Ay sakinl©¡rinin qar©­ysyndan qacdylar.
+JOS 07:05 Aylylar onlardan otuz alty n©¡f©¡ri oldurub, Ysraillil©¡ri ©­©¡h©¡rin darvazasynyn qaba©£yndan da©­ cyxarylan yer©¡ q©¡d©¡r qovdular v©¡ onlary eni©­likd©¡ qyrdylar. Bundan sonra xalqyn ur©¡yi qorxudan d©¡h©­©¡t©¡ g©¡ldi.
+JOS 07:06 Ye©­ua paltaryny cyrdy, ozu v©¡ Ysrailin a©£saqqallary R©¡bbin sandy©£y onund©¡ ax©­ama kimi yer©¡ yyxylyb ba©­laryna torpaq tokdul©¡r.
+JOS 07:07 Ye©­ua dedi: "Ah, ey Xudav©¡nd R©¡bb, bizi Emorlulara t©¡slim etm©¡k, bizi m©¡hv etm©¡k ucunmu bu xalqy Yordan cayyndan kecirtdin? Ka©­ ki Yordan cayynyn o tayynda qalyb ya©­ayaydyq.
+JOS 07:08 Ah, ey Xudav©¡nd, Ysraillil©¡rin du©­m©¡nin qar©­ysyndan qacandan sonra m©¡n n©¡ dey©¡ bil©¡r©¡m?
+JOS 07:09 Bundan sonra K©¡n'anlylar v©¡ bu olk©¡d©¡ ya©­ayan butun xalqlar e©­id©¡c©¡k, bizi muhasir©¡y©¡ alyb, adymyzy yer uzund©¡n sil©¡c©¡kl©¡r. B©¡s S©¡n Oz boyuk adyn ucun n©¡ ed©¡c©¡ks©¡n?"
+JOS 07:10 R©¡bb Ye©­uaya dedi: "Qalx, n©¡ ucun bel©¡ uzust©¡ yyxylmysan?"
+JOS 07:11 Ysraillil©¡r gunah etdil©¡r v©¡ onlara ©¡mr etdiyim ©¡hdimi pozdular. M©¡hv edilm©¡y©¡ h©¡sr olunmu©­ ©­eyl©¡rd©¡n goturdul©¡r, onlardan o©£urladylar, gizl©¡d©¡r©¡k oz ©¡©­yalary arasyna qoydular.
+JOS 07:12 Buna gor©¡ d©¡ Ysrail ovladlary du©­m©¡n qaba©£ynda dura bilmirl©¡r, du©­m©¡nin qar©­ysyndan qacdylar. Cunki onlar ozl©¡ri d©¡ m©¡hv edilm©¡y©¡ h©¡sr olunmu©­lar. ¨¡g©¡r m©¡hv edilm©¡y©¡ h©¡sr olunmu©­ ©­eyl©¡ri aranyzdan yox etm©¡s©¡niz, bir daha sizinl©¡ olmayaca©£am.
+JOS 07:13 Qalx, xalqy t©¡qdis et v©¡ de: "Sabahky gun ucun ozunuzu t©¡qdis edin, cunki Ysrailin Allahy R©¡bb bel©¡ deyir: <<Ey Ysraillil©¡r, aranyzda m©¡hv edilm©¡y©¡ h©¡sr olunmu©­ ©­ey var; onu aranyzdan goturm©¡s©¡niz, du©­m©¡nl©¡riniz qar©­ysynda dura bilm©¡y©¡c©¡ksiniz.
+JOS 07:14 Sabah hamynyz q©¡bil©¡l©¡riniz©¡ gor©¡ R©¡bbin huzuruna cyxacaqsynyz v©¡ Onun gost©¡rdiyi q©¡bil©¡ n©¡sill©¡r©¡ gor©¡ ir©¡li cyxacaq. R©¡bbin gost©¡rdiyi n©¡sil ail©¡l©¡r©¡ gor©¡ ir©¡li cyxacaq. R©¡bbin gost©¡rdiyi ail©¡ ki©­il©¡r©¡ gor©¡ ir©¡li cyxacaq.
+JOS 07:15 M©¡hv edilm©¡y©¡ h©¡sr olunmu©­ ©­eyl©¡r©¡ x©¡yan©¡t ed©¡n adam v©¡ ona aid olanlaryn hamysy odda yandyrylacaq, cunki o, R©¡bbin ©¡hdini pozmu©­dur v©¡ Ysraild©¡ rusvaycylyq etmi©­dir>> ".
+JOS 07:16 Ye©­ua s©¡h©¡r tezd©¡n qalxdy v©¡ Ysraillil©¡rin q©¡bil©¡l©¡rin©¡ gor©¡ R©¡bbin huzuruna cyxmasyny ©¡mr etdi v©¡ Y©¡huda q©¡bil©¡si gost©¡rildi.
+JOS 07:17 Y©¡huda q©¡bil©¡sini ir©¡li cyxardy v©¡ Zerah n©¡sli gost©¡rildi. Zerah n©¡slini ail©¡l©¡rin©¡ gor©¡ ir©¡li cyxardy v©¡ Zavdi ail©¡si gost©¡rildi.
+JOS 07:18 Zavdi ail©¡sini ki©­il©¡rin©¡ gor©¡ ir©¡li cyxardy v©¡ Y©¡huda q©¡bil©¡sind©¡n Zerah o©£lu Zavdi o©£lu Karmi o©£lu Akan gost©¡rildi.
+JOS 07:19 Ye©­ua Akana dedi: "O©£lum, buyur, Ysrailin Allahy R©¡bbi izz©¡tl©¡ndir v©¡ Onun onund©¡ e'tiraf et. N©¡ etmis©¡n? Yndi m©¡n©¡ bildir, m©¡nd©¡n gizl©¡tm©¡".
+JOS 07:20 Akan Ye©­uaya cavab verdi: "H©¡qiq©¡t©¡n, m©¡n Ysrailin Allahy R©¡bb©¡ qar©­y gunah ed©¡r©¡k bel©¡ el©¡dim;
+JOS 07:21 talan malyndan Babil maly olan goz©¡l bir paltar, iki yuz ©­ekel gumu©­ v©¡ a©£yrly©£y ©¡lli ©­ekel olan bir qyzyl kulc©¡ gor©¡nd©¡ onlara tamah salyb goturdum. Budur, ©¡n altda gumu©­ olmaqla hamysyny cadyrymyn ortasynda torpa©£a basdyrmy©­am".
+JOS 07:22 Ye©­ua adamlar gond©¡rdi v©¡ onlar cadyra qacdylar; ©­eyl©¡r ©¡n altda gumu©­ olmaqla onun cadyrynda gizl©¡dilmi©­di.
+JOS 07:23 Onlary cadyryn icind©¡n goturub Ye©­uanyn v©¡ butun Ysrail ovladlarynyn yanyna Qatirdil©¡r v©¡ R©¡bbin onund©¡ yer©¡ qoydular.
+JOS 07:24 Ye©­ua, onunla birg©¡ butun Ysraillil©¡r, Zerah o©£lu Akany, gumu©­u, paltary, qyzyl kulc©¡ni, onun ovladlaryny, qyzlaryny, mal-qarasyny, e©­©­©¡kl©¡rini, qoyun-quzularyny, cadyryny v©¡ butun malyny goturub Akor d©¡r©¡sin©¡ cyxartdylar.
+JOS 07:25 Ye©­ua dedi: "N©¡ ucun bizi b©¡laya saldyn? R©¡bb bu gun s©¡ni b©¡laya salacaq". Butun Ysraillil©¡r onu v©¡ onunla olanlary da da©­qalaq edib sonra odda yandyrdylar.
+JOS 07:26 Onlaryn ustun©¡ boyuk da©­ qala©£y yy©£yldy v©¡ o bu gun©¡ q©¡d©¡r d©¡ durur. Bundan sonra R©¡bbin q©¡z©¡b alovu sondu. Bunun ucun bu gun©¡ q©¡d©¡r o yerin adyna Akor d©¡r©¡si deyilir.
+JOS 08:01 R©¡bb Ye©­uaya dedi: "Qorxma v©¡ d©¡h©­©¡t©¡ g©¡lm©¡, butun doyu©­cul©¡rini oz yanyna yy©£ v©¡ qalxyb Ay ©­©¡h©¡rin©¡ hucum et, M©¡n Ay ©­©¡h©¡rinin pad©­ahyny, xalqyny, ©­©¡h©¡rini v©¡ torpa©£yny s©¡n©¡ t©¡slim edir©¡m.
+JOS 08:02 Yerixonun v©¡ oranyn pad©­ahynyn ba©­yna Qatirdiyini Ay torpa©£ynyn v©¡ onun pad©­ahynyn ba©­yna Qatir. Mallaryny v©¡ heyvanlaryny is©¡ ozunuz ucun qar©¡t edin; ©­©¡h©¡r©¡ qar©­y arxa t©¡r©¡fd©¡n pusqu qurun".
+JOS 08:03 Ye©­ua il©¡ butun doyu©­cul©¡r Ay ©­©¡h©¡rin©¡ getm©¡k ucun qalxdylar. Ye©­ua otuz min igid adam secib onlary gec©¡ ik©¡n oraya gond©¡r©¡nd©¡ bel©¡ ©¡mr etdi.
+JOS 08:04 "Qulaq asyn, ©­©¡h©¡r©¡ qar©­y arxa t©¡r©¡fd©¡n pusquda durun; ©­©¡h©¡rd©¡n cox uza©£a getm©¡yin, hamynyz hazyr durun.
+JOS 08:05 M©¡n v©¡ yanymda olan butun xalq ©­©¡h©¡r©¡ yaxynla©­aca©£yq. ¨¡vv©¡lki kimi Ay ©­©¡h©¡rinin sakinl©¡ri biz©¡ qar©­y cyxanda biz d©¡ onlaryn qar©­ysyndan qacaca©£yq.
+JOS 08:06 Biz onlary ©­©¡h©¡rd©¡n ayyrana q©¡d©¡r arxamyzca aparaca©£yq, cunki <<©¡vv©¡lki kimi qar©­ymyzdan qacyrlar>> dey©¡c©¡kl©¡r. Biz d©¡ onlaryn qar©­ysyndan qacaca©£yq.
+JOS 08:07 O vaxt siz pusqudan qalxyb ©­©¡h©¡ri alyn, cunki Allahynyz R©¡bb siz©¡ t©¡slim ed©¡c©¡k.
+JOS 08:08 ¨­©¡h©¡ri ©¡l©¡ kecirdiyiniz zaman ©­©¡h©¡r©¡ od vurun. Bunu R©¡bbin sozun©¡ gor©¡ edin. Siz©¡ bel©¡ ©¡mr edir©¡m".
+JOS 08:09 Bel©¡likl©¡, Ye©­ua onlary gond©¡rdi. Onlar pusquda durdular v©¡ Bet-El il©¡ Ay ©­©¡h©¡ri arasynda, Ay ©­©¡h©¡rinin q©¡rb t©¡r©¡find©¡ gozl©¡dil©¡r. Ye©­ua gec©¡ni camaatyn arasynda kecirdi.
+JOS 08:10 Ye©­ua s©¡h©¡r tezd©¡n durdu, xalqy gozd©¡n kecirdi, ozu v©¡ xalqyn a©£saqqallary xalqyn qar©­ysynda Ay ©­©¡h©¡rinin uz©¡rin©¡ getdil©¡r.
+JOS 08:11 Onunla birg©¡ olan butun doyu©­cul©¡r getdil©¡r v©¡ yaxynla©­yb ©­©¡h©¡rin qar©­ysyna g©¡ldil©¡r, Ay ©­©¡h©¡rinin ©­imal t©¡r©¡find©¡ toplandylar. Onlarla Ay ©­©¡h©¡rinin arasynda bir d©¡r©¡ var idi.
+JOS 08:12 Ye©­ua be©­ min©¡ q©¡d©¡r adam goturdu, onlary Bet-El il©¡ Ay ©­©¡h©¡ri arasynda, ©­©¡h©¡rin q©¡rb t©¡r©¡find©¡ pusquya qoydu.
+JOS 08:13 ¨­©¡h©¡rin ©­imalynda olan butun ordu v©¡ ©­©¡h©¡rin q©¡rbind©¡ pusquda duranlar doyu©­ ucun yerl©¡©­dirildi. Ye©­ua o gec©¡ d©¡r©¡nin ortasyna getdi.
+JOS 08:14 Ay ©­©¡h©¡rinin pad©­ahy bunu gordukd©¡ s©¡h©¡r tezd©¡n ©­©¡h©¡rin adamlary il©¡ birg©¡ t©¡l©¡sik qalxdylar v©¡ butun camaat duz vaxtynda Ysraillil©¡r©¡ qar©­y Arava vadisinin onund©¡ doyu©­©¡ cyxdylar. Lakin pad©­ah bilmirdi ki, ©­©¡h©¡r arxasynda ona qar©­y pusqu qurulub.
+JOS 08:15 Ye©­ua il©¡ butun Ysraillil©¡r ozl©¡rini onlaryn qar©­ysynda m©¡©£lub olmu©­ kimi gost©¡r©¡r©¡k col©¡ t©¡r©¡f qacdylar.
+JOS 08:16 Onlary t©¡'qib etm©¡k ucun ©­©¡h©¡rd©¡ olan butun camaat ca©£yryldy. Ye©­uany t©¡'qib ed©¡r©¡k ©­©¡h©¡rd©¡n cyxdylar.
+JOS 08:17 Ay v©¡ Bet-El ©­©¡h©¡rl©¡rind©¡ bir n©¡f©¡r d©¡ qalmady ki, Ysraillil©¡rin ardynca getm©¡sin. Onlar ©­©¡h©¡ri acyq qoyaraq Ysraillil©¡ri t©¡'qib etdil©¡r.
+JOS 08:18 R©¡bb Ye©­uaya dedi: "¨¡lind©¡ki niz©¡ni Ay ©­©¡h©¡rin©¡ t©¡r©¡f uzat, cunki orany s©¡n©¡ t©¡slim ed©¡c©¡y©¡m". Ye©­ua ©¡lind©¡ki niz©¡ni Ay ©­©¡h©¡rin©¡ t©¡r©¡f uzatdy.
+JOS 08:19 Ye©­ua ©¡lini ©­©¡h©¡r©¡ t©¡r©¡f uzadark©¡n pusquda duranlar c©¡ld yerl©¡rind©¡n qalxdylar v©¡ ©­©¡h©¡r©¡ girib orany aldylar. O anda butun ©­©¡h©¡r©¡ od vurdular.
+JOS 08:20 Ay ©­©¡h©¡rinin ©¡halisi arxaya donub baxanda gordu ki, ©­©¡h©¡rd©¡n goy©¡ tustu qalxyr v©¡ onlaryn o yan-bu yana qacma©£a da taq©¡ti yox idi. Col©¡ t©¡r©¡f qacan Ysraillil©¡r d©¡ onlary t©¡'qib ed©¡nl©¡r©¡ t©¡r©¡f dondu.
+JOS 08:21 Ye©­ua il©¡ pusquda olan butun Ysraillil©¡rin ©­©¡h©¡ri alyndy©£yny v©¡ ©­©¡h©¡rd©¡n tustu qalxdy©£yny gor©¡nd©¡ donub Ay ©­©¡h©¡rinin adamlaryny qyrdylar.
+JOS 08:22 O biri Ysraillil©¡r d©¡ ©­©¡h©¡rd©¡n onlara t©¡r©¡f cyxdylar. Onda onlar iki t©¡r©¡fd©¡n g©¡l©¡n Ysraillil©¡rin arasynda qaldylar. Onlardan sa©£ qalanlaryn yaxud qacanlaryn hamysyny bir n©¡f©¡r kimi qyryb oldurdul©¡r.
+JOS 08:23 Ay ©­©¡h©¡rinin pad©­ahyny is©¡ diri tutub Ye©­uanyn yanyna Qatirdil©¡r.
+JOS 08:24 Ysraillil©¡r Ay ©­©¡h©¡rinin ©¡halisinin hamysyny oldurub qurtarana q©¡d©¡r tarlada v©¡ onlary t©¡'qib etdikl©¡ri cold©¡ qylyncdan kecirtdil©¡r. Sonra butun Ysraillil©¡r Ay ©­©¡h©¡rin©¡ qayydyb orada qalanlary da qylyncdan kecirtdil©¡r.
+JOS 08:25 O gun qyrylan ki©­i v©¡ qadynlardan hamysy -- butunlukl©¡ Ay ©­©¡h©¡rinin ©¡halisi on iki min n©¡f©¡r idi.
+JOS 08:26 Butun Ay ©­©¡h©¡rinin ©¡halisini tamamil©¡ qyryb qurtarana q©¡d©¡r Ye©­ua niz©¡ uzadan ©¡lini geri c©¡km©¡di.
+JOS 08:27 Ancaq R©¡bbin Ye©­uaya buyurdu©£u soz©¡ gor©¡ Ysraillil©¡r o ©­©¡h©¡rin heyvanlaryny v©¡ ©¡mlakyny talan edib ozl©¡rin©¡ goturdul©¡r.
+JOS 08:28 Ye©­ua Ay ©­©¡h©¡rini yandyrdy. Orany ©¡b©¡di qalan da©­ qala©£yna, y©¡'ni el©¡ bir viran©¡y©¡ cevirdi ki, bu gun©¡ q©¡d©¡r qalmaqdadyr.
+JOS 08:29 O, Ay ©­©¡h©¡rinin pad©­ahyny a©£acdan asaraq ax©­ama q©¡d©¡r saxlady; gun batanda is©¡ Ye©­ua ©¡mr verdi v©¡ onun c©¡s©¡dini a©£acdan du©­urtdul©¡r; onu ©­©¡h©¡r darvazasynyn gir©¡c©¡yin©¡ atdylar. Ustun©¡ bu gun©¡ q©¡d©¡r qalan boyuk bir da©­ qala©£y yy©£dylar.
+JOS 08:30 O zaman Ye©­ua Eval da©£ynda Ysrailin Allahy R©¡bb©¡ bir qurbangah qurdu.
+JOS 08:31 O, R©¡bbin qulu Musanyn Ysrail ovladlaryna ©¡mr etdiyi v©¡ Musanyn Qanun kitabynda yazyldy©£y kimi ustun©¡ hec kimin d©¡mir vurmady©£y, yonulmamy©­ da©­lardan bir qurbangah duz©¡ltdi. Onun ustund©¡ R©¡bb©¡ yandyrma qurbanlary v©¡ unsiyy©¡t qurbanlary t©¡qdim etdil©¡r.
+JOS 08:32 Ye©­ua orada Musanyn Ysrail ovladlary qar©­ysynda yazdy©£y Qanunun bir nusx©¡sini da©­lar uz©¡rin©¡ yazdy.
+JOS 08:33 Butun Ysraillil©¡r, a©£saqqallar, m©¡'murlar, hakiml©¡r, q©¡ribl©¡r d©¡ daxil olmaqla R©¡bbin ¨¡hd sandy©£ynyn iki t©¡r©¡find©¡ sandy©£y da©­yyan Levili kahinl©¡rin qar©­ysynda dayandylar. Xalqyn yarysy Gerizim da©£ynyn, o biri yarysy is©¡ Eval da©£ynyn qar©­ysynda durdu. Cunki R©¡bbin qulu Musa Ysrail xalqyna xeyir-dua verm©¡k ucun ©¡vv©¡ll©¡r bu cur dayanma©£y buyurmu©­du.
+JOS 08:34 Ondan sonra Ye©­ua qanunun butun sozl©¡rini -- xeyir-dua v©¡ l©¡'n©¡ti, y©¡'ni Qanun kitabynda yazylanlaryn hamysyny oxudu.
+JOS 08:35 Butun Ysrail camaatynyn, qadynlaryn, u©­aqlaryn v©¡ aralarynda olan q©¡ribl©¡rin qar©­ysynda Musanyn butun buyurduqlaryndan Ye©­uanyn oxumady©£y bir soz bel©¡, qalmady.
+JOS 09:01 Yordan cayynyn q©¡rb t©¡r©¡find©¡ da©£lyqda, yamacly-duz©¡nlikli bolg©¡d©¡, Livana q©¡d©¡r uzanan Boyuk d©¡nizin sahilind©¡ ya©­ayan Xetlil©¡r, Emorlular, K©¡n'anlylar, Perizlil©¡r, Xivlil©¡r v©¡ Yevuslularyn pad©­ahlary bunu e©­id©¡n zaman
+JOS 09:02 Ye©­ua v©¡ Ysraillil©¡r©¡ qar©­y birlikd©¡ doyu©­m©¡k ucun bir yer©¡ toplandylar.
+JOS 09:03 Lakin Giveon ©¡halisi Ye©­uanyn Yerixonun v©¡ Ay ©­©¡h©¡rinin ba©­yna Qatirdikl©¡rini e©­itdikd©¡
+JOS 09:04 hiyl©¡ il©¡ h©¡r©¡k©¡t etdil©¡r: gedib ozl©¡rini elci kimi gost©¡rdil©¡r v©¡ kohn©¡lmi©­ torbalar, kohn©¡, yyrtyq v©¡ ba©£lanmy©­ ©­©¡rab tuluqlaryny e©­©­©¡kl©¡rin©¡ yukl©¡dil©¡r.
+JOS 09:05 Ayaqlarynda cyryq v©¡ yamaqly caryqlary, ©¡yinl©¡rind©¡ kohn©¡ paltarlary var idi. ¨¡rzaqlary, butun cor©¡kl©¡ri qurumu©­ v©¡ kifl©¡nmi©­di.
+JOS 09:06 Onlar Qilqalda olan ordugaha, Ye©­uanyn yanyna getdil©¡r, ona v©¡ Ysraillil©¡r©¡ dedil©¡r: "Biz uzaq bir olk©¡d©¡n g©¡lmi©­ik; indi biziml©¡ ©¡hd k©¡sin".
+JOS 09:07 Ysraillil©¡r Xivlil©¡r©¡ dedil©¡r: "B©¡lk©¡ siz bizim aramyzda ya©­ayyrsynyz? Biz sizinl©¡ nec©¡ ©¡hd k©¡s©¡k?"
+JOS 09:08 Onlar Ye©­uaya dedil©¡r: "Biz s©¡nin qullarynyq". Ye©­ua is©¡ onlara dedi: "Siz kimsiniz v©¡ haradan g©¡lirsiniz?"
+JOS 09:09 Ona dedil©¡r: "S©¡nin Allahyn R©¡bbin ©­ohr©¡tli adyna gor©¡ biz qullaryn cox uzaq olk©¡d©¡n g©¡lmi©­ik. Cunki R©¡bbin x©¡b©¡rini, Misird©¡ etdiyi butun ©­eyl©¡ri,
+JOS 09:10 Yordan cayynyn o t©¡r©¡find©¡ olan Emorlularyn iki pad©­ahy -- Xe©­bon pad©­ahy Sixonun v©¡ A©­tarotdaky Ba©­an pad©­ahy Oqun ba©­yna Qatirdiyi h©¡r ©­eyi e©­itmi©­ik.
+JOS 09:11 Ona gor©¡ a©£saqqallarymyz v©¡ olk©¡mizin butun ©¡halisi biz©¡ bel©¡ dedil©¡r: <<Yol ucun ©¡liniz©¡ ©¡rzaq goturub onlary qar©­ylama©£a gedin v©¡ deyin: "<<Biz sizin qullarynyzyq; indi biziml©¡ ©¡hd k©¡sin">> >>.
+JOS 09:12 Yanynyza g©¡lm©¡k ucun cyxdy©£ymyz gun bu cor©¡yimizi ©¡rzaq kimi evl©¡rimizd©¡n isti-isti goturmu©­duk, indi is©¡ quruyub v©¡ kifl©¡nib.
+JOS 09:13 Doldurdu©£umuz bu ©­©¡rab tuluqlary t©¡z©¡ idi, indi is©¡ yyrtylyb; yol cox uzun oldu©£u ucun paltarlarymyz v©¡ caryqlarymyz da kohn©¡lib".
+JOS 09:14 Ysraillil©¡r onlaryn ©¡rzaqlaryny goturdul©¡r v©¡ onlara inandylar, ancaq R©¡bd©¡n m©¡sl©¡h©¡t almadylar.
+JOS 09:15 Ye©­ua onlarla sulh ba©£layyb, onlary sa©£ buraxaca©£yna soz verdi v©¡ icma r©¡hb©¡rl©¡ri d©¡ bunun ucun and icdil©¡r.
+JOS 09:16 Onlarla ©¡hd ba©£ladyqdan uc gun sonra e©­itdil©¡r ki, bu adamlar Ysraillil©¡rl©¡ qon©­uluqda -- oz aralarynda ya©­ayanlardyr.
+JOS 09:17 Ysraillil©¡r cyxyb ucuncu gun onlaryn ©­©¡h©¡rl©¡rin©¡ g©¡ldil©¡r. Onlaryn ©­©¡h©¡rl©¡ri Giveon, Kefira, Beerot v©¡ Qirya©¡t-Yearim idi.
+JOS 09:18 Ysraillil©¡r onlary qyrmadylar, cunki icma r©¡hb©¡rl©¡ri onlar ucun Ysrailin Allahy R©¡bb©¡ and icmi©­dil©¡r. Butun icma r©¡hb©¡rl©¡rin ©¡leyhin©¡ dany©­dy.
+JOS 09:19 R©¡hb©¡rl©¡rin hamysy icmaya dedi: "Biz onlar ucun Ysrailin Allahy R©¡bb©¡ and icdik ki, onlara toxunmayaq.
+JOS 09:20 Ona gor©¡ d©¡ bel©¡ ed©¡k: onlary sa©£ buraxaq, yoxsa icdiyimiz anda gor©¡ uz©¡rimiz©¡ q©¡z©¡b g©¡l©¡r".
+JOS 09:21 R©¡hb©¡rl©¡r xalqa dedi: "Qoy onlar sa©£ qalsynlar, amma butun icma ucun odun k©¡s©¡n v©¡ su da©­yyan olsunlar". Bel©¡c©¡ h©¡r ©­ey r©¡hb©¡rl©¡r dey©¡n kimi oldu.
+JOS 09:22 Ye©­ua onlary ca©£yryb bel©¡ dedi: "Aramyzda ya©­ady©£ynyz halda <<biz sizd©¡n cox uza©£yq>> dey©¡r©¡k bizi n©¡ ucun aldatdynyz?
+JOS 09:23 Yndi l©¡'n©¡tl©¡nmisiniz v©¡ siz h©¡mi©­©¡lik Allahymyn evi ucun odun k©¡s©¡n v©¡ su da©­yyan kol©¡l©¡r olmalysynyz".
+JOS 09:24 Onlar Ye©­uaya cavab verib dedil©¡r: "S©¡nin Allahyn R©¡bbin butun olk©¡ni siz©¡ verm©¡k, olk©¡nin butun ©¡halisini qar©­ynyzda h©¡lak etm©¡k ucun qulu Musaya nec©¡ ©¡mr verdiyi bu qullaryna a©­kar bildirilmi©­di. Sizin ucbatynyzdan canymyz ucun cox qorxduq v©¡ ona gor©¡ bel©¡ etdik.
+JOS 09:25 Artyq s©¡nin ©¡lind©¡yik. S©¡nin gozund©¡ n©¡ xo©­dursa v©¡ n©¡ do©£rudursa, onu et".
+JOS 09:26 Ye©­ua onlarla bel©¡ r©¡ftar etdi: onlary Ysrail ovladlarynyn ©¡lind©¡n qurtardy v©¡ oldurm©¡dil©¡r.
+JOS 09:27 O gun Ye©­ua icma ucun v©¡ R©¡bbin sec©¡c©¡yi yerd©¡ki oz qurbangahy ucun onlary odun k©¡s©¡n v©¡ su da©­yyan i©­in©¡ t©¡'yin etdi v©¡ bu gun©¡ q©¡d©¡r d©¡ bel©¡dir.
+JOS 10:01 Yerus©¡lim pad©­ahy Adonisedek Ye©­uanyn Ay ©­©¡h©¡rini alyb tamamil©¡ m©¡hv etm©¡sini, Yerixo il©¡ pad©­ahynyn, Ay ©­©¡h©¡ri il©¡ pad©­ahynyn ba©­yna Qatirdiyini v©¡ Giveon ©¡halisinin Ysraillil©¡rl©¡ sulh ba©£layyb, onlaryn arasynda olduqlaryny e©­itdi.
+JOS 10:02 O vaxt onun ozu v©¡ xalqy cox qorxdu, cunki Giveon ©­©¡h©¡ri pad©­ah ©­©¡h©¡rl©¡rind©¡n biri kimi boyuk bir ©­©¡h©¡r idi. Giveon Ay ©­©¡h©¡rind©¡n d©¡ boyuk idi v©¡ oranyn adamlary igid idi.
+JOS 10:03 Bunun ucun Yerus©¡lim pad©­ahy Adonisedek Xevron pad©­ahy Hohama, Yarmut pad©­ahy Pirama, Laki©­ pad©­ahy Yafiaya, Eqlon pad©­ahy Devir©¡ x©¡b©¡r gond©¡rib dedi:
+JOS 10:04 "Yanyma g©¡lib Giveonlulary qyrmaqda m©¡n©¡ kom©¡k edin, cunki onlar Ye©­ua v©¡ Ysrail ovladlary il©¡ sulh ba©£layyblar".
+JOS 10:05 Be©­ Emor pad©­ahy olan -- Yerus©¡lim pad©­ahy, Xevron pad©­ahy, Yarmut pad©­ahy, Laki©­ pad©­ahy, Eqlon pad©­ahy v©¡ butun ordulary birl©¡©­dir©¡r©¡k g©¡lib Giveon qar©­ysynda ordugah quraraq ona qar©­y vuru©­dular.
+JOS 10:06 Giveon adamlary Qilqaldaky ordugaha, Ye©­uaya x©¡b©¡r gond©¡rib dedil©¡r: "¨¡lini qullarynyn ustund©¡n c©¡km©¡, tez yanymyza g©¡l, bizi qurtar v©¡ biz©¡ kom©¡k et; cunki da©£lyqda ya©­ayan butun Emor pad©­ahlary biz©¡ qar©­y birl©¡©­ibl©¡r".
+JOS 10:07 Ye©­ua, onunla birg©¡ butun doyu©­cul©¡r v©¡ butun igid adamlar Qilqaldan cyxdylar.
+JOS 10:08 R©¡bb Ye©­uaya dedi: "Onlardan qorxma, cunki onlary s©¡n©¡ t©¡slim etdim; onlardan hec kim s©¡nin qar©­ynda dura bilm©¡y©¡c©¡k".
+JOS 10:09 Ye©­ua butun gec©¡ Qilqaldan yuxary cyxyb q©¡fl©¡t©¡n onlaryn ustun©¡ g©¡ldi.
+JOS 10:10 R©¡bb onlary Ysraillil©¡rin qar©­ysynda ca©­ba©­ saldy, Ysraillil©¡r onlary Giveonda boyuk t©¡l©¡fata u©£ratdy v©¡ onlary Bet-Xoron yoxu©­unda t©¡'qib ed©¡r©¡k Azeqaya v©¡ Maqqedaya q©¡d©¡r qyrdylar.
+JOS 10:11 Emorlular Ysraillil©¡rin qar©­ysyndan qacdyqlary zaman Bet-Xoron eni©­ind©¡ ik©¡n Azeqaya q©¡d©¡r R©¡bb onlaryn ustun©¡ goyd©¡n boyuk da©­lar ya©£dyrdy v©¡ onlar oldul©¡r. Da©­ kimi dolu il©¡ ol©¡nl©¡r Ysrail ovladlarynyn qylyncla oldurdukl©¡rind©¡n daha cox idi.
+JOS 10:12 R©¡bb Emorlulary Ysrail ovladlaryna t©¡slim etdiyi gun Ye©­ua R©¡bb©¡ yalvardy v©¡ Ysraillil©¡rin gozu qar©­ysynda dedi: "Dayan ey gun©¡©­, Giveon uz©¡rind©¡, Ey ay, Ayyalon d©¡r©¡sind©¡".
+JOS 10:13 Ysrail xalqy du©­m©¡nl©¡rind©¡n qisas alana q©¡d©¡r gun©¡©­ orada dayandy v©¡ ay yerind©¡ qaldy. Bu hadis©¡ Ya©­ar kitabynda yazylmy©­dy. Gun©¡©­ goyun ortasynda durdu v©¡ l©¡ngiyib t©¡xmin©¡n butun gunu batmady.
+JOS 10:14 R©¡bbin insan s©¡sini e©­itdiyi o gun kimi bir gun n©¡ ondan ©¡vv©¡l, n©¡ d©¡ ondan sonra oldu, cunki R©¡bb Ysrail ucun vuru©­du.
+JOS 10:15 Sonra Ye©­ua v©¡ onunla birlikd©¡ butun Ysraillil©¡r Qilqaldaky ordugaha qayytdylar.
+JOS 10:16 Bu be©­ pad©­ah qacyb Maqqedada olan ma©£arada gizl©¡ndil©¡r.
+JOS 10:17 "Maqqedadaky ma©£arada gizl©¡n©¡n be©­ pad©­ah tapyldy" dey©¡ Ye©­uaya x©¡b©¡r verdil©¡r.
+JOS 10:18 Ye©­ua dedi: "Ma©£aranyn a©£zyna boyuk da©­lar yuvarladyn v©¡ onlara n©¡zar©¡t etm©¡k ucun yanyna adamlar qoyun.
+JOS 10:19 Ancaq siz dayanmayyn, du©­m©¡nl©¡rinizi t©¡'qib edin v©¡ arxadakylary da qyryn. Onlary ©­©¡h©¡rl©¡rin©¡ girm©¡y©¡ qoymayyn. Allahynyz R©¡bb onlary siz©¡ t©¡slim edib".
+JOS 10:20 Ye©­ua v©¡ Ysrail ovladlary du©­m©¡ni cox a©£yr bir m©¡©£lubiyy©¡t©¡ u©£radaraq tamamil©¡ qyrdy. Sa©£ qalanlar is©¡ qalaly ©­©¡h©¡rl©¡rd©¡ sy©£yndylar.
+JOS 10:21 Butun xalq Maqqedadaky ordugaha, Ye©­uanyn yanyna salamat qayytdy v©¡ bundan sonra Ysrail ovladlaryna qar©­y hec kim bir soz dey©¡ bilm©¡di.
+JOS 10:22 O vaxt Ye©­ua dedi: "Ma©£aranyn a©£zyny acyn, bu be©­ pad©­ahy ma©£aradan m©¡nim yanyma Qatirin".
+JOS 10:23 El©¡ d©¡ etdil©¡r, ma©£aradan bu be©­ pad©­ahy -- Yerus©¡lim pad©­ahyny, Xevron pad©­ahyny, Yarmut pad©­ahyny, Laki©­ pad©­ahyny v©¡ Eqlon pad©­ahyny onun yanyna Qatirdil©¡r.
+JOS 10:24 Bu pad©­ahlary Ye©­uanyn yanyna Qatir©¡n zaman o butun Ysrail adamlaryny ca©£yrdy. Onunla g©¡l©¡n doyu©­cul©¡rin ba©­cylaryna dedi: "Yaxynla©­yn, ayaqlarynyzy bu pad©­ahlaryn boynuna qoyun". Onlar yaxynla©­dylar, ayaqlaryny onlaryn boynuna qoydular.
+JOS 10:25 Ye©­ua onlara dedi: "Qorxmayyn v©¡ ruhdan du©­m©¡yin, quvv©¡tli v©¡ ur©¡kli olun, cunki R©¡bb vuru©­aca©£ynyz butun du©­m©¡nl©¡rinizin ba©­yna bunlary Qatir©¡c©¡k".
+JOS 10:26 Ondan sonra Ye©­ua onlary vurub oldurdu. Onlary be©­ a©£acdan asdy v©¡ ax©­ama kimi a©£acdan asyly qaldylar.
+JOS 10:27 Gun batanda Ye©­ua ©¡mr etdi ki, onlary a©£acdan endirsinl©¡r v©¡ onlary gizl©¡ndikl©¡ri ma©£araya atdylar. Ma©£aranyn a©£zyna da boyuk da©­lar qoydular v©¡ bu da©­lar bu gun©¡ q©¡d©¡r d©¡ oradadyr.
+JOS 10:28 Ye©­ua o gun Maqqedany aldy, onlary v©¡ onun t©¡r©¡find©¡ olan butun adamlary tamamil©¡ m©¡hv etdi, bir adamy bel©¡ sa©£ buraxmady. Yerixo pad©­ahynyn ba©­yna Qatirdiyini Maqqeda pad©­ahynyn ba©­yna Qatirdi.
+JOS 10:29 Ye©­ua v©¡ onunla birg©¡ butun Ysraillil©¡r Maqqedadan Livnaya kecdil©¡r v©¡ Livnaya qar©­y vuru©­dular.
+JOS 10:30 R©¡bb h©¡m ©­©¡h©¡ri, h©¡m d©¡ onun pad©­ahyny Ysraillil©¡r©¡ t©¡slim etdi. Ye©­ua pad©­ahy v©¡ orada olan butun adamlary qylyncdan kecirib bir adamy bel©¡, sa©£ buraxmady. Yerixo pad©­ahynyn ba©­yna Qatirdiyini oranyn pad©­ahynyn da ba©­yna Qatirdi.
+JOS 10:31 Ye©­ua v©¡ onunla birg©¡ butun Ysraillil©¡r Livnadan Laki©­©¡ kecib onlaryn qar©­ysynda dayanaraq Laki©­lil©¡rl©¡ vuru©­dular.
+JOS 10:32 R©¡bb Laki©­i Ysraillil©¡r©¡ t©¡slim etdi v©¡ orany ikinci gun aldylar. Livnada etdikl©¡ri kimi Laki©­i v©¡ oradaky butun adamlary qylyncdan kecirtdil©¡r.
+JOS 10:33 O zaman Gezer pad©­ahy Horam Laki©­©¡ kom©¡k etm©¡k ucun g©¡ldi. Ye©­ua onu v©¡ onun xalqyny da bir n©¡f©¡r sa©£ buraxmadan qyrdy.
+JOS 10:34 Ye©­ua v©¡ onunla birg©¡ butun Ysraillil©¡r Laki©­d©¡n Eqlona kecdil©¡r, onun qar©­ysyna cyxyb Eqlonlularla vuru©­dular.
+JOS 10:35 El©¡ h©¡min gun orany aldylar v©¡ qylyncdan kecirdil©¡r. Laki©­d©¡ etdikl©¡ri kimi Eqlondaky butun adamlary o gun tamamil©¡ m©¡hv etdil©¡r.
+JOS 10:36 Ye©­ua v©¡ onunla birg©¡ butun Ysraillil©¡r Eqlondan Xevrona kecdil©¡r v©¡ oradakylarla vuru©­dular.
+JOS 10:37 Orany da alyb pad©­ahyny, butun k©¡ndl©¡ri v©¡ butun ©¡halisini qylyncdan kecirdil©¡r. Eqlonda etdikl©¡ri kimi Xevronda da bir adam qoymadylar, orany v©¡ oradaky butun adamlary tamamil©¡ m©¡hv etdil©¡r.
+JOS 10:38 Ye©­ua v©¡ onunla birg©¡ butun Ysraillil©¡r Devir©¡ qayytdylar v©¡ oradakylarla vuru©­dular.
+JOS 10:39 Deviri, onun pad©­ahyny v©¡ butun k©¡ndl©¡rini alaraq ©¡halisini qylyncdan kecirdil©¡r. Orada olan butun adamlary tamamil©¡ m©¡hv etdil©¡r, bir adam bel©¡, sa©£ qalmady. Ye©­ua Xevronun, Livnanyn v©¡ onun pad©­ahynyn ba©­yna Qatirdiyini Devirin v©¡ onun pad©­ahynyn da ba©­yna Qatirdi.
+JOS 10:40 Ye©­ua butun olk©¡ni -- da©£lyq yerl©¡ri, Negevi, yamacly-duz©¡nlikli bolg©¡ni tutdu v©¡ butun o yerl©¡rin pad©­ahlaryny qyrdy. Ysrailin Allahy R©¡bbin ©¡mr etdiyi kimi bir adamy bel©¡, sa©£ buraxmady, h©¡r n©¡f©¡s alan adamy tamamil©¡ m©¡hv etdi.
+JOS 10:41 Ye©­ua Qade©­-Barneadan Q©¡zz©¡y©¡ v©¡ Giveona q©¡d©¡r butun Qo©­en diyarynda ya©­ayanlary qyrdy.
+JOS 10:42 Ye©­ua bir d©¡f©¡y©¡ butun pad©­ahlary v©¡ onlaryn olk©¡l©¡rini aldy, cunki Ysrailin Allahy R©¡bb Ysrail ucun vuru©­du.
+JOS 10:43 Ye©­ua v©¡ onunla birg©¡ butun Ysraillil©¡r Qilqaldaky ordugaha qayytdylar.
+JOS 11:01 Xasor pad©­ahy Yavin bunu e©­id©¡nd©¡ Madon pad©­ahy Yovava, ¨­imron pad©­ahyna, Ak©­af pad©­ahyna,
+JOS 11:02 ©­imalda -- da©£lyq yerl©¡rd©¡ki, Kinnerotun c©¡nubunda olan Aravadaky, yamacly-duz©¡nlikli bolg©¡d©¡ki v©¡ q©¡rbd©¡ yerl©¡©­©¡n Nafot-Dordaky pad©­ahlara,
+JOS 11:03 ©­©¡rqd©¡ v©¡ q©¡rbd©¡ ya©­ayan K©¡n'anlylara v©¡ Emorlulara, Xetlil©¡r©¡, Perizlil©¡r©¡, da©£lyqda ya©­ayan Yevuslulara, Xermon da©£ynyn a©­a©£ysyndaky Mispa diyarynda ya©­ayan Xivlil©¡r©¡ x©¡b©¡r gond©¡rdi.
+JOS 11:04 Bunlar ozl©¡ri il©¡ birg©¡ butun ordulary d©¡niz sahilind©¡ki qum kimi boyuk xalq olaraq coxlu at v©¡ doyu©­ arabalary il©¡ g©¡ldil©¡r.
+JOS 11:05 Butun bu pad©­ahlar birl©¡©­dil©¡r v©¡ Ysraillil©¡rl©¡ vuru©­maq ucun g©¡lib Merom sulary yanynda birg©¡ ordugah qurdular.
+JOS 11:06 R©¡bb Ye©­uaya dedi: "Onlardan qorxma, cunki sabah bu vaxt hamysyny Ysraillil©¡rin qar©­ysynda oldurub t©¡slim ed©¡c©¡y©¡m, onlaryn atlaryny topal ed©¡c©¡ks©¡n, doyu©­ arabalaryna od vurub yandyracaqsan".
+JOS 11:07 Ye©­ua v©¡ onunla birg©¡ butun doyu©­cul©¡r Merom sulary yanynda q©¡fl©¡t©¡n du©­m©¡nl©¡rin ustun©¡ cyxdylar v©¡ onlara hucum etdil©¡r.
+JOS 11:08 R©¡bb onlary Ysraillil©¡r©¡ t©¡slim edib qyrdyrdy. Ysraillil©¡r boyuk Sidona v©¡ Misrefot-Maim©¡ q©¡d©¡r, ©­©¡rq©¡ t©¡r©¡fd©¡ki Mispa vadisin©¡ q©¡d©¡r du©­m©¡nl©¡ri qovub bir n©¡f©¡r sa©£ qalmayana q©¡d©¡r hamysyny qyrdylar.
+JOS 11:09 Ye©­ua R©¡bbin ona dediyi kimi onlarla r©¡ftar etdi; atlaryny topal etdi v©¡ doyu©­ arabalaryna od vurub yandyrdy.
+JOS 11:10 O vaxt Ye©­ua geri qayydyb Xasoru aldy v©¡ onun pad©­ahyny qylyncla oldurdu. Xasor ©¡vv©¡lc©¡ butun bu olk©¡l©¡rin ba©­y idi.
+JOS 11:11 Orada olan butun adamlary qylyncdan kecirib tamamil©¡ m©¡hv etdil©¡r, n©¡f©¡s c©¡k©¡n bir n©¡f©¡r d©¡ qalmady. Sonra Xasora od vurdu.
+JOS 11:12 R©¡bbin qulu Musanyn ©¡mr etdiyi kimi Ye©­ua bu s©¡lt©¡n©¡tl©¡rin butun ©­©¡h©¡rl©¡rini v©¡ butun pad©­ahlaryny tutub hamysyny qylyncdan kecir©¡r©¡k tamamil©¡ m©¡hv etdi.
+JOS 11:13 Ancaq Ye©­uanyn yandyrdy©£y Xasordan ba©­qa t©¡p©¡cikl©¡r ustund©¡ olan ©­©¡h©¡rl©¡rd©¡n hec birini Ysraillil©¡r yandyrmadylar.
+JOS 11:14 Ysrail ovladlary bu ©­©¡h©¡rl©¡rin butun ©¡mlakyny v©¡ heyvanlaryny qar©¡t etdil©¡r. Hamysyny h©¡lak ed©¡n©¡d©¡k qylyncdan kecirib m©¡hv etdil©¡r, n©¡f©¡si c©¡k©¡n bir adam bel©¡, qalmady.
+JOS 11:15 R©¡bbin qulu Musaya ©¡mr etdiyini Musa da Ye©­uaya ©¡mr etdi v©¡ Ye©­ua da bel©¡ etdi; R©¡bb Musaya n©¡ ©¡mr etmi©­dis©¡, hamysyny yerin©¡ yetirdi.
+JOS 11:16 Ye©­ua Seir©¡ cyxan Xalaq da©£yndan, Xermon da©£y altynda, Livan vadisind©¡ki Baal-Qada q©¡d©¡r butun bu diyary -- da©£lary,
+JOS 11:17 butun Negevi, butun Qo©­en diyaryny, yamacly-duz©¡nlikli bolg©¡ni, Aravany v©¡ Ysrailin da©£lyq v©¡ yamacly-duz©¡nlikli bolg©¡sini aldy. Onlaryn butun pad©­ahlaryny tutdu v©¡ vurub oldurdu.
+JOS 11:18 Ye©­ua uzun mudd©¡t bu pad©­ahlarla vuru©­du.
+JOS 11:19 Giveonun ©¡halisi olan Xivlil©¡rd©¡n ba©­qa Ysrail ovladlary il©¡ sulh ba©£layan ba©­qa bir ©­©¡h©¡r yox idi. Butun yerl©¡r doyu©­l©¡ alynmy©­dy.
+JOS 11:20 Cunki R©¡bbin Musaya ©¡mr etdiyi kimi Ysraillil©¡r onlary r©¡hm etm©¡d©¡n tamamil©¡ m©¡hv etdil©¡r. Bel©¡likl©¡, Ysraillil©¡r©¡ qar©­y doyu©­©¡ cyxma©£a onlaryn ur©¡yini s©¡rtl©¡©­dir©¡n R©¡bbin Ozu idi.
+JOS 11:21 O vaxt Ye©­ua gedib da©£lyq Xevronda, Devird©¡, Anavda, butun Y©¡hudanyn da©£lyn bolg©¡sind©¡ v©¡ butun Ysrailin da©£lyq bolg©¡sind©¡ olan Anaqlylary qyryb m©¡hv etdi; Ye©­ua onlary ©­©¡h©¡rl©¡ri il©¡ birg©¡ tamamil©¡ yerl©¡ yeksan etdi.
+JOS 11:22 Ysrail ovladlarynyn torpa©£ynda Anaqlylar qalmady, onlar ancaq Q©¡zz©¡d©¡, Qatda v©¡ A©­dodda qaldylar.
+JOS 11:23 R©¡bbin Musaya dediyi kimi Ye©­ua butun olk©¡ni aldy. Ye©­ua orany Ysraillil©¡r©¡ h©¡r q©¡bil©¡y©¡ irs olaraq oz payyny verdi. Olk©¡ muharib©¡d©¡n ©¡min-amanly©£a cyxdy.
+JOS 12:01 Ysrail ovladlary bu pad©­ahlary oldurdul©¡r v©¡ onlaryn torpaqlaryny -- Yordan cayynyn ©­©¡rqind©¡ki butun Arava il©¡ Arnon vadisind©¡n Xermon da©£yna q©¡d©¡r olan yeri z©¡bt edib ozl©¡rin©¡ mulk etdil©¡r.
+JOS 12:02 Xe©­bonda ya©­ayan Emorlularyn pad©­ahy Sixon bu torpaqlarda hokmranlyq etmi©­di: Arnon vadisi sahilind©¡ki Aroerd©¡n v©¡ vadinin ortasyndaky Ammonlularyn s©¡rh©¡di olan Yabboq cayyna q©¡d©¡r Gileadyn yarysy,
+JOS 12:03 ©­©¡rq©¡ t©¡r©¡f Kinnerot d©¡nizind©¡n Arava d©¡nizin©¡, y©¡'ni Duz d©¡nizin©¡ q©¡d©¡r, ©­©¡rqd©¡ Bet-Ye©­imot istiqam©¡tin©¡ v©¡ c©¡nuba t©¡r©¡f Pisqa yamaclarynyn ©¡t©¡kl©¡rin©¡ q©¡d©¡r Arava torpa©£y idi.
+JOS 12:04 Sa©£ qalan Refalylardan biri olan Ba©­an pad©­ahy Oq A©­tarotda v©¡ Edreid©¡ hokmranlyq edirdi.
+JOS 12:05 O, Xermon da©£ynda, Sakada, Ge©­urlular v©¡ Maakatlylar s©¡rh©¡din©¡ q©¡d©¡r butun Ba©­anda, Xe©­bon pad©­ahy Sixonun s©¡rh©¡din©¡ q©¡d©¡r Gileadyn yarysynda hokmranlyq edirdi.
+JOS 12:06 R©¡bbin qulu Musa v©¡ Ysrail ovladlary onlary oldurdul©¡r. Sonra R©¡bbin qulu Musa onlaryn torpaqlaryny irs olaraq Ruvenlil©¡r©¡, Qatlylara, M©¡na©­©­e q©¡bil©¡sinin yarysyna verdi.
+JOS 12:07 Livan vadisind©¡ olan Baal-Qaddan Seir©¡ cyxan Xalaq da©£yna q©¡d©¡r Yordan cayynyn q©¡rb t©¡r©¡find©¡ olan torpaqlarda Ye©­ua il©¡ Ysrail ovladlarynyn oldurdukl©¡ri pad©­ahlar bunlardyr:
+JOS 12:08 Ye©­ua da©£lyq bolg©¡d©¡, yamacly-duz©¡nlikli bolg©¡d©¡, Aravada, yamaclarda, cold©¡, Negevd©¡ yerl©¡©­©¡n bu torpaqlary, y©¡'ni Xetlil©¡r, Emorlular, K©¡n'anlylar, Perizlil©¡r, Xivlil©¡r v©¡ Yevuslular olk©¡sini, Ysrail q©¡bil©¡l©¡rin©¡ torpaq payy kimi mulk olaraq verdi.
+JOS 12:09 Yerixo pad©­ahy; Bet-Elin yanyndaky Ay ©­©¡h©¡rinin pad©­ahy;
+JOS 12:10 Yerus©¡lim pad©­ahy; Xevron pad©­ahy;
+JOS 12:11 Yarmut pad©­ahy; Laki©­ pad©­ahy;
+JOS 12:12 Eqlon pad©­ahy; Gezer pad©­ahy;
+JOS 12:13 Devir pad©­ahy; Geder pad©­ahy;
+JOS 12:14 Xorma pad©­ahy; Arad pad©­ahy;
+JOS 12:15 Livna pad©­ahy; Adullam pad©­ahy;
+JOS 12:16 Maqqeda pad©­ahy; Bet-El pad©­ahy;
+JOS 12:17 Tappuah pad©­ahy; Xefer pad©­ahy;
+JOS 12:18 Afeq pad©­ahy; La©­©­aron pad©­ahy;
+JOS 12:19 Madon pad©­ahy; Xasor pad©­ahy;
+JOS 12:20 ¨­imron-Meron pad©­ahy; Ak©­af pad©­ahy;
+JOS 12:21 Taanak pad©­ahy; Megiddo pad©­ahy;
+JOS 12:22 Qede©­ pad©­ahy; Karmeld©¡ki Yoqneam pad©­ahy;
+JOS 12:23 Nafot-Dordaky Dor pad©­ahy; Qilqaldaky Qoyim pad©­ahy;
+JOS 12:24 Tirsa pad©­ahy.Butun pad©­ahlar c©¡mi 31 n©¡f©¡r idi.
+JOS 13:01 Ye©­ua qocalyb ya©­a dolmu©­du. R©¡bb ona dedi: "S©¡n qocalyb ya©­a dolmusan, ancaq mulk olaraq almaq ucun olduqca cox yer qalyb.
+JOS 13:02 Qalan yerl©¡r bunlardyr: Fili©­tlil©¡rin butun ©¡yal©¡tl©¡ri, Ge©­urlularyn butun torpaqlary;
+JOS 13:03 Misir qar©­ysynda olan ¨­ixor cayyndan ©­imala t©¡r©¡f K©¡n'anlylaryn torpa©£y sayylan Eqron s©¡rh©¡din©¡ q©¡d©¡r torpaqlar; Fili©­tlil©¡rin be©­ a©£asyna m©¡xsus Q©¡zz©¡lil©¡rin, A©­dodlularyn, E©­qelonlularyn, Qatlylaryn torpaqlary v©¡ Eqronlularyn a©£alaryna m©¡xsus torpaqlar; Avvalylaryn torpa©£y;
+JOS 13:04 c©¡nubda butun K©¡n'an torpa©£y, Sidonlulara m©¡xsus Mearadan Afeq©¡ -- Emorlularyn s©¡rh©¡dl©¡rin©¡ q©¡d©¡r olan torpaqlar;
+JOS 13:05 Gevallylaryn torpa©£y, Xermon da©£y ©¡t©¡yind©¡ olan Baal-Qaddan Xamat kecidin©¡ q©¡d©¡r gun do©£ana t©¡r©¡f butun Livan;
+JOS 13:06 Livandan Misrefot-Mayim©¡ q©¡d©¡r butun da©£lyq ©¡halisi v©¡ butun Sidonlulary da Ysrail ovladlarynyn qar©­ysyndan M©¡n qovaca©£am. Ancaq s©¡n©¡ ©¡mr etdiyim kimi bu torpaqlary Ysraillil©¡r©¡ irs olaraq bol.
+JOS 13:07 Yndi bu yerl©¡ri doqquz q©¡bil©¡ il©¡ Mena©­©­e q©¡bil©¡sinin yarysyna irs olaraq bol".
+JOS 13:08 Mena©­©­e q©¡bil©¡sinin yarysy il©¡ birg©¡ Ruvenlil©¡r v©¡ Qadlylar Musanyn Yordan cayynyn ©­©¡rq t©¡r©¡find©¡ onlara verdiyi irs torpaqlary, R©¡bbin qulu Musanyn onlara verdiyi bu torpaqlary almy©­dylar:
+JOS 13:09 Arnon vadisi k©¡narynda olan Aroerd©¡n vadinin ortasynda olan ©­©¡h©¡rl©¡ Divona q©¡d©¡r butun Medva yaylasy;
+JOS 13:10 Ammonlularyn s©¡rh©¡din©¡ q©¡d©¡r Xe©­bonda hokmranlyq ed©¡n Emorlularyn pad©­ahy Sixonun butun ©­©¡h©¡rl©¡ri;
+JOS 13:11 Gilead, Ge©­urlular v©¡ Maakatlylaryn torpaqlary, butun Xermon da©£y, Salkaya q©¡d©¡r butun Ba©­an;
+JOS 13:12 A©­tarot v©¡ Edreid©¡ hokmranlyq ed©¡n, sa©£ qalan Refalylardan biri olan Oqun Ba©­andaky butun torpaqlary; Musa butun bu torpaqlarda ya©­ayanlary doyu©­l©¡ qovmu©­du.
+JOS 13:13 Ancaq Ysraillil©¡r Ge©­urlulary v©¡ Maakatlylary qovmadylar. Ge©­urlularla Maakatlylar bu gun©¡ q©¡d©¡r Ysraillil©¡r arasynda ya©­ayyrlar.
+JOS 13:14 Amma Levi q©¡bil©¡sin©¡ irs olaraq torpaq verilm©¡di, cunki R©¡bbin Musaya dediyi kimi onlaryn irsi Ysrailin Allahy R©¡bb©¡ Qatiril©¡n t©¡qdiml©¡rdir.
+JOS 13:15 Musa Ruven ovladlarynyn q©¡bil©¡sin©¡ n©¡sill©¡rin©¡ gor©¡ pay verdi.
+JOS 13:16 Onlaryn s©¡rh©¡di bel©¡ idi: Arnon vadisi k©¡naryndaky Aroerd©¡n, bu vadinin ortasyndaky ©­©¡h©¡r v©¡ Medva yanynda olan butun yayla;
+JOS 13:17 Xe©­bon v©¡ yaylada yerl©¡©­©¡n ©­©¡h©¡rl©¡rin hamysy -- Divon, Bamot-Baal, Bet-Baal-Meon,
+JOS 13:18 Yahas, Qedemot, Mefaat,
+JOS 13:19 Qiryatayim, Sivma, d©¡r©¡ da©£ynda olan Seret-¨­ahar,
+JOS 13:20 Bet-P©¡or, Pisqa yamaclary, Bet-Ye©­imot,
+JOS 13:21 bu yaylanyn butun ©­©¡h©¡rl©¡ri, Xe©­bonda hokmranlyq ed©¡n Emorlular pad©­ahy Sixonun butun olk©¡si idi. Musa Sixonu v©¡ Midyan ba©­cylary olan v©¡ onun olk©¡sind©¡ ya©­ayan a©£alary -- Evini, Reqemi, Suru, Xuru, Revany oldurdu.
+JOS 13:22 Ysrail ovladlary oldurdukl©¡ri adamlarla birg©¡ Beor o©£lu falcy Bilamy da qylyncdan kecirtdil©¡r.
+JOS 13:23 Ruven ovladlarynyn s©¡rh©¡di Yordan cayy il©¡ sahil torpaqlary idi. Ruven ovladlarynyn n©¡sill©¡rin©¡ gor©¡ irsi olan ©­©¡h©¡rl©¡r v©¡ onlaryn k©¡ndl©¡ri bunlar idi.
+JOS 13:24 Musa Qad q©¡bil©¡sin©¡, Qad ovladlaryna n©¡sill©¡rin©¡ gor©¡ torpaq verdi.
+JOS 13:25 Onlaryn s©¡rh©¡di is©¡ bel©¡ idi: Yazer, Gileadyn butun ©­©¡h©¡rl©¡ri v©¡ Rabba qar©­ysynda olan Aroer©¡ q©¡d©¡r Ammon ovladlary olk©¡sinin yarysy;
+JOS 13:26 Xe©­bondan Ramat-Mispa v©¡ Betonim©¡ q©¡d©¡r; Maxanayimd©¡n Devir s©¡rh©¡din©¡ q©¡d©¡r;
+JOS 13:27 d©¡r©¡d©¡ Bet-Haram, Bet-Nimra, Sukkot, Safon, Xe©­bon pad©­ahy Sixonun olk©¡sinin qalan hiss©¡si, Yordan cayy il©¡ onun sahil torpaqlary, Yordan cayynyn ©­©¡rq t©¡r©¡find©¡n Kinnerot d©¡nizinin c©¡nub sahilin©¡ q©¡d©¡r idi.
+JOS 13:28 Qad ovladlarynyn n©¡sill©¡rin©¡ gor©¡ torpaq irsi olan ©­©¡h©¡rl©¡r v©¡ onlaryn k©¡ndl©¡ri bunlar idi.
+JOS 13:29 Musa Mena©­©­e q©¡bil©¡sinin yarysyna torpaq verdi ki, bu da Mena©­©­e ovladlary q©¡bil©¡sinin yarysy ucun, n©¡sill©¡rin©¡ gor©¡ idi.
+JOS 13:30 Onlaryn torpa©£y Maxanayimd©¡n, butun Ba©­an diyary, Ba©­an pad©­ahy Oqun butun olk©¡si v©¡ Ba©­anda olan Yairin butun q©¡s©¡b©¡l©¡ri d©¡ daxil olmaqla altmy©­ ©­©¡h©¡r idi.
+JOS 13:31 Gileadyn yarysy Ba©­an pad©­ahy Oqun olk©¡sind©¡ki A©­tarot v©¡ Edrei ©­©¡h©¡rl©¡ri d©¡ ©¡hat©¡ edirdi. Bunlar Mena©­©­e o©£lu Makir ovladlaryna n©¡sill©¡rin©¡ gor©¡ Makir ovladlarynyn yarysyna verilm©¡k ucun idi.
+JOS 13:32 Yerixo ©­©¡h©¡rinin qar©­ysynda, Yordan cayynyn ©­©¡rq t©¡r©¡find©¡ki Moav duz©¡nlikl©¡rind©¡ Musanyn bolduyu irs olan torpaqlar bunlar idi.
+JOS 13:33 Ancaq Musa Levi q©¡bil©¡sin©¡ irs olaraq torpaq verm©¡di. R©¡bbin onlara dediyi kimi Ysrailin Allahy R©¡bb Ozu onlaryn irsidir.
+JOS 14:01 Ysrail ovladlary K©¡n'an torpa©£yndan irs olaraq aldyqlary torpaqlar bunlardyr; bu torpaqlar kahin Eleazar, Nun o©£lu Ye©­ua v©¡ Ysrail ovladlary q©¡bil©¡l©¡rinin n©¡sil ba©­cylary,
+JOS 14:02 R©¡bbin Musa vasit©¡sil©¡ buyurdu©£u kimi doqquz q©¡bil©¡ v©¡ bir q©¡bil©¡nin yarysy ucun irs olaraq torpaqlary pu©­k il©¡ boldul©¡r.
+JOS 14:03 Cunki Musa iki q©¡bil©¡ il©¡ yarym q©¡bil©¡nin irs olan torpa©£yny Yordanyn ©­©¡rq t©¡r©¡find©¡ onlara vermi©­di, lakin onlaryn arasynda Levilil©¡r©¡ irs olaraq torpaq verm©¡mi©­di.
+JOS 14:04 Cunki Yusif ovladlary Mena©­©­e v©¡ Efrayim q©¡bil©¡sind©¡n ibar©¡t iki q©¡bil©¡ oldu. Bundan sonra Levilil©¡r©¡ ya©­amaqdan otru ©­©¡h©¡rl©¡rd©¡n, surul©¡ri v©¡ naxyrlary ucun otlaqlardan ba©­qa hec bir torpaq hiss©¡si verilm©¡di.
+JOS 14:05 Ysrail ovladlary R©¡bbin Musaya buyurdu©£u kimi etdil©¡r v©¡ torpa©£y bolu©­durdul©¡r.
+JOS 14:06 Bel©¡ bir zamanda Y©¡huda ovladlary Qilqala -- Ye©­uanyn yanyna g©¡ldil©¡r. Qenizli Yefunne o©£lu Kalev Ye©­uaya dedi: "Qade©­-Barneada R©¡bbin s©¡ninl©¡ m©¡nim haqqymda Allah adamy Musaya dediyi sozu s©¡n ozun bilirs©¡n.
+JOS 14:07 R©¡bbin qulu Musa olk©¡ni gozd©¡n kecirtm©¡k ucun Qade©­-Barneadan m©¡ni gond©¡r©¡nd©¡ qyrx ya©­ynda idim. M©¡n ona s©¡mimi q©¡lbd©¡n mujd©¡ Qatirdim.
+JOS 14:08 Lakin m©¡niml©¡ birlikd©¡ ged©¡n soyda©­larym xalqyn ur©¡yini uzdul©¡r. Amma m©¡n s©¡mimi q©¡lbl©¡ Allahym R©¡bbin ardynca getdim.
+JOS 14:09 O gun Musa and icib dedi: "S©¡n q©¡d©¡m basdy©£yn torpaq mutl©¡q s©¡n©¡ v©¡ s©¡nin ovladlaryna ©¡b©¡di irs olaraq veril©¡c©¡k, cunki s©¡n Allahym R©¡bbin ardynca s©¡mimi q©¡lbl©¡ getdin>>.
+JOS 14:10 Yndi artyq Ysraillil©¡r s©¡hrada ged©¡rk©¡n R©¡bbin Musaya bu sozu dediyi vaxtdan qyrx be©­ il kecir. R©¡bb dediyi kimi m©¡n©¡ omur verdi, bax m©¡n bu gun s©¡ks©¡n be©­ ya©­yndayam.
+JOS 14:11 Musanyn m©¡ni gond©¡rdiyi vaxta oldu©£um kimi bu gun d©¡ quvv©¡tliy©¡m; o zaman quvv©¡tim nec©¡ idis©¡, indi d©¡ girib-cyxmaq v©¡ doyu©­m©¡k ucun el©¡ quvv©¡tim var.
+JOS 14:12 Buna gor©¡ d©¡ R©¡bbin o zaman dediyi bu da©£lyq yeri s©¡n indi m©¡n©¡ ver. Bu da©£lyq yerd©¡ Anaqlylaryn, boyuk v©¡ qala divarly ©­©¡h©¡rl©¡rin oldu©£unu o gun s©¡n d©¡ e©­itdin. B©¡lk©¡ R©¡bb m©¡niml©¡ olar v©¡ m©¡n d©¡ R©¡bbin dediyi kimi onlary qovaram".
+JOS 14:13 Ye©­ua ona xeyir-dua verdi. Xevronu Yefunne o©£lu Kalev©¡ irs olaraq verdi.
+JOS 14:14 Bunun ucun Xevron bu gun©¡ q©¡d©¡r Qenizli Yefunne o©£lu Kalevin irsi torpa©£ydyr. Cunki o s©¡mimi q©¡lbl©¡ Ysrailin Allahy R©¡bbin ardynca getmi©­di.
+JOS 14:15 Xevronun ady ©¡vv©¡lc©¡ Qiryat-Arba idi. Anaqlylar arasynda Arba ©¡n boyuk adam olmu©­du.Olk©¡ muharib©¡d©¡n dincliy©¡ cyxdy.
+JOS 15:01 N©¡sill©¡rin©¡ gor©¡ Y©¡huda ovladlary q©¡bil©¡sinin irs torpa©£y Edom s©¡rh©¡din©¡, c©¡nuba do©£ru v©¡ oranyn ©¡n c©¡nubunda yerl©¡©­©¡n Zin s©¡hrasyna q©¡d©¡r idi.
+JOS 15:02 Onlaryn c©¡nub s©¡rh©¡di Duz d©¡nizi qurtaran yerd©¡n -- c©¡nubda yerl©¡©­©¡n korf©¡zd©¡n ba©­layyrdy.
+JOS 15:03 Aqrabbim kecidinin c©¡nubundan kecib Zin©¡ catyrdy v©¡ oradan Qade©­-Barneanyn c©¡nubundan qalxaraq Xesrona catyrdy. Buradan Addara qalxyb Qarqaya donurdu.
+JOS 15:04 Sonra is©¡ Asmonadan kecib Misir vadisin©¡ cyxyrdy v©¡ bu s©¡rh©¡din sonu d©¡nizd©¡ qurtaryrdy. R©¡bb demi©­di ki, c©¡nub s©¡rh©¡diniz bura olacaq.
+JOS 15:05 ¨­©¡rq s©¡rh©¡di Yordan cayynyn m©¡ns©¡bind©¡n Duz d©¡nizi boyunca idi. ¨­imal t©¡r©¡fd©¡n is©¡ bu s©¡rh©¡d Yordan cayynyn m©¡ns©¡bind©¡ yerl©¡©­©¡n su korf©¡zind©¡n ba©­layyrdy.
+JOS 15:06 Sonra bu s©¡rh©¡d Bet-Xoqlaya qalxaraq Bet-Aravanyn ©­imalyndan kecirdi v©¡ Ruven o©£lu Bohanyn qayasyna catyrdy.
+JOS 15:07 Sonra is©¡ Akor d©¡r©¡sind©¡n Devir©¡ cyxyb oranyn c©¡nubundaky Adummim yoxu©­u qar©­ysynda olan Qilqala do©£ru, ©­imala yon©¡lirdi. Buradan is©¡ En-¨­eme©­ sularyna kecirdi v©¡ onun sonu En-Rogeld©¡ qurtaryrdy.
+JOS 15:08 Sonra s©¡rh©¡d Ben-Hinnom d©¡r©¡sind©¡n c©¡nuba do©£ru Yevuslularyn ©­©¡h©¡rinin, y©¡'ni Yerus©¡limin arxasyndan kecib buradan Refaim vadisinin ©­imal qutbund©¡ olan Hinnom d©¡r©¡sinin q©¡rbind©¡ki da©£yn t©¡p©¡sin©¡ qalxyrdy.
+JOS 15:09 Bu da©£yn t©¡p©¡sind©¡n is©¡ Neftoah sularynyn m©¡nb©¡yin©¡ do©£ru uzanyb Efron da©£yndaky ©­©¡h©¡rl©¡r©¡ cyxyr v©¡ oradan Baalaya, y©¡'ni Qiryat-Yearim©¡ t©¡r©¡f uzanyrdy.
+JOS 15:10 Baaladan q©¡rb©¡ do©£ru, Seir da©£yna q©¡d©¡r don©¡nd©¡n sonra Yearim da©£ynyn, y©¡'ni Kesalonun ©­imal t©¡r©¡find©¡n kecib Bet-¨­eme©­©¡ en©¡r©¡k Timnaya catyrdy.
+JOS 15:11 Sonra is©¡ Eqronun yanyndan ©­imala do©£ru cyxaraq ¨­ikkerona uzanyb Baala da©£yna kec©¡r©¡k Yavneel©¡ qalxyrdy. Burada s©¡rh©¡din sonu d©¡nizd©¡ qurtaryrdy.
+JOS 15:12 Boyuk d©¡nizin sahili q©¡rb s©¡rh©¡di idi. N©¡sill©¡rin©¡ gor©¡ Y©¡huda ovladlaryna veril©¡n torpa©£yn s©¡rh©¡di bel©¡ idi.
+JOS 15:13 R©¡bbin ©¡mrin©¡ gor©¡ Ye©­ua Y©¡hudalylaryn torpa©£ynda olan Qiryat-Arbany, y©¡'ni Xevronu irs olaraq Yefunne o©£lu Kalev©¡ verdi. Arba Anaqyn atasy idi.
+JOS 15:14 Kalev Anaq o©£ullaryndan Anaqyn uc o©£lu ¨­e©­ayy, Aximany v©¡ Talmayy oradan qovdu.
+JOS 15:15 Bundan sonra Devir ©¡halisin©¡ qar©­y cyxdy. Devirin ©¡vv©¡lki ady Qiryat-Sefer idi.
+JOS 15:16 Kalev dedi: "Kim Qiryat-Seferlil©¡ri qyryb, orany alarsa, qyzym Aksany ona ©¡r©¡ ver©¡c©¡y©¡m".
+JOS 15:17 Orany Kalevin qarda©­y K©¡n©¡zin o©£lu Otniel aldy. Kalev d©¡ qyzy Aksany ona ©¡r©¡ verdi.
+JOS 15:18 Aksa ona ©¡r©¡ ged©¡nd©¡ ©¡rini atasyndan bir tarla ist©¡m©¡y©¡ sovq etdirdi. Qyz e©­©­©¡yind©¡n du©­©¡nd©¡ Kalev ona dedi: "N©¡ ist©¡yirs©¡n?"
+JOS 15:19 Aksa dedi: "M©¡n©¡ bir pay da ver. Madam ki Negev torpa©£yny m©¡n©¡ verdin, onda su qaynaqlaryny da m©¡n©¡ ver". Kalev ona yuxarydaky v©¡ a©­a©£ydaky su qaynaqlaryny verdi.
+JOS 15:20 N©¡sill©¡rin©¡ gor©¡ Y©¡huda ovladlarynyn q©¡bil©¡sinin irs torpa©£y budur:
+JOS 15:21 Y©¡huda ovladlary q©¡bil©¡sinin Edom s©¡rh©¡din©¡ do©£ru ©¡n c©¡nubda yerl©¡©­©¡n ©­©¡h©¡rl©¡ri bunlardyr; Qavseel, Eder, Yaqur,
+JOS 15:22 Qina, Dimona, Adada,
+JOS 15:23 Qede©­, Xasor, Ytnan,
+JOS 15:24 Zif, Telem, Bealot,
+JOS 15:25 Xasor-Xadatta, Qeriyyot-Xesron, y©¡'ni Xasor
+JOS 15:26 Amam, ¨­ema, Molada,
+JOS 15:27 Xasar-Qadda, Xe©­mon, Bet-Pelet,
+JOS 15:28 Xasar-¨­ual, Beer-¨­eva, Bizyotya,
+JOS 15:29 Baala, Yyim, Esem,
+JOS 15:30 Eltolad, Kesil, Xorma,
+JOS 15:31 Ziqlaq, Madmanna, Sansanna,
+JOS 15:32 Levaot, ¨­ilxim, Ayin v©¡ Rimmon. Bu ©­©¡h©¡rl©¡rin hamysy k©¡ndl©¡ri il©¡ birlikd©¡ iyirmi doqquz ©­©¡h©¡r idi.
+JOS 15:33 Yamacly-duz©¡nlikli bolg©¡d©¡ yerl©¡©­©¡n ©­©¡h©¡rl©¡r is©¡ bunlardyr: E©­taol, Sora, A©­na,
+JOS 15:34 Zanoah, En-Qannim, Tappuah, Enam,
+JOS 15:35 Yarmut, Adullam, Soko, Azeqa,
+JOS 15:36 ¨­aarayim, Aditayim, Gedera v©¡ Gederotayim; bunlar da k©¡ndl©¡ri il©¡ birlikd©¡ on dord ©­©¡h©¡r idi.
+JOS 15:37 Senan, Xada©­a, Miqdal-Qad,
+JOS 15:38 Dilan, Mispe, Yoqteel,
+JOS 15:39 Laki©­, Bosqat, Eqlon,
+JOS 15:40 Kabbon, Laxmas, Kitli©­,
+JOS 15:41 Gederot, Bet-Daqon, Naama v©¡ Maqqeda. Bunlar da k©¡ndl©¡ri il©¡ birlikd©¡ on alty ©­©¡h©¡r idi.
+JOS 15:42 Livna, Eter, A©­an,
+JOS 15:43 Yftax, A©­na, Nesiv,
+JOS 15:44 Qeila, Akziv v©¡ Mare©­a. Bunlar da k©¡ndl©¡ri il©¡ birlikd©¡ doqquz ©­©¡h©¡r idi.
+JOS 15:45 Q©¡s©¡b©¡l©¡ri v©¡ k©¡ndl©¡ri il©¡ birlikd©¡ Eqron,
+JOS 15:46 Eqrondan d©¡niz©¡ q©¡d©¡r k©¡ndl©¡ri il©¡ birlikd©¡ butun A©­dod ©¡trafynda yerl©¡©­©¡nl©¡r,
+JOS 15:47 A©­dod v©¡ onun q©¡s©¡b©¡l©¡ri il©¡ k©¡ndl©¡ri; Misir vadisin©¡ v©¡ Boyuk d©¡nizin sahilin©¡ q©¡d©¡r olan Q©¡zz©¡ v©¡ onun q©¡s©¡b©¡l©¡ri il©¡ k©¡ndl©¡ri.
+JOS 15:48 Da©£lyq bolg©¡sind©¡ yerl©¡©­©¡n ©­©¡h©¡rl©¡r is©¡ bunlardyr: ¨­amir, Yattir, Soko,
+JOS 15:49 Danna, Qiryat-Sanna, y©¡'ni Devir,
+JOS 15:50 Anav, E©­temo, Anim,
+JOS 15:51 Qo©­en, Xolon v©¡ Gilo. Bunlar da k©¡ndl©¡ri il©¡ birlikd©¡ on bir ©­©¡h©¡r idi.
+JOS 15:52 Arav, Ruma, E©­an,
+JOS 15:53 Yanim, Bet-Tappuah, Afeqa,
+JOS 15:54 Xumta, Qiryat-Arba, y©¡'ni Xevron, Sior. Bunlar da k©¡ndl©¡ri il©¡ birlikd©¡ doqquz ©­©¡h©¡r idi.
+JOS 15:55 Maon, Karmel, Zif, Yutta,
+JOS 15:56 Yzreel, Yoqdeam, Zanoah,
+JOS 15:57 Qayin, Givea, Timna. Bunlar da k©¡ndl©¡ri il©¡ birlikd©¡ on ©­©¡h©¡r idi.
+JOS 15:58 Xalxul, Bet-Sur, Gedor,
+JOS 15:59 Maarat, Bet-Anot, Elteqon. Bunlar da k©¡ndl©¡ri il©¡ birlikd©¡ alty ©­©¡h©¡r idi.
+JOS 15:60 Qiryat-Baal, y©¡'ni Qiryat-Yearim, Rabba. Bunlar da k©¡ndl©¡ri il©¡ birlikd©¡ iki ©­©¡h©¡r idi.
+JOS 15:61 Collukd©¡ yerl©¡©­©¡n ©­©¡h©¡rl©¡r is©¡ bunlardyr: Bet-Arava, Middin, Sekaka,
+JOS 15:62 Niv©­an, Duz ©­©¡h©¡ri, En-Gedi. Bunlar da k©¡ndl©¡ri il©¡ birlikd©¡ alty ©­©¡h©¡r idi.
+JOS 15:63 Y©¡huda ovladlary Yerus©¡limd©¡ ya©­ayan Yevuslulary qova bilm©¡dil©¡r v©¡ Yevuslular bu gun©¡ q©¡d©¡r Y©¡huda ovladlary il©¡ birlikd©¡ Yerus©¡limd©¡ ya©­ayyrlar.
+JOS 16:01 Yusif ovladlaryna pu©­k il©¡ du©­©¡n torpaqlaryn s©¡rh©¡di ©­©¡rqd©¡n Yerixo sularyndan -- qar©­ysyndaky Yordan cayyndan ba©­layyb colluy©¡, Yerixodan Bet-Elin da©£lyq bolg©¡sin©¡ qalxyrdy.
+JOS 16:02 Bet-Eld©¡n is©¡ Luza cyxyb, Arxlil©¡r torpa©£yna, Atarota kecirdi.
+JOS 16:03 Sonra q©¡rb©¡ do©£ru A©­a©£y Bet-Xoron torpa©£yna q©¡d©¡r, Yafletlil©¡r torpa©£yna, bundan sonra is©¡ Gezer©¡ q©¡d©¡r enirdi. Bu s©¡rh©¡din sonu d©¡nizd©¡ qurtaryrdy.
+JOS 16:04 Yusifin ovladlary Mena©­©­e v©¡ Efrayim torpaqlaryny irs olaraq aldylar.
+JOS 16:05 Efrayim ovladlarynyn n©¡sill©¡rin©¡ gor©¡ irs torpa©£ynyn s©¡rh©¡di bel©¡ idi. ¨­©¡rq©¡ do©£ru Atrot-Addardan Yuxary Bet-Xorona q©¡d©¡r gedib d©¡nizd©¡ bitirdi.
+JOS 16:06 ¨­imal t©¡r©¡fd©¡n is©¡ Mikmetatdan ©­©¡rq©¡ t©¡r©¡f cyxyb, Taanat-¨­ilo ©­©¡h©¡rinin ©­©¡rqind©¡n don©¡r©¡k Yanoahyn ©­©¡rqin©¡ cyxyrdy.
+JOS 16:07 Yanoahdan is©¡ Atarota v©¡ Naaraya en©¡r©¡k oradan Yerixoya catyr v©¡ sonu Yordan cayynda qurtaryrdy.
+JOS 16:08 Bu s©¡rh©¡d Tappuahdan q©¡rb©¡ t©¡r©¡f Qana vadisin©¡ ged©¡r©¡k sonu d©¡nizd©¡ bitirdi. N©¡sill©¡rin©¡ gor©¡ Efrayim ovladlary q©¡bil©¡sinin irs torpa©£y bunlardyr.
+JOS 16:09 Bundan ©¡lav©¡ Mena©­©­e ovladlaryna du©­©¡n torpaqlarda da Efrayim ovladlary ucun ayrylan ©­©¡h©¡r v©¡ k©¡ndl©¡r var idi.
+JOS 16:10 Amma Efrayim ovladlary Gezerd©¡ ya©­ayan K©¡n'anlylary qovmadylar. Onlar bu gun©¡ q©¡d©¡r Efrayim ovladlary arasynda ya©­ayyr, Efrayim ovladlary ucun muk©¡ll©¡fiyy©¡tcidirl©¡r.
+JOS 17:01 Mena©­©­e q©¡bil©¡sinin pu©­kun©¡ bu torpaqlar du©­du: Mena©­©­e Yusifin ilk o©£lu idi. Gileadyn atasy Makir is©¡ Mena©­©­enin ilk o©£lu idi. Makir doyu©­cu oldu©£u ucun Gilead v©¡ Ba©­an torpa©£y onun oldu.
+JOS 17:02 Mena©­©­enin o biri o©£ullary -- Aviezerin, Xeleqin, Asrielin, ¨­ekemin, Xeferin v©¡ ¨­emidanyn o©£ullary ucun d©¡ n©¡sill©¡rin©¡ gor©¡ pu©­k du©­du; bunlar n©¡sill©¡rin©¡ gor©¡ Yusif o©£lu Mena©­©­enin ki©­i n©¡sli idi.
+JOS 17:03 Lakin Mena©­©­e o©£lu Makir o©£lu Gilead o©£lu Xefer o©£lu Selofxadyn o©£lanlary yox idi, ancaq qyzlary var idi. Qyzlarynyn adlary bel©¡ idi: Maxla, Noa, Xoqla, Milka, Tirsa.
+JOS 17:04 Onlar kahin Eleazaryn, Nun o©£lu Ye©­uanyn v©¡ r©¡hb©¡rl©¡rin qar©­ysyna g©¡lib dedil©¡r: "R©¡bb Musaya buyurmu©­du ki, soyda©­larymyzyn yanynda biz©¡ irs torpaq versin". Onda Ye©­ua R©¡bbin ©¡mrin©¡ gor©¡ atalarynyn ki©­i qohumlary arasynda onlara irs olaraq torpaq verdi.
+JOS 17:05 Mena©­©­ey©¡ Yordan cayynyn o tayynda olan Gilead v©¡ Ba©­an torpa©£yndan ba©­qa on hiss©¡ torpaq da du©­du,
+JOS 17:06 cunki Mena©­©­e qyzlary da onun o©£ullary arasyndan irs olaraq torpaq aldylar. Gilead diyary Mena©­©­enin qalan o©£ullaryna m©¡xsus idi.
+JOS 17:07 Mena©­©­enin s©¡rh©¡di A©­erd©¡n ¨­ekemin ©­©¡rqind©¡ olan Mikmetata uzanaraq c©¡nuba t©¡r©¡f En-Tappuah ©¡halisinin yerl©¡rin©¡ g©¡lib catyrdy.
+JOS 17:08 Tappuah torpa©£y Mena©­©­enin idi, amma Mena©­©­e s©¡rh©¡dind©¡ olan Tappuah ©­©¡h©¡ri is©¡ Efrayim o©£ullaryna m©¡xsus idi.
+JOS 17:09 S©¡rh©¡d Qana vadisin©¡ enirdi. Bu vadinin c©¡nubunda olan ©­©¡h©¡rl©¡r Mena©­©­enin ©­©¡h©¡rl©¡ri arasynda olsa da, Efrayimin idi. Mena©­©­enin s©¡rh©¡di vadinin ©­imal t©¡r©¡find©¡ idi, sonu is©¡ d©¡nizd©¡ qurtaryrdy.
+JOS 17:10 S©¡rh©¡din c©¡nubu Efrayimin, ©­imaly is©¡ Mena©­©­enin idi. D©¡niz d©¡ Mena©­©­enin s©¡rh©¡di idi; s©¡rh©¡d ©­imaldan A©­er©¡, ©­©¡rqd©¡n Yssakara gedib catyrdy.
+JOS 17:11 Yssakar v©¡ A©­er torpaqlarynyn daxilind©¡ olan bu ©­©¡h©¡rl©¡r Mena©­©­enin idi: Bet-¨­eanla q©¡s©¡b©¡l©¡ri, Yvleamla q©¡s©¡b©¡l©¡ri, Dorla q©¡s©¡b©¡l©¡rinin ©¡halisi, En-Dorla q©¡s©¡b©¡l©¡rinin ©¡halisi, Taanakla q©¡s©¡b©¡l©¡rinin ©¡halisi, Megiddo il©¡ q©¡s©¡b©¡l©¡rinin ©¡halisi; bunlar birlikd©¡ uc bolg©¡d©¡n ibar©¡t idi.
+JOS 17:12 Mena©­©­e ovladlary bu ©­©¡h©¡rl©¡rd©¡ ya©­ayanlary qova bilm©¡dil©¡r, buna gor©¡ K©¡n'anlylar da bu torpaqda qaldylar.
+JOS 17:13 Ysraillil©¡r quvv©¡tl©¡n©¡nd©¡ K©¡n'anlylary ozl©¡rin©¡ muk©¡ll©¡fiyy©¡tci etdil©¡r, amma tamamil©¡ qovmadylar.
+JOS 17:14 Yusif ovladlary Ye©­uaya bel©¡ dedil©¡r: "Yrs torpaq almaq ucun niy©¡ biz©¡ t©¡k pu©­kl©¡ bir pay verdin? Biz boyuk xalqyq v©¡ indiy©¡ q©¡d©¡r R©¡bb biz©¡ b©¡r©¡k©¡t verib".
+JOS 17:15 Ye©­ua onlara dedi: "¨¡g©¡r siz boyuk xalqsynyzsa v©¡ Efrayimin da©£lyq bolg©¡si siz©¡ darlyq edirs©¡, me©­©¡liy©¡ cyxyn, orada Perizlil©¡r v©¡ Refalylar torpa©£ynda ozunuz©¡ yer edin".
+JOS 17:16 Yusif ovladlary dedil©¡r: "Da©£lyq bolg©¡si biz©¡ b©¡s deyil. Ancaq d©¡r©¡d©¡ olan torpaqda -- Bet-¨­ean v©¡ onun q©¡s©¡b©¡l©¡rind©¡, Yzreel vadisind©¡ ya©­ayan butun K©¡n'anlylaryn d©¡mir doyu©­ arabalary var".
+JOS 17:17 Onda Ye©­ua Yusif n©¡slin©¡ -- Efrayimlil©¡r©¡ v©¡ Mena©­©­elil©¡r©¡ bel©¡ dedi: "Siz boyuk xalqsynyz, quvv©¡tiniz d©¡ boyukdur, ona gor©¡ siz©¡ bir pu©­k kifay©¡t deyil.
+JOS 17:18 Da©£lyq bolg©¡ d©¡ sizin olacaq, o yer me©­©¡likdir, amma siz orany t©¡mizl©¡y©¡c©¡ksiniz v©¡ butunlukl©¡ sizin olacaq. K©¡n'anlylar quvv©¡tli olsa da, onlaryn d©¡mir doyu©­ arabalary olsa da, siz onlary qova bil©¡c©¡ksiniz".
+JOS 18:01 Butun Ysrail ovladlarynyn icmasy ¨­iloya yy©£y©­yb orada Huzur cadyryny qurdular. Bu torpaq onlaryn hokmranly©£y altynda idi.
+JOS 18:02 Ysrail ovladlarynyn yeddi q©¡bil©¡si arasynda is©¡ irs olan torpaqlar h©¡l©¡ paylanmamy©­dy.
+JOS 18:03 Ye©­ua Ysrail ovladlaryna dedi: "Atalarynyzyn Allahy R©¡bbin siz©¡ verdiyi torpa©£a mulk sahibi kimi girm©¡y©¡ n©¡ vaxta q©¡d©¡r t©¡r©¡ddud ed©¡c©¡ksiniz?
+JOS 18:04 H©¡r q©¡bil©¡d©¡n ozunuz©¡ uc adam secin. Onlary gond©¡r©¡c©¡y©¡m ki, cyxyb olk©¡ni dola©­synlar v©¡ alacaqlary irs torpaqlara gor©¡ orany t©¡svir edib m©¡nim yanyma g©¡lsinl©¡r.
+JOS 18:05 Onlar orany yeddi hiss©¡y©¡ bolsunl©¡r; Y©¡huda c©¡nubda olan oz torpa©£ynda qalsyn, Yusifin n©¡sli d©¡ ©­imalda olan torpa©£ynda qalsyn.
+JOS 18:06 Siz olk©¡ni yeddi hiss©¡ kimi t©¡svir edin v©¡ t©¡sviri buraya m©¡n©¡ Qatirin; burada Allahymyz R©¡bbin huzurunda sizin ucun pu©­k ataca©£am.
+JOS 18:07 Amma aranyzda Levilil©¡rin payy yoxdur, cunki onlaryn irsi R©¡bbin kahinliyidir. Qad, Ruven q©¡bil©¡l©¡ri v©¡ Mena©­©­e q©¡bil©¡sinin yarysy Yordan cayynyn ©­©¡rq t©¡r©¡find©¡ R©¡bbin qulu Musanyn onlara verdiyi irs olan torpaqlaryny aldylar".
+JOS 18:08 Adamlar qalxyb ged©¡nd©¡ Ye©­ua onlara olk©¡ni t©¡svir ed©¡r©¡k yazma©£y ©¡mr edib dedi: "Gedin, olk©¡ni g©¡zib orany yazyly t©¡svir ed©¡r©¡k yanyma qayydyn. M©¡n d©¡ burada, ¨­iloda, R©¡bbin huzurunda sizin ucun pu©­k ataca©£am".
+JOS 18:09 Adamlar gedib olk©¡ni dola©­dylar. ¨­©¡h©¡rl©¡rin©¡ gor©¡ orany yeddi hiss©¡y©¡ ayyraraq t©¡svirini kitaba yazyb ¨­ilodaky ordugaha, Ye©­uanyn yanyna qayytdylar.
+JOS 18:10 Ye©­ua ¨­iloda R©¡bbin huzurunda onlar ucun pu©­k atdy v©¡ orada Ysrail ovladlarynyn paylaryna gor©¡ torpa©£y paylady.
+JOS 18:11 Ylk pu©­k n©¡sill©¡rin©¡ gor©¡ Binyamin ovladlary q©¡bil©¡sin©¡ du©­du. Onlara du©­©¡n hiss©¡ Y©¡huda ovladlary il©¡ Yusif ovladlarynyn torpa©£y arasynda idi.
+JOS 18:12 ¨­imal t©¡r©¡fd©¡n onlaryn s©¡rh©¡di Yordan cayyndan ba©­layyrdy. S©¡rh©¡d Yerixonun ©­imal t©¡r©¡find©¡ki yamacyna yuks©¡lirdi, sonra q©¡rb©¡ do©£ru da©£ly©£a qalxyrdy, sonu is©¡ Bet-Aven colund©¡ qurtaryrdy.
+JOS 18:13 Oradan c©¡nuba do©£ru s©¡rh©¡d Luza, y©¡'ni Bet-El©¡ v©¡ Luzun yamacyna catyrdy; sonra s©¡rh©¡d A©­a©£y Bet-Xoronun c©¡nubunda olan da©£lyqdan Atrot-Addara enirdi.
+JOS 18:14 S©¡rh©¡d oradan uzanaraq q©¡rb t©¡r©¡fd©¡n c©¡nuba do©£ru, Bet-Xoronun qar©­ysynda olan da©£dan da c©¡nuba do©£ru donurdu; onun sonu Y©¡huda ovladlarynyn ©­©¡h©¡ri olan Qiryat-Baalda, y©¡'ni Qiryat-Yearimd©¡ qurtaryrdy; q©¡rb s©¡rh©¡di bu idi.
+JOS 18:15 C©¡nub s©¡rh©¡di Qiryat-Yearimin ©¡n son hiss©¡sind©¡n q©¡rb©¡ do©£ru Neftoah sularynyn m©¡nb©¡yin©¡ catyrdy.
+JOS 18:16 Ondan sonra s©¡rh©¡d Refaim vadisinin ©­imalynda Ben-Hinnom d©¡r©¡sinin qar©­ysyndaky da©£yn ©¡n son hiss©¡sin©¡ enirdi; buradan da c©¡nuba do©£ru Hinnom d©¡r©¡sin©¡, Yevusun c©¡nub yamacyna enib En-Rogel©¡ catyrdy,
+JOS 18:17 sonra s©¡rh©¡d ©­imala do©£ru uzanaraq En-¨­eme©­©¡ cyxyrdy, Adummim yoxu©­u qar©­ysynda olan Gelilota catyrdy; oradan da Ruven o©£lu Bohanyn qayasyna enirdi,
+JOS 18:18 sonra ©­imala do©£ru Aravanyn qar©­y t©¡r©¡fin©¡ kecib Aravaya enirdi;
+JOS 18:19 s©¡rh©¡d ©­imala do©£ru Bet-Xoqla yoxu©­una kecir, s©¡rh©¡din sonu Duz d©¡nizinin ©­imal korf©¡zind©¡, Yordan cayynyn c©¡nubunda qurtaryrdy. Bu, c©¡nub s©¡rh©¡di idi.
+JOS 18:20 Onun ©­©¡rq t©¡r©¡fd©¡n s©¡rh©¡di Yordan cayy idi. N©¡sill©¡rin©¡ gor©¡ Binyamin o©£ullarynyn irsi olan torpaqlarynyn ©¡razisi bunlar idi.
+JOS 18:21 N©¡sill©¡rin©¡ gor©¡ Binyamin ovladlary q©¡bil©¡sinin ©­©¡h©¡rl©¡ri bunlar idi: Yerixo, Bet-Xoqla, Emeq-Qesis,
+JOS 18:22 Bet-Arava, Semarayim, Bet-El,
+JOS 18:23 Avvim, Para, Ofra,
+JOS 18:24 Kefar-Ammonay, Ofni, Geva, y©¡'ni k©¡ndl©¡ri il©¡ birlikd©¡ on iki ©­©¡h©¡r;
+JOS 18:25 Giveon, Rama, Beerot,
+JOS 18:26 Mispe, Kefira, Mosa,
+JOS 18:27 Reqem, Yrpeel, Tarala,
+JOS 18:28 Sela, Elef, Yevus, y©¡'ni Yerus©¡lim, Givea, Qiryat, y©¡'ni k©¡ndl©¡ri il©¡ birlikd©¡ on dord ©­©¡h©¡r. N©¡sill©¡rin©¡ gor©¡ Binyamin ovladlarynyn irsi olan torpaqlary bunlardyr.
+JOS 19:01 Ykinci pu©­k n©¡sill©¡rin©¡ gor©¡ ¨­imeona --¨­imeon ovladlarynyn q©¡bil©¡sin©¡ du©­du. Onlaryn irs olan torpa©£ynyn Y©¡huda ovladlarynyn irs torpa©£y arasynda idi.
+JOS 19:02 Onlaryn irs olan torpaqlary bunlar idi: Beer-¨­eva, ¨­eva, Molada,
+JOS 19:03 Xasar-¨­ual, Bala, Esem,
+JOS 19:04 Eltolad, Betul, Xorma,
+JOS 19:05 Ziqlaq, Bet-Markavot, Xasar-Susa,
+JOS 19:06 Bet-Levaot, ¨­aruxen, y©¡'ni k©¡ndl©¡ri il©¡ birlikd©¡ on uc ©­©¡h©¡r;
+JOS 19:07 Ayin, Rimmon, Eter, A©­an, y©¡'ni k©¡ndl©¡ri il©¡ birlikd©¡ dord ©­©¡h©¡r;
+JOS 19:08 Baalat-Beer©¡, y©¡'ni c©¡nubda Ramaya q©¡d©¡r bu ©­©¡h©¡rl©¡rin ©¡trafyndaky butun k©¡ndl©¡r onlaryn irs olan torpa©£y idi. Bunlar n©¡sill©¡rin©¡ gor©¡ ¨­imeon ovladlary q©¡bil©¡sinin irs olan torpaqlarydyr.
+JOS 19:09 ¨­imeon ovladlarynyn irs olan torpa©£y Y©¡huda ovladlarynyn payyndan oldu, cunki Y©¡huda ovladlarynyn payy onlar ucun cox idi. Buna gor©¡ d©¡ ¨­imeon ovladlary onlaryn torpaqlary arasynda irs olan torpaq aldylar.
+JOS 19:10 Ucuncu pu©­k n©¡sill©¡rin©¡ gor©¡ Zevulun ovladlaryna du©­du. Onlaryn irs olan torpa©£ynyn s©¡rh©¡di Sarid©¡ q©¡d©¡rdir.
+JOS 19:11 Sonra s©¡rh©¡di Maralaya q©¡d©¡r -- q©¡rb©¡ do©£ru yuks©¡lib Dabbe©­etd©¡n kec©¡r©¡k Yoqneam qar©­ysynda olan vadiy©¡ catyrdy.
+JOS 19:12 Saridd©¡n ©­©¡rq©¡ -- gun do©£ana t©¡r©¡f Kislot-Tavor s©¡rh©¡din©¡ donub Davrata qalxaraq Yafiaya yuks©¡lirdi.
+JOS 19:13 Oradan ©­©¡rq©¡ do©£ru Qat-Xefer©¡, Et-Qasin©¡ kecirdi v©¡ Neaya don©¡n Rimmona qalxyrdy.
+JOS 19:14 ¨­imala t©¡r©¡f s©¡rh©¡d Xannatona donub, sonu Yftah-El d©¡r©¡sind©¡ idi;
+JOS 19:15 Qattat, Nahalal, ¨­imron, Ydala, Bet-Lexem, y©¡'ni k©¡ndl©¡ri il©¡ birlikd©¡ on iki ©­©¡h©¡r idi.
+JOS 19:16 N©¡sill©¡rin©¡ gor©¡ Zevulun ovladlarynyn irsi olan torpaq k©¡ndl©¡ri il©¡ birlikd©¡ bu ©­©¡h©¡rl©¡r idi.
+JOS 19:17 Dorduncu pu©­k n©¡sill©¡rin©¡ gor©¡ Yssakara -- Yssakar ovladlaryna du©­du.
+JOS 19:18 Onlaryn torpa©£y Yzreel, Kesulot, ¨­un©¡m,
+JOS 19:19 Xafarayim, ¨­ion, Anaxarat,
+JOS 19:20 Rabbit, Qi©­yon, Eves,
+JOS 19:21 Remet, En-Qannim, En-Xadda, Bet-Passes idi.
+JOS 19:22 S©¡rh©¡d Tavora, ¨­axsivmaya, Bet-¨­eme©­©¡ catyrdy. S©¡rh©¡dl©¡rinin sonu Yordan cayynda idi; bunlar k©¡ndl©¡ri il©¡ birlikd©¡ on alty ©­©¡h©¡r idi.
+JOS 19:23 N©¡sill©¡rin©¡ gor©¡ Yssakar ovladlary q©¡bil©¡sinin irsi k©¡ndl©¡ri il©¡ birlikd©¡ bu ©­©¡h©¡rl©¡r idi.
+JOS 19:24 Be©­inci pu©­k n©¡sill©¡rin©¡ gor©¡ A©­er ovladlary q©¡bil©¡sin©¡ du©­du.
+JOS 19:25 Onlaryn torpa©£y Xelqat, Xali, Beten, Ak©­af,
+JOS 19:26 Alamelek, Amad v©¡ Mi©­al idi; s©¡rh©¡d q©¡rb©¡ t©¡r©¡f Karmel©¡, ¨­ixor-Livnata catyrdy;
+JOS 19:27 Gundo©£ana t©¡r©¡f Bet-Daqona donurdu. Sonra ©­imala t©¡r©¡f Zevuluna, Yftah-El d©¡r©¡sin©¡, oradan Bet-Emeq©¡, Neiel©¡ catyrdy, sonra ©­imala do©£ru Kavula,
+JOS 19:28 Evrona, Rexova, Xammona, Qanaya, boyuk Sidona q©¡d©¡r catyrdy.
+JOS 19:29 Onda s©¡rh©¡d Ramaya, qalaly Sur ©­©¡h©¡rin©¡ donurdu; s©¡rh©¡d Xosaya donurdu, sonu Akziv,
+JOS 19:30 Uma, Afeq, Rexov torpa©£ynda d©¡nizd©¡ qurtaryrdy. Bunlar k©¡ndl©¡ri il©¡ birlikd©¡ iyirmi iki ©­©¡h©¡r idi.
+JOS 19:31 N©¡sill©¡rin©¡ gor©¡ A©­er ovladlary q©¡bil©¡sinin irsi torpaqlary k©¡ndl©¡ri il©¡ birlikd©¡ bu ©­©¡h©¡rl©¡r idi.
+JOS 19:32 Altyncy pu©­k Naftali ovladlary ucun n©¡sill©¡rin©¡ gor©¡ Naftali ovladlaryna du©­du.
+JOS 19:33 Onlaryn s©¡rh©¡di Xelefd©¡n Saanannimd©¡ki palyd a©£acyndan ba©­layaraq Adami-Negev v©¡ Yavneeli kecib Laqquma catyr, sonu is©¡ Yordan cayynda bitirdi.
+JOS 19:34 S©¡rh©¡d q©¡rb©¡ do©£ru Aznot-Tavora donub oradan Xuqoqa qalxyrdy. C©¡nubda Zevuluna, q©¡rbd©¡ A©­er©¡, gundo©£ana t©¡r©¡f Yordan cayyna catyrdy.
+JOS 19:35 Qalaly ©­©¡h©¡rl©¡r bunlar idi: Siddim, Ser, Xammat, Raqqat, Kinnerot,
+JOS 19:36 Adama, Rama, Xasor,
+JOS 19:37 Qede©­, Edrei, En-Xasor,
+JOS 19:38 Yreon, Miqdal-El, Xorem, Bet-Anat, Bet-¨­eme©­; bunlar k©¡ndl©¡ri il©¡ birlikd©¡ on doqquz ©­©¡h©¡r idi.
+JOS 19:39 N©¡sill©¡rin©¡ gor©¡ Naftali ovladlary q©¡bil©¡sinin irsi torpaqlary k©¡ndl©¡ri il©¡ birlikd©¡ bu ©­©¡h©¡rl©¡r idi.
+JOS 19:40 Yeddinci pu©­k n©¡sill©¡rin©¡ gor©¡ Dan ovladlary q©¡bil©¡sin©¡ du©­du.
+JOS 19:41 Yrs torpaqlary bunlar idi: Sora, E©­taol, Yr-¨­eme©­,
+JOS 19:42 ¨­aalabbin, Ayyalon, Ytla,
+JOS 19:43 Elon, Timna, Eqron,
+JOS 19:44 Elteqe, Gibbeton, Baalat,
+JOS 19:45 Yehud, Bene-Beraq, Qat-Rimmon,
+JOS 19:46 Me-Yarqon, Yafo qar©­ysynda olan s©¡rh©¡di il©¡ Raqqon.
+JOS 19:47 Amma Dan ovladlarynyn torpa©£y onlaryn ©¡lind©¡n cyxdy. Ona gor©¡ d©¡ Dan ovladlary Le©­em uz©¡rin©¡ doyu©­©¡ getdil©¡r. Orany alyb ©¡halisini qylyncdan kecirtdil©¡r v©¡ oraya sahib olub m©¡sk©¡n saldylar. Atalary Danyn ©­©¡r©¡fin©¡ gor©¡ Le©­em©¡ Dan ady verdil©¡r.
+JOS 19:48 N©¡sill©¡rin©¡ gor©¡ Dan ovladlary q©¡bil©¡sinin irsi k©¡ndl©¡ri il©¡ birlikd©¡ bu ©­©¡h©¡rl©¡r idi.
+JOS 19:49 Olk©¡ni torpaq paylaryna gor©¡ irs olaraq bolu©­durub qurtarandan sonra Ysrail ovladlary Nun o©£lu Ye©­uaya aralarynda irsi torpaq verdil©¡r.
+JOS 19:50 R©¡bbin ©¡mrin©¡ gor©¡ ist©¡diyi ©­©¡h©¡ri -- Efrayimin da©£lyq bolg©¡sind©¡ Timnat-Serahy ona verdil©¡r. O da bu ©­©¡h©¡ri tikib orada ya©­ady.
+JOS 19:51 ¨­ilodaky Huzur cadyrynyn giri©­ind©¡, R©¡bbin huzurunda kahin Eleazaryn, Nun o©£lu Ye©­uanyn, Ysrail q©¡bil©¡l©¡rinin n©¡sil ba©­cylarynyn pu©­k il©¡ bolu©­durukl©¡ri irsi torpaqlar bunlar idi. Bel©¡likl©¡ d©¡, onlar olk©¡nin bolu©­durulm©¡sini ba©­a catdyrdylar.
+JOS 20:01 R©¡bb Ye©­uaya dedi:
+JOS 20:02 "Ysrail ovladlaryna soyl©¡: <<Ozunuz ucun Musa vasit©¡sil©¡ dediyim sy©£ynacaq ©­©¡h©¡rl©¡ri secin ki,
+JOS 20:03 bilm©¡d©¡n, s©¡hv©¡n bir adamy oldur©¡n qatil oraya qacsyn. Ora sizin ucun qan qisasyny alan adamdan sy©£ynacaq yeri olsun.
+JOS 20:04 Qoy qatil bu ©­©¡h©¡rl©¡rd©¡n birin©¡ qacsyn, ©­©¡h©¡r qapysynyn gir©¡c©¡yind©¡ dursun. Orada o ©­©¡h©¡rin a©£saqqallaryna oz ©¡m©¡lini soyl©¡sin. Onlar da onu ©­©¡h©¡r©¡, yanlaryna aparsynlar v©¡ yer versinl©¡r ki, onlarla ya©­asyn.
+JOS 20:05 ¨¡g©¡r qan qisasy alan onu t©¡'qib ed©¡rs©¡, o zaman qatili onun ©¡lin©¡ verm©¡sinl©¡r, cunki qon©­usunu bilm©¡d©¡n oldurmu©­dur, ©¡vv©¡ld©¡n onunla ©¡dav©¡ti yox idi.
+JOS 20:06 Bu adam icma qar©­ysynda hokm alana q©¡d©¡r v©¡ o dovrd©¡ olan ba©­ kahinin olumun©¡ q©¡d©¡r qoy bu ©­©¡h©¡rd©¡ ya©­asyn. Bundan sonra qatil qacdy©£y ©­©¡h©¡r©¡, oz ©­©¡h©¡rin©¡, oz evin©¡ qayyda bil©¡r>> ".
+JOS 20:07 Sy©£ynacaq ©­©¡h©¡r ucun Qalileyada, Naftalinin da©£lyq bolg©¡sind©¡ Qede©­i, Efrayimin da©£lyq bolg©¡sind©¡ ¨­ekemi v©¡ Y©¡hudanyn da©£lyq bolg©¡sind©¡ Qiryat-Arbany, y©¡'ni Xevronu ayyrdylar.
+JOS 20:08 Yordan cayynyn ©­©¡rqind©¡, Yerixonun ©­©¡rqind©¡ is©¡ Ruven q©¡bil©¡sinin torpa©£yndan yaylada yerl©¡©­©¡n s©¡hradaky Beseri, Qad q©¡bil©¡sinin torpa©£yndan olan Gileadda Ramotu, Mena©­©­e q©¡bil©¡sind©¡n olan Ba©­anda Qolany ayyrdylar.
+JOS 20:09 S©¡hv©¡n q©¡tl ed©¡n h©¡r bir k©¡s oraya qacsyn v©¡ icma qar©­ysynda dayananad©¡k qan qisasyny alanyn ©¡li il©¡ oldurulm©¡sin dey©¡, butun Ysraillil©¡rl©¡ aralarynda ya©­ayan yadellil©¡r ucun t©¡'yin olunan ©­©¡h©¡rl©¡r bunlar idi.
+JOS 21:01 O zaman Levilil©¡rin n©¡sil ba©­cylary kahin Eleazara, Nun o©£lu Ye©­uaya v©¡ Ysrail ovladlary q©¡bil©¡l©¡rinin n©¡sil ba©­cylaryna yaxynla©­dylar.
+JOS 21:02 K©¡n'an torpa©£ynda yerl©¡©­©¡n ¨­iloda onlara bel©¡ dedil©¡r: "R©¡bb Musa vasit©¡sil©¡ biz©¡ ya©­amaq ucun ©­©¡h©¡rl©¡r, heyvanlarymyz ucun otlaqlar verm©¡yi ©¡mr edib".
+JOS 21:03 Ysrail ovladlary R©¡bbin ©¡mrin©¡ gor©¡ oz irsi torpaqlaryndan bu ©­©¡h©¡rl©¡ri v©¡ oranyn otlaqlaryny Levilil©¡r©¡ verdil©¡r.
+JOS 21:04 Pu©­k Qohatdan olan n©¡sill©¡r©¡ du©­du. Levilil©¡rd©¡n olan kahin Harun ovladlaryna Y©¡huda, ¨­imeon v©¡ Binyamin q©¡bil©¡l©¡rind©¡n pu©­k il©¡ on uc ©­©¡h©¡r verildi.
+JOS 21:05 Dig©¡r Qohat ovladlaryna is©¡ Efrayim q©¡bil©¡sinin n©¡sill©¡rind©¡n, Dan q©¡bil©¡sind©¡n v©¡ Mena©­©­e q©¡bil©¡sinin yarysyndan pu©­k il©¡ on ©­©¡h©¡r verildi.
+JOS 21:06 Ger©­on ovladlaryna Yssakar q©¡bil©¡si n©¡sill©¡rind©¡n, A©­er, Naftali q©¡bil©¡l©¡rind©¡n, Ba©­anda Mena©­©­e q©¡bil©¡sinin yarysyndan pu©­k il©¡ on uc ©­©¡h©¡r verildi.
+JOS 21:07 N©¡sill©¡rin©¡ gor©¡ Merari ovladlaryna Ruven, Qad, Zevulun q©¡bil©¡l©¡rind©¡n on iki ©­©¡h©¡r verildi.
+JOS 21:08 Ysrail ovladlary Musa vasit©¡sil©¡ R©¡bbin ©¡mr etdiyin©¡ gor©¡ bu ©­©¡h©¡rl©¡ri v©¡ onlaryn otlaqlaryny pu©­k il©¡ Levilil©¡r©¡ verdil©¡r.
+JOS 21:09 Onlara Y©¡huda v©¡ ¨­imeon ovladlarynyn q©¡bil©¡l©¡rind©¡n adlary gost©¡ril©¡n bu ©­©¡h©¡rl©¡ri verdil©¡r.
+JOS 21:10 Bunlar Levilil©¡rd©¡n olan Qohat ovladlaryndan Harun ovladlary ucun idi, cunki ilk pu©­k onlaryn idi.
+JOS 21:11 Y©¡hudanyn da©£lyq bolg©¡sind©¡ki Anaqlylaryn atasy Arbanyn ady il©¡ adlanan Qiryat-Arba ©­©¡h©¡rini, y©¡'ni Xevronu v©¡ ©¡trafynda olan otla©£y onlara verdil©¡r.
+JOS 21:12 Amma ©­©¡h©¡rin tarlalary il©¡ k©¡ndl©¡rini mulk olaraq Yefunne o©£lu Kalev©¡ verdil©¡r.
+JOS 21:13 Kahin Harun ovladlaryna qatill©¡r ucun bu sy©£ynacaq ©­©¡h©¡rl©¡ri verdil©¡r: Xevronla otla©£yny, Livna il©¡ otla©£yny,
+JOS 21:14 Yattirl©¡ otla©£yny, E©­temoa il©¡ otla©£yny,
+JOS 21:15 Xolonla otla©£yny, Devirl©¡ otla©£yny,
+JOS 21:16 Ayin, Yutta, Bet-¨­eme©­ ©­©¡h©¡rl©¡ri il©¡ otlaqlaryny. Bu, iki q©¡bil©¡d©¡n c©¡mi doqquz ©­©¡h©¡r idi.
+JOS 21:17 Binyamin q©¡bil©¡sind©¡n is©¡ bu ©­©¡h©¡rl©¡ri verdil©¡r: Giveonla otla©£yny, Geva il©¡ otla©£yny,
+JOS 21:18 Anatotla otla©£yny, Almonla otla©£yny. Bu, dord ©­©¡h©¡r idi.
+JOS 21:19 Harun ovladlarynyn, kahinl©¡rin butun ©­©¡h©¡rl©¡ri otlaqlary il©¡ birg©¡ on uc ©­©¡h©¡r idi.
+JOS 21:20 Levilil©¡rd©¡n olan dig©¡r Qohat ovladlaryna n©¡sill©¡rin©¡ gor©¡ pu©­kl©¡ du©­©¡n Efrayim q©¡bil©¡sin©¡ aid ©­©¡h©¡rl©¡ri verdil©¡r.
+JOS 21:21 Onlara Efrayimin da©£lyq bolg©¡sind©¡ qatill©¡r ucun bu sy©£ynacaq ©­©¡h©¡rl©¡ri verdil©¡r: ¨­ekeml©¡ otla©£yny, Gezerl©¡ otla©£yny,
+JOS 21:22 Qivsayiml©¡ otla©£yny, Bet-Xoronla otla©£yny verdil©¡r. Bunlar c©¡mi dord ©­©¡h©¡r idi.
+JOS 21:23 Dan q©¡bil©¡sind©¡n bu ©­©¡h©¡rl©¡ri verdil©¡r: Elteqe il©¡ otla©£yny, Gibbetonla otla©£yny,
+JOS 21:24 Ayyalonla otla©£yny, Qat-Rimmonla otla©£yny. Bunlar da dord ©­©¡h©¡r idi.
+JOS 21:25 Mena©­©­e q©¡bil©¡sinin yarysyndan is©¡ bu ©­©¡h©¡rl©¡ri verdil©¡r: Taanakla otla©£yny, Qat-Rimmonla otla©£yny. Bunlar is©¡ iki ©­©¡h©¡r idi.
+JOS 21:26 Dig©¡r Qohat ovladlaryna n©¡sill©¡rin©¡ gor©¡ veril©¡n butun ©­©¡h©¡rl©¡r otlaqlary il©¡ birlikd©¡ on ©­©¡h©¡r idi.
+JOS 21:27 Levilil©¡r n©¡sill©¡rind©¡n Ger©­on ovladlaryna Mena©­©­e q©¡bil©¡sinin yarysyndan qatill©¡r ucun bu sy©£ynacaq ©­©¡h©¡rl©¡ri verdil©¡r: Ba©­andaky Qolanla otla©£yny, Bee©­tera il©¡ otla©£yny verdil©¡r. Bunlar iki ©­©¡h©¡r idi.
+JOS 21:28 Yssakar q©¡bil©¡sind©¡n Qi©­yonla otla©£yny, Davratla otla©£yny,
+JOS 21:29 Yarmutla otla©£yny, En-Qanniml©¡ otla©£yny verdil©¡r; bunlar dord ©­©¡h©¡r idi.
+JOS 21:30 A©­er q©¡bil©¡sind©¡n Mi©­alla otla©£yny, Avdonla otla©£yny,
+JOS 21:31 Xelqatla otla©£yny, Rexovla otla©£yny verdil©¡r; bunlar dord ©­©¡h©¡r idi.
+JOS 21:32 Naftali q©¡bil©¡sind©¡n qatill©¡r ucun sy©£ynacaq ©­©¡h©¡ri olan Qalileyadaky Qede©­l©¡ otla©£yny, Xammot-Dorla otla©£yny v©¡ Qartanla otla©£yny verdil©¡r. Bunlar uc ©­©¡h©¡r idi.
+JOS 21:33 N©¡sill©¡rin©¡ gor©¡ Ger©­onlularyn butun ©­©¡h©¡rl©¡ri otlaqlary il©¡ birlikd©¡ on uc ©­©¡h©¡r idi
+JOS 21:34 Levilil©¡rd©¡n olan Merari ovladlarynyn n©¡sill©¡rin©¡ bu ©­©¡h©¡rl©¡ri verdil©¡r: Zevulun q©¡bil©¡sind©¡n Yoqneamla otla©£yny, Qarta il©¡ otla©£yny,
+JOS 21:35 Dimna il©¡ otla©£yny, Nahalalla otla©£yny. Bunlar dord ©­©¡h©¡r idi.
+JOS 21:36 Onlara Ruven q©¡bil©¡sind©¡n Beserl©¡ otla©£yny, Yahasla otla©£yny,
+JOS 21:37 Qedemotla otla©£yny, Mefaatla otla©£yny verdil©¡r; bunlar dord ©­©¡h©¡r idi;
+JOS 21:38 Qad q©¡bil©¡sind©¡n qatill©¡r ucun sy©£ynacaq ©­©¡h©¡ri olan Gileaddaky Ramotla otla©£yny, Maxanayiml©¡ otla©£yny,
+JOS 21:39 Xe©­bonla otla©£yny, Yazerl©¡ otla©£yny verdil©¡r; bunlar dord ©­©¡h©¡r idi.
+JOS 21:40 Bunlaryn hamysy Merari ovladlarynyn, y©¡'ni Levilil©¡rd©¡n qalan n©¡sill©¡rin ©­©¡h©¡rl©¡ri idi. Onlaryn pu©­ku on iki ©­©¡h©¡r©¡ du©­mu©­du.
+JOS 21:41 Ysrail ovladlarynyn irsi arasynda Levilil©¡rin butun ©­©¡h©¡rl©¡ri otlaqlary il©¡ birlikd©¡ qyrx s©¡kkiz ©­©¡h©¡r idi.
+JOS 21:42 Bu ©­©¡h©¡rl©¡rin h©¡r birinin ©¡trafynda otlaqlary var idi. ¨­©¡h©¡rl©¡rin hamysy bel©¡ idi.
+JOS 21:43 R©¡bb atalaryna etdiyi anda gor©¡ v©¡'d etdiyi butun torpa©£y Ysraillil©¡r©¡ verdi. Onlar bu torpa©£a sahib oldular v©¡ orada m©¡sk©¡n saldylar.
+JOS 21:44 R©¡bb atalaryna etdiyi anda gor©¡ h©¡r ©­eyd©¡ onlara h©¡r t©¡r©¡fd©¡n dinclik verdi v©¡ butun du©­m©¡nl©¡rind©¡n hec biri onlaryn qar©­ysynda dura bilm©¡di. R©¡bb butun du©­m©¡nl©¡rini onlara t©¡slim etdi.
+JOS 21:45 R©¡bbin Ysrail n©¡slin©¡ soyl©¡diyi butun yax©­y sozl©¡rd©¡n hec biri bo©­a cyxmady, hamysy yerin©¡ yetdi.
+JOS 22:01 O zaman Ye©­ua Ruvenlil©¡ri, Qadlylary, Mena©­©­e q©¡bil©¡sinin yarysyny ca©£yryb dedi:
+JOS 22:02 "Siz R©¡bbin qulu Musanyn ©¡mr etdiyi h©¡r ©­ey©¡ ©¡m©¡l etdiniz v©¡ m©¡nim siz©¡ ©¡mr etdiyim h©¡r ©­eyd©¡ sozum©¡ qulaq asdynyz.
+JOS 22:03 Bu gun©¡ q©¡d©¡r kec©¡n uzun mudd©¡t ©¡rzind©¡ soyda©­larynyzy t©¡rk etm©¡diniz v©¡ Allahynyz R©¡bbin siz©¡ buyurdu©£u i©­l©¡r©¡ ©¡m©¡l etdiniz.
+JOS 22:04 Ona gor©¡ d©¡ Allahynyz R©¡bb soyda©­larynyza v©¡'d etdiyi kimi ©¡min-amanlyq verdi. Yndi R©¡bbin qulu Musanyn Yordan cayynyn o t©¡r©¡find©¡ siz©¡ mulk olaraq verdiyi torpa©£a, oz cadyrlarynyza qayydyn.
+JOS 22:05 Ancaq R©¡bbin qulu Musanyn siz©¡ buyurdu©£u ©¡mr©¡ v©¡ qanuna ©¡m©¡l etm©¡y©¡ s©¡'yl©¡ caly©­yn. Allahynyz R©¡bbi sevin, tamamil©¡ Allahyn gost©¡rdiyi yolla gedin v©¡ ©¡mrl©¡rin©¡ ©¡m©¡l edin, Ona ba©£lanyn, butun q©¡lbinizl©¡, butun varly©£ynyzla yalnyz Ona qulluq edin".
+JOS 22:06 Ye©­ua onlara xeyir-dua verib yola saldy v©¡ onlar cadyrlaryna qayytdylar.
+JOS 22:07 Musa Ba©­anda Mena©­©­e q©¡bil©¡sinin yarysyna irs torpa©£y vermi©­di. Ye©­ua is©¡ Yordan cayynyn q©¡rb t©¡r©¡find©¡ bu q©¡bil©¡nin o biri yarysyna soyda©­lary arasynda irs torpa©£y verdi. Ye©­ua onlary cadyrlaryna gond©¡r©¡n zaman xeyir-dua verdi.
+JOS 22:08 Onlara bel©¡ dedi: "Yndi oz cadyrlarynyza coxlu var-dovl©¡tl©¡ qayydyrsynyz. Ozunuz©¡ xeyli heyvan, qyzyl-gumu©­, tunc, d©¡mir v©¡ coxlu paltar goturmusunuz. Du©­m©¡nl©¡rinizd©¡n qar©¡t etdiyiniz bu maly soyda©­larynyza paylayyn".
+JOS 22:09 Ruven ovladlary, Qad ovladlary, Mena©­©­e q©¡bil©¡sinin yarysy K©¡n'an torpa©£yndaky ¨­ilodan, Ysrail ovladlarynyn yanyndan qayytdylar. Onlar R©¡bbin ©¡mrin©¡ gor©¡ Musa vasit©¡sil©¡ sahib olduqlary Gilead torpa©£yna -- mulk olaraq onlara veril©¡n torpa©£a yola du©­dul©¡r.
+JOS 22:10 Onlar K©¡n'an torpa©£ynda olan Yordan cayynyn yanyndaky Gelilota catdylar. Orada -- Yordan cayynyn yanynda Ruven ovladlary, Qad ovladlary v©¡ Mena©­©­e q©¡bil©¡sinin yarysy bir qurbangah -- moht©¡©­©¡m gorunu©­lu qurbangah qurdular.
+JOS 22:11 Bunun x©¡b©¡ri is©¡ Ysrail ovladlaryna catdyryldy: "Budur, Ruven ovladlary, Qad ovladlary v©¡ Mena©­©­e q©¡bil©¡sinin yarysy K©¡n'an torpa©£ynyn s©¡rh©¡dind©¡ -- Yordan cayynyn yanyndaky Gelilotda, Ysrail ovladlaryna aid olan t©¡r©¡fd©¡ bir qurbangah qurublar".
+JOS 22:12 Ysrail ovladlary bunu e©­itdil©¡r. O zaman butun Ysrail ovladlarynyn icmasyny onlara qar©­y doyu©­©¡ cyxmaq ucun ¨­iloya ca©£yrdylar.
+JOS 22:13 Ysrail ovladlary Gilead torpa©£yna, Ruven ovladlarynyn, Qad ovladlarynyn v©¡ Mena©­©­e q©¡bil©¡sinin yarysynyn yanyna kahin Eleazar o©£lu Pinxasy,
+JOS 22:14 onunla birlikd©¡ Ysrail q©¡bil©¡l©¡rinin h©¡r biri ucun n©¡sil r©¡hb©¡ri olmaqla on r©¡hb©¡r gond©¡rdil©¡r. Onlaryn h©¡r biri Ysrail tayfalary arasynda n©¡sil ba©­cylary idi.
+JOS 22:15 Onlar Gilead torpa©£yna, Ruven ovladlarynyn, Qad ovladlarynyn v©¡ Mena©­©­e q©¡bil©¡sinin yarysynyn yanyna g©¡l©¡r©¡k bel©¡ dedil©¡r:
+JOS 22:16 "R©¡bbin icmasy hamylyqla bel©¡ deyir: <<N©¡dir Ysrailin Allahyna bel©¡ x©¡yan©¡t etdiniz? Niy©¡ Onun yolundan dondunuz v©¡ bu gun R©¡bbin ©¡leyhin©¡ cyxaraq ozunuz©¡ ba©­qa qurbangah qurdunuz?
+JOS 22:17 R©¡bbin icmasy uz©¡rin©¡ b©¡la Qatir©¡n v©¡ bu gun©¡ q©¡d©¡r d©¡ t©¡mizl©¡nm©¡diyimiz Peor gunahy m©¡g©¡r biz©¡ azlyq edir ki,
+JOS 22:18 bu gun d©¡ R©¡bbin yolundan donursunuz? Bu gun R©¡bbin ©¡leyhin©¡ cyxdynyz. Ona gor©¡ O da sabah butun Ysrail icmasyna q©¡z©¡bl©¡n©¡c©¡k.
+JOS 22:19 ¨¡g©¡r sahib oldu©£unuz torpaq murdardyrsa, R©¡bbin m©¡sk©¡ninin yerl©¡©­diyi -- R©¡bbin mulku olan torpa©£a kecin. Qoy torpaq payynyz bizim aramyzda olsun; Allahymyz R©¡bbin qurbangahyndan ba©­qa ozunuz©¡ qurbangah qurmaqla R©¡bbin v©¡ bizim ©¡leyhimiz©¡ cyxmayyn.
+JOS 22:20 Zerah o©£lu Akan m©¡hv edilm©¡k ucun h©¡sr olunan ©­eyl©¡rd©¡n goturm©¡kl©¡ x©¡yan©¡t etm©¡dimi? Ona gor©¡ butun Ysrail icmasy uz©¡rin©¡ q©¡z©¡b g©¡lm©¡dimi? Bu gunahdan otru o adam t©¡k ozu m©¡hv olmady>> ".
+JOS 22:21 Ruven ovladlary, Qad ovladlary, Mena©­©­e q©¡bil©¡sinin yarysy Ysrail tayfalarynyn ba©­cylaryna cavab verdil©¡r:
+JOS 22:22 "Qadir Allah R©¡bb! Qadir Allah R©¡bb! O bilir, qoy Ysrail d©¡ bilsin. ¨¡g©¡r R©¡bbin ©¡leyhin©¡ cyxyb x©¡yan©¡t ed©¡riks©¡, qoy bu gun O biz©¡ q©¡nim olsun!
+JOS 22:23 ¨¡g©¡r R©¡bbin yolundan donm©¡k ucun uz©¡rind©¡ yandyrma qurbanlary, taxyl t©¡qdiml©¡ri, unsiyy©¡t qurbanlary t©¡qdim etm©¡kd©¡n otru ozumuz©¡ ba©­qa bir qurbangah qurmu©­uqsa, qoy R©¡bb Ozu bunun cavabyny bizd©¡n ist©¡sin.
+JOS 22:24 Amma bunu qorxaraq bu m©¡qs©¡dl©¡ etdik ki, sabah sizin ovladlarynyz ovladlarymyza dem©¡sinl©¡r: <<Ysrailin Allahy R©¡bd©¡n siz©¡ n©¡?
+JOS 22:25 Ey Ruven ovladlary, ey Qad ovladlary! R©¡bb sizinl©¡ bizim aramyzda Yordan cayyny s©¡rh©¡d qoydu. R©¡bd©¡ sizin payynyz yoxdur>>. Bununla da, sizin ovladlarynyz bizim ovladlarymyzy R©¡bb qorxusundan dond©¡r©¡ bil©¡r.
+JOS 22:26 Ona gor©¡ bel©¡ dedik: <<Ozumuz©¡ bir qurbangah qurmaq ucun i©­©¡ ba©­layaq>>. Bu qurbangah yandyrma qurbany v©¡ ba©­qa qurbanlar ucun deyil,
+JOS 22:27 biziml©¡ sizin aranyzda v©¡ sonraky n©¡sill©¡rimiz arasynda ©­ahid olsun. Ta ki biz d©¡ yandyrma qurbanlarymyz, ba©­qa qurbanlarymyz v©¡ unsiyy©¡t qurbanlarymyzla R©¡bb huzurunda Ona xidm©¡t ed©¡k. Sabah sizin ovladlarynyz da bizim ovladlarymyza <<R©¡bd©¡ sizin payynyz yoxdur>> dem©¡sinl©¡r.
+JOS 22:28 Biz dedik: <<Sabah biz©¡, yaxud n©¡sill©¡rimiz©¡ bel©¡ des©¡l©¡r, biz d©¡ bel©¡ cavab ver©¡rik ki, atalarymyzyn qurdu©£u R©¡bbin qurbangahynyn sur©¡tin©¡ baxyn; bu yandyrma qurbanlar v©¡ ba©­qa qurbanlar ucun deyil, yalnyz sizinl©¡ bizim aramyzda ©­ahid olmaq ucundur>>.
+JOS 22:29 R©¡bbin ©¡leyhin©¡ cyxmaq, bu gun R©¡bbin yolundan donm©¡k, yandyrma qurbany, taxyl t©¡qdiml©¡ri, ba©­qa qurbanlar ucun Allahymyz R©¡bbin m©¡sk©¡ni qar©­ysynda olan Oz qurbangahyndan ba©­qa qurbangah qurmaq qoy bizd©¡n uzaq olsun".
+JOS 22:30 Kahin Pinxas, onunla birg©¡ olan icma r©¡hb©¡rl©¡ri, y©¡'ni Ysrail tayfalarynyn ba©­cylary Ruven ovladlarynyn, Qad ovladlarynyn v©¡ Mena©­©­e ovladlarynyn soyl©¡dikl©¡rini e©­id©¡nd©¡ bu sozl©¡ri b©¡y©¡ndil©¡r.
+JOS 22:31 Kahin Eleazar o©£lu Pinxas v©¡ r©¡hb©¡rl©¡r Ruven ovladlaryna, Qad ovladlaryna v©¡ Mena©­©­e ovladlaryna dedil©¡r: "Bu gun bildik ki, R©¡bb aramyzdadyr, cunki Ona qar©­y bu x©¡yan©¡ti etm©¡diniz v©¡ Ysraillil©¡ri R©¡bbin ©¡lind©¡n qurtardynyz".
+JOS 22:32 Kahin Eleazar o©£lu Pinxas v©¡ r©¡hb©¡rl©¡r Ruven ovladlary v©¡ Qad ovladlarynyn yanyndan, Gilead torpa©£yndan K©¡n'an torpa©£yna Ysrail ovladlarynyn yanyna qayydyb onlara x©¡b©¡r Qatirdil©¡r.
+JOS 22:33 Bu i©­i Ysrail ovladlary da b©¡y©¡ndil©¡r. Onlar Allaha ©­ukur etdil©¡r v©¡ Ruven ovladlaryna, Qad ovladlaryna qar©­y muharib©¡ etm©¡k v©¡ onlaryn ya©­adyqlary olk©¡ni viran etm©¡k fikrind©¡n dondul©¡r.
+JOS 22:34 Ruven ovladlary v©¡ Qad ovladlary qurbangahyn adyny "¨­ahid" qoydular. Cunki onlar "bu qurbangah R©¡bbin Allah oldu©£una aramyzda ©­ahiddir" dedil©¡r.
+JOS 23:01 R©¡bb Ysraillil©¡r©¡ h©¡r t©¡r©¡fd©¡n du©­m©¡nl©¡rind©¡n ©¡min-amanlyq ver©¡nd©¡n sonra uzun mudd©¡t kecdi. Artyq Ye©­ua qocalyb ya©­a dolmu©­du.
+JOS 23:02 O butun Ysraili, a©£saqqallary, ba©­cylary, hakiml©¡ri v©¡ m©¡'murlary ca©£yrdy v©¡ onlara dedi: "M©¡n qocalmy©­am, ya©­ym coxdur.
+JOS 23:03 Allahynyz R©¡bbin sizin u©£runuzda butun bu mill©¡tl©¡r©¡ n©¡ etdiyini gordunuz, cunki Allahynyz R©¡bb Ozu sizin ucun doyu©­du.
+JOS 23:04 Budur, Yordan cayyndan q©¡rb t©¡r©¡f©¡ Boyuk d©¡niz©¡ q©¡d©¡r qyrdy©£ym butun mill©¡tl©¡rin torpaqlary il©¡ b©¡rab©¡r qalan bu mill©¡tl©¡rin d©¡ torpaqlaryny q©¡bil©¡l©¡riniz ucun irs olaraq payladym.
+JOS 23:05 Allahynyz R©¡bb Ozu onlary qar©­ynyzdan silib atacaq v©¡ onlary gozunuzun qar©­ysyndan qovacaq. Allahynyz R©¡bbin siz©¡ soz verdiyi kimi onlaryn torpa©£yna sahib olacaqsynyz.
+JOS 23:06 Musanyn Qanun kitabynda yazylan h©¡r ©­eyi saxlayyb yerin©¡ yetirm©¡k ucun cox diqq©¡tli olun ki, ondan n©¡ sa©£a, n©¡ d©¡ sola don©¡siniz.
+JOS 23:07 Sizinl©¡ qalan bu mill©¡tl©¡r©¡ qary©­mayyn, allahlarynyn adyny c©¡km©¡yin, onlara and icm©¡yin, onlara qulluq etm©¡yin, onlara s©¡cd©¡ qylmayyn.
+JOS 23:08 Yalnyz bu gun©¡ q©¡d©¡r etdiyiniz kimi R©¡bb©¡ e'tibar edin.
+JOS 23:09 Cunki R©¡bb qar©­ynyzdan boyuk v©¡ quvv©¡tli mill©¡tl©¡ri qovdu, ona gor©¡ d©¡ bu gun©¡ q©¡d©¡r sizin qar©­ynyzda hec kim dura bilm©¡di.
+JOS 23:10 Sizd©¡n bir adam min adamy qova bildi, cunki Allahynyz R©¡bb siz©¡ dediyi kimi sizin ucun Ozu doyu©­du.
+JOS 23:11 Oz canynyz xatirin©¡ Allahynyz R©¡bbi sevm©¡y©¡ c©¡hd edin.
+JOS 23:12 ¨¡g©¡r geri dons©¡niz, sizin aranyzda ya©­ayan bu mill©¡tl©¡rd©¡n qalanlara ba©£lansanyz, onlarla qohum olsanyz, onlarla qaynayyb-qary©­sanyz,
+JOS 23:13 yax©­y bilin ki, Allahynyz R©¡bb bu mill©¡tl©¡ri gozunuz qar©­ysyndan bir daha qovmayacaq. Allahynyz R©¡bbin verdiyi bu ne'm©¡tli torpaq uz©¡rind©¡n yox olana q©¡d©¡r onlar sizin ucun k©¡m©¡nd, t©¡l©¡, boyurl©¡riniz©¡ qamcy v©¡ gozl©¡riniz©¡ tikan olacaq.
+JOS 23:14 Budur, bu gun m©¡n d©¡ hamy kimi dunyadan koc©¡c©¡y©¡m. Butun q©¡lbinizl©¡ v©¡ varly©£ynyzla bilirsiniz ki, Allahynyz R©¡bbin haqqynyzda dediyi butun yax©­y ©­eyl©¡rd©¡n hec biri bo©­a cyxmady. Hamysy sizin ucun yerin©¡ yetdi. Onun sozl©¡rind©¡n hec biri bo©­a cyxmady.
+JOS 23:15 Allahynyz R©¡bbin siz©¡ v©¡'d etdiyi butun ne'm©¡tli ©­eyl©¡r nec©¡ yerin©¡ yetdis©¡, verdiyi bu yax©­y torpaq uz©¡rind©¡n sizi h©¡lak ed©¡n©¡ q©¡d©¡r butun pis ©­eyl©¡ri d©¡ R©¡bb bel©¡c©¡ sizin ba©­ynyza Qatir©¡c©¡k.
+JOS 23:16 ¨¡g©¡r Allahynyz R©¡bbin siz©¡ buyurdu©£u ©¡hdi pozsanyz, gedib ba©­qa allahlara qulluq ets©¡niz, onlara s©¡cd©¡ qylsanyz, R©¡bbin q©¡z©¡bi siz©¡ qar©­y alovlanacaq v©¡ siz©¡ verdiyi ne'm©¡tli torpaq uz©¡rind©¡n tezlikl©¡ yox olacaqsynyz".
+JOS 24:01 Ye©­ua Ysrailin butun q©¡bil©¡l©¡rini ¨­ekem©¡ toplady v©¡ Ysrailin a©£saqqallaryny, ba©­cylaryny, hakiml©¡rini v©¡ m©¡'murlaryny ca©£yrdy. Onlar Allahyn huzurunda durdular.
+JOS 24:02 Ye©­ua butun xalqa dedi: "Ysrailin Allahy R©¡bb bel©¡ deyir: <<Ybrahimin, Naxorun atasy Terah v©¡ atalarynyz kecmi©­d©¡ F©¡rat cayynyn o biri tayynda ya©­ayyrdylar. Onlar ba©­qa allahlara qulluq edirdil©¡r.
+JOS 24:03 Atanyz Ybrahimi F©¡rat cayynyn o biri tayyndan Qatirib butun K©¡n'an torpa©£ynda g©¡zdirdim, n©¡slini coxaldaraq ona Yshaqy verdim.
+JOS 24:04 Yshaqa Yaqubu v©¡ Esavy verdim. Esavyn mulk sahibi olmasy ucun Seir da©£yny ona verdim. Yaqubla ovladlary is©¡ Misir©¡ getdil©¡r.
+JOS 24:05 Musa il©¡ Harunu gond©¡rib Misiri b©¡lalara ducar etdim v©¡ sonra sizi oradan cyxartdym.
+JOS 24:06 Atalarynyzy Misird©¡n cyxartdym, siz Qyrmyzy d©¡niz©¡ t©¡r©¡f g©¡ldiniz. Misirlil©¡r Qyrmyzy d©¡niz©¡ q©¡d©¡r doyu©­ arabalary v©¡ suvaril©¡rl©¡ atalarynyzy t©¡'qib etdil©¡r.
+JOS 24:07 Onlar R©¡bb©¡ f©¡ryad ed©¡nd©¡ O, Misirlil©¡rl©¡ sizin aranyzda qaranlyq yaratdy, onlaryn ustun©¡ d©¡nizi Qatirdi, onlar sularyn altynda qaldylar. Misird©¡ etdiyim ©­eyl©¡ri gozunuzl©¡ gordunuz v©¡ uzun mudd©¡t s©¡hrada ya©­adynyz.
+JOS 24:08 Sizi Yordan cayynyn ©­©¡rq t©¡r©¡find©¡ ya©­ayan Emorlular torpa©£yna Qatirdim, onlar sizinl©¡ vuru©­anda onlary siz©¡ t©¡slim etdim, torpaqlaryny is©¡ mulk olaraq aldynyz v©¡ hamysyny qar©­ynyzdan yox etdim.
+JOS 24:09 Moav pad©­ahy Sippor o©£lu Balaq qalxyb Ysraillil©¡rl©¡ vuru©­du v©¡ x©¡b©¡r gond©¡rib Beor o©£lu Bilamy siz©¡ l©¡'n©¡t etm©¡k ucun ca©£yrdy.
+JOS 24:10 Lakin Bilamy e©­itm©¡k ist©¡m©¡dim. O da ancaq xeyir-dua verdi. Bel©¡c©¡ sizi onun ©¡lind©¡n azad etdim.
+JOS 24:11 Yordan cayyndan kecib Yerixoya g©¡ldiniz; Yerixo ki©­il©¡ri, Emorlular, Perizlil©¡r, K©¡n'anlylar, Xetlil©¡r, Qirqa©­lylar, Xivlil©¡r, Yevuslular siz©¡ qar©­y vuru©­dular, lakin onlary siz©¡ t©¡slim etdim.
+JOS 24:12 Sizin onunuzl©¡ e©­©­©¡karysy cyxaryb Emorlularyn iki pad©­ahyny qar©­ynyzdan onunla qovdum. Bu i©­ sizin qylyncynyzla v©¡ sizin yayynyzla olmady.
+JOS 24:13 Uz©¡rind©¡ i©­l©¡m©¡diyiniz bir torpa©£y, tikm©¡diyiniz ©­©¡h©¡rl©¡ri siz©¡ verdim ki, orada ya©­ayasynyz. Salmady©£ynyz ba©£lardan v©¡ zeytunluqlardan yeyirsiniz>>.
+JOS 24:14 Ona gor©¡ d©¡ R©¡bd©¡n qorxun, s©¡mimiyy©¡tl©¡ v©¡ s©¡daq©¡tl©¡ Ona qulluq edin. F©¡rat cayynyn o biri t©¡r©¡find©¡ v©¡ Misird©¡ atalarynyzyn qulluq etdiyi allahlary atyn, yalnyz R©¡bb©¡ qulluq edin.
+JOS 24:15 ¨¡g©¡r R©¡bb©¡ qulluq etm©¡k gozunuzd©¡ pisdirs©¡, bu gun kim©¡ qulluq ed©¡c©¡yinizi ozunuz secin. Atalarynyzyn qulluq etdikl©¡ri F©¡rat cayynyn o tayyndaky allahlaramy, yoxsa torpaqlarynda ya©­ady©£ynyz Emorlularyn allahlarynamy qulluq ed©¡c©¡ksiniz? Amma m©¡n v©¡ m©¡nim evimd©¡kil©¡r R©¡bb©¡ qulluq ed©¡c©¡k".
+JOS 24:16 Xalq cavab verdi: "R©¡bbi t©¡rk edib ba©­qa allahlara qulluq etm©¡k qoy bizd©¡n uzaq olsun!
+JOS 24:17 Cunki bizi v©¡ atalarymyzy Misir torpa©£yndan -- kol©¡lik diyaryndan cyxaran, gozumuzun qar©­ysynda bu boyuk ©¡lam©¡tl©¡ri gost©¡r©¡n v©¡ getdiyimiz bu yolda, arasyndan kecdiyimiz butun xalqlar arasynda bizi qoruyan yalnyz Allahymyz R©¡bdir.
+JOS 24:18 R©¡bb butun xalqlary, bu torpaqda ya©­ayan Emorlulary qar©­ymyzdan qovdu. Biz d©¡ R©¡bb©¡ qulluq ed©¡c©¡yik, cunki Allahymyz Odur".
+JOS 24:19 Ye©­ua xalqa dedi: "R©¡bb©¡ qulluq ed©¡ bilm©¡zsiniz, cunki O, muq©¡dd©¡s Allahdyr. O, qysqanc Allahdyr, asiliyinizi v©¡ gunahlarynyzy ba©£y©­lamayacaq.
+JOS 24:20 ¨¡g©¡r R©¡bbi t©¡rk edib yad allahlara qulluq ets©¡niz, siz©¡ yax©­ylyq ed©¡n R©¡bb ©¡leyhiniz©¡ donub pislik ed©¡c©¡k v©¡ sizi m©¡hv ed©¡c©¡k".
+JOS 24:21 Xalq Ye©­uaya dedi: "Xeyr, ancaq R©¡bb©¡ qulluq ed©¡c©¡yik".
+JOS 24:22 Ye©­ua xalqa dedi: "Qulluq etm©¡k ucun R©¡bbi secdiyiniz©¡ siz ozunuz ©­ahidsiniz". Onlar "biz ©­ahidik" dedil©¡r.
+JOS 24:23 Ye©­ua dedi: "El©¡ is©¡ indi aranyzda olan yad allahlary atyn, ur©¡yinizi Ysrailin Allahy R©¡bb©¡ meyl etdirin".
+JOS 24:24 Xalq Ye©­uaya dedi: "Allahymyz R©¡bb©¡ qulluq ed©¡c©¡yik v©¡ yalnyz Onun sozun©¡ qulaq asaca©£yq".
+JOS 24:25 Ye©­ua o gun xalqla ©¡hd ba©£lady. Onlar ucun ¨­ekemd©¡ qanun v©¡ hokm qoydu.
+JOS 24:26 Ye©­ua bu sozl©¡ri Allahyn Qanun kitabyna yazdy. Sonra boyuk bir da©­ goturub R©¡bbin muq©¡dd©¡s m©¡kanynyn yanynda olan palyd a©£acy altynda yerl©¡©­dirdi.
+JOS 24:27 Ye©­ua butun xalqa dedi: "Budur, bu da©­ biz©¡ qar©­y ©­ahid olacaq, cunki R©¡bbin biz©¡ dediyi butun sozl©¡ri o e©­itdi. Qoy bu da©­ Allahynyzy inkar etm©¡m©¡k ucun siz©¡ qar©­y ©­ahid olsun".
+JOS 24:28 Bundan sonra butun xalqy irs aldy©£y torpaqlara gond©¡rdi.
+JOS 24:29 Bu hadis©¡l©¡rd©¡n sonra R©¡bbin qulu Nun o©£lu Ye©­ua yuz on ya©­ynda v©¡fat etdi.
+JOS 24:30 Onu Qaa©­ da©£ynyn ©­imalynda, Efrayimin da©£lyq bolg©¡sind©¡ki Timnat-Serahda irs olan torpa©£ynyn sah©¡sind©¡ d©¡fn etdil©¡r.
+JOS 24:31 Ye©­uanyn butun omru boyu v©¡ ondan sonra sa©£ qalan, R©¡bbin Ysrail ucun etdiyi butun i©­l©¡ri bil©¡n a©£saqqallaryn omru boyu Ysrail xalqy R©¡bb©¡ qulluq etdi.
+JOS 24:32 Ysraillil©¡r Misird©¡n cyxark©¡n Yusifin sumukl©¡rini ozl©¡ri il©¡ goturmu©­dul©¡r. Bunlary Yaqubun ¨­ekemd©¡ki tarlasynda basdyrdylar. Yaqub bu tarlany ¨­ekemin atasy Xamorun ovladlaryndan yuz parca gumu©­©¡ satyn almy©­dy v©¡ bu torpaq Yusif ovladlarynyn irsi oldu.
+JOS 24:33 Bundan sonra Harun o©£lu Eleazar oldu. Onu Efrayimin da©£lyq bolg©¡sind©¡ o©£lu Pinxasa veril©¡n t©¡p©¡d©¡ d©¡fn etdil©¡r.

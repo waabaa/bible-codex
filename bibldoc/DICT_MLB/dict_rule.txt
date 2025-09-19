@@ -1,0 +1,4 @@
+#define_rule_condition_ON			
+!substr([[$MEAN;_]], [[_]])	$WORD;($ENG;, $HANJA;)	(ÀÇ¹Ì: $MEAN;)
+!substr([[$MEAN;_]], [[_]])	$MEMO;	$$
+substr([[$MEAN;_]], [[_]])	$WORD;($ENG;, $HANJA;)	$MEMO;	$$

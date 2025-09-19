@@ -1,0 +1,3425 @@
+\id PRO Proverbs Azerbaijani 6 draft 10.02.2003
+\mt Suleymanyn M©¡s©¡ll©¡ri
+\ict Giri©­
+\ip <<Suleymanyn M©¡s©¡ll©¡ri>> kitaby hikm©¡tli sozl©¡r v©¡ m©¡s©¡ll©¡r ©­©¡klind©¡ olan ©¡xlaqi v©¡ m©¡'n©¡vi t©¡'lim toplusudur. Bu kitab Allahdan g©¡l©¡n mudrikliyi gund©¡lik h©¡yatda t©¡tbiq etm©¡yi tovsiy©¡ edir:
+\q <<R©¡bb qorxusu bilik m©¡nb©¡yidir>> (1:7), 
+\q <<Butun q©¡lbinl©¡ R©¡bb©¡ guv©¡n,
+\q Oz idrakyna e'tibar etm©¡>> (3:5).
+\ip Buradaky ©¡sas fikir <<Qanunun T©¡krary>> kitaby il©¡ h©¡mah©¡ng s©¡sl©¡nir: Allaha guv©¡n©¡n, Onun gost©¡rdiyi yolla ged©¡n insan h©¡r i©­ind©¡ xeyir-dua alar. M©¡s©¡ll©¡r ail©¡ v©¡ dostluq munasib©¡tl©¡rind©¡n, ©¡m©¡k v©¡ ictimai h©¡yatdan b©¡hs edir. ¨¡sas movzular mudriklik v©¡ s©¡fehlik, salehlik v©¡ pislik, hikm©¡tli sozun quvv©¡ti, s©¡rv©¡t v©¡ yoxsulluq, umid v©¡ ehtiyat, sevinc v©¡ k©¡d©¡r, a©£yr ©¡m©¡k v©¡ bikarcylyqdyr.
+\ip Biliyin, hikm©¡tin t©¡m©¡li <<Allah qorxusudur>>, y©¡'ni Allaha horm©¡t v©¡ ehtiramla yana©­maqdyr. 
+\b
+\ich Kitabyn m©¡zmunu:
+\io2 Hikm©¡tin faydasy 1-9
+\io2 Suleymanyn m©¡s©¡ll©¡ri 10-22:16
+\io2 Hikm©¡tli sozl©¡r toplusu 22:17-31:31
+\ine
+\c 1
+\p
+\v 1 Ysrail pad©­ahy Davud o©£lu Suleymanyn m©¡s©¡ll©¡ri:
+\s Hikm©¡t m©¡nb©¡yi
+\q
+\v 2 Hikm©¡t v©¡ t©¡rbiy©¡y©¡ malik olmaq,
+\q Mudrik sozl©¡ri d©¡rk etm©¡k ucun,
+\q
+\v 3 Salehlik, ©¡dal©¡t, insaf bar©¡d©¡
+\q Ydrak t©¡rbiy©¡si almaq ucun,
+\q
+\v 4 Cahill©¡r©¡ uzaqgor©¡nlik,
+\q G©¡nc o©£lana bilik v©¡ d©¡rrak©¡ verm©¡k ucun;
+\q
+\v 5 Qoy hikm©¡tli qulaq asyb mudrikliyini artyrsyn,
+\q D©¡rrak©¡li adam sa©£lam m©¡sl©¡h©¡t alsyn.
+\q
+\v 6 Bu yolla insanlar m©¡s©¡l v©¡ kinay©¡l©¡ri,
+\q Hikm©¡tlil©¡rin sozl©¡rini v©¡ mu©¡mmalaryny anlasynlar.
+\q
+\v 7 R©¡bb qorxusu bilik m©¡nb©¡yidir,
+\q Amma s©¡fehl©¡r hikm©¡t v©¡ t©¡rbiy©¡y©¡ xor baxar.
+\s Gunahkarlardan uzaq durmaq
+\q
+\v 8 O©£lum, ata t©¡rbiy©¡sin©¡ qulaq as,
+\q Ananyn oyr©¡tdikl©¡rini k©¡nara atma.
+\q
+\v 9 Onlar ba©­yny goz©¡l c©¡l©¡ng kimi,
+\q Boynunu boyunba©£y kimi b©¡z©¡r.
+\q
+\v 10 O©£lum, qoyma s©¡ni gunahkarlar azdyrsyn.
+\q
+\v 11 Des©¡l©¡r ki: <<G©¡l biziml©¡ pusqu qurub qan tok©¡k,
+\q Nahaq yer©¡ gunahsyzlary gud©¡k,
+\q
+\v 12 G©¡l onlary olul©¡r diyary kimi diri-diri udaq,
+\q Tamam q©¡br©¡ du©­©¡nl©¡r©¡ b©¡nz©¡sinl©¡r.
+\q
+\v 13 Onda coxlu qiym©¡tli s©¡rv©¡t taparyq,
+\q Evl©¡rimizi talan maly il©¡ dolduraryq.
+\q
+\v 14 Biz©¡ qo©­ul,
+\q Qoy kis©¡miz bir olsun>>, 
+\q
+\v 15 O©£lum, onlara qo©­ulma,
+\q Yollaryna ayaq basma.
+\q
+\v 16 Cunki onlaryn ayaqlary pisliy©¡ t©¡r©¡f qacar,
+\q Qan tokm©¡y©¡ t©¡l©¡s©¡r.
+\q
+\v 17 Bir qu©­un gozu onund©¡
+\q T©¡l©¡ qurmaq faydasyzdyr.
+\q
+\v 18 Cunki onlaryn qurdu©£u pusqu oz qanlaryny tokm©¡k ucundur, 
+\q Gudm©¡kl©¡ri oz canlary ucundur.
+\q
+\v 19 Tamahkaryn yolu h©¡mi©­©¡ bel©¡dir,
+\q Tamahy onun canyny alar.
+\s Hikm©¡t ca©£yryr
+\q
+\v 20 Hikm©¡t bayyrda ucadan ca©£yryr,
+\q Meydanlarda onun s©¡si ucalyr.
+\q
+\v 21 O, s©¡sli-kuylu kuc©¡l©¡rin ba©­ynda ca©£yryr,
+\q ¨­©¡h©¡r darvazalarynda deyir:
+\q
+\v 22 <<Ey cahill©¡r, n©¡ vaxtad©¡k
+\q C©¡hal©¡ti sev©¡c©¡ksiniz?
+\q N©¡ vaxtad©¡k ri©­x©¡ndcil©¡r ri©­x©¡ndd©¡n zovq alacaq,
+\q Axmaqlaryn bilikd©¡n z©¡hl©¡si ged©¡c©¡k?
+\q
+\v 23 M©¡z©¡mm©¡timd©¡n duz©¡ls©¡ydiniz,
+\q Ruhumu ustunuz©¡ tok©¡rdim,
+\q Sozl©¡rimi siz©¡ bildir©¡rdim.
+\q
+\v 24 Sizi ca©£yranda m©¡ni r©¡dd etdiniz,
+\q ¨¡limi uzadanda ©¡h©¡miyy©¡t verm©¡diniz.
+\q
+\v 25 Butun n©¡sih©¡tl©¡rimi bo©­ saydynyz,
+\q M©¡z©¡mm©¡tl©¡rimi q©¡bul etm©¡diniz.
+\q
+\v 26 Ona gor©¡ d©¡ sizin uz©¡riniz©¡ b©¡la g©¡l©¡nd©¡ gul©¡c©¡y©¡m,
+\q D©¡h©­©¡t sizi buruy©¡nd©¡,
+\q
+\v 27 Tufan kimi d©¡h©­©¡t siz©¡ hucum c©¡k©¡nd©¡,
+\q Siz©¡ qasyr©£a kimi b©¡la g©¡l©¡nd©¡,
+\q Dara, ©¡ziyy©¡t©¡ du©­©¡nd©¡ istehza ed©¡c©¡y©¡m.
+\q
+\v 28 O vaxt m©¡ni ca©£yranlara cavab verm©¡y©¡c©¡y©¡m,
+\q S©¡'yl©¡ axtarsalar da, m©¡ni tapa bilm©¡y©¡c©¡kl©¡r.
+\q
+\v 29 Cunki onlar biliy©¡ nifr©¡t etdil©¡r,
+\q R©¡bd©¡n qorxmaq ist©¡m©¡dil©¡r,
+\q
+\v 30 N©¡sih©¡timi ist©¡m©¡dil©¡r,
+\q H©¡r m©¡z©¡mm©¡timi r©¡dd etdil©¡r.
+\q
+\v 31 Buna gor©¡ d©¡ oz yollarynyn b©¡hr©¡sini yey©¡c©¡kl©¡r,
+\q Oz n©¡sih©¡tl©¡ri il©¡ doyacaqlar.
+\q
+\v 32 Cahili ozba©­ynaly©£y oldur©¡c©¡k,
+\q Axma©£y laqeydliyi m©¡hv ed©¡c©¡k.
+\q
+\v 33 M©¡n©¡ qulaq asanlarsa ©¡min-amanlyqda ya©­ayacaq,
+\q Rahatlyq tapacaq, pislikd©¡n qorxmayacaq>>.
+\c 2
+\s Hikm©¡tin d©¡y©¡ri
+\q
+\v 1 O©£lum, ©¡g©¡r sozl©¡rimi q©¡bul ets©¡n,
+\q ¨¡mrl©¡rimi qorusan,
+\q
+\v 2 Qula©£yny hikm©¡t©¡ t©¡r©¡f cevirs©¡n,
+\q Ur©¡yini d©¡rrak©¡y©¡ t©¡r©¡f meyl etdirs©¡n,
+\q
+\v 3 S©¡n, h©¡qiq©¡t©¡n, idraky ca©£yrsan,
+\q S©¡s ucaldyb d©¡rrak©¡ni s©¡sl©¡s©¡n,
+\q
+\v 4 Bunlary gumu©­ kimi axtarsan,
+\q Gizli x©¡zin©¡ kimi arasan,
+\q
+\v 5 Onda R©¡bb qorxusunu anlayarsan,
+\q Allahy tanyyarsan.
+\q
+\v 6 Cunki R©¡bb hikm©¡t verir,
+\q Onun a©£zyndan bilik v©¡ d©¡rrak©¡ cyxyr.
+\q
+\v 7 O, ©¡m©¡lisalehl©¡rin sa©£lam ©­uurunu qoruyur,
+\q Kamalla g©¡z©¡nl©¡r©¡ sip©¡r olur.
+\q
+\v 8 O, haqqyn yollaryny qoruyur,
+\q Mo'minl©¡rin yollaryny hifz edir.
+\q
+\v 9 Onda salehlik v©¡ ©¡dal©¡ti d©¡rk ed©¡rs©¡n,
+\q Ynsafy, butun yax©­y yollary tanyyarsan.
+\q
+\v 10 Hikm©¡t q©¡lbin©¡ dolar,
+\q Bilikd©¡n konlun xo©­ olar.
+\q
+\v 11 Ydrak s©¡ni hifz ed©¡r,
+\q D©¡rrak©¡ s©¡ni qoruyar.
+\q
+\v 12 Hikm©¡t s©¡ni pisl©¡rin yolundan,
+\q Sozu m©¡krli adamlardan qurtarar.
+\q
+\v 13 Onlar duz yollary atyblar,
+\q Qaranlyq yollarda dolanyrlar.
+\q
+\v 14 ¨­©¡r i©­ gor©¡nd©¡ ©­ad olurlar,
+\q ¨­©¡rin m©¡krind©¡n xo©­hallanyrlar.
+\q
+\v 15 Bu adamlaryn yollary ©¡yridir,
+\q Onlar dola©­yq yollarla gedir.
+\b
+\q
+\v 16 Hikm©¡t s©¡ni yad arvaddan,
+\q ¨­irin dilli ©¡xlaqsyz qadyndan qurtarar.
+\q
+\v 17 Bu qadyn g©¡nc vaxty getdiyi ©¡rini atyb,
+\q Allahynyn ©¡hdini unudub.
+\q
+\v 18 Onun evi olum©¡,
+\q Yollary q©¡biristanly©£a aparar.
+\q
+\v 19 Yanyna g©¡l©¡n kims©¡ geri qayytmaz,
+\q Bir daha h©¡yat yollaryna catmaz.
+\b
+\q
+\v 20 Bel©¡likl©¡, yax©­ylaryn yolu il©¡ ged©¡rs©¡n,
+\q Salehl©¡rin yollaryna ba©£ly qalarsan.
+\q
+\v 21 Cunki ©¡m©¡lisalehl©¡r yer uzund©¡ sakin olacaq,
+\q Kamill©¡r burada qalacaq.
+\q
+\v 22 Pis adamlar bu torpaqdan atylacaq,
+\q Xainl©¡rin koku buradan qoparylacaq.
+\c 3
+\s R©¡bb©¡ guv©¡n
+\q
+\v 1 O©£lum, t©¡'limimi unutma,
+\q Qoy q©¡lbin ©¡mrl©¡rim©¡ ba©£lansyn.
+\q
+\v 2 Onlar omrunu uzadar,
+\q H©¡yatyna ill©¡r, firavanlyq artyrar.
+\q
+\v 3 Qoy s©¡ni xeyirxahlyq v©¡ s©¡daq©¡t t©¡rk etm©¡sin,
+\q Onlary boynuna ba©£la, ur©¡yinin lovh©¡sin©¡ yaz.
+\q
+\v 4 Onda Allahyn v©¡ insanlaryn gozund©¡
+\q Lutf tapyb ©­©¡r©¡f©¡ catarsan.
+\b
+\q
+\v 5 Butun q©¡lbinl©¡ R©¡bb©¡ guv©¡n,
+\q Oz idrakyna e'tibar etm©¡.
+\q
+\v 6 Butun yollarynda Onu tany,
+\q O s©¡nin yollaryny duz©¡ld©¡r.
+\q
+\v 7 Oz gozund©¡ ozunu hikm©¡tli sanma,
+\q R©¡bd©¡n qorx, ©­©¡rd©¡n c©¡kin.
+\q
+\v 8 Bu, b©¡d©¡nin©¡ ©­©¡fa ver©¡r,
+\q Sumukl©¡rin©¡ ilik olar.
+\q
+\v 9 R©¡bbi var-dovl©¡tinl©¡,
+\q M©¡hsulunun nubary il©¡ ©­©¡r©¡fl©¡ndir.
+\q
+\v 10 Onda anbarlaryn ne'm©¡tl©¡ dolar,
+\q ¨­©¡rab c©¡nl©¡rin t©¡z©¡ ©­©¡rabla da©­ar.
+\b
+\q
+\v 11 O©£lum, R©¡bbin verdiyi t©¡rbiy©¡y©¡ xor baxma,
+\q Onun m©¡z©¡mm©¡tin©¡ nifr©¡t etm©¡.
+\q
+\v 12 Ata sevdiyi o©£lunu nec©¡ m©¡z©¡mm©¡t ed©¡rs©¡,
+\q R©¡bb d©¡ sevdiyini el©¡ m©¡z©¡mm©¡t ed©¡r.
+\s Hikm©¡tin m©¡dhi
+\q
+\v 13 Hikm©¡t©¡ catan,
+\q D©¡rrak©¡ tapan insan n©¡ b©¡xtiyardyr!
+\q
+\v 14 Bunlary qazanmaq gumu©­ qazanmaqdan yax©­ydyr,
+\q Bu qazanc saf qyzyldan d©¡y©¡rlidir.
+\q
+\v 15 Hikm©¡t yaqutlardan qiym©¡tlidir,
+\q Xo©­lady©£yn butun ©­eyl©¡r ona tay deyil.
+\q
+\v 16 Onun sa©£ ©¡lind©¡ uzun omur,
+\q Sol ©¡lind©¡ s©¡rv©¡t v©¡ ©­©¡r©¡f var.
+\q
+\v 17 Onun yollary b©¡y©¡nilir,
+\q Butun yollary ©¡min-amandyr.
+\q
+\v 18 Ona ba©£lananlar ucun o, h©¡yat a©£acydyr,
+\q Ondan mohk©¡m yapy©­anlar n©¡ b©¡xtiyardyr!
+\b
+\q
+\v 19 R©¡bb dunyanyn t©¡m©¡lini hikm©¡tl©¡ qurub,
+\q D©¡rrak©¡ vasit©¡sil©¡ goyl©¡ri b©¡rq©¡rar edib.
+\q
+\v 20 Biliyi il©¡ d©¡rinlikl©¡r yarylyb,
+\q Goyl©¡rd©¡n ©­eh cil©¡nir.
+\s Qon©­ularla davrany©­
+\b
+\q
+\v 21 O©£lum, sa©£lam ©­uura, d©¡rrak©¡y©¡ ba©£lan,
+\q Bunlardan gozunu c©¡km©¡.
+\q
+\v 22 Onlar s©¡nin h©¡yatyn olar,
+\q Goz©¡l naxy©­ kimi boynuna ba©£lanar.
+\q
+\v 23 O zaman rahat g©¡z©¡rs©¡n,
+\q Ayaqlaryn budr©¡m©¡z.
+\q
+\v 24 Qorxusuz, rahat yatarsan,
+\q ¨­irin yuxu taparsan.
+\q
+\v 25 Q©¡fil f©¡lak©¡td©¡n,
+\q Pisl©¡r©¡ g©¡l©¡n b©¡ladan qorxma.
+\q
+\v 26 Cunki guv©¡ndiyin R©¡bdir,
+\q O qoymaz ki, s©¡n t©¡l©¡y©¡ du©­©¡s©¡n.
+\b
+\q
+\v 27 ¨¡lind©¡n yax©­ylyq g©¡lirs©¡,
+\q Buna layiq insanlardan ©¡sirg©¡m©¡.
+\q
+\v 28 Ymkanyn varsa, qon©­una dem©¡:
+\q <<Sonra g©¡l©¡rs©¡n, sabah ver©¡r©¡m>>.
+\q
+\v 29 Yanynda sakit ya©­ayan qon©­un ucun 
+\q ¨­©¡r qurma.
+\q
+\v 30 S©¡n©¡ pislik etm©¡y©¡nl©¡
+\q Nahaq yer©¡ c©¡ki©­m©¡.
+\b
+\q
+\v 31 Zorakyya qibt©¡ etm©¡,
+\q O ged©¡n yollaryn hec birini secm©¡.
+\q
+\v 32 Cunki az©£ynlar R©¡bd©¡ ikrah yaradar,
+\q R©¡bb ©¡m©¡lisalehl©¡rl©¡ dost olar.
+\q
+\v 33 R©¡bb pisl©¡rin oca©£yna l©¡'n©¡t ed©¡r,
+\q Salehl©¡rin yurduna xeyir-dua ver©¡r.
+\q
+\v 34 R©¡bb ri©­x©¡ndcil©¡r©¡ istehza ed©¡r,
+\q M©¡zlumlara lutf gost©¡r©¡r.
+\q
+\v 35 Hikm©¡tlil©¡r ©­©¡r©¡fi irs alacaq,
+\q Axma©£yn n©¡sibi ©­©¡r©¡fsizlik olacaq.
+\c 4
+\s Hikm©¡tin ustunluyu
+\q
+\v 1 Ey o©£ullar, atanyzyn verdiyi t©¡rbiy©¡ qula©£ynyzda qalsyn,
+\q Ydraky d©¡rk etm©¡k ucun diqq©¡tli olun.
+\q
+\v 2 Cunki siz©¡ yax©­y d©¡rs verir©¡m,
+\q T©¡'limimi atmayyn.
+\q
+\v 3 M©¡n ata oca©£ynda u©­aq olanda,
+\q Anamyn yegan©¡ balasy olanda
+\q
+\v 4 Atam m©¡n©¡ t©¡'lim ver©¡r©¡k dedi:
+\q <<Qoy q©¡lbin sozum©¡ mohk©¡m ba©£lansyn,
+\q ¨¡mrl©¡rim©¡ ©¡m©¡l et ki, omrun uzun olsun.
+\q
+\v 5 Hikm©¡t qazan, idrak qazan,
+\q Sozl©¡rimi unutma, sozumd©¡n cyxma.
+\q
+\v 6 Hikm©¡td©¡n ayrylmasan, o s©¡ni qoruyar,
+\q ¨¡g©¡r onu sevs©¡n, s©¡ni saxlayar.
+\q
+\v 7 Hikm©¡t h©¡r ©­eyd©¡n ustundur, g©¡r©¡k onu qazanasan,
+\q Ydraka sahib olmaq ucun var-yoxunu ver©¡s©¡n.
+\q
+\v 8 Onu ustun tutsan, s©¡ni ucaldar,
+\q ¨¡g©¡r ona ba©£lansan, s©¡ni ©­©¡r©¡f©¡ catdyrar.
+\q
+\v 9 O s©¡nin ba©­ynyn goz©¡l c©¡l©¡ngi olar,
+\q Ba©­yna ©­©¡r©¡f tacy qoyar>>.
+\b
+\q
+\v 10 O©£lum, m©¡ni dinl©¡,
+\q Sozl©¡rimi q©¡bul ets©¡n, omrunu uzadarsan.
+\q
+\v 11 S©¡n©¡ hikm©¡t yolunun t©¡'limini verir©¡m,
+\q Duz yolda g©¡zdirir©¡m.
+\q
+\v 12 Ged©¡nd©¡ addymlaryn budr©¡m©¡z,
+\q Qacanda ayaqlaryn suru©­m©¡z.
+\q
+\v 13 Aldy©£yn t©¡rbiy©¡y©¡ ba©£lan, ayrylma,
+\q Onu saxla, o s©¡nin h©¡yatyndyr.
+\q
+\v 14 Pisl©¡rin yoluna ayaq basma,
+\q ¨­©¡r insanyn yollary il©¡ getm©¡.
+\q
+\v 15 C©¡kil, bu yolun yaxynyndan bel©¡, kecm©¡,
+\q Uzaq dur, ba©­qa bir s©¡mtd©¡n yolu kec.
+\q
+\v 16 Cunki ©­©¡r adamlar pislik etm©¡s©¡l©¡r,
+\q Yata bilm©¡zl©¡r.
+\q Kimis©¡ yyxmasalar, yuxulary qacar.
+\q
+\v 17 ¨­©¡rin cor©¡yini yey©¡rl©¡r,
+\q Zorakyly©£yn ©­©¡rabyny ic©¡rl©¡r.
+\q
+\v 18 Salehl©¡rin yolu is©¡ dan yeri t©¡k ©­©¡f©¡q sacar,
+\q Nurunu artyraraq gunduz©¡ qovu©­ar.
+\q
+\v 19 Pisl©¡rins©¡ yolu zulm©¡tdir,
+\q Onlar n©¡y©¡ gor©¡ budr©¡dikl©¡rini bilm©¡zl©¡r.
+\b
+\q
+\v 20 O©£lum, sozl©¡rim©¡ fikir ver,
+\q Dedikl©¡rim©¡ qulaq as.
+\q
+\v 21 Onlary gozl©¡rinin onund©¡n ayyrma,
+\q Onlary ur©¡yind©¡ qoru.
+\q
+\v 22 Cunki onlary tapanlar
+\q H©¡yat v©¡ cansa©£ly©£y tapar.
+\q
+\v 23 H©¡r ©­eyd©¡n ©¡vv©¡l oz ur©¡yini qoru,
+\q Cunki h©¡yat ce©­m©¡si odur.
+\q
+\v 24 ¨¡yri dany©­y©£y a©£zyndan gotur,
+\q Az©£yn dodaqlary ozund©¡n uzaqla©­dyr.
+\q
+\v 25 Gozl©¡rin ir©¡liy©¡ baxsyn,
+\q Dupp©¡duz qar©­yna n©¡z©¡r sal.
+\q
+\v 26 Getdiyin yolu duz©¡lt,
+\q Yollaryny sahmana sal.
+\q
+\v 27 N©¡ sa©£a, n©¡ d©¡ sola don,
+\q Aya©£yny pislikd©¡n c©¡k.
+\c 5
+\s ¨¡xlaqsyzlyqdan uzaqla©­
+\q
+\v 1 O©£lum, m©¡nim hikm©¡tim©¡ diqq©¡t yetir,
+\q Qula©£yny mudrik sozl©¡rim©¡ t©¡r©¡f cevir.
+\q
+\v 2 Onda d©¡rrak©¡y©¡ ba©£lanarsan,
+\q Dilin biliyi k©¡nara atmaz.
+\q
+\v 3 ¨¡xlaqsyz qadynyn doda©£yndan sanki bal axyr,
+\q Dili ©­irin, ya©£dan yum©­aqdyr.
+\q
+\v 4 Amma aqib©¡ti yov©­an kimi acydyr,
+\q Ykia©£yzly qylync kimi k©¡skindir.
+\q
+\v 5 Onun ayaqlary olum©¡ aparyr,
+\q Onun addymlary olul©¡r diyaryna catyr.
+\q
+\v 6 H©¡yat yoluna fikir vermir,
+\q Yollary dola©­yqdyr, ozu d©¡ bilmir.
+\b
+\q
+\v 7 Yndi ey ovladlar, m©¡n©¡ qulaq asyn,
+\q Dilimd©¡n cyxan sozl©¡rd©¡n yayynmayyn.
+\q
+\v 8 Bel©¡ qadyndan uzaq ol,
+\q Evinin qapysyna yaxyn getm©¡.
+\q
+\v 9 Yoxsa ©­©¡r©¡fini yadlara ver©¡rs©¡n,
+\q Omrunu zalymlara s©¡rf ed©¡rs©¡n.
+\q
+\v 10 S©¡nin var-yoxunu yadlar yey©¡r,
+\q Qazancyn ozg©¡nin evin©¡ ged©¡r.
+\q
+\v 11 Omrunun sonu catanda,
+\q Canynda taq©¡t qalmayanda
+\q Ah-nal©¡ c©¡k©¡r©¡k bel©¡ dey©¡rs©¡n:
+\q
+\v 12 <<M©¡n d©¡ t©¡rbiy©¡y©¡ nifr©¡t etdim,
+\q Ur©¡yimd©¡ m©¡z©¡mm©¡tl©¡r©¡ guldum!
+\q
+\v 13 Mu©¡llimimin sozun©¡ baxmadym,
+\q T©¡rbiy©¡cil©¡rim©¡ qulaq asmadym.
+\q
+\v 14 Xalqyn, camaatyn arasynda
+\q Az qala h©¡r cur b©¡laya du©­um>>.
+\s Arvadyna v©¡faly ol
+\q
+\v 15 Oz su anbaryndan,
+\q Oz quyunun icm©¡li suyundan ic.
+\q
+\v 16 Niy©¡ s©¡nin qaynaqlaryn kuc©¡l©¡r©¡,
+\q Su arxlaryn meydanlara axyb getsin?
+\q
+\v 17 Onlar yalnyz s©¡ninki olsun,
+\q Yadlara paylama.
+\q
+\v 18 Qoy ce©­m©¡n b©¡r©¡k©¡tli olsun,
+\q G©¡nc ik©¡n evl©¡ndiyin arvadynla xo©­b©¡xt ya©­a!
+\q
+\v 19 Sevimli maralyn, goz©¡l ceyranyn
+\q H©¡mi©­©¡ s©¡ni oz do©­l©¡ri il©¡ doydursun,
+\q Onun e©­qi il©¡ m©¡st ol.
+\b
+\q
+\v 20 O©£lum, niy©¡ ©¡xlaqsyz qadynla m©¡st olmalysan,
+\q Yad arvady qoynuna almalysan?
+\q
+\v 21 Ynsanlaryn yollary R©¡bbin gozu qar©­ysyndadyr,
+\q Onlaryn h©¡r addymlaryny yoxlayyr.
+\q
+\v 22 ¨­©¡r insan oz t©¡qsirl©¡rin©¡ gor©¡ tutular,
+\q Gunahynyn k©¡m©¡ndin©¡ dolanar.
+\q
+\v 23 T©¡rbiy©¡sizliyi uzund©¡n h©¡lak olar,
+\q H©¡dsiz s©¡fehliyi uzund©¡n azar.
+\c 6
+\s T©¡l©¡l©¡rd©¡n ehtiyatly ol 
+\q
+\v 1 O©£lum, qon©­una zamin durub,
+\q Yadlarla ©¡lbir olub,
+\q
+\v 2 A©£zyndan cyxan sozl©¡rl©¡ t©¡l©¡y©¡ du©­mus©¡ns©¡,
+\q A©£zyndan cyxan sozl©¡rl©¡ ©¡l©¡ kecmis©¡ns©¡,
+\q
+\v 3 Dem©¡k bu qon©­unun ©¡lin©¡ du©­mus©¡n.
+\q O©£lum, caly©­ ozunu qurtar,
+\q Get onun aya©£yna du©­, yalvar-yaxar.
+\q
+\v 4 Qoy gozun©¡ yuxu getm©¡sin,
+\q Kirpikl©¡rin a©£yrla©­masyn.
+\q
+\v 5 Ozunu ovcunun ©¡lind©¡n ceyran kimi,
+\q Qu©­bazyn ©¡lind©¡n qu©­ kimi qurtar.
+\b
+\q
+\v 6 Ey t©¡nb©¡l, qary©­qalara diqq©¡t yetir,
+\q Onlaryn h©¡yatyndan ibr©¡t gotur.
+\q
+\v 7 Onlaryn n©¡ ba©­cylary var,
+\q N©¡ n©¡zar©¡tcil©¡ri, n©¡ d©¡ hokmdarlary.
+\q
+\v 8 Yayda azuq©¡l©¡rini yy©£ar,
+\q Bicin vaxty ozl©¡rin©¡ yem toplayarlar.
+\q
+\v 9 Ey t©¡nb©¡l, n©¡ q©¡d©¡r yatacaqsan?
+\q N©¡ vaxt yuxudan oyanacaqsan?
+\q
+\v 10 Bir az da uzanyb yuxuya dalsan,
+\q ¨¡l-qolunu uzadaraq yatsan,
+\q
+\v 11 Yoxsulluq soy©£uncu kimi ustun©¡ g©¡l©¡r,
+\q Ehtiyac quldur kimi s©¡n©¡ hucum c©¡k©¡r.
+\b
+\q
+\v 12 Yaramaz adam - ©­©¡r insan
+\q ¨¡yri dany©­araq dolanar,
+\q
+\v 13 Goz vurar, ayaqlary il©¡ i©­ar©¡ ed©¡r,
+\q Barmaqlary il©¡ gost©¡r©¡r.
+\q
+\v 14 Q©¡lbinin m©¡krli niyy©¡ti var,
+\q H©¡mi©­©¡ ©­©¡r qurar, nifaq salar.
+\q
+\v 15 Ona gor©¡ ba©­yna q©¡fild©¡n b©¡la g©¡l©¡r,
+\q Bird©¡n yyxylyb car©¡siz qalar.
+\b
+\q
+\v 16 R©¡bbin z©¡hl©¡si alty ©­eyd©¡n gedir,
+\q Yeddi ©­ey var, ona ikrah edir:
+\q
+\v 17 T©¡k©¡bburl©¡ baxan gozl©¡r;
+\q Yalan dany©­an dil;
+\q Nahaq qan tok©¡n ©¡ll©¡r;
+\q
+\v 18 M©¡qs©¡di ©­©¡r olan ur©¡k;
+\q ¨­©¡r©¡ catmaq ucun qacan ayaqlar;
+\q
+\v 19 N©¡f©¡sini yalanla cyxaran yalancy ©­ahid;
+\q Qarda©­lar arasynda nifaq salan ©­©¡xs.
+\s Zinaya qar©­y x©¡b©¡rdarlyq
+\q
+\v 20 O©£lum, atanyn ©¡mrini yerin©¡ yetir,
+\q Ananyn oyr©¡tdikl©¡rini atma.
+\q
+\v 21 Onlary q©¡lbinin ba©­yna yapy©­dyr,
+\q H©¡mi©­©¡ onlary boynuna ba©£la.
+\q
+\v 22 G©¡z©¡nd©¡ onlar s©¡n©¡ yol gost©¡r©¡r,
+\q Yatanda s©¡ni hifz ed©¡r,
+\q Oyananda s©¡n©¡ m©¡sl©¡h©¡t ver©¡r.
+\q
+\v 23 Bu ©¡mr cyraqdyr, bu t©¡'lim nurdur,
+\q T©¡rbiy©¡ ucun edil©¡n m©¡z©¡mm©¡t h©¡yat yoludur.
+\q
+\v 24 Bunlar s©¡ni poz©£un qadyndan,
+\q ¨­irindilli yad arvaddan qoruyar.
+\q
+\v 25 Onun goz©¡lliyin©¡ a©­iq olma,
+\q Onun kirpikl©¡rinin ©¡siri olma.
+\q
+\v 26 Fahi©­©¡nin uzund©¡n insan bir tik©¡ cor©¡y©¡ mohtac qalar,
+\q Kimins©¡ zinakar arvady insanyn qiym©¡tli canyny ovlar.
+\q
+\v 27 Bir ki©­i qoynuna od alanda
+\q ¨¡yin-ba©­y yanmazmy?
+\q
+\v 28 Koz uz©¡rind©¡ g©¡z©¡nin
+\q Ayaqlary bi©­m©¡zmi?
+\q
+\v 29 Qon©­usunun arvadynyn yanyna gir©¡nin d©¡ haly bel©¡dir,
+\q O qadyna toxunan c©¡zasyny c©¡k©¡r.
+\b
+\q
+\v 30 Qarnyny doydurmaq ucun ac o©£ru o©£urlarsa,
+\q Kims©¡ onu qynamaz.
+\q
+\v 31 Amma onu tutsalar, yeddi qat od©¡m©¡lidir,
+\q Evinin var-yoxunu verm©¡lidir.
+\q
+\v 32 Qadynla zina ed©¡n qanmazdyr,
+\q Ozunu m©¡hv etm©¡k ist©¡y©¡n bel©¡ ed©¡r.
+\q
+\v 33 Bu ki©­inin n©¡sibi kot©¡k, ©­©¡r©¡fsizlikdir,
+\q Biabyrcyly©£y uz©¡rind©¡n silinm©¡z.
+\q
+\v 34 Cunki ©¡rini qeyr©¡t co©­durar,
+\q Ondan amansyzcasyna qisas alar.
+\q
+\v 35 Hec n©¡ il©¡ ©¡rinin qar©­ysyny almaq olmaz,
+\q N©¡ verils©¡ bel©¡, o razyla©­maz.
+\c 7
+\s ¨¡xlaqsyz qadynyn hiyl©¡si
+\q
+\v 1 O©£lum, sozl©¡rim©¡ ba©£ly qal,
+\q ¨¡mrl©¡rimi ozund©¡ saxla.
+\q
+\v 2 ¨¡mrl©¡rim©¡ ba©£ly qalsan, ya©­ayacaqsan,
+\q T©¡'limimi goz b©¡b©¡yin kimi qoru.
+\q
+\v 3 Onlary uzuk kimi barma©£yna kecir,
+\q Ur©¡yinin lovh©¡sin©¡ kocur.
+\q
+\v 4 Hikm©¡t©¡ de: <<Bacymsan>>,
+\q Ydraka soyl©¡: <<Yaxyn dostumsan>>.
+\q
+\v 5 Onlar s©¡ni ©¡xlaqsyz qadyndan,
+\q ¨­irindilli yad arvaddan qoruyar.
+\b
+\q
+\v 6 Evimin p©¡nc©¡r©¡sinin ©­©¡b©¡k©¡sind©¡n
+\q M©¡n bayyra baxyrdym.
+\q
+\v 7 Bir d©¡st©¡ cahil g©¡nc arasynda
+\q Qanmaz bir cavany gordum.
+\q
+\v 8 Bu qadynyn evinin tinin©¡ yaxyn kuc©¡d©¡n kecirdi,
+\q Onun evi olan yolla gedirdi.
+\q
+\v 9 Alaqaranlyqda, gun batanda,
+\q Gec©¡ du©­©¡nd©¡, hava qaralanda.
+\q
+\v 10 Fahi©­©¡ libasly, q©¡lbi fitn©¡ dolu bu qadyn 
+\q D©¡rhal onu qar©­ylady.
+\q
+\v 11 O, haykuycudur, o, bih©¡yadyr,
+\q Oz evind©¡ oturmayandyr.
+\q
+\v 12 Gah kuc©¡y©¡, gah meydanlara cyxar,
+\q H©¡r tin ba©­y bir pusqu qurar.
+\q
+\v 13 O, o©£lany tutub opdu,
+\q H©¡yasyzcasyna bel©¡ dedi:
+\q
+\v 14 <<Unsiyy©¡t qurbany k©¡sm©¡y©¡ borclu idim,
+\q ¨¡hdim©¡ bu gun ©¡m©¡l etmi©­©¡m.
+\q
+\v 15 Ona gor©¡ s©¡ni gorm©¡k ucun qar©­yna cyxdym,
+\q S©¡ni cox axtardym, axyr ki tapdym.
+\q
+\v 16 Yata©£yma Misir k©¡tanyndan toxunan
+\q ¨¡lvan uz c©¡kmi©­©¡m.
+\q
+\v 17 Yor©£an-do©­©¡yim©¡
+\q Mirra, ©¡zvay, darcyn s©¡pmi©­©¡m.
+\q
+\v 18 G©¡l subh©¡ q©¡d©¡r doyunca sevi©­©¡k,
+\q E©­qd©¡n m©¡st olaq.
+\q
+\v 19 ¨¡rim evd©¡ yoxdur,
+\q Uzaq bir s©¡f©¡r©¡ gedib.
+\q
+\v 20 Pul kis©¡sini goturub,
+\q Ev©¡ ay b©¡dirl©¡n©¡nd©¡ qayydacaq>>.
+\q
+\v 21 F©¡ndl©¡r i©­l©¡dib onu tovlady,
+\q ¨­irin dil©¡ tutub yoldan cyxartdy.
+\q
+\v 22 K©¡silm©¡y©¡ aparylan bir okuz kimi,
+\q K©¡m©¡nd©¡ salynan bir maral kimi
+\q Bu o©£lan o qadynyn ardynca du©­du.
+\q
+\v 23 Axyrda ciy©¡rin©¡ bir ox saplanacaq.
+\q Ucub tez tora du©­©¡n qu©­ kimi
+\q Bu o©£lan da canynyn alynaca©£yny bilmirdi.
+\b
+\q
+\v 24 Yndi, ey ovladlar, m©¡n©¡ qulaq asyn,
+\q Dilimd©¡n cyxan sozl©¡r©¡ laqeyd olmayyn.
+\q
+\v 25 Qoyma q©¡lbin o qadynyn yollaryna meyl etsin,
+\q Onun yoluna donm©¡.
+\q
+\v 26 Cunki o qadyn n©¡ q©¡d©¡r insany qurban edib,
+\q N©¡ q©¡d©¡r adamy oldurub.
+\q
+\v 27 Onun evinin yolu olul©¡r diyaryna aparyr,
+\q Olum m©¡nzilin©¡ gedib catyr.
+\c 8
+\s Hikm©¡tin nitqi
+\q
+\v 1 M©¡g©¡r hikm©¡t ca©£yrmyrmy,
+\q M©¡g©¡r d©¡rrak©¡ s©¡sl©¡mirmi
+\q
+\v 2 Uca yerl©¡rd©¡, yol k©¡narynda,
+\q Yollar ayrycynda dayanyb?
+\q
+\v 3 Darvazalaryn yanynda, ©­©¡h©¡rin qar©­ysynda,
+\q Qapylaryn kandarynda ca©£yryr:
+\q
+\v 4 <<Ey insanlar, m©¡n sizi s©¡sl©¡yir©¡m,
+\q Ey b©¡©­©¡r ovladlary, siz©¡ xitab edir©¡m.
+\q
+\v 5 Ey cahill©¡r, uzaqgor©¡n olun,
+\q Ey axmaqlar, a©£yllanyn.
+\q
+\v 6 Dinl©¡yin, ©¡'la ©­eyl©¡rd©¡n dany©­yram,
+\q Dilimd©¡n duz sozl©¡r cyxyr.
+\q
+\v 7 A©£zym h©¡qiq©¡t soyl©¡yir,
+\q Dilim ©­©¡rd©¡n iyr©¡nir.
+\q
+\v 8 A©£zymdan yalnyz salehlik sozl©¡ri cyxyr,
+\q Sozl©¡rimd©¡ n©¡ ©­©¡r, n©¡ d©¡ ki yalan var.
+\q
+\v 9 Anlayanlar ucun h©¡r ©­ey aydyndyr,
+\q Bilik qazananlar ucun bu, bir h©¡qiq©¡tdir.
+\q
+\v 10 Gumu©­u yox, t©¡rbiy©¡mi q©¡bul edin,
+\q Saf qyzyldan cox biliyi secin.
+\q
+\v 11 Cunki hikm©¡t yaqutdan qiym©¡tlidir,
+\q Ynsanyn konlu ist©¡y©¡n ©­eyl©¡r ona tay deyil.
+\b
+\q
+\v 12 M©¡n hikm©¡t©¡m, uzaqgor©¡nlik m©¡nd©¡ m©¡sk©¡n salyb,
+\q Biliyi, d©¡rrak©¡ni tapmy©­am.
+\q
+\v 13 R©¡bb qorxusu pisliy©¡ nifr©¡t etm©¡kdir,
+\q Lov©£aly©£a, t©¡k©¡bbur©¡, pis yola,
+\q Hiyl©¡li dil©¡ nifr©¡t ed©¡r©¡m.
+\q
+\v 14 N©¡sih©¡t, sa©£lam ©­uur m©¡nimdir,
+\q Ydrak m©¡n©¡m, quvv©¡m var.
+\q
+\v 15 M©¡nim vasit©¡ml©¡ ©­ahlar hokmranlyq edir,
+\q Hokmdarlar ©¡dal©¡tli f©¡rman verir.
+\q
+\v 16 ¨¡dal©¡tli hakim olan butun ba©­cylar v©¡ ©¡silzad©¡l©¡r
+\q M©¡nim vasit©¡ml©¡ hokm verir.
+\q
+\v 17 M©¡ni sev©¡nl©¡ri sevir©¡m,
+\q M©¡ni s©¡'yl©¡ axtaran tapyr.
+\q
+\v 18 S©¡rv©¡t v©¡ ©­©¡r©¡f,
+\q Da©£ylmaz var-dovl©¡t v©¡ salehlik yanymdadyr.
+\q
+\v 19 Barym qyzyldan, saf qyzyldan d©¡y©¡rlidir,
+\q B©¡h©¡rim gumu©­d©¡n qiym©¡tlidir.
+\q
+\v 20 M©¡n salehlik yolunda,
+\q ¨¡dal©¡t yollarynyn ortasynda g©¡z©¡r©¡m.
+\q
+\v 21 M©¡ni sev©¡nl©¡ri s©¡rv©¡t©¡ catdyraram,
+\q X©¡zin©¡l©¡rini dolduraram.
+\b
+\q
+\v 22 R©¡bb Oz yolunun ba©­lan©£ycynda,
+\q H©¡r i©­ind©¡n ©¡vv©¡l m©¡n©¡ malik oldu.
+\q
+\v 23 Yaradyly©­yn ©¡z©¡lind©¡n,
+\q Dunya yaranmazdan ©¡vv©¡l m©¡n var idim.
+\q
+\v 24 D©¡rin sular olmazdan ©¡vv©¡l,
+\q Bol sulu ce©­m©¡l©¡r olmazdan ©¡vv©¡l do©£ulmu©­am.
+\q
+\v 25 Da©£lar yaradylmazdan ©¡vv©¡l,
+\q T©¡p©¡l©¡r movcud olmazdan ©¡vv©¡l t©¡v©¡llud tapmy©­am.
+\q
+\v 26 R©¡bb dunyany, colu-duzu, torpaqlary yaradanda,
+\q
+\v 27 Goyl©¡ri yaradanda,
+\q D©¡rinliyin uzu ustund©¡ bir dair©¡ c©¡k©¡nd©¡,
+\q
+\v 28 Buludlary yuxaryda yerl©¡©­dir©¡nd©¡,
+\q D©¡rinlikd©¡ bulaqlary ba©£layanda,
+\q
+\v 29 Sular ©¡mrind©¡n cyxmasyn dey©¡ d©¡niz©¡ s©¡dd c©¡k©¡nd©¡,
+\q Yerin bunovr©¡l©¡rini t©¡'yin ed©¡nd©¡
+\q
+\v 30 R©¡bbin yanynda me'mar idim.
+\q H©¡r gun f©¡r©¡hl©¡nirdim,
+\q Huzurunda h©¡mi©­©¡ sevinirdim.
+\q
+\v 31 Yaratdy©£y al©¡m©¡ gor©¡ sevinirdim,
+\q B©¡©­©¡r ovladlaryna gor©¡ f©¡r©¡hl©¡nirdim.
+\b
+\q
+\v 32 Yndi, ey ovladlar, m©¡n©¡ qulaq asyn:
+\q Yoluma ba©£ly qalan n©¡ b©¡xtiyardyr!
+\q
+\v 33 Verdiyim t©¡rbiy©¡y©¡ qulaq asyn,
+\q Hikm©¡t alyn, onu bir t©¡r©¡f©¡ atmayyn.
+\q
+\v 34 M©¡n©¡ qulaq asan,
+\q H©¡r gun darvazalarym qar©­ysynda duran,
+\q Qapylarymda dayanyb gozl©¡y©¡n n©¡ b©¡xtiyardyr!
+\q
+\v 35 Cunki m©¡ni tapan h©¡yat tapar,
+\q R©¡bbi razy salar.
+\q
+\v 36 M©¡ni ©¡ld©¡n ver©¡n canyna q©¡sd ed©¡r,
+\q M©¡n©¡ nifr©¡t ed©¡nl©¡rin hamysy olumu sev©¡r>>.
+\c 9
+\s Hikm©¡t yolu
+\q
+\v 1 Hikm©¡t evini qurub,
+\q Yeddi dir©¡yini yonub,
+\q
+\v 2 Heyvanlaryny k©¡sib,
+\q ¨­©¡rabyny hazyrlayyb,
+\q Sufr©¡sini d©¡ duz©¡ldib.
+\q
+\v 3 Gond©¡rdiyi k©¡nizl©¡r
+\q ¨­©¡h©¡rin uca yerl©¡rind©¡n car c©¡k©¡rl©¡r:
+\q
+\v 4 <<G©¡lin bura, ey cahill©¡r!>>
+\q Qanmazlara bel©¡ dey©¡rl©¡r:
+\q
+\v 5 <<G©¡lin, cor©¡yimd©¡n yeyin,
+\q Hazyrlady©£ym ©­©¡rabdan icin.
+\q
+\v 6 C©¡hal©¡ti atyn, omur surun,
+\q Ydrak yollary il©¡ duz gedin>>.
+\b
+\q
+\v 7 Ri©­x©¡ndcini t©¡nqid ed©¡n ozunu rusvaycyly©£a salar,
+\q ¨­©¡r adamy danlayan axyrda l©¡k©¡l©¡n©¡r.
+\q
+\v 8 Ri©­x©¡ndcini danlama, yoxsa s©¡n©¡ nifr©¡t ed©¡r,
+\q Mudrik insany danlasan, s©¡ni sev©¡r.
+\q
+\v 9 Hikm©¡tliy©¡ oyud vers©¡n, hikm©¡tini artyracaq,
+\q Saleh©¡ bilik oyr©¡ts©¡n, mudrikliyini coxaldacaq.
+\b
+\q
+\v 10 R©¡bb qorxusu hikm©¡tin ba©­lan©£ycydyr,
+\q Muq©¡dd©¡si tanymaq idrakly olmaqdyr.
+\q
+\v 11 Hikm©¡tin vasit©¡sil©¡ omrun-gunun coxalar,
+\q H©¡yatyna ill©¡r ©¡lav©¡ olar.
+\q
+\v 12 ¨¡g©¡r hikm©¡t qazansan, ozun©¡ xeyir ver©¡rs©¡n,
+\q ¨¡g©¡r ri©­x©¡nd ets©¡n, z©¡r©¡rini ozun c©¡k©¡rs©¡n.
+\s Axmaqlyq yolu
+\q
+\v 13 Axmaq qadyn hay-kuy salyr,
+\q Cahildir, hec n©¡ qanmyr.
+\q
+\v 14 O, evinin qapysy onund©¡ oturub,
+\q ¨­©¡h©¡rin uca yerl©¡rind©¡ k©¡til ust©¡ ©¡yl©¡©­ib,
+\q
+\v 15 Yoldan ot©¡nl©¡ri,
+\q Duz yolda olanlary ca©£yryr:
+\q
+\v 16 <<Bura g©¡lin, ey cahill©¡r!>>
+\q Qanmazlara bel©¡ deyir:
+\q
+\v 17 <<O©£urluq su ©­irin olar,
+\q Gizli yeyil©¡n cor©¡yin ba©­qa l©¡zz©¡ti var>>.
+\q
+\v 18 Lakin yanyna g©¡l©¡nl©¡r bilm©¡zl©¡r ki,
+\q Orada olum var,
+\q Bu qadynyn ca©£yrdyqlary olul©¡r diyarynyn d©¡rinliyind©¡dir.
+\c 10
+\s M©¡s©¡ll©¡r
+\p
+\v 1 Suleymanyn m©¡s©¡ll©¡ri:
+\b
+\q Hikm©¡tli o©£ul atasyny sevindir©¡r,
+\q Axmaq o©£ul anasyna d©¡rd g©¡tir©¡r.
+\b
+\q
+\v 2 ¨­©¡r yolla yy©£ylan x©¡zin©¡d©¡n fayda goturm©¡k olmaz,
+\q Amma salehlik insany olumd©¡n qurtarar.
+\b
+\q
+\v 3 R©¡bb saleh insany ac qoymaz,
+\q O, acgoz pisl©¡ri doydurmaz.
+\b
+\q
+\v 4 T©¡nb©¡lin ©¡ll©¡ri onu yoxsulla©­dyrar,
+\q Caly©­qanyn ©¡li s©¡rv©¡t qazanar.
+\b
+\q
+\v 5 A©£ylly o©£ul yayda m©¡hsul yy©£ar,
+\q Bicin vaxty yatan o©£ul rusvay olar.
+\b
+\q
+\v 6 Saleh insanyn ba©­yndan b©¡r©¡k©¡t ya©£ar,
+\q ¨­©¡r adamyn dili zorakyly©£y gizli saxlar.
+\b
+\q
+\v 7 Salehl©¡rin h©¡yatyna baxmaq xeyir-dua g©¡tir©¡r,
+\q ¨­©¡r adamyn ady batar.
+\b
+\q
+\v 8 Q©¡lb©¡n hikm©¡tli olan ©¡mrl©¡ri q©¡bul ed©¡r,
+\q S©¡feh bo©­bo©£azly©£y uzund©¡n itib-batar.
+\b
+\q
+\v 9 Kamalla g©¡zib-dolanan dinc ya©­ar,
+\q Yolu ©¡yri olanlar uz©¡ cyxar.
+\b
+\q
+\v 10 Goz vuran ba©­yna b©¡la acar,
+\q S©¡feh bo©­bo©£azly©£y uzund©¡n itib-batar.
+\b
+\q
+\v 11 Salehin a©£zy h©¡yat qayna©£y olar,
+\q Amma ©­©¡r adamyn dili zorakyly©£y gizli saxlar.
+\b
+\q
+\v 12 Nifr©¡t nifaq yaradar,
+\q Lakin m©¡h©¡bb©¡t butun gunahlary ort©¡r.
+\b
+\q
+\v 13 D©¡rrak©¡linin dilind©¡n hikm©¡t tokul©¡r,
+\q Qanmaz kur©¡yind©¡n kot©¡kl©¡n©¡r.
+\b
+\q
+\v 14 Hikm©¡tli adamlar bilik toplar,
+\q S©¡fehin bo©­bo©£azly©£y onu b©¡laya yaxynla©­dyrar.
+\b
+\q
+\v 15 Z©¡nginin var-dovl©¡ti ona qalaly ©­©¡h©¡rdir,
+\q Kasyby yoxsulluq b©¡laya salar.
+\b
+\q
+\v 16 Salehin mukafaty h©¡yatdyr,
+\q ¨­©¡r adamynsa qazancy gunahdyr.
+\b
+\q
+\v 17 T©¡rbiy©¡y©¡ ba©£lanan h©¡yat yolunda olar,
+\q M©¡z©¡mm©¡ti r©¡dd ed©¡n yolunu azar.
+\b
+\q
+\v 18 Nifr©¡tini gizl©¡d©¡n yalan dany©­ar,
+\q Axmaq h©¡r yana bohtanlar yayar.
+\b
+\q
+\v 19 Cox sozl©¡rl©¡ gunahy azaltmaq olmaz,
+\q Dilini saxlayan a©£yllydyr.
+\b
+\q
+\v 20 Saleh insanyn dili saf gumu©­©¡ ox©­ar,
+\q ¨­©¡r adamyn q©¡lbinin d©¡y©¡ri az olar.
+\b
+\q
+\v 21 Saleh oz dili il©¡ cox adamy doydurar,
+\q S©¡feh qanmazly©£y uzund©¡n h©¡lak olar.
+\b
+\q
+\v 22 R©¡bbin xeyir-duasy insana s©¡rv©¡t g©¡tir©¡r,
+\q Daha ona quss©¡ verm©¡z.
+\b
+\q
+\v 23 Axmaq ucun ©­©¡r i©­ gorm©¡k bir ©¡yl©¡nc©¡dir,
+\q D©¡rrak©¡linins©¡ hikm©¡ti var.
+\b
+\q
+\v 24 ¨­©¡r adam n©¡d©¡n qorxursa, ba©­yna g©¡l©¡r,
+\q Saleh is©¡ muradyna catar.
+\b
+\q
+\v 25 Qopan tufan ©­©¡ri supurub aparar,
+\q Salehin t©¡m©¡li ©¡b©¡di qalar.
+\b
+\q
+\v 26 Di©­l©¡r©¡ sirk©¡, gozl©¡r©¡ tustu nec©¡ t©¡'sir edirs©¡,
+\q T©¡nb©¡l©¡ i©­ buyuran bunu el©¡ hiss ed©¡r.
+\b
+\q
+\v 27 R©¡bb qorxusu omur uzadar,
+\q ¨­©¡r insanlaryn omrund©¡n ill©¡r azalar.
+\b
+\q
+\v 28 Salehl©¡ri sevinc gozl©¡r,
+\q ¨­©¡r insanlaryn umidi bo©­a cyxar.
+\b
+\q
+\v 29 Kamilin p©¡nahy R©¡bbin yoludur.
+\q ¨­©¡r i©­ gor©¡nin ba©­y b©¡la il©¡ doludur.
+\b
+\q
+\v 30 Saleh hec vaxt sarsylmaz,
+\q ¨­©¡r insanlar yer uzund©¡ qalmaz.
+\b
+\q
+\v 31 Salehin a©£zy hikm©¡tl©¡ cic©¡kl©¡n©¡r,
+\q Hiyl©¡li dill©¡r k©¡sil©¡r.
+\b
+\q
+\v 32 Saleh insanyn dili razy salma©£y bacarar,
+\q ¨­©¡r insanyn a©£zyndan hiyl©¡li sozl©¡r cyxar.
+\b
+\c 11
+\q
+\v 1 Aldadycy t©¡r©¡zi R©¡bd©¡ ikrah yaradar,
+\q R©¡bb duz c©¡ki da©­yndan razy qalar.
+\b
+\q
+\v 2 Lov©£alyq g©¡l©¡nd©¡ ©­©¡r©¡fsizlik g©¡tir©¡r,
+\q Hikm©¡t t©¡vazokaryn yanyna g©¡l©¡r.
+\b
+\q
+\v 3 ¨¡m©¡lisalehi kamillik yolu aparar,
+\q X©¡yan©¡tkar ©¡yriliyind©¡n m©¡hv olar.
+\b
+\q
+\v 4 Hec kimi var-dovl©¡ti q©¡z©¡b gunund©¡n xilas etm©¡z,
+\q Amma salehlik insany olumd©¡n qurtarar.
+\b
+\q
+\v 5 Kamil insanyn yolunu salehliyi duz ed©¡r,
+\q ¨­©¡r adamy pisliyi yyxar.
+\b
+\q
+\v 6 ¨¡m©¡lisalehi salehliyi qurtarar,
+\q Xaini acgozluyu t©¡l©¡y©¡ salar.
+\b
+\q
+\v 7 ¨­©¡r insan ol©¡r, umidi d©¡ bo©­a cyxar,
+\q Pisl©¡rin arzusu itib-batar.
+\b
+\q
+\v 8 Saleh dardan qurtular,
+\q Onun yerin©¡ pis insan dara du©­©¡r.
+\b
+\q
+\v 9 Allahsyzyn dili qon©­usunu m©¡hv ed©¡r,
+\q Bilik salehi xilas ed©¡r.
+\b
+\q
+\v 10 Salehl©¡r xeyr©¡ catanda butun ©­©¡h©¡r ©­ad olar,
+\q ¨­©¡r adamlar ol©¡nd©¡ sevinc harayy qalxar.
+\b
+\q
+\v 11 ¨¡m©¡lisalehl©¡rin alqy©­y ©­©¡h©¡ri ©­©¡r©¡f©¡ catdyrar,
+\q Lakin ©­©¡rin qar©£y©­y orany viran qoyar.
+\b
+\q
+\v 12 Qanmaz qon©­usuna xor baxar,
+\q D©¡rrak©¡li insan dinc dayanar.
+\b
+\q
+\v 13 Sozg©¡zdir©¡n sirl©¡ri acyb yayar,
+\q E'tibarly adam sozu gizli saxlar.
+\b
+\q
+\v 14 Duz m©¡sl©¡h©¡t verilm©¡y©¡n yerd©¡ xalq yyxylar,
+\q Do©£ru n©¡sih©¡t ver©¡n coxdursa, xalq qurtulu©­a catar.
+\b
+\q
+\v 15 Ozg©¡y©¡ zamin duran ozunu b©¡laya salar,
+\q Bel©¡ zaminlikd©¡n z©¡hl©¡si ged©¡n dinc ya©­ar.
+\b
+\q
+\v 16 Mehriban qadyn ©­©¡r©¡fd©¡n,
+\q Zalym insan is©¡ s©¡rv©¡td©¡n yapy©­ar.
+\b
+\q
+\v 17 Ynsanyn sadiqliyi ona xeyir g©¡tir©¡r,
+\q Q©¡ddar adam ozun©¡ ©¡zab ver©¡r.
+\b
+\q
+\v 18 ¨­©¡r adam saxta mukafat qazanar,
+\q Salehlik toxumu ©¡k©¡n, h©¡qiq©¡t©¡n, onun ©¡v©¡zini alar.
+\b
+\q
+\v 19 Sidq ur©¡kd©¡n saleh olan h©¡yata qovu©­ar,
+\q ¨­©¡rin ardynca du©­©¡n olum©¡ catar.
+\b
+\q
+\v 20 ¨¡yri ur©¡kli olmaq R©¡bd©¡ ikrah yaradar,
+\q O, yolu kamil olanlardan razy qalar.
+\b
+\q
+\v 21 Do©£rudan da, pis c©¡zasyz qalmaz,
+\q Salehl©¡rin n©¡sli xilas olar.
+\b
+\q
+\v 22 Bir goz©¡l qadynyn xo©­ r©¡ftary olmazsa,
+\q Burnuna qyzyl halqa taxylmy©­ donuza b©¡nz©¡r.
+\b
+\q
+\v 23 Salehl©¡r yalnyz yax©­ylyq arzular,
+\q ¨­©¡r adama q©¡z©¡b n©¡sib olar.
+\b
+\q
+\v 24 ¨¡liacyq adamyn b©¡r©¡k©¡ti artar,
+\q Ba©­qasynyn qazancyny yey©¡n ehtiyaca du©­©¡r.
+\b
+\q
+\v 25 Com©¡rd bollu©£a yeti©­©¡r,
+\q Su ver©¡n©¡ su veril©¡r.
+\b
+\q
+\v 26 Taxyly anbarda gizl©¡d©¡n©¡ camaat l©¡'n©¡t oxuyar,
+\q Onu satanyn ba©­yna b©¡r©¡k©¡t ya©£ar.
+\b
+\q
+\v 27 S©¡'yl©¡ yax©­yly©£yn ardynca ged©¡n lutf axtarar,
+\q ¨­©¡r ardynca du©­©¡n is©¡ ba©­yny b©¡laya salar.
+\b
+\q
+\v 28 S©¡rv©¡tin©¡ guv©¡n©¡nl©¡r yyxylar,
+\q Salehl©¡r is©¡ ya©­yl yarpaq kimi t©¡z©¡l©¡n©¡r.
+\b
+\q
+\v 29 Kulf©¡tini ©¡zaba salanyn n©¡sibi yel t©¡k sovrular,
+\q Q©¡lbind©¡ hikm©¡t olana s©¡feh qul olar.
+\b
+\q
+\v 30 Salehin bary h©¡yat a©£acydyr,
+\q Hikm©¡tli insan canlary qurtarar.
+\b
+\q
+\v 31 ¨¡g©¡r bu dunyada salehl©¡r©¡ bel©¡, c©¡za verilirs©¡,
+\q Pisl©¡r©¡, gunahkarlara gor n©¡ q©¡d©¡r c©¡za veril©¡r!
+\b
+\c 12
+\q
+\v 1 T©¡rbiy©¡ni sev©¡n biliyi sev©¡r,
+\q M©¡z©¡mm©¡t©¡ nifr©¡t ed©¡n ©­uursuzdur.
+\b
+\q
+\v 2 R©¡bb yax©­y adamdan razy qalar,
+\q Pisniyy©¡t adamy is©¡ m©¡hkum ed©¡r.
+\b
+\q
+\v 3 Ynsan ©­©¡rl©¡ mohk©¡m olmaz,
+\q Salehins©¡ koku sarsylmaz.
+\b
+\q
+\v 4 Xeyirxah arvad ©¡rinin tacydyr,
+\q Adbatyran qadyn curumu©­ sumuy©¡ ox©­ar.
+\b
+\q
+\v 5 Salehl©¡rin m©¡qs©¡di ©¡dal©¡tdir,
+\q ¨­©¡r insanlaryn m©¡sl©¡h©¡ti hiyl©¡g©¡rlikdir.
+\b
+\q
+\v 6 ¨­©¡r adamlaryn sozl©¡ri olum ucun pusqu qurar,
+\q ¨¡m©¡lisalehl©¡r dili il©¡ xilas olar.
+\b
+\q
+\v 7 Pisl©¡r yyxylyb m©¡hv olar,
+\q Salehin evi da©£ylmaz.
+\b
+\q
+\v 8 Ynsan a©£ylly sozl©¡rin©¡ gor©¡ t©¡'rifl©¡n©¡r,
+\q Q©¡lbind©¡ hiyl©¡ olanlara xor baxylar.
+\b
+\q
+\v 9 ¨­ohr©¡tsiz, lakin qul sahibi olan insan
+\q Lov©£alanan, lakin cor©¡y©¡ mohtac adamdan yax©­ydyr.
+\b
+\q
+\v 10 Saleh insan h©¡tta heyvanlarynyn ehtiyacyny duyar,
+\q ¨­©¡r insanyn m©¡rh©¡m©¡tind©¡ d©¡ zalymlyq var.
+\b
+\q
+\v 11 Torpa©£yny ©¡kib-bec©¡r©¡n doyunca cor©¡k yey©¡r,
+\q Qanmaz bo©­ ©­eyl©¡rin ardynca ged©¡r.
+\b
+\q
+\v 12 ¨­©¡r adam pisl©¡rin ©­ikaryna qibt©¡ ed©¡r,
+\q Salehin koku pohr©¡l©¡n©¡r.
+\b
+\q
+\v 13 Pis adamy asi dili t©¡l©¡y©¡ salar,
+\q Saleh dara du©­s©¡ d©¡, oradan salamat qurtarar.
+\b
+\q
+\v 14 Ynsanyn dilind©¡n yax©­y soz cyxarsa, bol xeyir tapar, 
+\q ¨¡linin z©¡hm©¡tinin ©¡v©¡zini alar.
+\b
+\q
+\v 15 S©¡fehin yolu oz gozund©¡ duz gorun©¡r,
+\q Hikm©¡tli adam n©¡sih©¡ti dinl©¡r.
+\b
+\q
+\v 16 S©¡feh d©¡rhal q©¡z©¡bini uz©¡ ver©¡r,
+\q Uzaqgor©¡n ©­©¡r©¡fsizliyin ustunu ort©¡r.
+\b
+\q
+\v 17 Do©£ru ©­ahid h©¡qiq©¡ti dany©­ar,
+\q Yalancy ©­ahid hiyl©¡ qurar.
+\b
+\q
+\v 18 Du©­unm©¡d©¡n dany©­anyn dili qylync kimi yaralar,
+\q Hikm©¡tlinin dili is©¡ insanlary sa©£aldar.
+\b
+\q
+\v 19 Duz soz ©¡b©¡di ya©­ar,
+\q Yalanyn omru az olar.
+\b
+\q
+\v 20 ¨­©¡r quranyn q©¡lbind©¡ hiyl©¡ olar,
+\q N©¡sih©¡t verib sulh©¡ ca©£yran sevinc tapar.
+\b
+\q
+\v 21 Saleh hec vaxt b©¡laya du©­m©¡z,
+\q Pisl©¡rin ba©­y b©¡la il©¡ dolu olar.
+\b
+\q
+\v 22 R©¡bb yalancy dil©¡ ikrah ed©¡r,
+\q H©¡qiq©¡ti yerin©¡ yetir©¡nl©¡rd©¡n is©¡ razy qalar.
+\b
+\q
+\v 23 Uzaqgor©¡n bildiyini ozu ucun saxlar,
+\q Axmaq q©¡lbinin s©¡fehliyini hamyya yayar.
+\b
+\q
+\v 24 Caly©­qanyn ©¡li ozunu a©£a ed©¡r,
+\q T©¡nb©¡llik insany qula cevir©¡r.
+\b
+\q
+\v 25 Q©¡lbi narahat olanyn q©¡ddi ©¡yil©¡r,
+\q Xo©­ soz konlu ©­ad ed©¡r.
+\b
+\q
+\v 26 Saleh insan qon©­usuna da yol gost©¡r©¡r,
+\q Lakin ©­©¡r insanyn yolu dola©­yqdyr.
+\b
+\q
+\v 27 T©¡nb©¡lin ©¡lin©¡ ov du©­s©¡ d©¡, onu bi©­irm©¡z,
+\q Caly©­qan qiym©¡tli s©¡rv©¡t©¡ catar.
+\b
+\q
+\v 28 Salehliyin yollarynda h©¡yat var,
+\q Kim bu yolla gets©¡, orada olum tapmaz.
+\b
+\c 13
+\q
+\v 1 Hikm©¡tli o©£ul ata t©¡rbiy©¡sin©¡ qulaq asar,
+\q Ri©­x©¡ndci irady qulaq ardyna vurar.
+\b
+\q
+\v 2 Ynsanyn dilind©¡ yax©­y soz olsa, onun xeyrini yey©¡r,
+\q Xain zorakylyq ist©¡r.
+\b
+\q
+\v 3 Dilini saxlayan canyny qoruyar,
+\q Bo©­bo©£az ba©­yny b©¡laya salar.
+\b
+\q
+\v 4 T©¡nb©¡l arzulady©£yna catmaz,
+\q Caly©­qan bollu©£a qovu©­ar.
+\b
+\q
+\v 5 Saleh adam yalana nifr©¡t ed©¡r,
+\q ¨­©¡r insanyn sozl©¡ri x©¡cal©¡t v©¡ rusvaycylyq g©¡tir©¡r.
+\b
+\q
+\v 6 Kamillik yolunda olany salehlik qoruyar,
+\q Gunahkary ©­©¡r yyxar.
+\b
+\q
+\v 7 Adam var ki, hec n©¡yi yoxdur, ozunu varly gost©¡rir,
+\q Adam var ki, maly coxdur, ozunu yoxsul gost©¡rir.
+\b
+\q
+\v 8 S©¡rv©¡t insanyn canyny t©¡hluk©¡d©¡n qurtarar,
+\q Yoxsul is©¡ h©¡d©¡-qorxu e©­itm©¡z.
+\b
+\q
+\v 9 Saleh insanlaryn i©­y©£y konlu sevindir©¡r,
+\q ¨­©¡r insanlaryn cyra©£y son©¡r.
+\b
+\q
+\v 10 T©¡k©¡bburd©¡n ancaq munaqi©­©¡ yaranar,
+\q Yax©­y n©¡sih©¡t©¡ qulaq asanyn hikm©¡ti var.
+\b
+\q
+\v 11 K©¡l©¡kl©¡ g©¡l©¡n s©¡rv©¡t azalar,
+\q Z©¡hm©¡tl©¡ qazanylan s©¡rv©¡t is©¡ artar.
+\b
+\q
+\v 12 Gecik©¡n umid ur©¡yi x©¡st©¡l©¡ndirir,
+\q Arzuya catmaq h©¡yat a©£acydyr.
+\b
+\q
+\v 13 Oyud©¡ xor baxan oz canyny h©¡lak ed©¡r,
+\q ¨¡mr©¡ ehtiram ed©¡nl©¡r©¡ mukafat veril©¡r.
+\b
+\q
+\v 14 Hikm©¡tli adamyn t©¡'limi h©¡yat qayna©£ydyr,
+\q Ynsany olum t©¡l©¡sin©¡ du©­m©¡kd©¡n geri qaytaryr.
+\b
+\q
+\v 15 D©¡rin a©£ly olan lutf qazanyr,
+\q Xainin yolu dola©­yqdyr.
+\b
+\q
+\v 16 Uzaqgor©¡n h©¡r gorduyu i©­i bilir,
+\q Axmaq oz s©¡fehliyini hamyya gost©¡rir.
+\b
+\q
+\v 17 Pis qasid b©¡laya du©­©¡r,
+\q E'tibarly elci ©­©¡fa ver©¡r.
+\b
+\q
+\v 18 T©¡rbiy©¡ni r©¡dd ed©¡n yoxsulla©­yb ©­©¡r©¡fd©¡n du©­©¡r,
+\q M©¡z©¡mm©¡ti q©¡bul ed©¡n ©­©¡r©¡f©¡ yeti©­©¡r.
+\b
+\q
+\v 19 Arzuya catmaq q©¡lb©¡, cana ©­irin g©¡l©¡r,
+\q Axmaq pislikd©¡n donm©¡y©¡ ikrah ed©¡r.
+\b
+\q
+\v 20 Hikm©¡tli il©¡ oturub-duran hikm©¡t qazanar,
+\q Axmaqlarla ayaqla©­an b©¡db©¡xt olar.
+\b
+\q
+\v 21 Gunahkary ©­©¡r qovar,
+\q Salehin yax©­y bir ©¡v©¡zi var.
+\b
+\q
+\v 22 Yax©­y insan n©¡v©¡l©¡rin©¡ d©¡ irs qoyar,
+\q Gunahkaryn yy©£dy©£y s©¡rv©¡t saleh©¡ qalar.
+\b
+\q
+\v 23 Yoxsullaryn ©¡kini bol b©¡hr©¡ vers©¡ d©¡,
+\q ¨¡dal©¡t olmayan yerd©¡ bada ged©¡r.
+\b
+\q
+\v 24 O©£lundan kot©¡yi ©¡sirg©¡y©¡n sanki ona nifr©¡t ed©¡r,
+\q O©£lunu sev©¡n ona duzgun t©¡rbiy©¡ ver©¡r.
+\b
+\q
+\v 25 Saleh yeyib doyar,
+\q ¨­©¡r adamsa ac qalar.
+\b
+\c 14
+\q
+\v 1 Hikm©¡tli qadyn evini qurar,
+\q S©¡feh qadyn onu ©¡li il©¡ ucurar.
+\b
+\q
+\v 2 Duz yol tutan R©¡bd©¡n qorxar,
+\q Yolunu azan Ona xor baxar.
+\b
+\q
+\v 3 S©¡feh lov©£a sozl©¡rin©¡ gor©¡ kot©¡k qazanar,
+\q Hikm©¡tlinin dili onu qoruyar.
+\b
+\q
+\v 4 Okuz olmayan yerd©¡ axur t©¡miz olar,
+\q Amma bol m©¡hsul okuzun gucu il©¡ yaranar.
+\b
+\q
+\v 5 Do©£ru ©­ahid yalan dem©¡z,
+\q Yalancy ©­ahid yalandan uz©¡ durar.
+\b
+\q
+\v 6 Ri©­x©¡ndci hikm©¡t axtaranda onu tapmaz,
+\q D©¡rrak©¡li adama bilik tapmaq asan olar.
+\b
+\q
+\v 7 Axma©£yn qar©­ysyndan c©¡kil,
+\q Onun dilind©¡ a©£ylly soz tapmazsan.
+\b
+\q
+\v 8 Uzaqgor©¡n hikm©¡ti il©¡ oz yolunu anlar,
+\q Axmaq s©¡fehliyi il©¡ oz-ozunu aldadar.
+\b
+\q
+\v 9 S©¡fehl©¡r gunaha ri©­x©¡nd ed©¡r,
+\q ¨¡m©¡lisalehl©¡r bir-birini m©¡mnun ed©¡r.
+\b
+\q
+\v 10 Ur©¡k oz d©¡rdini bil©¡r,
+\q Ozg©¡l©¡r onun sevincin©¡ ©­©¡rik olmaz.
+\b
+\q
+\v 11 ¨­©¡rin evi tar-mar olar,
+\q ¨¡m©¡lisalehl©¡rin yurdu cic©¡k acar.
+\b
+\q
+\v 12 Yol var ki, insanyn qar©­ysynda duz gorunur,
+\q Amma sonu olumdur.
+\b
+\q
+\v 13 Ur©¡k gul©¡nd©¡ d©¡ q©¡mli olar,
+\q Sevincin sonunda da k©¡d©¡r var.
+\b
+\q
+\v 14 Az©£yn ur©¡klil©¡r oz yollarynyn b©¡hr©¡sini doyunca yeyir,
+\q Yax©­y adam is©¡ ©¡m©¡linin ©¡v©¡zini alyr.
+\b
+\q
+\v 15 Cahil h©¡r soz©¡ inanar,
+\q Uzaqgor©¡n h©¡r addymyna n©¡z©¡r salar.
+\b
+\q
+\v 16 Hikm©¡tli qorxub pislikd©¡n don©¡r,
+\q Axmaq ehtiyatsyzdyr, ozun©¡ guv©¡n©¡r.
+\b
+\q
+\v 17 Hovs©¡l©¡siz s©¡feh-s©¡feh i©­ gor©¡r,
+\q Pisniyy©¡t adama nifr©¡t edil©¡r.
+\b
+\q
+\v 18 Cahil s©¡fehliyi irs alar,
+\q Uzaqgor©¡nin ba©­yna bilik tacy qoyular.
+\b
+\q
+\v 19 Pisl©¡r yax©­ylaryn qar©­ysynda,
+\q ¨­©¡r adam is©¡ salehin qapysynda ©¡yil©¡r.
+\b
+\q
+\v 20 Yoxsula qon©­usu da nifr©¡t ed©¡r,
+\q Z©¡ngini is©¡ cox adam sev©¡r.
+\b
+\q
+\v 21 Qon©­usunu xor gor©¡n gunaha batar,
+\q M©¡zluma s©¡xav©¡t gost©¡r©¡n n©¡ b©¡xtiyardyr!
+\b
+\q
+\v 22 ¨­©¡r quranlar yolundan azmyrlarmy?
+\q M©¡qs©¡di xeyirxahlyq olan xeyirxahly©£a, s©¡daq©¡t©¡ catar.
+\b
+\q
+\v 23 H©¡r z©¡hm©¡td©¡ bir fayda var,
+\q Bo©­ sozl©¡r insany ehtiyac icind©¡ qoyar.
+\b
+\q
+\v 24 Hikm©¡tlinin ba©­yna s©¡rv©¡t tacy qoyular,
+\q Axmaqlar s©¡fehliyi il©¡ tanynar.
+\b
+\q
+\v 25 Do©£ru ©­ahid canlary qurtarar,
+\q Yalancy ©­ahid hiyl©¡ qurar.
+\b
+\q
+\v 26 R©¡bd©¡n qorxan tam arxayyndyr,
+\q Cunki R©¡bb onun ovladlarynyn p©¡nahydyr.
+\b
+\q
+\v 27 R©¡bb qorxusu h©¡yat qayna©£ydyr,
+\q Ynsany olum t©¡l©¡sin©¡ du©­m©¡kd©¡n geri qaytaryr.
+\b
+\q
+\v 28 Pad©­ahyn ©¡z©¡m©¡ti xalqyn coxlu©£u il©¡ bilin©¡r,
+\q ¨¡g©¡r t©¡b©¡©¡l©¡ri olmasa, hokmdar suqut ed©¡r.
+\b
+\q
+\v 29 Gec q©¡z©¡bl©¡n©¡nin boyuk d©¡rrak©¡si var,
+\q Hovs©¡l©¡sizl©¡rd©¡n s©¡fehlik cyxar.
+\b
+\q
+\v 30 Ur©¡yin rahatly©£y cana h©¡yat ver©¡r,
+\q Paxyllyqsa sumukl©¡ri curud©¡r.
+\b
+\q
+\v 31 Kasyba zulm ed©¡n Yaradanyna xor baxar,
+\q Yoxsula lutf gost©¡r©¡n Ona horm©¡t ed©¡r.
+\b
+\q
+\v 32 ¨­©¡r adam pisliyi uzund©¡n qovular,
+\q Salehin olumund©¡ bel©¡, p©¡nahy var.
+\b
+\q
+\v 33 Hikm©¡t d©¡rrak©¡linin q©¡lbind©¡ ozun©¡ rahat yuva qurar,
+\q H©¡tta axmaqlaryn arasynda da b©¡lli olar.
+\b
+\q
+\v 34 Salehlik bir mill©¡ti ucaldar,
+\q Gunah umm©¡tl©¡ri utandyrar.
+\b
+\q
+\v 35 Pad©­ah a©£ylly qulundan razy qalar,
+\q Adbatyransa onun q©¡z©¡bin©¡ ducar olar.
+\b
+\c 15
+\q
+\v 1 H©¡lim cavab hirsi yatyrar,
+\q S©¡rt soz q©¡z©¡bi alovlandyrar.
+\b
+\q
+\v 2 Hikm©¡tlinin dili biliyi m©¡dh ed©¡r,
+\q Axmaqlaryn dilind©¡n s©¡fehlik tokul©¡r.
+\b
+\q
+\v 3 R©¡bbin gozu h©¡r yer©¡ baxar,
+\q Pisl©¡r©¡, yax©­ylara n©¡z©¡r salar.
+\b
+\q
+\v 4 ¨­©¡fa g©¡tir©¡n dil h©¡yat a©£acydyr,
+\q ¨¡yri dil ur©¡k qyrar.
+\b
+\q
+\v 5 S©¡feh ata t©¡rbiy©¡sini ©¡l©¡ salar,
+\q M©¡z©¡mm©¡ti q©¡bul ed©¡n uzaqgor©¡n olar.
+\b
+\q
+\v 6 Salehin evind©¡ boyuk x©¡zin©¡ ya©­ar,
+\q ¨­©¡r insanyn is©¡ g©¡lirind©¡ ©¡zab var.
+\b
+\q
+\v 7 Hikm©¡tlinin dili bilik s©¡p©¡l©¡yir,
+\q Axma©£yn q©¡lbi bunu ed©¡ bilmir.
+\b
+\q
+\v 8 R©¡bb ©­©¡r insanyn etdiyi qurbandan ikrah edir,
+\q ¨¡m©¡lisalehl©¡rin duasyndan is©¡ razy qalyr.
+\b
+\q
+\v 9 R©¡bb ©­©¡r insanyn yollaryndan ikrah ed©¡r,
+\q Amma salehliyin ardynca ged©¡ni sev©¡r.
+\b
+\q
+\v 10 Duz yolu buraxana ©­idd©¡tli tohm©¡t veril©¡r,
+\q M©¡z©¡mm©¡t©¡ nifr©¡t ed©¡n©¡ olum g©¡l©¡r.
+\b
+\q
+\v 11 Olum, H©¡lak yeri R©¡bb©¡ a©­kardyr,
+\q Gor O, insan ur©¡yind©¡n nec©¡ agahdyr.
+\b
+\q
+\v 12 Ri©­x©¡ndci irady sevm©¡z,
+\q Hikm©¡tlil©¡rin yanyna g©¡lm©¡z.
+\b
+\q
+\v 13 Q©¡lbin sevinci uzu xo©­ ed©¡r,
+\q Ur©¡yin k©¡d©¡ri konlu syndyrar.
+\b
+\q
+\v 14 D©¡rrak©¡linin konlu bilik axtarar,
+\q Axmaqlaryn a©£zy s©¡fehlikl©¡ qidalanar.
+\b
+\q
+\v 15 M©¡zlumun h©¡r gunu qaradyr,
+\q Ur©¡yi b©¡xt©¡v©¡rin el©¡ bil daima ziyaf©¡ti var.
+\b
+\q
+\v 16 R©¡bb qorxusu il©¡ qazanylan az ©­ey
+\q Qay©£y il©¡ yy©£ylan boyuk x©¡zin©¡d©¡n yax©­ydyr.
+\b
+\q
+\v 17 Sevgi dolu bir yerd©¡ goy©¡rti yem©¡k
+\q Nifr©¡t dolu bir yerd©¡ ya©£ly dana ©¡ti yem©¡kd©¡n yax©­ydyr.
+\b
+\q
+\v 18 K©¡mhovs©¡l©¡ dava yaradar,
+\q S©¡birli munaqi©­©¡ni sovu©­durar.
+\b
+\q
+\v 19 T©¡nb©¡lin yolunu tikanlar basar,
+\q ¨¡m©¡lisalehl©¡rin yolu ba©­ yoldur.
+\b
+\q
+\v 20 Hikm©¡tli o©£ul atasyny sevindir©¡r,
+\q Axmaq anasyna xor baxar.
+\b
+\q
+\v 21 Qanmaz s©¡fehlikd©¡n sevin©¡r,
+\q D©¡rrak©¡li duz yolla ged©¡r.
+\b
+\q
+\v 22 M©¡sl©¡h©¡tsiz niyy©¡t bo©­a cyxar,
+\q Do©£ru n©¡sih©¡t ver©¡n coxdursa, u©£ur qazandyrar.
+\b
+\q
+\v 23 Ynsan munasib cavab vers©¡, ©­ad olar,
+\q Sozu yerind©¡ dem©¡k n©¡ yax©­ydyr!
+\b
+\q
+\v 24 A©£ylly insan a©­a©£ydan -- olul©¡r diyaryndan ayrylmaq ucun
+\q H©¡yat yolunu tutub yuxary ged©¡r.
+\b
+\q
+\v 25 R©¡bb t©¡k©¡bburlunun evini yyxar,
+\q Dul qadynyn s©¡rh©¡dini qoruyar.
+\b
+\q
+\v 26 Pisl©¡rin m©¡qs©¡dl©¡ri R©¡bd©¡ ikrah yaradar,
+\q Ona xo©­ g©¡l©¡nl©¡rin sozl©¡rini t©¡miz sayar.
+\b
+\q
+\v 27 Tamahkar kulf©¡tini ©¡zaba salar,
+\q Ru©­v©¡t©¡ nifr©¡t ed©¡nin omru uzun olar.
+\b
+\q
+\v 28 Saleh insan cavab verm©¡zd©¡n ©¡vv©¡l q©¡lbind©¡ du©­un©¡r,
+\q ¨­©¡r insanyn dilind©¡n pislik tokul©¡r.
+\b
+\q
+\v 29 R©¡bb ©­©¡r adamdan gen dayanar,
+\q Saleh insanlaryn duasyna qulaq asar.
+\b
+\q
+\v 30 Nurlu gozl©¡r q©¡lbi sevindir©¡r,
+\q Yax©­y x©¡b©¡r q©¡ddi duz©¡ld©¡r.
+\b
+\q
+\v 31 H©¡yatverici m©¡z©¡mm©¡t©¡ qulaq asan
+\q Hikm©¡tlil©¡rin ic©¡risind©¡ ya©­ar.
+\b
+\q
+\v 32 T©¡rbiy©¡ni r©¡dd ed©¡n oz canyna xor baxar,
+\q M©¡z©¡mm©¡t©¡ qulaq asan anlayy©­ qazanar.
+\b
+\q
+\v 33 R©¡bb qorxusu hikm©¡t t©¡rbiy©¡si ver©¡r,
+\q T©¡vazokarlyq ©­©¡r©¡fd©¡n ©¡vv©¡l g©¡l©¡r.
+\b
+\c 16
+\q
+\v 1 Ur©¡yin fikirl©¡ri insandan,
+\q Dilin cavaby is©¡ R©¡bd©¡ndir.
+\b
+\q
+\v 2 Ynsanyn butun yollary oz gozund©¡ t©¡miz sayylar,
+\q Lakin R©¡bb ur©¡kl©¡ri yoxlar.
+\b
+\q 
+\v 3 Gor©¡c©¡yin i©­l©¡ri R©¡bb©¡ ver,
+\q Onda niyy©¡tl©¡rin yerin©¡ yet©¡r.
+\b
+\q
+\v 4 R©¡bb h©¡r ©­eyi m©¡qs©¡din©¡ muvafiq yaradyb,
+\q O, pis insany b©¡la gunu ucun yaradyb.
+\b
+\q
+\v 5 R©¡bb q©¡lbi t©¡k©¡bburlul©¡rd©¡n ikrah ed©¡r,
+\q Do©£rudan da, onlar c©¡zasyz qalmaz.
+\b
+\q
+\v 6 Xeyirxahlyq v©¡ s©¡daq©¡t h©¡r t©¡qsiri k©¡ffar©¡ ed©¡r,
+\q Ynsan R©¡bb qorxusuna gor©¡ pislikd©¡n don©¡r.
+\b
+\q
+\v 7 R©¡bb insanyn h©¡yatyndan razy qaldysa,
+\q Du©­m©¡nl©¡rini bel©¡, onunla bary©­dyrar.
+\b
+\q
+\v 8 Salehlikl©¡ qazanylan az ©­ey
+\q Haqsyz yolla olan bol g©¡lird©¡n yax©­ydyr.
+\b
+\q
+\v 9 Ynsan ur©¡yind©¡ ozu ucun yol qurar,
+\q Amma R©¡bbin verdiyi istiqam©¡tl©¡ addymlar.
+\b
+\q
+\v 10 Pad©­ah uzaqgor©¡nlikl©¡ dilind©¡n sozl©¡r cyxarar,
+\q Qoy onda m©¡hk©¡m©¡d©¡ ©¡dal©¡td©¡n yan kecm©¡sin.
+\b
+\q
+\v 11 R©¡bb duzgun t©¡r©¡zi v©¡ c©¡kini t©¡l©¡b ed©¡r,
+\q O, torbadaky h©¡r c©¡ki da©­yny mu©¡yy©¡n ed©¡r.
+\b
+\q
+\v 12 ¨­©¡r i©­ gorm©¡k pad©­ahlarda ikrah yaradar,
+\q Cunki salehlikl©¡ taxtlar mohk©¡m olar.
+\b
+\q
+\v 13 Saleh adamyn dili pad©­ahlary razy salar,
+\q Onlar duz dany©­any sev©¡r.
+\b
+\q
+\v 14 Pad©­ahyn hidd©¡ti olum elcisidir,
+\q Amma hikm©¡tli insan bu hidd©¡ti yatyryr.
+\b
+\q
+\v 15 Pad©­ahyn uzu nuranidirs©¡, dem©¡k, h©¡yat var,
+\q Razyly©£y yaz ya©£y©­y g©¡tir©¡n buluda ox©­ar.
+\b
+\q
+\v 16 Qyzyldan cox hikm©¡t qazanmaq yax©­ydyr,
+\q Gumu©­u yox, idraky yy©£maq ustun tutular.
+\b
+\q
+\v 17 ¨¡m©¡lisalehl©¡r pislikd©¡n donm©¡k yolunu tutar,
+\q Yoluna diqq©¡t ed©¡n canyny qoruyar.
+\b
+\q
+\v 18 ¨¡c©¡ld©¡n ©¡vv©¡l t©¡k©¡bbur g©¡l©¡r,
+\q F©¡lak©¡td©¡n ©¡vv©¡l lov©£alyq ruhu g©¡l©¡r.
+\b
+\q
+\v 19 M©¡zlumlar arasynda sad©¡q©¡lbli olmaq
+\q T©¡k©¡bburlul©¡rl©¡ talan maly bolu©­durm©¡kd©¡n yax©­ydyr.
+\b
+\q
+\v 20 Sozd©¡n hikm©¡t alan xeyir tapar,
+\q R©¡bb©¡ guv©¡n©¡n insan n©¡ b©¡xtiyardyr!
+\b
+\q
+\v 21 Q©¡lbind©¡ hikm©¡t olan d©¡rrak©¡li adlanar,
+\q ¨­irindilli olan mudrikliyi artyrar.
+\b
+\q
+\v 22 A©£yl insan ucun h©¡yat ce©­m©¡sidir,
+\q Axma©£a t©¡rbiy©¡ verm©¡k s©¡fehlikdir.
+\b
+\q
+\v 23 Hikm©¡tlinin ur©¡yi dilin©¡ t©¡rbiy©¡ verir,
+\q A©£zyndaky mudrik sozl©¡ri artyq edir.
+\b
+\q
+\v 24 Xo©­ sozl©¡r sanki p©¡t©¡kd©¡ baldyr,
+\q Cana ©­irinlik, sumukl©¡r©¡ ©­©¡fadyr.
+\b
+\q
+\v 25 Yol var ki, insanyn qar©­ysynda duz gorunur,
+\q Amma sonu olumdur.
+\b
+\q
+\v 26 ¨¡m©¡kci qarny ucun z©¡hm©¡t c©¡kir,
+\q Aclyq onu m©¡cbur edir.
+\b
+\q
+\v 27 Yaramaz ©­©¡r quyusu qazar,
+\q Dili alov kimi yandyryb-yaxar.
+\b
+\q
+\v 28 Hiyl©¡g©¡r adam dava yaradar,
+\q Qeyb©¡tci ©¡ziz dostlary ayyrar.
+\b
+\q
+\v 29 Zoraky qon©­ularyny aldadar,
+\q Onlary yax©­y olmayan yola aparar.
+\b
+\q
+\v 30 Niyy©¡ti hiyl©¡li olan goz vurar,
+\q Dodaq buz©¡r, ©­©¡r qurar.
+\b
+\q
+\v 31 A©£aran saclar ©­©¡r©¡f tacydyr,
+\q Salehlik yolunun qazancydyr.
+\b
+\q
+\v 32 Ygid olmaqdan s©¡birli olmaq yax©­ydyr,
+\q N©¡fs©¡ hakim olmaq ©­©¡h©¡ri almaqdan ustundur.
+\b
+\q
+\v 33 ¨¡t©¡yin ustun©¡ pu©­k atylar,
+\q Amma hokm R©¡bd©¡n g©¡l©¡r.
+\b
+\c 17
+\q
+\v 1 Quru bir lo©£masy olan dinc ev
+\q Munaqi©­©¡li olan, ziyaf©¡t dolu evd©¡n yax©­ydyr.
+\b
+\q
+\v 2 A©£ylly nok©¡r adbatyran o©£lun a©£asy olar,
+\q Qarda©­lar arasynda miras payy alar.
+\b
+\q
+\v 3 Qyzyl-gumu©­ isti kur©¡d©¡ yoxlanar,
+\q R©¡bb is©¡ ur©¡yi ara©­dyrar.
+\b
+\q
+\v 4 Pis adamyn diqq©¡ti ©­©¡r a©£yzdadyr,
+\q Yalancy fitn©¡karyn sozl©¡rin©¡ qulaq asyr.
+\b
+\q
+\v 5 Yoxsula ri©­x©¡nd ed©¡n Yaradanyna xor baxyr,
+\q Ba©­qasynyn b©¡lasyna sevin©¡n c©¡zasyz qalmyr.
+\b
+\q
+\v 6 N©¡v©¡l©¡r ahyllaryn tacydyr,
+\q O©£ullaryn ©­©¡r©¡fi atalarydyr.
+\b
+\q
+\v 7 Sarsa©£a b©¡la©£©¡tli|fn soz yara©­mady©£y kimi
+\q ¨¡silzad©¡y©¡ d©¡ yalancy dil yara©­maz.
+\f 17:7 B©¡la©£©¡tli -- inandyrycy, goz©¡l v©¡ aydyn nitq. 
+\b
+\q
+\v 8 Ru©­v©¡t ver©¡nin gozund©¡ ru©­v©¡t bir tilsimdir,
+\q Cunki hansy t©¡r©¡f©¡ gets©¡, u©£ur g©¡tirir.
+\b
+\q
+\v 9 Gunahy ort©¡n m©¡h©¡bb©¡t axtarar, 
+\q Sozg©¡zdir©¡n ©¡ziz dostlary ayyrar.
+\b
+\q
+\v 10 Qanan insan ucun bir irad
+\q Axma©£a vurulan yuz z©¡rb©¡d©¡n d©¡ artyq t©¡'sir edir.
+\b
+\q
+\v 11 Pis insan ancaq usyankarlyq axtarar,
+\q Onun ©¡leyhin©¡ q©¡ddar qasid gond©¡ril©¡r.
+\b
+\q
+\v 12 Balalaryny itirmi©­ bir ayyya rast g©¡lm©¡k
+\q S©¡fah©¡t©¡ batmy©­ axmaqla rastla©­maqdan yax©­ydyr.
+\b
+\q
+\v 13 Kim yax©­ylyq ©¡v©¡zin©¡ pislik ets©¡,
+\q Evind©¡n pislik ayrylmaz.
+\b
+\q
+\v 14 Davanyn ba©­lanmasy su b©¡ndinin acylmasyna b©¡nz©¡r,
+\q Dava ba©­lanmamy©­ munaqi©­©¡ni t©¡rk et.
+\b
+\q
+\v 15 ¨­©¡r©¡ haqq verm©¡k, salehi m©¡hkum etm©¡k --
+\q H©¡r ikisi R©¡bd©¡ ikrah yaradyr.
+\b
+\q
+\v 16 Axmaq hikm©¡t qazanmaq ist©¡m©¡z,
+\q Bunun ucun pul s©¡rf etm©¡k fayda verm©¡z.
+\b
+\q
+\v 17 Dost h©¡r zaman sev©¡r,
+\q Qarda©­ dar gun ucun do©£ulur.
+\b
+\q
+\v 18 Qanmaz ba©­qasy il©¡ ©¡lbir olar,
+\q O, qon©­usuna zamin durar.
+\b
+\q
+\v 19 Asiliyi sev©¡n munaqi©­©¡ni sev©¡r,
+\q Qapysyny ucaldan ©¡c©¡lini s©¡sl©¡r.
+\b
+\q
+\v 20 ¨¡yri ur©¡kli xeyir tapmaz,
+\q Hiyl©¡g©¡r dilli insany b©¡laya salar.
+\b
+\q
+\v 21 Axma©£yn atasy d©¡rd©¡ du©­©¡r,
+\q Sarsa©£yn atasynyn sevinci it©¡r.
+\b
+\q
+\v 22 Ur©¡k sevinci can ucun ©¡n yax©­y m©¡lh©¡mdir,
+\q Konlun synmasy sumukl©¡ri qurudar.
+\b
+\q
+\v 23 ¨­©¡r qoltu©£una ru©­v©¡t gotur©¡r ki,
+\q ¨¡dal©¡t yollaryny pozsun.
+\b
+\q
+\v 24 Qanan adam hikm©¡t©¡ baxar,
+\q Axma©£yn gozl©¡ri dunyanyn o tayyny axtarar.
+\b
+\q
+\v 25 Axmaq o©£ul atasyna q©¡m-k©¡d©¡r ver©¡r,
+\q Onu do©£an anasyny qubarladar.
+\b
+\q
+\v 26 Saleh insany c©¡rim©¡ etm©¡k yax©­y deyil,
+\q ¨¡silzad©¡ni duzluyun©¡ gor©¡ doym©¡k yax©­y deyil.
+\b
+\q
+\v 27 Coxbil©¡n az dany©­ar,
+\q Mudrik h©¡limlik ruhunda olar.
+\b
+\q
+\v 28 S©¡feh bel©¡, sakit dayansa, hikm©¡tli hesab edil©¡r,
+\q A©£zyny yumsa, d©¡rrak©¡li gorun©¡r.
+\b
+\c 18
+\q
+\v 1 T©¡nhaly©£y sev©¡n niyy©¡tinin ardynca du©­ur,
+\q Sa©£lam ©­uura zidd gedir.
+\b
+\q
+\v 2 Axmaq d©¡rrak©¡ni deyil,
+\q Fikrini ortaya tokm©¡yi sevir.
+\b
+\q
+\v 3 ¨­©¡r insanla horm©¡tsizlik,
+\q ¨­©¡r©¡fsizlikl©¡ rusvaycylyq g©¡l©¡r.
+\b
+\q
+\v 4 Dilin sozl©¡rind©¡n d©¡rin sular yaranar,
+\q Hikm©¡t qayna©£yndan cay axar.
+\b
+\q
+\v 5 M©¡hk©¡m©¡d©¡ salehi haqsyz cyxarmaq ucun
+\q Pis adama t©¡r©¡fke©­lik etm©¡k yax©­y deyil.
+\b
+\q
+\v 6 Axma©£yn dili munaqi©­©¡y©¡ giri©­©¡r,
+\q A©£zy ozunu doydur©¡r.
+\b
+\q
+\v 7 Axma©£yn a©£zy onu b©¡laya salar,
+\q Dili canyna t©¡l©¡ qurar.
+\b
+\q
+\v 8 Qeyb©¡tcinin sozl©¡ri ©­irin tik©¡l©¡r©¡ b©¡nz©¡r,
+\q M©¡'d©¡nin ©¡n d©¡rin yerl©¡rin©¡ du©­©¡r.
+\b
+\q
+\v 9 L©¡ng i©­l©¡y©¡n da©£ydycyya yolda©­dyr.
+\b
+\q
+\v 10 R©¡bbin ady quvv©¡tli bir qaladyr,
+\q Saleh qacyb ona p©¡nah aparyr.
+\b
+\q
+\v 11 Varly ucun s©¡rv©¡ti ona qala ©­©¡h©¡ridir,
+\q Oz gumanynda ozu ucun p©¡nah hasary tikir.
+\b
+\q
+\v 12 Ur©¡yin t©¡k©¡bburu ©¡c©¡ld©¡n ©¡vv©¡l g©¡l©¡r,
+\q T©¡vazokarlyq ©­©¡r©¡fd©¡n ©¡vv©¡l g©¡l©¡r.
+\b
+\q
+\v 13 E©­itm©¡zd©¡n qabaq cavab verm©¡k
+\q S©¡fehlik v©¡ rusvaycylyqdyr.
+\b
+\q
+\v 14 X©¡st©¡nin ur©¡yi butun a©£rylary c©¡k©¡r.
+\q Amma ur©¡yi synyqdyrsa, buna nec©¡ doz©¡r?
+\b
+\q
+\v 15 D©¡rrak©¡li ur©¡k bilik qazanar,
+\q Hikm©¡tlinin qula©£y bilik axtarar.
+\b
+\q
+\v 16 Ynsanyn h©¡diyy©¡si ona yol acar,
+\q Boyuk adamlaryn huzuruna aparar.
+\b
+\q
+\v 17 Yddiasyny ©¡vv©¡l dey©¡n haqly gorun©¡r,
+\q Amma ©¡leyhdary g©¡lib onu istintaq ed©¡r.
+\b
+\q
+\v 18 Pu©­k atmaq davalary yatyrar,
+\q Sava©­anlary bir-birind©¡n ayyrar.
+\b
+\q
+\v 19 Yncik qarda©­yn konlunu almaq qalaly ©­©¡h©¡ri almaqdan daha c©¡tindir,
+\q Bel©¡ davalar qapysy c©¡ft©¡li qala kimidir.
+\b
+\q
+\v 20 A©£zynyn b©¡h©¡ri il©¡,
+\q Dilinin s©¡m©¡r©¡si il©¡ insanyn qarny doyar.
+\b
+\q
+\v 21 Olum v©¡ h©¡yat dilin ©¡lind©¡dir,
+\q Onu sev©¡nl©¡r baryndan yeyir.
+\b
+\q
+\v 22 Arvad alan u©£ur qazanar,
+\q R©¡bbin razyly©£yny alar.
+\b
+\q
+\v 23 Yoxsul r©¡hm ist©¡y©¡r,
+\q Z©¡ngin is©¡ s©¡rt cavab ver©¡r.
+\b
+\q
+\v 24 Dost coxaldan oz-ozunu yyxar,
+\q Amma qarda©­dan daha yaxyn dost da var.
+\b
+\c 19
+\q
+\v 1 Kamalla ya©­ayan yoxsul insan
+\q ¨­©¡r dany©­an axmaqdan yax©­ydyr.
+\b
+\q
+\v 2 Ynsan ucun nadanlyq yax©­y deyil.
+\q T©¡l©¡s©¡n t©¡rs©¡ du©­©¡r.
+\b
+\q
+\v 3 Ynsan oz s©¡fehliyi il©¡ yolunu alt-ust ed©¡r,
+\q Ur©¡yind©¡ is©¡ R©¡bb©¡ hidd©¡tl©¡n©¡r.
+\b
+\q
+\v 4 Var-dovl©¡t dost artyrar,
+\q Kasyby is©¡ dostlary atar.
+\b
+\q
+\v 5 Yalancy ©­ahid c©¡zasyz qalmaz,
+\q Yalandan uz©¡ duran qurtulu©­ tapmaz.
+\b
+\q
+\v 6 Coxlary n©¡cab©¡tlinin uzunu gorm©¡k ist©¡r,
+\q S©¡xav©¡tli adamla coxlary dostluq ed©¡r.
+\b
+\q
+\v 7 Yoxsuldan qarda©­ynyn da z©¡hl©¡si ged©¡r,
+\q Dostlary ondan lap uzaq g©¡z©¡r,
+\q Yalvararaq ardynca du©­s©¡ d©¡, yaxynyna g©¡lm©¡z.
+\b
+\q
+\v 8 Anlayy©­ qazanan oz canyny sev©¡r,
+\q D©¡rrak©¡y©¡ ba©£lanan u©£ur qazanar.
+\b
+\q
+\v 9 Yalancy ©­ahid c©¡zasyz qalmaz,
+\q Yalandan uz©¡ duran h©¡lak olar.
+\b
+\q
+\v 10 Axma©£a d©¡bd©¡b©¡li h©¡yat yara©­mady©£y kimi
+\q Qulun a©£alara hokm etm©¡si d©¡ yara©­maz.
+\b
+\q
+\v 11 Ynsanyn a©£ly hidd©¡ti l©¡ngid©¡r,
+\q Ba©­qasynyn gunahyny ba©£y©­lamaq ona ©­©¡r©¡f g©¡tir©¡r.
+\b
+\q
+\v 12 Pad©­ahyn q©¡z©¡bi aslan n©¡'r©¡sin©¡ b©¡nz©¡r,
+\q Razyly©£y c©¡m©¡n©¡ du©­©¡n ©­eh©¡ b©¡nz©¡r.
+\b
+\q
+\v 13 Axmaq o©£ul atasyna b©¡la olar,
+\q Davakar arvad k©¡silm©¡y©¡n damcyya ox©­ar.
+\b
+\q
+\v 14 Ynsana ev, var-dovl©¡t atalardan miras qalar,
+\q A©£ylly arvady is©¡ R©¡bb n©¡sib ed©¡r.
+\b
+\q
+\v 15 T©¡nb©¡llik insana d©¡rin yuxu g©¡tir©¡r,
+\q Avaralyq insany ac qoyar.
+\b
+\q
+\v 16 ¨¡mr©¡ ©¡m©¡l ed©¡n canyny saxlar,
+\q Yoluna baxmayan h©¡lak olar.
+\b
+\q
+\v 17 Kasyba s©¡xav©¡t gost©¡r©¡n sanki R©¡bb©¡ borc ver©¡r,
+\q Cunki onun ©¡v©¡zi R©¡bd©¡n g©¡l©¡r.
+\b
+\q
+\v 18 Umid vark©¡n o©£luna t©¡rbiy©¡ ver,
+\q Olumun©¡ bais olma.
+\b
+\q
+\v 19 K©¡mhovs©¡l©¡ insan c©¡rim©¡y©¡ du©­©¡r,
+\q Onu qurtarsan bel©¡, yen©¡ d©¡ davam ed©¡r.
+\b
+\q
+\v 20 N©¡sih©¡t©¡ qulaq as, t©¡rbiy©¡ni q©¡bul et,
+\q Bunun n©¡tic©¡sind©¡ hikm©¡tli olarsan.
+\b
+\q
+\v 21 Ynsanyn q©¡lbind©¡ cox amaly var,
+\q Amma R©¡bbin niyy©¡ti h©¡yata kec©¡r.
+\b
+\q
+\v 22 Ynsan e'tibar arzular,
+\q Yoxsul adam fyryldaqcydan yax©­ydyr.
+\b
+\q
+\v 23 R©¡bb qorxusu insana h©¡yat ver©¡r,
+\q Ona ©­©¡r yaxynla©­maz, tox yatar.
+\b
+\q
+\v 24 T©¡nb©¡l ©¡lini qabda olana batyrar,
+\q A©£zyna bel©¡, aparmaz.
+\b
+\q
+\v 25 Ri©­x©¡ndcini doys©¡n, cahil insan uzaqgor©¡n olar,
+\q D©¡rrak©¡lini danlasan, biliyini artyrar.
+\b
+\q
+\v 26 Kim ki atasyny soyub, anasyny qovar,
+\q X©¡cal©¡t g©¡tir©¡n ovladdyr, ad batyrar.
+\b
+\q
+\v 27 O©£lum, bilik ver©¡n sozl©¡rd©¡n donm©¡k ist©¡s©¡n,
+\q T©¡rbiy©¡y©¡ qulaq asmaqdan vaz kec!
+\b
+\q
+\v 28 Yaramaz ©­ahid ©¡dal©¡t©¡ ri©­x©¡nd ed©¡r,
+\q Pisl©¡rin a©£zy acgozlukl©¡ ©­©¡ri yey©¡r.
+\b
+\q
+\v 29 Ri©­x©¡ndcil©¡r ucun m©¡hk©¡m©¡,
+\q Axmaqlaryn kur©¡yi ucun kot©¡k hazyrlanar.
+\b
+\c 20
+\q
+\v 1 ¨­©¡rab insanlary ©¡l©¡ salar,
+\q Kefl©¡ndirici icki onlary dala©­dyrar,
+\q S©¡rxo©­ olan mudrik olmaz.
+\b
+\q
+\v 2 Pad©­ahyn vahim©¡si aslan n©¡'r©¡sin©¡ b©¡nz©¡r,
+\q Onu ©¡s©¡bl©¡©­dir©¡n canyny itir©¡r.
+\b
+\q
+\v 3 Munaqi©­©¡d©¡n c©¡kinm©¡k insana ©­©¡r©¡f g©¡tir©¡r,
+\q H©¡r s©¡feh davaya giri©­©¡r.
+\b
+\q
+\v 4 Movsumund©¡ kotan surm©¡y©¡n t©¡nb©¡l ©¡kinci
+\q Bicin vaxty hec n©¡ tapmaz.
+\b
+\q
+\v 5 Ur©¡yin du©­unc©¡l©¡ri d©¡rin sulara ox©­ar,
+\q D©¡rrak©¡li adam onu c©¡kib cyxarar.
+\b
+\q
+\v 6 Ynsanlaryn coxu s©¡daq©¡tind©¡n d©¡m vurar.
+\q Amma sadiq adamy haradan tapmaq olar?
+\b
+\q
+\v 7 Saleh kamaly il©¡ ya©­ar,
+\q Ozund©¡n sonra g©¡l©¡n n©¡sli b©¡xtiyar olar.
+\b
+\q
+\v 8 N©¡ zaman ki pad©­ah hokm ucun taxta cyxar,
+\q Gozl©¡ri il©¡ butun pisliyi sovurar.
+\b 
+\q
+\v 9 Kim dey©¡r ki, q©¡lbimi t©¡mizl©¡mi©­©¡m,
+\q Gunahymy silmi©­©¡m?
+\b
+\q
+\v 10 Aldadycy olcu, aldadycy c©¡ki -- 
+\q H©¡r ikisi R©¡bd©¡ ikrah yaradar.
+\b
+\q
+\v 11 H©¡tta u©­aq da ©¡m©¡ll©¡ri il©¡,
+\q Y©­l©¡rinin saf, do©£ru yoxsa ©¡ksin©¡ olmasy il©¡ tanynar.
+\b
+\q
+\v 12 E©­id©¡n qulaq, gor©¡n gozl©¡r;
+\q Bunlaryn h©¡r ikisini yaradan R©¡bdir.
+\b
+\q
+\v 13 Sevm©¡ yatma©£y, yoxsulla©­arsan,
+\q Ayyq ol, onda bol cor©¡y©¡ catarsan.
+\b
+\q
+\v 14 Mu©­t©¡ri dey©¡r: <<Pisdir, pis maldyr>>,
+\q Amma alyb ged©¡nd©¡ ozunu oy©¡r.
+\b
+\q
+\v 15 Qyzyl v©¡ cox yaqut var,
+\q Amma a©£ylly soz dany©­an dil qiym©¡tli c©¡vahirdir.
+\b
+\q
+\v 16 Ozg©¡y©¡ zamin duranyn libasyny al,
+\q Onu q©¡ribl©¡r ucun girov saxla.
+\b
+\q
+\v 17 K©¡l©¡kl©¡ ©¡ld©¡ edil©¡n cor©¡k ©¡vv©¡lc©¡ ©­irin olar,
+\q Axyrda a©£zy cynqylla doldurar.
+\b
+\q
+\v 18 N©¡sih©¡t alaraq mohk©¡m q©¡rar cyxar,
+\q Muharib©¡ni sa©£lam m©¡sl©¡h©¡tl©¡ apar.
+\b
+\q
+\v 19 Sozg©¡zdir©¡n sirl©¡ri acyb yayar,
+\q G©¡r©¡k bo©­bo©£aza qo©­ulmayasan.
+\b
+\q
+\v 20 Kim ki atasyna, anasyna qar©£y©­ ed©¡r,
+\q Zulm©¡t©¡ du©­©¡rk©¡n cyra©£y son©¡r.
+\b
+\q
+\v 21 T©¡l©¡sik alynan mulk
+\q Axyrda xeyir g©¡tirm©¡z.
+\b
+\q
+\v 22 Dem©¡ <<bu pisliyin ©¡v©¡zini cyxaca©£am>>
+\q R©¡bbi gozl©¡, qoy O s©¡ni xilas etsin.
+\b
+\q
+\v 23 F©¡rqli c©¡ki da©­lary R©¡bd©¡ ikrah yaradar,
+\q O, aldadycy t©¡r©¡zid©¡n xo©­lanmaz.
+\b
+\q
+\v 24 Ki©­iy©¡ addym atdyran R©¡bdir.
+\q B©¡s tutdu©£u yolu insan nec©¡ anlasyn?
+\b
+\q
+\v 25 Du©­unm©¡d©¡n n©¡zir ed©¡n ozunu t©¡l©¡y©¡ salar,
+\q Sonra oz ©¡hdi bar©¡d©¡ cox fikirl©¡©­m©¡li olar.
+\b
+\q
+\v 26 Hikm©¡tli pad©­ah pisl©¡ri sovurar,
+\q Onlar d©¡yirman da©­ynda uyudul©¡r.
+\b
+\q
+\v 27 R©¡bbin cyra©£y insanyn ur©¡yin©¡ oz nurunu salar,
+\q Daxilinin d©¡rin yerl©¡rini ara©­dyrar.
+\b
+\q
+\v 28 Pad©­ahy m©¡h©¡bb©¡t v©¡ s©¡daq©¡t qoruyar,
+\q Taxtyny xeyirxahlyq mohk©¡m saxlar.
+\b
+\q
+\v 29 G©¡ncl©¡ri quvv©¡ti ©­©¡r©¡fl©¡ndir©¡r,
+\q A©£ saclar qocalara zin©¡t ver©¡r.
+\b
+\q
+\v 30 Yaralayycy z©¡rb©¡l©¡r pis insany duz©¡ld©¡ bil©¡r,
+\q Kot©¡kl©¡m©¡k daxilin d©¡rin yerl©¡rin©¡ t©¡'sir ed©¡ bil©¡r.
+\b
+\c 21
+\q
+\v 1 Pad©­ahyn ur©¡yi R©¡bbin ©¡lind©¡dir,
+\q Onu su arxy kimi ist©¡diyi s©¡mt©¡ dond©¡r©¡r.
+\b
+\q
+\v 2 Ynsanyn yolu oz gozund©¡ duz sayylar,
+\q Lakin ur©¡kl©¡ri R©¡bb yoxlayar.
+\b
+\q
+\v 3 R©¡bb Ona qurban t©¡qdimind©¡n cox
+\q Salehliy©¡, ©¡dal©¡t©¡ riay©¡t edilm©¡sini ist©¡r.
+\b
+\q
+\v 4 T©¡k©¡bburlu baxy©­, lov©£a ur©¡k
+\q Pisl©¡rin i©­y©£y v©¡ gunahydyr.
+\b
+\q
+\v 5 Caly©­qanyn niyy©¡ti xeyir g©¡tir©¡r,
+\q T©¡l©¡s©¡n ehtiyac icin©¡ du©­©¡r.
+\b
+\q
+\v 6 Yalancylyqla qazanylan x©¡zin©¡
+\q Havaya yayylan sis-dumandyr, bir olum t©¡l©¡sidir.
+\b
+\q
+\v 7 Zorakyly©£yna gor©¡ pisl©¡r supurulub atylacaq,
+\q Cunki onlar ©¡dal©¡t©¡ ©¡m©¡l etm©¡k ist©¡mir.
+\b
+\q
+\v 8 Gunahkaryn yolu dola©­yqdyr,
+\q Pak insanyn etdiyi do©£ru sayylyr.
+\b
+\q
+\v 9 Davakar arvadla bir evd©¡ ya©­amaqdansa
+\q Damyn bir kuncund©¡ ya©­amaq yax©­ydyr.
+\b
+\q
+\v 10 Pis insan ©­©¡r©¡ can atar,
+\q Qon©­usu gozund©¡ lutf tapmaz.
+\b
+\q
+\v 11 Ri©­x©¡ndcini c©¡rim©¡ ets©¡n, cahil bundan hikm©¡t alar,
+\q Hikm©¡tli ibr©¡td©¡n bilik qazanar.
+\b
+\q
+\v 12 Saleh insan pisl©¡rin evi bar©¡d©¡ du©­un©¡r,
+\q Cunki pisl©¡r alt-ust olub b©¡laya du©­©¡r.
+\b
+\q
+\v 13 Qula©£yny tutub kasybyn f©¡ryadyny e©­itm©¡y©¡nin
+\q F©¡ryadyna cavab verilm©¡y©¡c©¡k.
+\b
+\q
+\v 14 Gizli h©¡diyy©¡ q©¡z©¡bi,
+\q Qoltuqdaky ru©­v©¡t hidd©¡ti yatyrar.
+\b
+\q
+\v 15 Haqq oz yerin©¡ g©¡l©¡nd©¡ saleh sevin©¡r,
+\q ¨­©¡r i©­ gor©¡nin ba©­y b©¡laya du©­©¡r.
+\b
+\q
+\v 16 Kim ki a©£yl yolundan cyxar,
+\q Olul©¡r arasynda uyuyar.
+\b
+\q
+\v 17 Zovq-s©¡faya du©­kun olan ehtiyaca du©­©¡r,
+\q ¨­©¡rab v©¡ ya©£ly yem©¡k h©¡risi s©¡rv©¡t tapmaz.
+\b
+\q
+\v 18 Pis insan salehin yerin©¡,
+\q Xain ©¡m©¡lisalehin ©¡v©¡zin©¡ girov veril©¡r.
+\b
+\q
+\v 19 Davakar, deying©¡n arvadla ya©­amaqdansa
+\q Collukd©¡ ya©­amaq yax©­ydyr.
+\b
+\q
+\v 20 Hikm©¡tlinin evind©¡ ist©¡nil©¡n x©¡zin©¡ v©¡ bolluq var,
+\q Axma©£yn n©¡yi varsa, yeyib-qurtarar.
+\b
+\q
+\v 21 Salehlik v©¡ s©¡daq©¡tin ardynca ged©¡n
+\q H©¡yat, salehlik v©¡ ©­©¡r©¡f tapar.
+\b
+\q
+\v 22 Bir hikm©¡tli q©¡hr©¡manlaryn ©­©¡h©¡rin©¡ hucum c©¡k©¡r,
+\q Alynmaz qalany darmada©£yn ed©¡r.
+\b
+\q
+\v 23 A©£zyny, dilini tutan insan
+\q Canyny b©¡lalardan saxlar.
+\b
+\q
+\v 24 Lov©£a, t©¡k©¡bburlu adam ri©­x©¡ndci adlanyr,
+\q Lov©£alandyqca lov©£alanyr.
+\b
+\q
+\v 25 T©¡nb©¡lin arzusu onu olum©¡ aparyr,
+\q Cunki ©¡ll©¡ri z©¡hm©¡td©¡n qacyr.
+\q
+\v 26 T©¡nb©¡l butun gun cox ©­ey arzular,
+\q Salehs©¡ ©¡sirg©¡m©¡d©¡n azuq©¡ paylar.
+\b
+\q
+\v 27 ¨­©¡r adamyn etdiyi qurban iyr©¡ncdir,
+\q Pis niyy©¡tl©¡ t©¡qdim olunarsa, daha pisdir.
+\b
+\q
+\v 28 Yalancy ©­ahid h©¡lak olar,
+\q Soz e©­id©¡n h©¡mi©­©¡ dany©­dyrylar.
+\b
+\q
+\v 29 ¨­©¡r adam uzunu s©¡rtl©¡©­dir©¡r,
+\q ¨¡m©¡lisaleh tutdu©£u yolu mohk©¡ml©¡ndir©¡r.
+\b
+\q
+\v 30 Hec bir hikm©¡t, d©¡rrak©¡, ibr©¡t
+\q R©¡bbin qar©­ysynda dayana bilm©¡z.
+\b
+\q
+\v 31 Doyu©­ gunu ucun atlar hazyrlanar,
+\q Amma z©¡f©¡ri R©¡bb qazandyrar.
+\b
+\c 22
+\q
+\v 1 Yax©­y ad boyuk s©¡rv©¡td©¡n,
+\q Lutfkarlyq is©¡ qyzyl-gumu©­d©¡n ustundur.
+\b
+\q
+\v 2 Z©¡ngin v©¡ yoxsul insan bir ©­eyd©¡ bir-birin©¡ b©¡nz©¡yir:
+\q H©¡r ikisini yaradan R©¡bdir.
+\b
+\q
+\v 3 Uzaqgor©¡n qabaqcadan ©­©¡ri gorub ondan qacar,
+\q Cahil is©¡ ir©¡li cyxar, ziyan tapar.
+\b
+\q
+\v 4 T©¡vazokarly©£yn v©¡ R©¡bb qorxusunun n©¡tic©¡si
+\q S©¡rv©¡t, ©­©¡r©¡f, h©¡yatdyr.
+\b
+\q
+\v 5 ¨¡yri yol tikanlydyr, orada t©¡l©¡l©¡r var,
+\q Canyny qoruyan bundan uzaqla©­ar.
+\b
+\q
+\v 6 U©­a©£a t©¡rbiy©¡ ver ki, layiqli yol tutsun,
+\q O qocalanda da bu yoldan donm©¡z.
+\b
+\q
+\v 7 Z©¡ngin yoxsulun a©£asy olar,
+\q Borclu adam borc ver©¡n©¡ qul olar.
+\b
+\q
+\v 8 Haqsyzlyq ©¡k©¡n ©­©¡r bic©¡r,
+\q Onun q©¡z©¡binin d©¡y©¡n©¡yi m©¡hv edil©¡r.
+\b
+\q
+\v 9 ¨¡liacyq b©¡r©¡k©¡t qazanar,
+\q Cunki cor©¡yind©¡n kasyba paylar.
+\b
+\q
+\v 10 Ri©­x©¡ndci adamy qovsan, munaqi©­©¡ qurtarar,
+\q C©¡ki©­m©¡, ©­©¡r©¡fsizlik sona catar.
+\b
+\q
+\v 11 Ur©¡k t©¡mizliyini sev©¡n,
+\q Dilind©¡n lutfkar sozl©¡r tokul©¡n pad©­ahyn dostudur.
+\b
+\q
+\v 12 R©¡bbin gozl©¡ri biliyi qoruyar,
+\q Xainin sozl©¡rini is©¡ bo©­a cyxarar.
+\b
+\q
+\v 13 T©¡nb©¡l dey©¡r: <<Bayyrda aslan var,
+\q Kuc©¡y©¡ cyxsam, m©¡ni parcalar>>.
+\b
+\q
+\v 14 ¨¡xlaqsyz qadynyn a©£zy d©¡rin cuxura ox©­ar,
+\q R©¡bbin l©¡'n©¡tin©¡ g©¡l©¡n ora yyxylar.
+\b
+\q
+\v 15 S©¡fehlik u©­a©£yn q©¡lbind©¡n yapy©­ar,
+\q Kot©¡kl©¡ t©¡nbeh edil©¡nd©¡ bu ondan uzaqla©­ar.
+\b
+\q
+\v 16 Varlanmaq ucun kasyba zulm ed©¡n,
+\q Z©¡ngin adama ver©¡n ehtiyaca du©­©¡r.
+\s Hikm©¡tlil©¡rin sozl©¡ri
+\q
+\v 17 Qula©£yny ac, hikm©¡tlil©¡rin sozl©¡rini e©­it,
+\q Ur©¡yini m©¡nim biliyim©¡ ver.
+\q
+\v 18 Onlary sin©¡n©¡ doldursan,
+\q Onlaryn hamysyny dilin©¡ salsan, yax©­y olar.
+\q
+\v 19 R©¡bb©¡ guv©¡n©¡s©¡n dey©¡
+\q Bu gun bunlary s©¡n©¡ bildirir©¡m.
+\q
+\v 20 S©¡n©¡ n©¡sih©¡tl©¡, bilikl©¡ dolu ©¡'la m©¡s©¡ll©¡r yazmamy©­ammy?
+\q
+\v 21 Qoy bunlar haqq sozun h©¡qiq©¡tini s©¡n©¡ bildirsinl©¡r ki,
+\q Hara s©¡ni gond©¡rs©¡l©¡r, duz m©¡'lumat g©¡tir©¡s©¡n.
+\b
+\q
+\v 22 Kasyby f©¡qir oldu©£u ucun soyma,
+\q Darvazada m©¡zlumu zulm©¡ salma.
+\q
+\v 23 Cunki onlaryn munaqi©­©¡sin©¡ R©¡bb baxar,
+\q Onlary soyanlary soyub-talayar.
+\b
+\q
+\v 24 Tez q©¡z©¡bl©¡n©¡n©¡ yolda©­ olma,
+\q K©¡mhovs©¡l©¡ il©¡ yola cyxma.
+\q
+\v 25 Yoxsa onun yollaryna aly©­arsan,
+\q Canyny t©¡l©¡y©¡ salarsan.
+\b
+\q
+\v 26 Ba©­qalarynyn borclaryna zamin durmaqdan,
+\q Bel©¡ i©­©¡ ©¡l atmaqdan c©¡kin.
+\q
+\v 27 Od©¡m©¡y©¡ pulun olmasa,
+\q Altyndan yata©£yny apararlar.
+\b
+\q
+\v 28 Ata-babalaryndan qalan
+\q Q©¡dim s©¡rh©¡d da©­ynyn yerini d©¡yi©­m©¡.
+\b
+\q
+\v 29 Y©­ind©¡ mahir olany gorurs©¡nmi?
+\q Syravi adamlaryn deyil, ©­ahlaryn huzurunda dayanar.
+\b
+\c 23
+\q
+\v 1 Bir a©£a il©¡ sufr©¡y©¡ ©¡yl©¡©­©¡nd©¡
+\q Qar©­ynda olana yax©­y bax.
+\q
+\v 2 Y©­tahan cox olsa da, bo©£azyna bycaq qoy.
+\q
+\v 3 Onun l©¡ziz xor©¡kl©¡rin©¡ tamah salma,
+\q Cunki bu yem©¡k adamy aldadar.
+\b
+\q
+\v 4 S©¡rv©¡t qazanmaq ucun ozunu ©¡ld©¡n salma,
+\q Ydrakly ol, bu fikird©¡n vaz kec.
+\q
+\v 5 Gozunu s©¡rv©¡t©¡ diks©¡n, yox olar,
+\q Bird©¡n qanadlanar, ucub qartal t©¡k goy©¡ qalxar.
+\b
+\q
+\v 6 X©¡sisin cor©¡yini yem©¡,
+\q Onun l©¡ziz xor©¡kl©¡rin©¡ tamah salma.
+\q
+\v 7 O, ur©¡yind©¡ h©¡r ©­eyin hesabyny ed©¡r.
+\q Dilind©¡ s©¡n©¡ <<ye, ic>> dey©¡r,
+\q Amma ur©¡yi il©¡ dili bir deyil.
+\q
+\v 8 Yediyin lo©£many qusarsan,
+\q Dediyin butun ©­irin sozl©¡r bo©­a cyxar.
+\b
+\q
+\v 9 Axma©£yn qula©£yna soz dem©¡,
+\q Cunki s©¡nin a©£ylly sozl©¡rin©¡ xor baxar.
+\b
+\q
+\v 10 Q©¡dim s©¡rh©¡d da©­ynyn yerini d©¡yi©­m©¡,
+\q Yetiml©¡rin ©¡kinin©¡ girm©¡.
+\q
+\v 11 Cunki onlaryn Hamisi quvv©¡tlidir,
+\q S©¡ninl©¡ olan munaqi©­©¡y©¡ O baxar.
+\b
+\q
+\v 12 Q©¡lbini t©¡rbiy©¡y©¡,
+\q Qulaqlaryny bilik sozl©¡rin©¡ ver.
+\b
+\q
+\v 13 U©­a©£a t©¡rbiy©¡ ver, bundan vaz kecm©¡, 
+\q T©¡rbiy©¡ kot©¡yi ona olum g©¡tirm©¡z.
+\q
+\v 14 ¨¡g©¡r s©¡n onu kot©¡kl©¡s©¡n,
+\q Canyny olul©¡r diyaryndan xilas ed©¡rs©¡n.
+\b
+\q
+\v 15 O©£lum, ur©¡yin hikm©¡tlidirs©¡,
+\q M©¡nim d©¡ ur©¡yim sevin©¡r.
+\q
+\v 16 Dilind©¡n duz sozl©¡r cyxarsa,
+\q Konlum sevincd©¡n cu©­a g©¡l©¡r.
+\b
+\q
+\v 17 Ur©¡yin gunahkarlara qibt©¡ etm©¡sin,
+\q Ancaq butun gun R©¡bb qorxusu il©¡ ya©­a.
+\q
+\v 18 S©¡nin d©¡ bir aqib©¡tin var,
+\q Umidin bo©­a cyxmaz.
+\b
+\q
+\v 19 O©£lum, dinl©¡, hikm©¡tli ol,
+\q Q©¡lbini duz yola ba©£la.
+\q
+\v 20 ¨­©¡raba du©­kun ©¡yya©­lara,
+\q ¨¡t qapan qarynqululara qo©­ulma.
+\q
+\v 21 Cunki ©¡yya©­ v©¡ qarynqulu yoxsulla©­ar,
+\q Yeyib-icib, m©¡st olan cyr-cyndyr icind©¡ qalar.
+\b
+\q
+\v 22 Do©£ma atana qulaq as,
+\q Qoca anana xor baxma.
+\q
+\v 23 H©¡qiq©¡t al, onu satma,
+\q Hikm©¡ti, t©¡rbiy©¡ni, idraky qoruyub-saxla.
+\q
+\v 24 Salehin atasy bolluca f©¡r©¡hl©¡n©¡c©¡k,
+\q Hikm©¡tli ovlady onu sevindir©¡c©¡k.
+\q
+\v 25 Qoy ata-anan sevinsin,
+\q S©¡ni do©£an f©¡r©¡hl©¡nsin.
+\b
+\q
+\v 26 O©£lum, m©¡n©¡ fikir ver,
+\q Gozl©¡rin m©¡nim yollarymy n©¡z©¡rd©¡n kecirsin.
+\q
+\v 27 Fahi©­©¡ d©¡rin bir cuxurdur,
+\q Yad arvad dar quyudur.
+\q
+\v 28 Quldur kimi pusqu qurar,
+\q Ynsanlar arasynda xainl©¡ri artyrar.
+\b
+\q
+\v 29 Kimdir yasly?
+\q Kimdir d©¡rdli?
+\q Kimin munaqi©­©¡si var?
+\q Kimin ©­ikay©¡ti var?
+\q Kim bo©­ yer©¡ yaralandy?
+\q Kimin gozl©¡ri qyzarar?
+\q
+\v 30 ¨­©¡rab icm©¡y©¡ oturub qalxmayan,
+\q Gedib muxt©¡lif ©­©¡rab dadanlardyr!
+\q
+\v 31 ¨­©¡rabyn al r©¡ngin©¡,
+\q Q©¡d©¡hd©¡ parlamasyna, rahat icilm©¡sin©¡ baxma.
+\q
+\v 32 Axyrda ilan kimi sancar,
+\q ¨¡f'i ilan kimi z©¡h©¡rl©¡r.
+\q
+\v 33 Gozl©¡rin©¡ q©¡rib©¡ ©­eyl©¡r gorun©¡r,
+\q Q©¡lbin©¡ ©¡yri fikirl©¡r g©¡l©¡r.
+\q
+\v 34 Ozunu d©¡nizin ortasynda sanarsan,
+\q Sanki g©¡mi dir©¡yinin ba©­ynda yatmysan.
+\q
+\v 35 Dey©¡rs©¡n: <<M©¡ni vurublar, hiss etm©¡mi©­©¡m,
+\q M©¡ni doyubl©¡r, hec bilm©¡mi©­©¡m.
+\q Yen©¡ icm©¡k ucun n©¡ zaman ayylaca©£am?>>
+\b
+\c 24
+\q
+\v 1 Pis adamlara qibt©¡ etm©¡,
+\q Onlara qo©­ulmaq ist©¡m©¡.
+\q
+\v 2 Cunki ur©¡kl©¡rind©¡ zalymly©£y fikirl©¡©­©¡r,
+\q Dill©¡ri q©¡ddarlyqdan dany©­ar.
+\b
+\q
+\v 3 Hikm©¡tl©¡ ev tikil©¡r,
+\q D©¡rrak©¡ il©¡ mohk©¡ml©¡n©¡r.
+\q
+\v 4 M©¡nzill©¡r bilik vasit©¡sil©¡,
+\q H©¡r cur d©¡y©¡rli, yax©­y ©­eyl©¡rl©¡ dolar.
+\b
+\q
+\v 5 Hikm©¡tli ki©­i quvv©¡tli olar,
+\q Bilikli adam oz gucunu artyrar.
+\q
+\v 6 Sa©£lam m©¡sl©¡h©¡tl©¡ muharib©¡ ed©¡ bil©¡rs©¡n,
+\q Do©£ru n©¡sih©¡t ver©¡n coxdursa, azadly©£a catarsan.
+\b
+\q
+\v 7 S©¡feh ucun hikm©¡t ©¡lcatmazdyr,
+\q Darvazada susub a©£zyny acmyr.
+\b
+\q
+\v 8 ¨­©¡r quran fitn©¡kar adlanar,
+\q
+\v 9 S©¡fehin pis ©¡m©¡ll©¡ri gunah sayylar,
+\q Ri©­x©¡ndcil©¡r insanlarda ikrah yaradar.
+\b
+\q
+\v 10 Dar gund©¡ taq©¡td©¡n du©­s©¡n,
+\q Nec©¡ d©¡ z©¡if adamsan!
+\q
+\v 11 Olum©¡ aparylanlary qurtar,
+\q Qyr©£yn t©¡hluk©¡si altynda olanlary geri c©¡k.
+\q
+\v 12 Des©¡n ki, bax bundan x©¡b©¡rim yox idi,
+\q Ur©¡kl©¡ri yoxlayan bunu gorm©¡zmi?
+\q Canyny qoruyan bunu bilm©¡zmi?
+\q Ynsan ©¡m©¡lin©¡ gor©¡ Ondan ©¡v©¡z almazmy?
+\b
+\q
+\v 13 O©£lum, bal ye, xeyri var,
+\q ¨­any balynyn ©­irin dady dama©£ynda qalar.
+\q
+\v 14 Bil ki, hikm©¡t d©¡ canyn ucun bel©¡ olar,
+\q Onu tapsan, n©¡tic©¡si d©¡ var,
+\q Umidin bo©­a cyxmaz.
+\b
+\q
+\v 15 Ey ©­©¡r insan, salehin yurdu ucun pusqu qurma,
+\q Onun evini soyma.
+\q
+\v 16 Saleh yeddi d©¡f©¡ yyxylsa bel©¡, yen©¡ qalxar,
+\q ¨­©¡r insan budr©¡s©¡, b©¡laya ducar olar.
+\b
+\q
+\v 17 Du©­m©¡ninin yyxylmasyna sevinm©¡,
+\q Onun budr©¡m©¡sin©¡ gor©¡ ur©¡yin f©¡r©¡hl©¡nm©¡sin.
+\q
+\v 18 Yoxsa R©¡bb gor©¡r, bundan xo©­u g©¡lm©¡z,
+\q Du©­m©¡nin uz©¡rind©¡n q©¡z©¡bini gotur©¡r.
+\b
+\q
+\v 19 Pislik ed©¡nl©¡r©¡ gor©¡ q©¡z©¡bl©¡nm©¡,
+\q ¨­©¡r insanlara qibt©¡ etm©¡,
+\q
+\v 20 Cunki pis insanyn axyry yoxdur,
+\q ¨­©¡r adamyn cyra©£y son©¡r.
+\b
+\q
+\v 21 O©£lum, R©¡bd©¡n v©¡ pad©­ahdan qorx,
+\q X©¡yan©¡tkarlarla yolda©­ olmaqdan c©¡kin.
+\q
+\v 22 Onlaryn b©¡lasy q©¡fild©¡n g©¡lir.
+\q H©¡r ikisinin ver©¡c©¡yi c©¡zany kim bilir?
+\s Hikm©¡tli sozl©¡rin davamy
+\q
+\v 23 Bu sozl©¡ri d©¡ hikm©¡tlil©¡r deyib:
+\b
+\q M©¡hk©¡m©¡d©¡ t©¡r©¡fke©­lik etm©¡k yax©­y deyil.
+\q
+\v 24 Pis insana <<s©¡n salehs©¡n>> dey©¡ni xalqlar qynayar,
+\q Umm©¡tl©¡r l©¡'n©¡t ya©£dyrar.
+\q
+\v 25 Amma onu danlayanlar xeyir tapar,
+\q Ba©­laryndan bol b©¡r©¡k©¡t ya©£ar.
+\b
+\q
+\v 26 Ynsana do©£ru cavab ver©¡n
+\q Sanki onun uzund©¡n op©¡r.
+\b
+\q
+\v 27 ¨¡vv©¡lc©¡ cold©¡ki i©­ini qurtar,
+\q Z©¡mi sal, sonra evini tik.
+\b
+\q
+\v 28 Qon©­unun ©¡leyhin©¡ haqsyz ©­ahidlik etm©¡,
+\q Qoy dilind©¡n yalan soz cyxmasyn.
+\q
+\v 29 Dem©¡: <<M©¡n©¡ etdiyini m©¡n d©¡ ona ed©¡c©¡y©¡m,
+\q Onun ©¡m©¡linin ©¡v©¡zini ver©¡c©¡y©¡m>>.
+\b
+\q
+\v 30 T©¡nb©¡lin z©¡misind©¡n,
+\q Qanmazyn uzumluyund©¡n kecdim.
+\q
+\v 31 Gordum h©¡r yany tikan basyb,
+\q Gicitk©¡n buruyub, da©­y-divary ucub.
+\q
+\v 32 Baxaraq ona diqq©¡t yetirdim,
+\q Bundan ibr©¡t goturdum:
+\q
+\v 33 Bir az da uzanyb yuxuya dalsan,
+\q ¨¡l-qolunu uzadaraq yatsan,
+\q
+\v 34 Yoxsulluq ustun©¡ soy©£uncu kimi,
+\q Ehtiyac ustun©¡ quldur kimi hucum c©¡k©¡r.
+\c 25
+\s Suleymanyn m©¡s©¡ll©¡rinin davamy
+\p
+\v 1 Bunlar da Suleymanyn m©¡s©¡ll©¡ridir. Y©¡huda pad©­ahy Xizqiyanyn adamlary bir yer©¡ yy©£ylyb bunlaryn uzunu kocurtdu.
+\b
+\q
+\v 2 Allahyn i©­l©¡rinin mu©¡mmasy Onu ©­©¡r©¡fl©¡ndir©¡r,
+\q Bu i©­l©¡ri a©­kar etm©¡k pad©­ahlara ©­©¡r©¡f g©¡tir©¡r.
+\b
+\q
+\v 3 Goyun yuks©¡kliyini, yerin d©¡rinliyini,
+\q Pad©­ahyn da q©¡lbind©¡n kec©¡nl©¡ri bilm©¡k olmaz.
+\b
+\q
+\v 4 Tullantyny gumu©­d©¡n ayyrsan,
+\q Z©¡rg©¡r©¡ ©¡l i©­i qalar.
+\q
+\v 5 ¨¡g©¡r ©­©¡r adam pad©­ahyn yanyndan ayrylarsa,
+\q Taxty salehlikl©¡ mohk©¡ml©¡n©¡r.
+\b
+\q
+\v 6 Pad©­ahyn huzurunda ozunu ucaltma,
+\q Rutb©¡lil©¡rin yanynda dayanma.
+\q
+\v 7 Cunki <<buyur yuxary>> d©¡'v©¡tini almaq
+\q Bir ©¡silzad©¡ qar©­ysynda a©­a©£y endirilm©¡kd©¡n yax©­ydyr.
+\b
+\q
+\v 8 Gorduyun ©­eyl©¡r bar©¡d©¡
+\q Dava yaratma©£a t©¡l©¡sm©¡.
+\q Sonra qon©­un s©¡ni utandyrsa, n©¡ ed©¡rs©¡n?
+\q
+\v 9 Munaqi©­©¡ni qon©­unla ozun h©¡ll et,
+\q Ozg©¡nin sirrini acma.
+\q
+\v 10 Yoxsa h©¡r e©­id©¡n s©¡n©¡ xor baxar,
+\q Bu s©¡ni e'tibardan salar.
+\b
+\q
+\v 11 Yerind©¡ deyil©¡n sozl©¡r,
+\q Gumu©­ oymalar icind©¡ qyzyl almalara b©¡nz©¡r.
+\b
+\q
+\v 12 Soz©¡baxan insana hikm©¡tlinin m©¡z©¡mm©¡ti
+\q Qyzyl syr©£a, qyzyl b©¡z©¡k kimidir.
+\b
+\q
+\v 13 Bicin zamany qar kimi s©¡rinlik nec©¡dirs©¡,
+\q E'tibarly elci d©¡ onu gond©¡r©¡n ucun bel©¡dir.
+\q O, a©£asynyn ruhunu t©¡z©¡l©¡yir.
+\b
+\q
+\v 14 Kim ki verm©¡diyi b©¡x©­i©­l©¡rl©¡ oyunur,
+\q Ya©£y©­syz buluda v©¡ kul©¡y©¡ b©¡nz©¡yir.
+\b
+\q
+\v 15 S©¡birl©¡ hokmdary da inandyrmaq olar,
+\q ¨­irin dil sumukl©¡ri bel©¡, yum©­aldar.
+\b
+\q
+\v 16 Bal tapsan, lazymi q©¡d©¡r ye,
+\q Acgozlukl©¡ yes©¡n, qusarsan.
+\q
+\v 17 Qon©­unun evin©¡ az-az get,
+\q Yoxsa bez©¡r, s©¡n©¡ nifr©¡t ed©¡r.
+\b
+\q
+\v 18 Kim ki qon©­usuna qar©­y yalandan ©­ahidlik edir,
+\q Toppuza, qylynca, iti oxa b©¡nz©¡yir.
+\b
+\q
+\v 19 Dar gund©¡ nam©¡rd©¡ bel ba©£lamaq
+\q Curuk di©­©¡, ©­ik©¡st aya©£a guv©¡nm©¡y©¡ b©¡nz©¡yir.
+\b
+\q
+\v 20 Q©¡lbi qubarlyya n©¡©£m©¡ soyl©¡m©¡k
+\q Soyuq havada lut qoyulma©£a,
+\q Soda ust©¡ sirk©¡ tokulm©¡y©¡ b©¡nz©¡yir.
+\b
+\q
+\v 21 Du©­m©¡nin acdyrsa, onu yedizdir,
+\q Susuzdursa, ona su ver.
+\q
+\v 22 Bel©¡ etm©¡kl©¡ sanki ba©­yna koz tok©¡rs©¡n,
+\q Bunun ©¡v©¡zini R©¡bd©¡n alarsan.
+\b
+\q
+\v 23 ¨­imal kul©¡yi ya©£y©­ g©¡tirir,
+\q Qeyb©¡tci dil is©¡ insanyn uzun©¡ q©¡z©¡b g©¡tirir.
+\b
+\q
+\v 24 Davakar arvadla bir evd©¡ ya©­amaqdansa
+\q Damyn bir kuncund©¡ ya©­amaq yax©­ydyr.
+\b
+\q
+\v 25 Susuzluqdan yanana s©¡rin su nec©¡dirs©¡,
+\q Uzaq diyardan g©¡l©¡n xo©­ x©¡b©¡r d©¡ el©¡dir.
+\b
+\q
+\v 26 ¨¡g©¡r saleh adam pis insana t©¡slim olarsa,
+\q Bulanan bula©£a, murdarlanan quyuya b©¡nz©¡yir.
+\b
+\q
+\v 27 Q©¡d©¡rind©¡n cox bal yem©¡k xeyirli olmady©£y kimi
+\q T©¡'rif©¡ uymaq da yax©­y deyil.
+\b
+\q
+\v 28 N©¡fsini saxlaya bilm©¡y©¡n
+\q Da©£ylmy©­, hasarsyz ©­©¡h©¡r©¡ b©¡nz©¡yir.
+\b
+\c 26
+\q
+\v 1 Yay f©¡slin©¡ qar, bicin©¡ ya©£y©­ yara©­mady©£y kimi
+\q Axma©£a da ©­©¡r©¡f yara©­maz.
+\b
+\q
+\v 2 S©¡rc©¡nin ora-bura ucdu©£u kimi,
+\q Qaranqu©­un g©¡lib-getdiyi kimi
+\q Nahaq qar©£y©­ da bo©­dur.
+\b
+\q
+\v 3 Ata qamcy, e©­©­©¡y©¡ noxta nec©¡ yara©­yrsa,
+\q Axma©£yn kur©¡yin©¡ d©¡ el©¡ kot©¡k yara©­yr.
+\b
+\q
+\v 4 Axma©£a s©¡fehliyin©¡ gor©¡ cavab verm©¡,
+\q Yoxsa ona b©¡nz©¡rs©¡n.
+\q
+\v 5 Axma©£a s©¡fehliyin©¡ gor©¡ el©¡ bir cavab ver ki,
+\q Oz gozund©¡ hikm©¡tli gorunm©¡sin.
+\b
+\q
+\v 6 Kim ki axmaq vasit©¡sil©¡ x©¡b©¡r gond©¡rir,
+\q Oz ayaqlaryny k©¡sib ziyan c©¡k©¡n©¡ b©¡nz©¡yir.
+\b
+\q
+\v 7 Axma©£yn a©£zyndan cyxan m©¡s©¡l 
+\q Topalyn aya©£ynyn axsama©£yna b©¡nz©¡yir.
+\b
+\q
+\v 8 Axma©£y t©¡'rifl©¡m©¡k 
+\q Sapanda qoyulan da©­a b©¡nz©¡yir.
+\b
+\q
+\v 9 S©¡rxo©­ tikanly buda©£y ©¡lind©¡ tutdu©£u kimi
+\q Axmaq da m©¡s©¡l c©¡k©¡r.
+\b
+\q
+\v 10 Axma©£y, h©¡r yoldan ot©¡ni muzdla tutan
+\q Hamyny yaralayan na©­y oxatan kimidir.
+\b
+\q
+\v 11 Hansy axmaq oz s©¡fehliyini t©¡krarlayyrsa,
+\q Qusdu©£una qayydan it©¡ ox©­ayyr.
+\b
+\q
+\v 12 Oz gozund©¡ hikm©¡tli sayylany gormus©¡nmi?
+\q Axma©£a ondan artyq umid var.
+\q
+\v 13 T©¡nb©¡l dey©¡r: <<Yolda aslan var,
+\q ¨­ir kuc©¡l©¡ri dolanyr>>.
+\q
+\v 14 Qapy oz oxu ustund©¡ nec©¡ fyrlanyrsa,
+\q T©¡nb©¡l d©¡ yata©£ynda el©¡ fyrlanyr.
+\q
+\v 15 T©¡nb©¡l ©¡lini qabda olana batyrar,
+\q A©£zyna aparma©£a ©¡rin©¡r.
+\q
+\v 16 T©¡nb©¡l oz gozund©¡ 
+\q A©£ylly cavab ver©¡n yeddi n©¡f©¡rd©¡n d©¡ cox hikm©¡tli gorun©¡r.
+\b
+\q
+\v 17 Ona aid olmayan munaqi©­©¡y©¡ qary©­an
+\q El©¡ bil kuc©¡d©¡ki iti qulaqlaryndan tutur.
+\b
+\q
+\v 18 Odlu, oldurucu oxlar atan d©¡li nec©¡dirs©¡,
+\q
+\v 19 Qon©­usunu aldadyb <<zarafat etdim>> dey©¡n d©¡ el©¡dir.
+\b
+\q
+\v 20 Odun qurtaranda ocaq son©¡r,
+\q Qeyb©¡tci olmayan yerd©¡ dava bit©¡r.
+\b
+\q
+\v 21 Nec©¡ ki komur koz salar, odun aly©­ar,
+\q Davakar adam da munaqi©­©¡ni bu cur alovlandyrar.
+\b
+\q
+\v 22 Qeyb©¡tcinin sozl©¡ri ©­irin tik©¡l©¡r©¡ b©¡nz©¡r,
+\q M©¡'d©¡nin ©¡n d©¡rin yerl©¡rin©¡ du©­©¡r.
+\b
+\q
+\v 23 H©¡rar©¡tli dili, ©­©¡r dolu ur©¡yi olan insan 
+\q Gumu©­u suya c©¡kilmi©­ saxsy qaba ox©­ayyr.
+\b
+\q
+\v 24 Du©­m©¡n kinini dili altynda gizl©¡d©¡r,
+\q Q©¡lbind©¡ hiyl©¡sini saxlar.
+\q
+\v 25 Onun mehriban dany©­y©£yna inanma,
+\q Q©¡lbin©¡ yeddi cur iyr©¡nclik doldurub.
+\q
+\v 26 Nifr©¡tini fyryldaqla gizl©¡ts©¡ d©¡,
+\q ¨­©¡ri icma qar©­ysynda uz©¡ cyxar.
+\b
+\q
+\v 27 Quyu qazan ozu quyuya du©­©¡r,
+\q Da©­ is©¡ onu yuvarlayanyn ustun©¡ g©¡l©¡r.
+\b
+\q
+\v 28 Yalan dany©­an dil sancdy©£y adamlara nifr©¡tini gost©¡r©¡r,
+\q Yaltaqlanan a©£yz h©¡r yany xarabaya cevir©¡r.
+\b
+\c 27
+\q
+\v 1 Sabahky gununl©¡ oyunm©¡,
+\q Gunun n©¡ do©£aca©£yny bilm©¡zs©¡n.
+\b
+\q
+\v 2 Qoy s©¡ni ozun yox, ba©­qalary t©¡'rifl©¡sin,
+\q S©¡n©¡ t©¡'rifi oz dilin yox, yad soyl©¡sin.
+\b
+\q
+\v 3 Da©­yn, qumun c©¡kisi a©£yrdyr,
+\q S©¡fehin ©¡sib-co©­masy bunlaryn ikisind©¡n d©¡ a©£yrdyr.
+\b
+\q
+\v 4 Hidd©¡t amansyzdyr, q©¡z©¡bs©¡ a©­yb-da©­ar,
+\q Paxyllyq daha bet©¡rdir, ona nec©¡ dozm©¡k olar?
+\b
+\q
+\v 5 A©­kar irad gizli m©¡h©¡bb©¡td©¡n ustundur.
+\b
+\q
+\v 6 Dostun vurdu©£u yara onun s©¡daq©¡tin©¡ gor©¡dir,
+\q Amma du©­m©¡n opdukc©¡ op©¡r.
+\b
+\q
+\v 7 Toxun konlu ©­any balyny bel©¡, r©¡dd ed©¡r,
+\q Lakin ac olana acy ©­eyl©¡r bel©¡, ©­irin g©¡l©¡r.
+\b
+\q
+\v 8 Yurdundan ayry du©­©¡n insan
+\q Bir qu©­ kimi yuvasyndan ayry du©­ur.
+\b
+\q
+\v 9 Goz©¡l ©¡tir v©¡ buxurun ur©¡y©¡ verdiyi l©¡zz©¡t kimi
+\q Dostun n©¡sih©¡ti d©¡ insana xo©­ g©¡l©¡r.
+\b
+\q
+\v 10 H©¡m oz dostunu, h©¡m d©¡ atanyn dostunu t©¡rk etm©¡,
+\q Dara du©­©¡nd©¡ qarda©­ynyn evin©¡ getm©¡.
+\q Yaxyn qon©­u uzaq qohumdan yax©­ydyr.
+\b
+\q
+\v 11 O©£lum, hikm©¡tli ol, qoy q©¡lbim sevinsin,
+\q Onda m©¡ni utandyrana cavab ver©¡ bil©¡r©¡m.
+\b
+\q
+\v 12 Uzaqgor©¡n qabaqcadan ©­©¡ri gorub ondan qacar,
+\q Cahil is©¡ ir©¡li cyxar, ziyan tapar.
+\b
+\q
+\v 13 Ozg©¡y©¡ zamin duranyn libasyny al,
+\q Onu q©¡rib qadyn ucun girov saxla.
+\b
+\q
+\v 14 Kim ki qon©­usunu subh erk©¡n ucadan salamlar,
+\q O zaman salamy soyu©­ sayylar.
+\b
+\q
+\v 15 Davakar qadyn ya©£y©­da daman damcyya ox©­ar.
+\q
+\v 16 Onu yel kimi dayandyrmaq olmaz,
+\q Zeytun ya©£y kimi ovucda saxlamaq olmaz.
+\b
+\q
+\v 17 D©¡mir d©¡miri itil©¡r,
+\q Ynsan insanyn a©£lyny iti ed©¡r.
+\b
+\q
+\v 18 ¨¡ncir bec©¡r©¡n baryny yey©¡r,
+\q A©£asynyn qeydin©¡ qalan ©­©¡r©¡fl©¡ndiril©¡r.
+\b
+\q
+\v 19 Sif©¡tin ©¡ksi suyun uzun©¡ du©­duyu kimi
+\q Ynsanyn ur©¡yi d©¡ onu el©¡ gost©¡r©¡r.
+\b
+\q
+\v 20 Olum v©¡ H©¡lak yeri doymady©£y kimi
+\q Ynsanyn da gozu doymaz.
+\b
+\q
+\v 21 Ysti kur©¡d©¡ qyzyl-gumu©­ yoxlanar,
+\q Ynsan da ba©­qalarynyn t©¡'rifi il©¡ tanynar.
+\b
+\q
+\v 22 Bu©£dany h©¡v©¡ngd©¡st©¡d©¡ doys©¡n, k©¡p©¡yi cyxar,
+\q Amma s©¡fehi n©¡ q©¡d©¡r doys©¡n, s©¡fehliyi cyxmaz.
+\b
+\q
+\v 23 Surun©¡ yax©­y bax, naxyryna n©¡z©¡r yetir,
+\q
+\v 24 N©¡ var-dovl©¡t ©¡b©¡didir, n©¡ d©¡ tac n©¡sild©¡n-n©¡sl©¡ kecir.
+\q
+\v 25 Saman yy©£ylandan sonra t©¡z©¡ ot bit©¡nd©¡,
+\q Da©£larda ot bicil©¡nd©¡
+\q
+\v 26 Quzularyn s©¡ni geyindir©¡r,
+\q T©¡k©¡l©¡rini satyb tarla ala bil©¡rs©¡n.
+\q
+\v 27 Kecil©¡r s©¡n©¡ yem©¡k ucun o q©¡d©¡r sud ver©¡r ki,
+\q Bu, evin azuq©¡sin©¡, k©¡nizl©¡rinin dolany©­y©£yna catar.
+\b
+\c 28
+\q
+\v 1 ¨­©¡r insan onu qovan yox ik©¡n qacar,
+\q Saleh aslan kimi m©¡rd dayanar.
+\b
+\q
+\v 2 Olk©¡d©¡ usyan olanda r©¡hb©¡rl©¡r artar,
+\q D©¡rrak©¡li, i©­bil©¡n adam olsa, olk©¡ni uzun mudd©¡t qoruyar.
+\b
+\q
+\v 3 Bir yoxsul ki©­i kasyblary incid©¡rs©¡,
+\q Bu, ©¡kini yuyub aparan, qytlyq yaradan guclu ya©£y©­a b©¡nz©¡r.
+\b
+\q
+\v 4 Qanunu pozanlar pisi t©¡'rifl©¡r,
+\q Qanuna ©¡m©¡l ed©¡nl©¡r onlara qar©­y cyxar.
+\b
+\q
+\v 5 Pis insanlar n©¡ bilir ki, ©¡dal©¡t n©¡dir,
+\q R©¡bbi axtaranlar bunu d©¡rk edir.
+\b
+\q
+\v 6 Kamalla ya©­ayan yoxsul insan
+\q ¨¡yri yolla s©¡rv©¡t qazanandan yax©­ydyr.
+\b
+\q
+\v 7 Qanan o©£ul qanunu yerin©¡ yetir©¡r,
+\q Qarynquluya qo©­ulan atasyna x©¡cal©¡t c©¡kdir©¡r.
+\b
+\q
+\v 8 Kim ki muamil©¡ il©¡, s©¡l©¡ml©¡ var-dovl©¡t yy©£ar,
+\q Onun vary axyrda kasyblara s©¡xav©¡t gost©¡r©¡n©¡ qalar.
+\b
+\q
+\v 9 Kim ki qanunu e©­itm©¡m©¡k ucun qulaqlaryny ba©£layyr,
+\q Onun dualary iyr©¡ncdir.
+\b
+\q
+\v 10 Kim ki ©¡m©¡lisalehl©¡ri ©¡yri yola c©¡k©¡r,
+\q Oz qazdy©£y quyuya du©­©¡r,
+\q Kamill©¡r©¡ yax©­y ©­eyl©¡r irs qalar.
+\b
+\q
+\v 11 Z©¡ngin ozunu hikm©¡tli sanar,
+\q Amma mudrik kasyb onun q©¡lbini oxuyar.
+\b
+\q
+\v 12 Salehl©¡rin z©¡f©¡ri hamyya ©­©¡r©¡f g©¡tir©¡r,
+\q Amma pisl©¡r hakim olsa, hamy gizl©¡n©¡r.
+\b
+\q
+\v 13 Gunahlaryny ort-basdyr ed©¡n u©£ur qazanmaz,
+\q Onu e'tiraf ed©¡r©¡k t©¡rk ed©¡n m©¡rh©¡m©¡t tapar.
+\b
+\q
+\v 14 H©¡mi©­©¡ R©¡bd©¡n qorxan b©¡xtiyardyr,
+\q Ur©¡yi inadkar b©¡laya du©­©¡r.
+\b
+\q
+\v 15 Kasyb xalqyn uz©¡rind©¡ olan pis hokmdar
+\q N©¡rild©¡y©¡n aslan, hucum ed©¡n ayyya ox©­ar.
+\b
+\q
+\v 16 D©¡rrak©¡siz hokmdar q©¡ddar, zulmkar olar,
+\q Haram qazanca nifr©¡t ed©¡nin omru uzanar.
+\b
+\q
+\v 17 Qantok©¡n qorxub m©¡zara du©­©¡n©¡d©¡k qacar.
+\q Qoy hec kim ona kom©¡k etm©¡sin.
+\b
+\q
+\v 18 Kamillik yolu il©¡ ged©¡n qurtular,
+\q ¨¡yri yolda olanlar q©¡fl©¡t©¡n yyxylar.
+\b
+\q
+\v 19 Torpa©£yny ©¡kib-bec©¡r©¡n doyunca cor©¡k yey©¡r,
+\q Bo©­ ©­eyl©¡rin ardynca ged©¡n muflisl©¡©­©¡r.
+\b
+\q
+\v 20 E'tibarly insanyn b©¡r©¡k©¡ti boldur,
+\q Tez varlanmaq ist©¡y©¡n c©¡zasyz qalmyr.
+\b
+\q
+\v 21 T©¡r©¡fke©­lik yax©­y deyil,
+\q Ki©­i bir lo©£ma cor©¡k ucun gunah i©­l©¡d©¡ bil©¡r.
+\b
+\q
+\v 22 X©¡sis var-dovl©¡t ardynca du©­©¡r,
+\q Bilm©¡d©¡n yoxsullu©£a yeti©­©¡r.
+\b
+\q
+\v 23 Kim ki ba©­qasyny danlayyr,
+\q Ya©£ly dil©¡ tutandan cox axyrda o, lutf qazanyr.
+\b
+\q
+\v 24 Ata-anasyny soyub <<gunah deyildir>> dey©¡n,
+\q Qyrycy insana yolda©­dyr.
+\b
+\q
+\v 25 Tamahkar dava yaradar,
+\q R©¡bb©¡ guv©¡n©¡n bollu©£a catar.
+\b
+\q
+\v 26 Oz a©£lyna guv©¡n©¡n axmaqdyr,
+\q Hikm©¡tl©¡ g©¡zib-dolanan azad olur.
+\b
+\q
+\v 27 Yoxsula ©¡l tutan mohtac qalmyr,
+\q Ona m©¡h©¡l qoymayan l©¡'n©¡t qazanyr.
+\b
+\q
+\v 28 Pisl©¡r hakim olsa, hamy gizl©¡n©¡r,
+\q Onlar yox olanda salehl©¡r coxalar.
+\b
+\c 29
+\q
+\v 1 M©¡z©¡mm©¡tl©¡r©¡ baxmayyb dikba©­lyq ed©¡n
+\q Bird©¡n yyxylyb car©¡siz qalar.
+\b
+\q
+\v 2 Salehl©¡r artanda xalq sevin©¡r,
+\q Pis hokmdar olanda xalq nal©¡ c©¡k©¡r.
+\b
+\q
+\v 3 Hikm©¡t sev©¡n atasyny sevindir©¡r,
+\q Fahi©­©¡l©¡r©¡ a©­na olanyn ©¡lind©¡n var-yoxu ged©¡r.
+\b
+\q
+\v 4 Pad©­ah olk©¡ni ©¡dal©¡tl©¡ mohk©¡ml©¡ndir©¡r,
+\q A©£yr vergil©¡r qoyansa olk©¡ni suqut etdir©¡r.
+\b
+\q
+\v 5 Bir ki©­i ki qon©­usunu ya©£ly dil©¡ tutur,
+\q Onun addymlary ucun tor qurur.
+\b
+\q
+\v 6 Pisin gunahy ozun©¡ t©¡l©¡dir,
+\q Saleh sevincind©¡n haray c©¡kir.
+\b
+\q
+\v 7 Saleh kasyblaryn haqqyny gorur,
+\q Pis adam bunu d©¡rk etmir.
+\b
+\q
+\v 8 Ri©­x©¡ndcil©¡r ©­©¡h©¡ri caxna©­dyrar,
+\q Hikm©¡tlil©¡r is©¡ q©¡z©¡bi yatyrar.
+\b
+\q
+\v 9 Hikm©¡tli s©¡fehi m©¡hk©¡m©¡y©¡ vers©¡,
+\q S©¡feh co©­ub la©£ ed©¡r, dinclik ged©¡r.
+\b
+\q
+\v 10 Qana susayanlar kamil insana nifr©¡t ed©¡r,
+\q ¨¡m©¡lisalehl©¡r can qurtarar.
+\b
+\q
+\v 11 Axmaq h©¡ddini a©­yb ozund©¡n cyxar,
+\q Hikm©¡tli s©¡birli dayanar.
+\b
+\q
+\v 12 Hokmdar yalan soz©¡ qulaq asarsa,
+\q Butun xidm©¡tcil©¡ri ©­©¡r insana cevril©¡r.
+\b
+\q
+\v 13 Yoxsul insan v©¡ zalym bir-birin©¡ bir ©­eyd©¡ b©¡nz©¡yir:
+\q H©¡r ikisinin gozl©¡rini i©­yqlandyran R©¡bdir.
+\b
+\q
+\v 14 Pad©­ah kasyblara h©¡qiq©¡tl©¡ hokm vers©¡,
+\q Taxty ©¡b©¡di mohk©¡ml©¡n©¡r.
+\b
+\q
+\v 15 Kot©¡k v©¡ m©¡z©¡mm©¡t hikm©¡t g©¡tir©¡r,
+\q Ozba©­yna qalan u©­aq anasyny rusvay ed©¡r.
+\b
+\q
+\v 16 Pisl©¡r coxalanda cinay©¡t artar,
+\q Salehl©¡r gor©¡c©¡k ki, onlar nec©¡ yyxylacaqlar.
+\b
+\q
+\v 17 O©£luna t©¡rbiy©¡ ver ki, canyn dinc olsun,
+\q Konlun bundan l©¡zz©¡t alsyn.
+\b
+\q
+\v 18 Ylahi soz nazil olmayanda xalqda h©¡rc-m©¡rclik olar.
+\q Qanuna ©¡m©¡l ed©¡n n©¡ b©¡xtiyardyr!
+\b
+\q
+\v 19 Qula sozl©¡ t©¡rbiy©¡ verm©¡k olmaz,
+\q Cunki ba©­a du©­s©¡ bel©¡, qulaq asmaz.
+\b
+\q
+\v 20 Du©­unm©¡d©¡n dany©­ana baxmysanmy?
+\q Axma©£a ondan artyq umid var.
+\b
+\q
+\v 21 Kim ©¡rkoyun qul boyuts©¡,
+\q Axyrda bu ona d©¡rd ver©¡r.
+\b
+\q
+\v 22 Q©¡z©¡bli insan dava yaradar,
+\q K©¡mhovs©¡l©¡ gunahy artyrar.
+\b
+\q
+\v 23 Ynsany t©¡k©¡bburu alcaldar,
+\q T©¡vazokar ©­©¡r©¡f©¡ catar.
+\b
+\q
+\v 24 O©£ruya qo©­ulan oz-ozun©¡ du©­m©¡ndir,
+\q And ics©¡ d©¡, m©¡hk©¡m©¡d©¡ h©¡qiq©¡ti soyl©¡m©¡z.
+\b
+\q
+\v 25 Ynsandan qorxan ozunu t©¡l©¡y©¡ salar,
+\q Amma R©¡bb©¡ guv©¡n©¡n arxayyn ya©­ar.
+\b
+\q
+\v 26 Coxu hokmdaryn huzurunu arzular,
+\q Amma insan ©¡dal©¡ti R©¡bd©¡ tapar.
+\b
+\q
+\v 27 Salehl©¡r haqsyzlardan,
+\q Pis insanlarsa ©¡m©¡lisalehl©¡rd©¡n ikrah ed©¡r.
+\b
+\c 30
+\s Aqurun mudrik m©¡s©¡ll©¡ri
+\p
+\v 1 Yaqe o©£lu Aqurun sozl©¡ri, onun k©¡lamy. 
+\q Bu adam Ytiel©¡, Ytiel v©¡ Ukala bel©¡ dedi:|fn
+\f 30:1 <<Bu adam Ytiel©¡, Ytiel v©¡ Ukala bel©¡ dedi>> yaxud <<Ey Allah, yorulmu©­am, yorulub taq©¡td©¡n du©­mu©­©¡m>>. 
+\b
+\q
+\v 2 H©¡qiq©¡t©¡n, m©¡n hamydan a©£ylsyzam,
+\q Ynsan idrakyna malik deyil©¡m.
+\q
+\v 3 N©¡ hikm©¡t oyr©¡nmi©­©¡m,
+\q N©¡ d©¡ Muq©¡dd©¡sin biliyind©¡n x©¡b©¡rim var.
+\q
+\v 4 Kim goyl©¡r©¡ qalxyb endi?
+\q Kim yeli ovcunda toplady?
+\q Kim sulary paltaryna sarydy?
+\q Yer uzunun h©¡r t©¡r©¡fini kim yaratdy?
+\q Ady n©¡dir? O©£lunun ady n©¡dir?
+\q Bilirs©¡nmi?
+\b
+\q
+\v 5 Allahyn h©¡r bir k©¡lamy safdyr,
+\q Ona p©¡nah g©¡tir©¡nl©¡rin sip©¡ri Odur.
+\q
+\v 6 Onun sozun©¡ hec n©¡yi ©¡lav©¡ etm©¡,
+\q Yoxsa s©¡ni t©¡nbeh ed©¡r, yalanyny cyxarar.
+\b
+\q
+\v 7 Ey Allah, S©¡nd©¡n iki ©­ey ist©¡yir©¡m,
+\q N©¡ q©¡d©¡r omrum var, m©¡nd©¡n onlary ©¡sirg©¡m©¡:
+\q
+\v 8 Saxta, yalan sozl©¡r qoy m©¡nd©¡n uzaq olsun;
+\q M©¡ni n©¡ yoxsul, n©¡ d©¡ z©¡ngin et,
+\q Ancaq m©¡n©¡ gund©¡lik cor©¡yimi ver.
+\q
+\v 9 Varlansam, <<R©¡bb kimdir?>> dey©¡ S©¡n©¡ kufr ed©¡r©¡m,
+\q Yoxsul olsam, o©£urlaram v©¡ Allahymyn adyny l©¡k©¡l©¡r©¡m.
+\b
+\q
+\v 10 Quldan a©£asyna satqynlyq etm©¡,
+\q Yoxsa s©¡n©¡ qar©£y©­ ed©¡r, bu t©¡qsirl©¡ yukl©¡n©¡rs©¡n.
+\b
+\q
+\v 11 Adam var ki, atasyna qar©£y©­ edir,
+\q Anasyna alqy©­ etmir.
+\q
+\v 12 Adam var ki, ozunu t©¡miz sanyr,
+\q Amma murdarlyqdan t©¡mizl©¡nm©¡yib.
+\q
+\v 13 Adam var ki, yuxarydan a©­a©£y baxar,
+\q T©¡k©¡bburl©¡ baxmaq ucun gozl©¡rini qaldyrar.
+\q
+\v 14 Adam var ki, di©­l©¡ri qylynca b©¡nz©¡r,
+\q El©¡ bil c©¡n©¡sin©¡ bycaqlar duzub,
+\q Yer uzund©¡n m©¡zlumlary udar,
+\q Ynsanlaryn icind©¡n f©¡qirl©¡ri m©¡hv ed©¡r.
+\b
+\q
+\v 15 Z©¡linin iki qyzy var,
+\q <<Ver, ver>> deyib ba©£yrar.
+\b
+\q Uc ©­ey var ki, hec doymaz,
+\q Dord ©­ey var ki, <<b©¡sdir>> dem©¡z:
+\q
+\v 16 Olul©¡r diyary, qysyr b©¡tn,
+\q Sudan doymayan torpaq,
+\q <<B©¡sdir>> dem©¡y©¡n alov.
+\b
+\q
+\v 17 Kim ki atasyna ri©­x©¡nd edir,
+\q Anasynyn sozunu xor gorur,
+\q D©¡r©¡l©¡rd©¡ki qar©£alar onun gozl©¡rini de©­©¡c©¡k,
+\q Qartal balalary onun b©¡b©¡kl©¡rini yey©¡c©¡k.
+\b
+\q
+\v 18 M©¡nim a©£lym k©¡sm©¡y©¡n uc ©­ey var,
+\q Anlamady©£ym dord ©­ey var:
+\q
+\v 19 S©¡mada qartalyn yolu,
+\q Qayada ilanyn yolu,
+\q D©¡nizd©¡ g©¡minin yolu,
+\q Ki©­i il©¡ g©¡nc qadynyn yolu.
+\q
+\v 20 Zinakar qadynyn da yolu bel©¡dir:
+\q Yey©¡r, a©£zyny sil©¡r,
+\q <<N©¡ pis i©­ gormu©­©¡m ki?>> dey©¡r.
+\b
+\q
+\v 21 Yer uc ©­eyd©¡n l©¡rz©¡y©¡ g©¡lir,
+\q Dord ©­ey var ki, ona tab g©¡tirmir:
+\q
+\v 22 Qulun pad©­ah olmasy,
+\q Sarsa©£yn doyunca cor©¡k tapmasy,
+\q
+\v 23 Nifr©¡t©¡layiq qadynyn ©¡r©¡ getm©¡si,
+\q Qarava©­yn oz xanymyn yerin©¡ kecm©¡si.
+\b
+\q
+\v 24 Yer uzund©¡ dord ©­ey var,
+\q Kicik olsa da, hikm©¡ti coxdur:
+\q
+\v 25 Qary©­qalar quvv©¡tli olmayan birlikdir,
+\q Yemini yayda t©¡daruk edir;
+\q
+\v 26 Qayadov©­anlary|fn da guclu olmayan birlikdir,
+\f 30:26 Qayadov©­any ibrani dilind©¡ <<¨­afan>> adlanan m©¡m©¡li heyvandyr.
+\q Evl©¡rini qaya icind©¡ tikir;
+\q
+\v 27 C©¡yirtk©¡l©¡rin ©­ahy yoxdur,
+\q Lakin hamysy d©¡st©¡-d©¡st©¡ ir©¡lil©¡yir;
+\q
+\v 28 K©¡rt©¡nk©¡l©¡ni ©¡ll©¡ tutmaq olur,
+\q Amma o, pad©­ah saraylaryna cyxyr.
+\b
+\q
+\v 29 Uc m©¡xluq var ki, yeri©­i goz©¡ldir,
+\q Dord m©¡xluq var ki, gedi©­i goz©¡ldir:
+\q
+\v 30 Heyvanlaryn ©¡n guclusu,
+\q Hec n©¡yin qar©­ysyndan geri donm©¡y©¡n ©­ir,
+\q
+\v 31 Doyu©­k©¡n xoruz, t©¡k©¡,
+\q Qo©­un qaba©£yna cyxan pad©­ah.
+\b
+\q
+\v 32 ¨¡g©¡r ozunu ucaltmaqla sarsaqlyq etmis©¡ns©¡,
+\q Fikrind©¡ pis niyy©¡tin varsa, ©¡linl©¡ a©£zyny tut.
+\q
+\v 33 Cunki sudu calxalayanda ya©£ cyxdy©£y kimi,
+\q Burnu syxanda qan cyxdy©£y kimi
+\q Q©¡z©¡bi qyzy©­dyranda da dava yaranar.
+\c 31
+\s Lemuel pad©­ahyn anasynyn sozl©¡ri
+\p
+\v 1 Lemuel pad©­ahyn sozl©¡ri, anasynyn ona oyr©¡tdiyi k©¡lam.
+\b
+\q
+\v 2 N©¡ deyim, o©£lum, ey do©£du©£um o©£ul,
+\q N©¡zir-niyazla ©¡ld©¡ etdiyim o©£ul?
+\q
+\v 3 Gucunu qadynlara,
+\q Yollaryny pad©­ahlary m©¡hv©¡ aparanlara s©¡rf etm©¡.
+\b
+\q
+\v 4 Ey Lemuel, ©­©¡rab icm©¡k pad©­ahlara yara©­maz,
+\q Kefl©¡ndirici ickiy©¡ alud©¡ olmaq hokmdarlara yara©­maz.
+\q
+\v 5 Yc©¡nd©¡ qayda-qanunu unudarlar,
+\q Butun m©¡zlumlaryn haqqyny pozarlar.
+\q
+\v 6 Kefl©¡ndirici ickini du©­kun©¡,
+\q ¨­©¡raby d©¡rdliy©¡ verin.
+\q
+\v 7 Qoy icib yoxsullu©£unu unutsun,
+\q Oz d©¡rdini daha yada salmasyn.
+\b
+\q
+\v 8 Dilsiz©¡ gor©¡ a©£yz ac,
+\q Butun mohtaclaryn haqqyny qoru.
+\q
+\v 9 A©£zyny ac, ©¡dal©¡tl©¡ hokm ver,
+\q M©¡zlumlaryn, f©¡qirl©¡rin haqqyny yerin©¡ yetir.
+\s Xeyirxah arvad
+\q
+\v 10 Xeyirxah arvad tapan kimdir?|fn
+\q O, yaqutlardan daha qiym©¡tlidir.
+\f 31:10-31 Bu ay©¡l©¡r akrostix ©­©¡kild©¡ yazylyb, y©¡'ni ay©¡l©¡r ibrani ©¡lifbasynyn syrasy il©¡ ba©­layyr. 
+\q
+\v 11 ¨¡rinin q©¡lbi ondan arxayyndyr,
+\q Dayanmadan b©¡r©¡k©¡t qazanyr.
+\q
+\v 12 Omur boyu ©¡rin©¡ pislik deyil, yax©­ylyq g©¡tirir,
+\q
+\v 13 Yunu, k©¡tany tapyb secir,
+\q ¨¡lind©¡n h©¡r i©­ zovql©¡ g©¡lir.
+\q
+\v 14 Ticar©¡t g©¡mil©¡rin©¡ b©¡nz©¡yir,
+\q Uzaqlardan g©¡l©¡n ruzini g©¡tirir.
+\q
+\v 15 Alaqaranlyqda yuxudan durur,
+\q Ail©¡sin©¡ yem©¡k hazyrlayyr,
+\q K©¡nizl©¡rin©¡ d©¡ paylayyr.
+\q
+\v 16 Tarlaya baxandan sonra satyn alyr,
+\q ¨¡linin z©¡hm©¡ti il©¡ ba©£ salyr.
+\q
+\v 17 Belini mohk©¡m ba©£layyr,
+\q Qollary guc ustund©¡n guc alyr.
+\q
+\v 18 Ticar©¡tin ©­irinliyind©¡n dadyr,
+\q Butun gec©¡ boyu cyra©£y yanyr.
+\q
+\v 19 ¨¡ll©¡ri il©¡ c©¡hr©¡ ©¡yirir,
+\q Yyini|fn b©¡rkidir.
+\f 31:19 Yy -- c©¡hr©¡nin sap dolanan duz cubu©£u.
+\q
+\v 20 M©¡zlumlar ucun ©¡liacyqdyr,
+\q F©¡qirl©¡r©¡ ©¡l tutur.
+\q
+\v 21 Qar ya©£anda ail©¡si ucun qay©£ysy olmaz,
+\q Cunki hamysy qyrmyzy paltar geyinib.
+\q
+\v 22 Yor©£an-do©­©¡k ucun ortuk toxuyur,
+\q Oz libasy tund-qyrmyzy inc©¡ k©¡tandandyr.
+\q
+\v 23 ¨¡ri ©­©¡h©¡r darvazalarynda yax©­y tanynyr,
+\q El a©£saqqallary il©¡ oturub-durur.
+\q
+\v 24 Qadyn tacirl©¡r©¡ qur©­aqlary,
+\q Toxudu©£u k©¡tan paltarlary satyr.
+\q
+\v 25 Quvv©¡y©¡, ©­©¡r©¡f©¡ burunur,
+\q G©¡l©¡c©¡k uzun©¡ gulur.
+\q
+\v 26 A©£zyny acanda hikm©¡t axyr,
+\q Dilind©¡n s©¡daq©¡t t©¡'limi cyxyr.
+\q
+\v 27 Ail©¡sinin i©­ini idar©¡ edir,
+\q T©¡nb©¡l©¡ layiq olan cor©¡yi yemir.
+\q
+\v 28 Ovladlary aya©£a qalxyb onu alqy©­layyr,
+\q ¨¡ri onu t©¡'rifl©¡yir:
+\q
+\v 29 <<Xeyirxah qadynlar coxdur,
+\q Amma s©¡nin tayyn yoxdur>>.
+\q
+\v 30 Qadynyn m©¡lah©¡ti aldadycy, goz©¡lliyi fanidir,
+\q Yalnyz R©¡bd©¡n qorxan qadyn t©¡'rif©¡ layiqdir.
+\q
+\v 31 Ona ©¡linin b©¡hr©¡sini verin,
+\q Qoy ©­©¡h©¡r darvazasynda ©¡m©¡ll©¡ri ona t©¡'rif g©¡tirsin.
+\z
+
+

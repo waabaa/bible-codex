@@ -1,0 +1,807 @@
+\id ECC Ecclesiastes Azerbaijani 6 draft 10.02.2003
+\mt Vaiz 
+\st Kitaby
+\ict Giri©­
+\ip <<Vaiz Kitaby>> insan h©¡yatynyn qysa v©¡ t©¡zadly olmasyndan, onun mu©¡mmaly haqsyzly©£yndan, insan umidl©¡rinin puca cyxmasyndan v©¡ <<h©¡yat pucdur>> deyib bu n©¡tic©¡y©¡ g©¡l©¡n adamyn fikirl©¡rind©¡n dany©­yr. O, insan h©¡yatyny nizamlayan Allahyn yollaryny ba©­a du©­©¡ bilmir. Buna baxmayaraq, adamlara s©¡'yl©¡ i©­l©¡m©¡yi v©¡ Allahyn b©¡x©­ etdiyi ne'm©¡tl©¡rd©¡n zovq alma©£y tovsiy©¡ edir.
+\ip Vaizin cox fikirl©¡ri m©¡nfi v©¡ syxyntyly gorunur. Lakin bu kitabyn Muq©¡dd©¡s Kitaba daxil olmasy gost©¡rir ki, Allaha inam bel©¡ b©¡dbinliyi v©¡ ruh du©­kunluyunu aradan qaldyra bil©¡r.
+\ip Cox adam <<Vaiz Kitaby>>ny oxuyark©¡n oz fikir v©¡ du©­unc©¡l©¡rini sanki guzgud©¡ gorur v©¡ bu kitabdan t©¡s©¡lli tapyr. Bel©¡ fikirl©¡r ©¡ks etdir©¡n adam Allaha daha cox umid etm©¡yi oyr©¡nir v©¡ bel©¡likl©¡, h©¡yatyn ©¡sl m©¡'nasyny a©­kar edir.
+\b
+\ich Kitabyn m©¡zmunu:
+\io2 H©¡r ©­ey pucdur 1:1-18
+\io2 H©¡zzin puclu©£u 2:1-26
+\io2 H©¡r ©­eyin oz vaxty var 3:1-22
+\io2 Dunyanyn ©¡ziyy©¡tl©¡ri 4:1-16
+\io2 Allaha munasib©¡t 5:1-6:20
+\io2 Hikm©¡t haqqynda 7:1-8:17
+\io2 H©¡r k©¡sin taleyi eynidir 9:1-10:20
+\io2 Z©¡hm©¡tin qiym©¡ti 11:1-11:6 
+\io2 Son m©¡sl©¡h©¡t: Allahy yada sal 11:7-12:8
+\io2 Son soz 12:9-14
+\ine
+\c 1
+\s H©¡r ©­ey pucdur
+\p
+\v 1 Bu, Yerus©¡limd©¡ pad©­ahlyq ed©¡n vaiz Davud o©£lunun sozl©¡ridir.
+\b
+\q
+\v 2 Vaiz deyir:
+\q <<H©¡r ©­ey pucdur, pucdur, tamam pucdur!
+\q
+\v 3 Ynsanyn s©¡ma altynda c©¡kdiyi
+\q Butun z©¡hm©¡tl©¡rinin n©¡ faydasy var?
+\q
+\v 4 Bir n©¡sil gedir, o biri n©¡sil g©¡lir,
+\q Amma dunya daim qalyr.
+\q
+\v 5 Gun©¡©­ cyxyr, gun©¡©­ batyr,
+\q Sonra t©¡l©¡sik yerin©¡ donur ki,
+\q T©¡z©¡d©¡n cyxsyn.
+\q
+\v 6 Kul©¡k c©¡nub s©¡mtin©¡ ©¡sir,
+\q Sonra ©­imal s©¡mtin©¡ donur.
+\q Don©¡-don©¡ gedir,
+\q Oz yolunu t©¡krar edir.
+\q
+\v 7 Butun caylar d©¡niz©¡ axyr,
+\q Amma d©¡niz hec vaxt dolmur.
+\q Axdyqlary yer©¡ qayydyrlar ki,
+\q T©¡z©¡d©¡n axsynlar.
+\q
+\v 8 H©¡r ©­ey c©¡tin ba©­a g©¡lir.
+\q Sozl©¡r kifay©¡t etmir,
+\q Goz gorm©¡kd©¡n doymur,
+\q Qulaq da e©­itm©¡kd©¡n.
+\q
+\v 9 N©¡ olubsa, yen©¡ olacaq,
+\q N©¡ edilibs©¡, yen©¡ edil©¡c©¡k.
+\q Ona gor©¡ d©¡ s©¡ma altynda tamam t©¡z©¡ bir ©­ey yoxdur.
+\q
+\v 10 M©¡g©¡r bir ©­ey var ki,
+\q Onun haqqynda deyilsin:
+\q <Bax bu t©¡z©¡ bir ©­eydir?>
+\q O da coxdan var imi©­ --
+\q Bizim dovrumuzd©¡n ©¡vv©¡l.
+\q
+\v 11 ¨¡vv©¡lki ©­eyl©¡rd©¡n hec n©¡ xatyrlanmyr,
+\q G©¡l©¡c©¡kd©¡ ba©­ ver©¡n ©­eyl©¡rd©¡n d©¡
+\q Bundan sonra g©¡l©¡nl©¡r arasynda
+\q Hec n©¡ xatyrlanmayacaq.
+\s Hikm©¡tin puclu©£u
+\p
+\v 12 M©¡n vaiz Yerus©¡limd©¡ Ysrailin pad©­ahy idim.
+\v 13 Ur©¡yimd©¡ niyy©¡t etdim ki, goyl©¡r altynda edil©¡n butun i©­l©¡ri hikm©¡tl©¡ oyr©¡nib ara©­dyrym. Bu c©¡tin i©­i uz©¡rind©¡ z©¡hm©¡t c©¡km©¡k ucun Allah insanlara verib.
+\v 14 S©¡ma altynda edil©¡n butun i©­l©¡r©¡ n©¡z©¡r saldym v©¡ bildim ki, onlaryn hamysy pucdur, kul©¡k dalynca qacma©£a b©¡nz©¡r.
+\q
+\v 15 ¨¡yri olan duz ola bilm©¡z,
+\q ¨¡skik olan sayyla bilm©¡z.
+\p
+\v 16 Oz-ozum©¡ dedim: <Bax m©¡n boyuk adam olmu©­am v©¡ m©¡nd©¡n ©¡vv©¡l Yerus©¡limd©¡ ya©­ayanlaryn hamysyndan cox hikm©¡t qazanmy©­am. A©£lymda coxlu hikm©¡t v©¡ bilik var>.
+\v 17 Sonra ur©¡yimd©¡ niyy©¡t etdim ki, hikm©¡t v©¡ biliyin, d©¡lilik v©¡ axmaqly©£yn n©¡ oldu©£unu oyr©¡nim. Amma bildim ki, bu da kul©¡k dalynca qacma©£a b©¡nz©¡r.
+\q
+\v 18 Cunki hikm©¡t cox olduqca
+\q K©¡d©¡r d©¡ coxalyr.
+\q Bilik artdyqca
+\q D©¡rd d©¡ artyr.
+\c 2
+\s ¨­adly©£yn puclu©£u
+\p
+\v 1 M©¡n ur©¡yimd©¡ dedim: <G©¡l indi d©¡ ©­adlyq etm©¡yi synaqdan kecir v©¡ kef©¡ bax>. Amma gordum ki, bu da pucdur.
+\v 2 Gulm©¡k haqqynda <D©¡lilikdir!>, ©­adlyq haqqynda <N©¡ faydasy var?> dedim.
+\v 3 H©¡l©¡ a©£lym ba©­ymda olark©¡n c©¡hd etdim ki, nec©¡ ozumu ©­©¡rabla ©­©¡nl©¡ndirib a©£ylsyz olum. Bel©¡c©¡ gorm©¡k ist©¡yirdim ki, goyl©¡r altynda insanlar ucun bir nec©¡ gunluk omurl©¡rind©¡ kef acan n©¡dir.
+\p
+\v 4 M©¡n boyuk i©­l©¡r gordum: ozum©¡ evl©¡r tikdim, uzum ba©£lary saldym,
+\v 5 ozum©¡ ba©£calar v©¡ ba©£lar duz©¡ltdim, orada h©¡r cur meyv©¡ a©£acy ©¡kdim.
+\v 6 Ozum©¡ su hovuzlary duz©¡ltdim ki, me©­©¡d©¡ bit©¡n a©£aclary suvarsyn.
+\v 7 Nok©¡rl©¡r v©¡ k©¡nizl©¡r aldym, evimd©¡ do©£ulan qullarym var idi. Naxyrlarym v©¡ surul©¡rim d©¡ m©¡nd©¡n ©¡vv©¡l Yerus©¡limd©¡ ya©­ayanlaryn hamysynkyndan cox idi.
+\v 8 Ozum©¡ qyzyl-gumu©­, pad©­ahlaryn v©¡ vilay©¡tl©¡rin x©¡zin©¡l©¡rini yy©£dym. Ozum©¡ ki©­i v©¡ qadyn mu©£©¡nnil©¡r g©¡tirtdim, ki©­il©¡rin xo©­una g©¡l©¡n ©¡n goz©¡l qadynlaryn sayyny artyrdym.
+\v 9 Bel©¡c©¡ yuks©¡lib m©¡nd©¡n ©¡vv©¡l Yerus©¡limd©¡ ya©­ayanlaryn hamysyndan daha ©¡z©¡m©¡tli oldum. Hikm©¡tim d©¡ ozumd©¡ qaldy.
+\b
+\q
+\v 10 Gozl©¡rimin ist©¡diyi h©¡r ©­eyi ozumd©¡n ©¡sirg©¡m©¡dim,
+\q Ur©¡yimi hec bir h©¡zzd©¡n m©¡hrum etm©¡dim,
+\q Konlum etdiyim h©¡r i©­d©¡n zovq aldy.
+\q Bu c©¡kdiyim butun z©¡hm©¡tl©¡rin payy idi.
+\q
+\v 11 M©¡n etdiyim butun i©­l©¡r©¡,
+\q C©¡kdiyim butun z©¡hm©¡tl©¡r©¡ donub baxdym:
+\q Gordum ki, h©¡r ©­ey pucdur,
+\q Kul©¡k dalynca qacma©£a b©¡nz©¡r.
+\q S©¡ma altynda bunlaryn faydasy yoxdur.
+\s Hikm©¡t v©¡ a©£ylsyzlyq pucdur
+\q
+\v 12 Sonra m©¡n hikm©¡t, d©¡lilik v©¡ a©£ylsyzly©£yn
+\q N©¡ oldu©£una donub baxdym.
+\q Bundan sonra pad©­ah olan adam
+\q Yndiy©¡ q©¡d©¡r gorul©¡n i©­l©¡rd©¡n ba©­qa
+\q N©¡ ed©¡ bil©¡r ki?
+\q
+\v 13 M©¡n gordum ki,
+\q Nec©¡ i©­yq qaranlyqdan ustundurs©¡,
+\q Hikm©¡t d©¡ a©£ylsyzlyqdan el©¡c©¡ ustundur.
+\q
+\v 14 Hikm©¡tli adamyn gozl©¡ri yerind©¡dir,
+\q A©£ylsyz adam is©¡ qaranlyqda g©¡zir.
+\q Lakin m©¡n yen©¡ bilir©¡m ki,
+\q Ykisinin d©¡ aqib©¡ti eyni cur olur.
+\q
+\v 15 M©¡n ur©¡yimd©¡ dedim:
+\q <M©¡nim d©¡ aqib©¡tim a©£ylsyz adamyn
+\q Aqib©¡ti kimi olacaq.
+\q Onda hikm©¡tli olma©£ymyn
+\q N©¡ faydasy var?>
+\q Ona gor©¡ d©¡ ur©¡yimd©¡ dedim:
+\q <Bu da pucdur>.
+\q
+\v 16 Cunki mudrik adam da
+\q A©£ylsyz adam kimi
+\q Bir daha xatyrlanmayacaq,
+\q G©¡l©¡c©¡k dovrd©¡ hamysy unudulacaq.
+\q Heyf ki hikm©¡tli adam da
+\q A©£ylsyz adam kimi olur!
+\q
+\v 17 Bel©¡c©¡ h©¡yata nifr©¡t etdim,
+\q Cunki s©¡ma altynda edil©¡n i©­l©¡r
+\q M©¡nim ucun d©¡rddir.
+\q H©¡r ©­ey pucdur,
+\q Kul©¡k dalynca qacma©£a b©¡nz©¡r.
+\s Z©¡hm©¡tin puclu©£u
+\p
+\v 18 M©¡n s©¡ma altynda c©¡kdiyim butun z©¡hm©¡tl©¡r©¡ nifr©¡t etdim. Cunki onun da s©¡m©¡r©¡sini m©¡nd©¡n sonra g©¡l©¡n adama verm©¡liy©¡m.
+\v 19 Kim bilir, o da bir mudrik adam olacaq yoxsa a©£ylsyzyn biri? Lakin h©¡r halda s©¡ma altynda hikm©¡tl©¡ davranyb c©¡kdiyim butun z©¡hm©¡tl©¡rin s©¡m©¡r©¡sin©¡ sahib olacaq. Bu da pucdur.
+\v 20 Ona gor©¡ d©¡ s©¡ma altynda c©¡kdiyim butun z©¡hm©¡tl©¡rd©¡n ©¡limi uzdum.
+\v 21 Cunki biri hikm©¡t, bilik v©¡ bacaryqla z©¡hm©¡t c©¡kir, axyrda is©¡ onun payyny hec bir z©¡hm©¡t c©¡km©¡mi©­ ba©­qa adama verm©¡li olur. Bu da pucdur, boyuk bir d©¡rddir.
+\v 22 Ynsanyn s©¡ma altynda c©¡kdiyi butun z©¡hm©¡tl©¡rin, ur©¡yind©¡ki qay©£ylaryn ona n©¡ faydasy var?
+\v 23 Onun butun gunl©¡ri d©¡rd icind©¡, i©­l©¡ri k©¡d©¡r icind©¡ kecir. H©¡tta gec©¡ d©¡ ur©¡yi rahatlanmyr. Bu da pucdur.
+\p
+\v 24 Ynsan ucun yeyib-icm©¡kd©¡n v©¡ gorduyu i©­d©¡n zovq almaqdan yax©­y ©­ey yoxdur. Ancaq m©¡n gordum ki, bunu da ver©¡n Allahdyr.
+\v 25 Cunki Onsuz|fn kim yey©¡, kim kef c©¡k©¡ bil©¡r?
+\f 2:25 <<...Onsuz...>> - b©¡'zi q©¡dim m©¡tnl©¡rd©¡ <<...M©¡nsiz...>>.
+\v 26 Allah hikm©¡ti, biliyi v©¡ ©­adly©£y razy qaldy©£y adama verir. Gunahkarlara is©¡ var-dovl©¡t yy©£yb-toplamaq z©¡hm©¡tini verir ki, sonra onu Ozunun razy qaldy©£y adama b©¡x©­ etsin. Bu da pucdur, kul©¡k dalynca qacma©£a b©¡nz©¡r.
+\c 3
+\s H©¡r ©­eyin oz vaxty var
+\q
+\v 1 H©¡r ©­eyin oz vaxty var, goyl©¡r altynda h©¡r i©­in oz vaxty var:
+\b
+\q
+\v 2 Do©£ulma©£yn oz vaxty var, olm©¡yin oz vaxty.
+\q ¨¡km©¡yin oz vaxty, kokund©¡n cyxartma©£yn oz vaxty.
+\q
+\v 3 Oldurm©¡yin oz vaxty, sa©£altma©£yn oz vaxty.
+\q Yyxma©£yn oz vaxty, qurma©£yn oz vaxty.
+\q
+\v 4 A©£lama©£yn oz vaxty, gulm©¡yin oz vaxty.
+\q Yas tutma©£yn oz vaxty, r©¡qs etm©¡yin oz vaxty.
+\q
+\v 5 Da©­ atma©£yn oz vaxty, da©­ yy©£ma©£yn oz vaxty.
+\q Qucaqla©­ma©£yn oz vaxty, qucaqla©­mama©£yn oz vaxty.
+\q
+\v 6 Axtarma©£yn oz vaxty, itirm©¡yin oz vaxty.
+\q Saxlama©£yn oz vaxty, atma©£yn oz vaxty.
+\q
+\v 7 Yyrtma©£yn oz vaxty, tikm©¡yin oz vaxty.
+\q Susma©£yn oz vaxty, dany©­ma©£yn oz vaxty.
+\q
+\v 8 Sevm©¡yin oz vaxty, nifr©¡t etm©¡yin oz vaxty.
+\q Muharib©¡nin oz vaxty, sulhun oz vaxty.
+\p
+\v 9 Y©­l©¡y©¡n adama z©¡hm©¡t c©¡kib gorduyu i©­in n©¡ faydasy var?
+\v 10 Gordum ki, bu i©­i uz©¡rind©¡ z©¡hm©¡t c©¡km©¡k ucun Allah insanlara verib.
+\v 11 Allah h©¡r ©­eyi oz vaxtynda goz©¡l yaratdy v©¡ ©¡b©¡diyy©¡ti d©¡ insanlaryn ur©¡yin©¡ qoydu. H©¡rc©¡nd ki insan Allahyn etdiyi i©­i ©¡vv©¡ld©¡n axyra q©¡d©¡r anlaya bilm©¡z.
+\v 12 M©¡n bilir©¡m ki, insan ucun ©­adlyq etm©¡kd©¡n v©¡ omru boyu xeyirxahlyq etm©¡kd©¡n yax©­y ©­ey yoxdur.
+\v 13 H©¡m d©¡ h©¡r k©¡sin yeyib-icm©¡yi v©¡ gorduyu i©­d©¡n zovq alma©£y Allahyn b©¡x©­i©­idir.
+\v 14 Bunu bilir©¡m ki, Allahyn etdiyi h©¡r i©­ daim qalyr: ona n©¡ bir ©­ey artyrmaq, n©¡ d©¡ bir ©­ey ©¡skiltm©¡k olar. Allah bunu ona gor©¡ edir ki, insanlar Ondan qorxsunlar.
+\b
+\q
+\v 15 Yndi n©¡ olursa, kecmi©­d©¡ d©¡ olub,
+\q N©¡ olacaqsa, lap q©¡dimd©¡n d©¡ var idi.
+\q Allah olub-kec©¡nl©¡ri ara©­dyryr.
+\q
+\v 16 S©¡ma altynda bir ©­ey d©¡ gordum:
+\q ¨¡dal©¡tin yerind©¡ pislik var,
+\q Salehliyin d©¡ yerind©¡ pislik.
+\q
+\v 17 M©¡n ur©¡yimd©¡ dedim:
+\q <Allah h©¡m salehi,
+\q H©¡m d©¡ pis adamy muhakim©¡ ed©¡c©¡k.
+\q Cunki O h©¡r i©­, h©¡r ©¡m©¡l ucun 
+\q Bir vaxt qoyub>.
+\p
+\v 18 Ynsanlar bar©¡d©¡ m©¡n ur©¡yimd©¡ dedim: <Allah onlary synayyr ki, heyvan kimi olduqlaryny gorsunl©¡r>.
+\v 19 Cunki heyvanyn ba©­yna g©¡l©¡n insanyn da ba©­yna g©¡lir, ikisinin d©¡ aqib©¡ti eyni cur olur. Nec©¡ biri olurs©¡, el©¡c©¡ d©¡ o biri olur. Ykisi d©¡ eyni n©¡f©¡s©¡ malikdir, insan heyvandan ustun deyil, cunki h©¡r ©­ey pucdur.
+\v 20 Hamysy bir yer©¡ gedir, hamysy torpaqdan yaranyb, torpa©£a da qayydyr.
+\v 21 Bunu kim bilir ki, insanlaryn ruhu yuxary qalxyr, heyvanlaryn ruhu a©­a©£y -- yerin altyna enir?
+\p
+\v 22 Gordum ki, insanyn etdiyi i©­d©¡n zovq almasyndan yax©­y ©­ey yoxdur, cunki onun payyna du©­©¡n budur. Kim onu bir d©¡ geri qaytaracaq ki, ozund©¡n sonra n©¡ olaca©£yny gorsun?
+\c 4
+\s Dunyanyn ©¡ziyy©¡tl©¡ri
+\q
+\v 1 M©¡n yen©¡ s©¡ma altynda edil©¡n
+\q Butun zulml©¡ri gordum:
+\q M©¡zlumlaryn goz ya©­laryny gordum,
+\q Onlara t©¡s©¡lli ver©¡n yox idi,
+\q Qudr©¡t zalymlaryn ©¡lind©¡ idi,
+\q M©¡zlumlara t©¡s©¡lli ver©¡n yox idi.
+\q
+\v 2 Coxdan olub getmi©­ adamlary
+\q H©¡l©¡ diri qalanlardan daha xo©­b©¡xt saydym.
+\q
+\v 3 Bunlardan da xo©­b©¡xt o adamdyr ki,
+\q H©¡l©¡ dunyaya g©¡lm©¡yib,
+\q S©¡ma altynda edil©¡n pisliyi gorm©¡yib.
+\p
+\v 4 M©¡n gordum ki, bir adamyn c©¡kdiyi butun z©¡hm©¡tl©¡r, yax©­y ged©¡n butun i©­l©¡r qon©­usunda qysqanclyqdan h©¡v©¡s yaradyr. Bu da pucdur, kul©¡k dalynca qacma©£a b©¡nz©¡r.
+\q
+\v 5 A©£ylsyz adam ©¡lini qoynuna qoyur,
+\q Oz canyny uzur.
+\q
+\v 6 Bir ovuc dolusunun g©¡tirdiyi rahatlyq
+\q Yki ovuc dolusunun g©¡tirdiyi
+\q Z©¡hm©¡td©¡n v©¡ kul©¡k dalynca qacmaqdan yax©­ydyr.
+\p
+\v 7 M©¡n yen©¡ s©¡ma altynda puc olan ba©­qa bir ©­eyi gordum:
+\q
+\v 8 T©¡nha bir adam var idi,
+\q Onun n©¡ o©£lu, n©¡ d©¡ qarda©­y var idi.
+\q Z©¡hm©¡t c©¡km©¡kd©¡n yorulmazdy,
+\q Lakin yen©¡ d©¡ gozl©¡ri mal-dovl©¡td©¡n doymurdu.
+\q Ozund©¡n soru©­murdu ki,
+\q Kimin ucun bu q©¡d©¡r z©¡hm©¡t c©¡kir©¡m,
+\q Kimin ucun ozumu zovq almaqdan m©¡hrum edir©¡m?
+\q Bu da pucdur, boyuk bir d©¡rddir.
+\q
+\v 9 Yki adam bir adamdan yax©­ydyr,
+\q Cunki z©¡hm©¡tl©¡ri ucun yax©­y muzd alacaqlar.
+\q
+\v 10 ¨¡g©¡r biri yyxylsa,
+\q O biri yolda©­yny qaldyrar.
+\q Lakin vay o adamyn halyna ki,
+\q Yyxylanda onu qaldyran olmur!
+\q
+\v 11 H©¡mcinin iki n©¡f©¡r bir yerd©¡ yatarsa,
+\q Bir-birini isid©¡r.
+\q Amma t©¡k yatan nec©¡ isin©¡ bil©¡r?
+\q
+\v 12 ¨¡g©¡r bir n©¡f©¡r t©¡k qalyb m©¡©£lub olarsa,
+\q Yki n©¡f©¡r hucuma tab g©¡tir©¡ bil©¡r.
+\q Ucqat ip tez qyrylmaz.
+\p
+\v 13 Yoxsul v©¡ hikm©¡tli bir cavan irad q©¡bul etm©¡y©¡n qoca v©¡ s©¡feh pad©­ahdan yax©­ydyr.
+\v 14 Cunki o cavan bu olk©¡d©¡ yoxsulluq icind©¡ do©£ulsa da, zindana du©­s©¡ d©¡, cyxyb pad©­ah ola bil©¡r.
+\v 15 Gordum ki, s©¡ma altynda dola©­an butun adamlar pad©­ah taxtyna oturan bu cavanyn ardynca gedirl©¡r.
+\v 16 Onun ba©­yna yy©£y©­an butun xalqyn sayy-hesaby yox idi. Ancaq sonra g©¡l©¡n n©¡sill©¡r onun ucun d©¡ sevinm©¡y©¡c©¡kl©¡r. Bu da pucdur, kul©¡k dalynca qacma©£a b©¡nz©¡r.
+\c 5
+\s Allaha munasib©¡t
+\p
+\v 1 Allahyn evin©¡ getdiyin zaman h©¡r©¡k©¡tl©¡rin©¡ diqq©¡t et. Qulaq asmaq ucun oraya girm©¡k yax©­y v©¡ pisin n©¡ oldu©£unu bilm©¡y©¡n s©¡feh adamlaryn qurban t©¡qdim etm©¡sind©¡n yax©­ydyr.
+\q
+\v 2 Dilin t©¡l©¡sm©¡sin,
+\q Allahyn huzurunda soz dem©¡y©¡
+\q Ur©¡yin t©¡l©¡sm©¡sin.
+\q Cunki Allah goyd©¡dir, s©¡n yerd©¡.
+\q Buna gor©¡ d©¡ az dany©­.
+\q
+\v 3 Nec©¡ ki i©­ cox olanda adam yuxu gor©¡r,
+\q Soz d©¡ cox olanda s©¡feh dany©­y©£a cevril©¡r.
+\p
+\v 4 Allaha ©¡hd ed©¡nd©¡ onu yerin©¡ yetirm©¡kd©¡ yubanma, cunki a©£ylsyzlar Onun xo©­una g©¡lm©¡z. Oz ©¡hdini yerin©¡ yetir.
+\v 5 ¨¡hd etm©¡m©¡k ©¡hd edib onu yerin©¡ yetirm©¡m©¡kd©¡n yax©­ydyr.
+\v 6 Qoyma sozl©¡rin s©¡ni gunaha batyrsyn. Allahyn elcisin©¡ dem©¡ ki, bu, kicik s©¡hv idi. N©¡ ucun Allah s©¡nin sozun©¡ q©¡z©¡bl©¡nsin v©¡ ©¡linin z©¡hm©¡tini yox etsin?
+\v 7 Cunki cox yuxu gor©¡nd©¡ d©¡, cox soz dany©­anda da puc ©­eyl©¡r cox olar. S©¡n ancaq Allahdan qorx.
+\s Var-dovl©¡tin puclu©£u
+\p
+\v 8 ¨¡g©¡r gorurs©¡n ki, bir vilay©¡td©¡ yoxsullara zulm edilir, ©¡dal©¡t v©¡ salehlik ayaq altynda tapdalanyr, gorduyun©¡ t©¡©¡ccub etm©¡. Cunki h©¡r v©¡zif©¡ sahibin©¡ ozund©¡n yuxaryda bir n©¡zar©¡tci qoyulub v©¡ onlaryn ba©­ynda da ozl©¡rind©¡n yuxaryda olanlar var.
+\v 9 Ancaq hamydan yuxaryda olan pad©­ah ©¡dal©¡tli olsa, h©¡r k©¡s oz tarlasynyn b©¡hr©¡sind©¡n xeyir gotur©¡r.
+\b
+\q
+\v 10 Pul sev©¡n puldan doymaz,
+\q Var-dovl©¡t sev©¡n d©¡ qazancdan.
+\q Bu da pucdur.
+\q
+\v 11 Var-dovl©¡t coxaldyqca
+\q Onu yey©¡nl©¡r d©¡ coxalyr.
+\q Gozl©¡ri il©¡ gorm©¡kd©¡n savayy
+\q Sahibin©¡ ondan n©¡ fayda var?
+\q
+\v 12 F©¡hl©¡ az da yes©¡, cox da yes©¡,
+\q Yuxusu ©­irindir.
+\q Amma varly adamyn dovl©¡ti qoymaz ki,
+\q O, rahat yatsyn.
+\b
+\q
+\v 13 S©¡ma altynda gorduyum
+\q Ba©­qa boyuk d©¡rd d©¡ var:
+\q Yy©£dy©£y s©¡rv©¡t sahibin©¡ z©¡r©¡r g©¡tirir,
+\q
+\v 14 Bu s©¡rv©¡ti b©¡db©¡xt hadis©¡l©¡r yox edir,
+\q S©¡rv©¡t sahibinin o©£lu do©£ulanda
+\q Ona verm©¡y©¡ bir ©­eyi qalmyr.
+\q
+\v 15 Nec©¡ ki o anasynyn b©¡tnind©¡n cylpaq do©£ulub,
+\q El©¡c©¡ d©¡ bu dunyadan gedir.
+\q Z©¡hm©¡tinin b©¡hr©¡sind©¡n
+\q Hec n©¡yi ©¡lin©¡ goturub
+\q Ozu il©¡ apara bilmir.
+\q
+\v 16 Bu da boyuk bir d©¡rddir:
+\q Ynsan dunyaya nec©¡ g©¡lirs©¡,
+\q El©¡ d©¡ gedir.
+\q Bo©­ yer©¡ c©¡kdiyi z©¡hm©¡tin
+\q Ona n©¡ faydasy var?
+\q
+\v 17 Omru boyu oz cor©¡yini
+\q Qaranlyq, boyuk syxynty, x©¡st©¡lik
+\q V©¡ q©¡z©¡b icind©¡ yeyir.
+\p
+\v 18 Ynsan ucun m©¡nim gorduyum yax©­y v©¡ goz©¡l olan budur ki, o yeyib-icsin v©¡ Allahyn ona verdiyi bir nec©¡ gunluk omrund©¡ s©¡ma altynda c©¡kdiyi butun z©¡hm©¡tl©¡rind©¡n zovq alsyn, cunki ona du©­©¡n b©¡x©­i©­ budur.
+\v 19 H©¡mcinin Allah h©¡r k©¡s©¡ var-dovl©¡t b©¡x©­ ed©¡r©¡k quvv©¡t verib ki, ondan yesin, payyny gotursun v©¡ z©¡hm©¡tind©¡n zovq alsyn. Bu, Allahyn h©¡diyy©¡sidir.
+\v 20 Cunki Allah insanyn ba©­yny ©­©¡nlikl©¡ qatdy©£y ucun insan omrunun gunl©¡rini d©¡rind©¡n du©­unmur.
+\c 6
+\p
+\v 1 S©¡ma altynda gorduyum bir d©¡rd d©¡ var ki, insanlar arasynda cox yayylyb:
+\v 2 adam var ki, Allah ona var-dovl©¡t, izz©¡t verir, arzu etdiyi h©¡r ©­eyi yerin©¡ yetirir, ancaq ona bu ©­eyl©¡rd©¡n yeyib-icm©¡y©¡ imkan vermir, yad bir adam onun malyny yeyir. Bu da pucdur, boyuk bir d©¡rddir.
+\v 3 Bir adam yuz u©­aq atasy olub, uzun ill©¡r ya©­asa da, amma uzun omrunun ©¡v©¡zind©¡ firavanly©£yndan doymayyb, horm©¡tl©¡ d©¡fn olunmazsa, m©¡nc©¡, olu do©£ulmu©­ u©­aq ondan yax©­ydyr.
+\v 4 Cunki olu do©£ulmu©­ u©­aq bo©­ yer©¡ do©£ulur, qaranlyq icind©¡ itib-gedir, hec ady da c©¡kilmir.
+\v 5 N©¡ gun©¡©­ uzu gorur, n©¡ d©¡ bir ©­ey bilir. Amma bu u©­a©£yn rahatly©£y o adamynkyndan coxdur.
+\v 6 Cunki o adam iki d©¡f©¡ min il omur surs©¡ d©¡, sevincin n©¡ oldu©£unu bilmir. M©¡g©¡r h©¡r ikisi eyni yer©¡ getmirl©¡rmi?
+\b
+\q
+\v 7 Ynsan butun z©¡hm©¡ti
+\q Qarny ucun c©¡kir,
+\q Amma yen©¡ d©¡ i©­tahasy bitib-tuk©¡nmir.
+\q
+\v 8 Hikm©¡tli adamyn a©£ylsyzdan
+\q N©¡ ustunluyu var?
+\q Yoxsul ba©­qa insanlarla
+\q Nec©¡ r©¡ftar etm©¡yi bils©¡ d©¡,
+\q Bunun ona n©¡ faydasy var?
+\q
+\v 9 Gozun gorm©¡si ur©¡yin ist©¡m©¡sind©¡n yax©­ydyr.
+\q Bu da pucdur, kul©¡k dalynca qacma©£a b©¡nz©¡r.
+\b
+\q
+\v 10 N©¡ varsa, ady coxdan qoyulmu©­dur,
+\q Ynsanyn da n©¡ oldu©£u bilinir.
+\q Hec k©¡s ozund©¡n guclu il©¡ gul©¡©­©¡ bilm©¡z.
+\q
+\v 11 Sozun coxlu©£u puclu©£u coxaldyr.
+\q Bunun insana n©¡ faydasy var?
+\p
+\v 12 B©¡s kolg©¡ kimi kecib ged©¡n qysa puc h©¡yatda gor©¡s©¡n kim bilir ki, insan ucun yax©­y ©­ey n©¡dir? Kim insana dey©¡ bil©¡r ki, ozund©¡n sonra s©¡ma altynda n©¡ ba©­ ver©¡c©¡k?
+\c 7
+\s Hikm©¡t haqqynda
+\q
+\v 1 Yax©­y ad ©¡tirli ya©£dan,
+\q Olum gunu is©¡ do©£um gunund©¡n yax©­ydyr.
+\q
+\v 2 Yas evin©¡ getm©¡k
+\q Ziyaf©¡t evin©¡ getm©¡kd©¡n yax©­ydyr,
+\q Cunki h©¡r k©¡sin axyry olumdur.
+\q G©¡r©¡k ya©­ayan h©¡r adam
+\q Bunu yadynda saxlasyn.
+\q
+\v 3 Quss©¡ gulm©¡kd©¡n yax©­ydyr,
+\q Cunki uzun q©¡mgin olmasy
+\q Ynsan ucun daha yax©­ydyr.
+\q
+\v 4 Hikm©¡tli adamyn ur©¡yi yas evind©¡dir,
+\q Amma a©£ylsyzyn ur©¡yi ©­adlyq evind©¡.
+\q
+\v 5 Hikm©¡tli adamyn m©¡z©¡mm©¡tini e©­itm©¡k
+\q A©£ylsyzyn n©¡©£m©¡sini e©­itm©¡kd©¡n yax©­ydyr.
+\q
+\v 6 Cunki a©£ylsyz adamyn gulm©¡yi
+\q Qazan altynda yanan tikanly kolun s©¡si kimidir.
+\q Bu da pucdur.
+\q
+\v 7 Haram g©¡lir hikm©¡tli adamy a©£ylsyza cevirir,
+\q Ru©­v©¡t is©¡ ur©¡yi b©¡rbad edir.
+\q
+\v 8 Bir ©­eyin axyry ©¡vv©¡lind©¡n yax©­ydyr,
+\q S©¡brli adam qururludan yax©­ydyr.
+\q
+\v 9 Q©¡z©¡bl©¡nm©¡y©¡ t©¡l©¡sm©¡,
+\q Cunki q©¡z©¡b a©£ylsyzlaryn
+\q Ur©¡yind©¡ yuva salar.
+\q
+\v 10 <Niy©¡ kec©¡n gunl©¡r bu gund©¡n yax©­y idi?> dem©¡,
+\q Cunki verdiyin sual hikm©¡tli sual deyil.
+\q
+\v 11 Hikm©¡t miras mal q©¡d©¡r yax©­ydyr,
+\q Dunyada ya©­ayan h©¡r k©¡s ucun faydalydyr.
+\q
+\v 12 Cunki pul nec©¡ insanyn sip©¡ridirs©¡,
+\q Hikm©¡t d©¡ el©¡c©¡ insanyn sip©¡ridir.
+\q Amma biliyin faydasy bundan ibar©¡tdir:
+\q Hikm©¡t ona sahib olana h©¡yat ver©¡r.
+\b
+\q
+\v 13 Allahyn i©­in©¡ diqq©¡t et:
+\q Onun ©¡ydiyini kim duz©¡ld©¡ bil©¡r?
+\q
+\v 14 Yax©­y gund©¡ ©­ad-xurr©¡m ol,
+\q Pis gund©¡ is©¡ bunu anla:
+\q H©¡r cur gunu Allah t©¡'yin edib ki,
+\q Ynsan ozund©¡n sonra n©¡ olaca©£yny bilm©¡sin.
+\b
+\q
+\v 15 Puc omrumd©¡ bunlary gordum:
+\q Saleh adam salehliyin©¡ baxmayaraq, olur,
+\q Pis adamyn is©¡ pisliyin©¡ baxmayaraq, omru uzanyr.
+\q
+\v 16 H©¡dd©¡n artyq saleh olma,
+\q H©¡dd©¡n artyq mudrik olma.
+\q N©¡ ucun ozunu uz©¡s©¡n?
+\q
+\v 17 H©¡dd©¡n artyq pis olma,
+\q H©¡dd©¡n artyq a©£ylsyz olma.
+\q N©¡ ucun ©¡c©¡lin catmamy©­ ol©¡s©¡n?
+\q
+\v 18 Bir ©­eyd©¡n yapy©­ma©£yn yax©­ydyr,
+\q Amma o birind©¡n d©¡ ©¡lini c©¡km©¡.
+\q Cunki Allahdan qorxan adam
+\q H©¡r ikisini tarazlayar.
+\b
+\q
+\v 19 Hikm©¡t a©£ylly adama
+\q ¨­©¡h©¡rd©¡ olan on hakimin hokmund©¡n
+\q Daha cox guc ver©¡r.
+\q
+\v 20 Do©£rudan da, yer uzund©¡ el©¡ saleh adam yoxdur ki,
+\q Yalnyz yax©­ylyq edib, hec bir gunah etm©¡sin.
+\q
+\v 21 Adamlaryn dediyi h©¡r soz©¡ m©¡h©¡l qoyma,
+\q Onda nok©¡rinin s©¡ni soyduyunu e©­itm©¡zs©¡n.
+\q
+\v 22 Cunki s©¡nin ur©¡yin d©¡ yax©­y bilir ki,
+\q S©¡n d©¡ ba©­qa adamlary cox soymus©¡n.
+\b
+\q
+\v 23 Bu deyil©¡nl©¡rin hamysyny hikm©¡tl©¡ synadym.
+\q <Hikm©¡tli olaca©£am> soyl©¡dim.
+\q Amma buna qadir olmadym.
+\q
+\v 24 Hikm©¡t deyil©¡n ©­ey
+\q Cox uzaqda, cox d©¡rind©¡dir.
+\q Onu kim tapa bil©¡r?
+\q
+\v 25 M©¡n ur©¡yimd©¡ niyy©¡t etdim ki,
+\q Hikm©¡ti v©¡ h©¡r ©­eyin ©¡sasyny bilim,
+\q Axtaryb ara©­dyrym,
+\q Bilim ki, pislik a©£ylsyzlyqdyr,
+\q A©£ylsyzlyq is©¡ d©¡lilikdir.
+\b
+\q
+\v 26 T©¡l©¡ quran qadyny,
+\q Olumd©¡n acy gordum.
+\q Onun ur©¡yi tora,
+\q ¨¡ll©¡ri z©¡ncir©¡ b©¡nz©¡r.
+\q Allahyn razy qaldy©£y adam ondan qacar,
+\q Ancaq gunahkar adam ona ©¡sir olar>>.
+\b
+\q
+\v 27 Vaiz deyir:
+\q <<Bax bunu oyr©¡ndim:
+\q H©¡r ©­eyin ©¡sasyny tapmaq ucun
+\q Bir-bir ara©­dyran zaman
+\q
+\v 28 Ur©¡yim hey axtaryr, ancaq tapa bilmir.
+\q Min ki©­inin icind©¡ bir yax©­ysyny tapdym,
+\q Amma bu q©¡d©¡r qadynyn icind©¡ bir yax©­ysyny tapmadym.
+\q
+\v 29 Ancaq bunu oyr©¡ndim ki,
+\q Allah insanlary kamil yaratdy,
+\q Onlar is©¡ qary©­yq fikirl©¡r©¡ du©­dul©¡r.
+\b
+\c 8
+\q
+\v 1 Kim hikm©¡tli adama tay ola bil©¡r?
+\q ¨­eyl©¡rin m©¡'nasyny kim bil©¡r?
+\q Hikm©¡t insanyn uzunu nurlandyrar,
+\q Tutqun simasyny d©¡yi©­dir©¡r.
+\s Pad©­aha ita©¡t
+\p
+\v 2 M©¡n deyir©¡m: pad©­ahyn hokmun©¡ qulaq as, cunki Allaha and icmis©¡n.
+\v 3 Pad©­ahyn huzurundan cyxma©£a t©¡l©¡sm©¡, onun xo©­una g©¡lm©¡y©¡n i©­ind©¡ inad etm©¡, cunki o ist©¡diyi h©¡r ©­eyi ed©¡ bil©¡r.
+\q
+\v 4 Pad©­ahyn sozund©¡ qudr©¡t var.
+\q Kim ona <N©¡ edirs©¡n?> dey©¡ bil©¡r?
+\q
+\v 5 Onun hokmunu yerin©¡ yetir©¡n
+\q Hec bir b©¡laya du©­m©¡z.
+\q Hikm©¡tli adamyn ur©¡yi
+\q Bunun vaxtyny da,
+\q Qaydasyny da bilir.
+\q
+\v 6 Axy h©¡r ©­eyin h©¡m oz vaxty,
+\q H©¡m d©¡ oz qaydasy var.
+\q H©¡rc©¡nd ki insanyn da©­ydy©£y d©¡rd cox a©£yrdyr.
+\q
+\v 7 Cunki kim bilir ki, n©¡ olacaq?
+\q B©¡s kim ona dey©¡ bil©¡r ki, nec©¡ olacaq?
+\q
+\v 8 Kul©¡yi tutub saxlama©£a hec k©¡sin gucu catmady©£y kimi
+\q Olum gununu saxlama©£a da hec k©¡sin gucu catmaz.
+\q Doyu©­cu meydany t©¡rk etm©¡diyi kimi
+\q Pislik d©¡ pis adamy t©¡rk etm©¡z.
+\p
+\v 9 Bunlaryn hamysyny gordum v©¡ s©¡ma altynda gorul©¡n h©¡r i©­©¡ diqq©¡t etdim: bir n©¡f©¡rin ba©­qa adama a©£alyq etm©¡si ba©­yna b©¡la olur.
+\v 10 Sonra m©¡n pis adamlaryn axyryny da gordum. Bu adamlar muq©¡dd©¡s yer©¡ g©¡lib-ged©¡r, buna gor©¡ d©¡ pislik etdikl©¡ri ©­©¡h©¡rd©¡ t©¡'rifl©¡n©¡rdil©¡r. Bu da pucdur.
+\v 11 Pis i©­in c©¡zasy tez verilm©¡diyin©¡ gor©¡ insanlaryn ur©¡yi d©¡ pislik etm©¡y©¡ c©¡sar©¡t tapyr.
+\v 12 Gunahkar adam yuz d©¡f©¡ pislik edib uzun mudd©¡t ya©­asa da, Allahdan qorxanlaryn, Onun huzurunda ehtiramla duranlaryn yax©­ylyq gor©¡c©¡yini bilir©¡m.
+\v 13 Ancaq pis adam yax©­ylyq gorm©¡y©¡c©¡k v©¡ onun kolg©¡y©¡ b©¡nz©¡r gunl©¡ri uzadylmayacaq, cunki Allahyn huzurunda ehtiramla durmur.
+\p
+\v 14 Yer uzund©¡ ba©­ ver©¡n ba©­qa puc ©­ey d©¡ var: saleh adamlara layiq olan ©­eyl©¡r pis adamlara qism©¡t olur, pis adamlara layiq olan ©­eyl©¡r saleh adamlara qism©¡t olur. Dedim ki, bu da pucdur.
+\p
+\v 15 Bel©¡c©¡ m©¡n kef c©¡km©¡yi ustun saydym, cunki s©¡ma altynda insan ucun yeyib-icm©¡kd©¡n v©¡ kef c©¡km©¡kd©¡n yax©­y ©­ey yoxdur. Cunki s©¡ma altynda Allahyn insana omru boyu c©¡kdirdiyi z©¡hm©¡td©¡n ona ancaq bu qalyr.
+\p
+\v 16 O zaman ur©¡yimd©¡ niyy©¡t etdim ki, hikm©¡t oyr©¡nim v©¡ yer uzund©¡ insanlaryn gec©¡-gunduz gozl©¡rin©¡ yuxu getm©¡y©¡r©¡k gordukl©¡ri i©­l©¡r©¡ n©¡z©¡r salym.
+\v 17 Onda Allahyn butun i©­l©¡rini gordum. Bildim ki, kims©¡ s©¡ma altynda edil©¡n i©­l©¡ri anlaya bilm©¡z, n©¡ q©¡d©¡r s©¡'y gost©¡rs©¡ d©¡, yen©¡ d©¡ bunu anlaya bilm©¡z. Bir hikm©¡tli adam bunu bildiyini iddia ets©¡ d©¡, yen©¡ d©¡rk ed©¡ bilm©¡z.
+\c 9
+\s H©¡r k©¡sin taleyi eynidir
+\p
+\v 1 Bel©¡c©¡ bunlaryn hamysyny ur©¡yimd©¡ ara©­dyryb bu n©¡tic©¡y©¡ g©¡ldim: salehl©¡r, hikm©¡tlil©¡r v©¡ onlaryn etdikl©¡ri i©­l©¡r Allahyn ©¡lind©¡dir. Yst©¡r sevgi olsun, ist©¡r nifr©¡t, insan qaba©£yna n©¡ cyxaca©£yny bilmir.
+\v 2 H©¡r k©¡sin aqib©¡ti eyni cur olur: salehl©¡rin v©¡ pisl©¡rin, yax©­ylaryn v©¡ yamanlaryn, t©¡mizl©¡rin v©¡ murdarlaryn, qurban t©¡qdim ed©¡nl©¡rin v©¡ qurban t©¡qdim etm©¡y©¡nl©¡rin. Yax©­y adama n©¡ olursa, gunahkarlara da el©¡ olur. And ic©¡n©¡ n©¡ olursa, and icm©¡kd©¡n qorxana da el©¡ olur.
+\v 3 S©¡ma altynda edil©¡n i©­l©¡rin hamysynyn pis c©¡h©¡ti bundadyr ki, h©¡r k©¡sin aqib©¡ti eyni cur olur. Do©£rudan da, insanlaryn ur©¡yi pislikl©¡ doludur. N©¡ q©¡d©¡r ki ya©­ayyrlar, ur©¡kl©¡rind©¡ d©¡lilik var. Sonra is©¡ olub gedirl©¡r.
+\v 4 Ynsan n©¡ q©¡d©¡r ki ya©­ayyr, onun ucun umid var, ona gor©¡ ki diri it olu ©­ird©¡n yax©­ydyr.
+\b
+\q
+\v 5 Cunki diril©¡r ol©¡c©¡kl©¡rini bilirl©¡r,
+\q Ancaq olul©¡r hec n©¡ bilmirl©¡r.
+\q Onlara daha hec vaxt ©¡v©¡z verilm©¡y©¡c©¡k,
+\q Cunki onlaryn xatir©¡si d©¡ unudulub.
+\q
+\v 6 Olul©¡rin sevgisi, nifr©¡ti,
+\q Paxylly©£y artyq m©¡hv olub.
+\q S©¡ma altynda gorul©¡n i©­l©¡rd©¡
+\q Daha paylary olmayacaq.
+\b
+\q
+\v 7 Get cor©¡yini ©­adlyqla ye,
+\q ¨­©¡rabyny ©­©¡n ur©¡kl©¡ ic.
+\q Cunki artyq Allah
+\q Etdiyin i©­l©¡rd©¡n razydyr.
+\q
+\v 8 Qoy paltaryn h©¡mi©­©¡ a©£ olsun,
+\q Ba©­yndan ©¡tirli ya©£ ©¡skik olmasyn.
+\p
+\v 9 S©¡ma altynda Allahyn s©¡n©¡ verdiyi puc omrunun butun gunl©¡rini -- h©¡yatynyn hamysyny sevdiyin qadynla xo©­ h©¡yat kecir. Cunki h©¡yatyndan v©¡ s©¡ma altynda c©¡kdiyin z©¡hm©¡td©¡n s©¡n©¡ qalan pay budur.
+\v 10 Caly©­maq ucun n©¡ bacaryrsan, var gucunl©¡ et. Cunki ged©¡c©¡yin olul©¡r diyarynda n©¡ i©­, n©¡ fikir, n©¡ bilik, n©¡ d©¡ hikm©¡t var.
+\q
+\v 11 S©¡ma altynda daha bir ©­ey d©¡ gordum:
+\q Yary©­y h©¡mi©­©¡ b©¡rk qacanlar udmurlar,
+\q Muharib©¡d©¡ h©¡mi©­©¡ igidl©¡r qalib g©¡lmirl©¡r.
+\q Cor©¡k h©¡mi©­©¡ mudrikl©¡r©¡,
+\q Var-dovl©¡t h©¡mi©­©¡ a©£yllylara n©¡sib olmur,
+\q Horm©¡t aliml©¡r©¡ gost©¡rilmir.
+\q Ancaq zaman v©¡ furs©¡tdir ki, h©¡r k©¡sin qaba©£yna cyxyr.
+\q
+\v 12 H©¡mcinin insan oz vaxtyny bilmir.
+\q Balyqlar amansyz bir tora,
+\q Qu©­lar t©¡l©¡y©¡ du©­duyu kimi,
+\q Ynsanlar da pis bir z©¡man©¡y©¡ ducar olur,
+\q Onda pis z©¡man©¡ q©¡fild©¡n ba©­larynyn ustunu alyr.
+\s Hikm©¡tin a©£ylsyzlyqdan ustunluyu
+\p
+\v 13 S©¡ma altynda m©¡n©¡ cox t©¡'sir ed©¡n bu hikm©¡ti d©¡ gordum:
+\v 14 icind©¡ az adam ya©­ayan kicik bir ©­©¡h©¡r var idi. Guclu bir pad©­ah oraya hucum edib onu dovr©¡y©¡ aldy, ©¡trafynda boyuk muhasir©¡ i©­l©¡ri gordu.
+\v 15 Orada yoxsul, ancaq hikm©¡tli bir adam ya©­ayyrdy. O oz hikm©¡ti il©¡ ©­©¡h©¡ri xilas etdi. Lakin hec k©¡s bu yoxsul adamy xatyrlamady.
+\q
+\v 16 O zaman m©¡n dedim:
+\q <Hikm©¡t qudr©¡td©¡n yax©­ydyr,
+\q Lakin yoxsul adamyn hikm©¡tin©¡ xor baxyrlar,
+\q Onun sozl©¡ri e©­idilmir.
+\q
+\v 17 Hikm©¡tli adamyn pycylty il©¡ dediyi sozl©¡r
+\q A©£ylsyzlar ba©­cysynyn qy©­qyrtysyndan yuks©¡kdir.
+\q
+\v 18 Hikm©¡t doyu©­ silahyndan ustundur,
+\q Amma bir gunahkar h©¡r cur yax©­yly©£y b©¡rbad ed©¡r>.
+\c 10
+\q
+\v 1 Olu milc©¡kl©¡r ©¡tirduz©¡ld©¡nin ya©£yny
+\q Yyl©¡dib xarab ed©¡r.
+\q Kicik a©£ylsyzlyq da
+\q Hikm©¡t v©¡ horm©¡t sahibini rusvay ed©¡r.
+\q
+\v 2 Hikm©¡tli adamyn ur©¡yi duzluy©¡ t©¡r©¡f yon©¡l©¡r,
+\q A©£ylsyz adamyn ur©¡yi ©¡yriliy©¡.
+\q
+\v 3 O, yol ged©¡nd©¡ d©¡ a©£lynyn azly©£y bilin©¡r,
+\q A©£ylsyz oldu©£unu hamyya gost©¡r©¡r.
+\q
+\v 4 ¨¡g©¡r hakimin q©¡z©¡bi s©¡n©¡ qar©­y alovlansa,
+\q Yerind©¡n t©¡rp©¡nm©¡.
+\q Cunki sakitlik 
+\q Boyuk x©¡talaryn ustunu ort©¡r.
+\b
+\q
+\v 5 S©¡ma altynda bir d©¡rd d©¡ gordum:
+\q O da hokmdaryn ©¡lind©¡n cyxan s©¡hvdir.
+\q
+\v 6 A©£ylsyzlar yuks©¡k v©¡zif©¡l©¡r©¡ qoyulurlar,
+\q Halbuki varlylar a©­a©£yda otururlar.
+\q
+\v 7 Gordum ki, qullar nec©¡ at ustund©¡,
+\q A©£alar is©¡ qul kimi piyada gedir.
+\b
+\q
+\v 8 Quyu qazan ozu oraya du©­©¡ bil©¡r,
+\q Divar sok©¡ni ilan sanca bil©¡r.
+\q
+\v 9 Da©­ k©¡s©¡ni da©­lar yaralar,
+\q Odun yarana odun x©¡t©¡r yetir©¡r.
+\q
+\v 10 ¨¡g©¡r balta kutdurs©¡,
+\q Onun a©£zy itil©¡nm©¡y©¡ verilm©¡yibs©¡,
+\q Daha cox guc s©¡rf olunmalydyr.
+\q Amma hikm©¡t insanyn kom©¡yin©¡ catar.
+\q
+\v 11 ¨¡g©¡r ilan ovsun oxunmazdan qabaq sancsa,
+\q Ovsuncu ca©£yrma©£yn faydasy yoxdur.
+\b
+\q
+\v 12 Hikm©¡tli adamyn a©£zyndan lutfkar sozl©¡r cyxar,
+\q Lakin a©£ylsyz oz dili il©¡ h©¡lakyna yol acar.
+\q
+\v 13 Onun dilind©¡ki sozl©¡r a©£ylsyzlyqla ba©­lanar,
+\q Dany©­y©£ynyn axyry da sarsaqlyqdyr.
+\q
+\v 14 A©£ylsyz adam cox soz dany©­ar.
+\q Hec k©¡s n©¡ olaca©£yny bilm©¡z,
+\q B©¡s kim ona ozund©¡n sonra
+\q N©¡ olaca©£yny dey©¡ bil©¡r?
+\q
+\v 15 A©£ylsyzlaryn c©¡kdikl©¡ri z©¡hm©¡t
+\q Ozl©¡rini yorar,
+\q Onlar ©­©¡h©¡r©¡ ged©¡n yolu da bilmirl©¡r.
+\b
+\q
+\v 16 ¨¡g©¡r pad©­ahyn bir u©­aqdyrsa,
+\q Ba©­cylaryn s©¡h©¡r tezd©¡n
+\q Ziyaf©¡t©¡ ba©­layyrlarsa,
+\q Onda vay halyna, ey olk©¡!
+\q
+\v 17 ¨¡g©¡r pad©­ahyn bir ©¡silzad©¡dirs©¡,
+\q Ba©­cylaryn da vaxtynda
+\q Kefl©¡nm©¡k ucun yox, quvv©¡tl©¡nm©¡k ucun yeyirl©¡rs©¡,
+\q Onda xo©­ halyna, ey olk©¡!
+\q
+\v 18 T©¡nb©¡llik uzund©¡n evin damy ucar,
+\q Hec bir i©­ gorm©¡s©¡n, evin tavany damar.
+\q
+\v 19 Yem©¡k ©­adlyq g©¡tir©¡r,
+\q ¨­©¡rab h©¡yaty kefl©¡ doldurar,
+\q Pul is©¡ h©¡r ist©¡yini od©¡y©¡r.
+\q
+\v 20 Pad©­ahy h©¡tta ur©¡yind©¡ d©¡ soym©¡,
+\q Varly adamy yataq ota©£ynda da l©¡'n©¡tl©¡m©¡.
+\q Cunki goyd©¡ ucan qu©­lar x©¡b©¡r aparar,
+\q Qanadly m©¡xluqlar s©¡nin sozunu catdyrar.
+\c 11
+\s Z©¡hm©¡tin qiym©¡ti
+\q
+\v 1 Cor©¡yini sularyn uzun©¡ burax,
+\q Cunki uzun mudd©¡t sonra yen©¡ onu taparsan.
+\q
+\v 2 Yeddi ya s©¡kkiz adama pay ver,
+\q Cunki olk©¡d©¡ nec©¡ pis bir gun
+\q Olaca©£yny bilmirs©¡n.
+\q
+\v 3 ¨¡g©¡r buludlar su il©¡ dolu olsalar,
+\q Ya©£y©­laryny yer uzun©¡ s©¡p©¡rl©¡r.
+\q ¨¡g©¡r bir a©£ac c©¡nub ya ©­imal
+\q S©¡mtin©¡ yyxylsa,
+\q El©¡ yyxyldy©£y yerd©¡ d©¡ qalar.
+\q
+\v 4 Kul©¡y©¡ baxan toxum s©¡pm©¡z,
+\q Buludlara baxan ©¡kdiyini bicm©¡z.
+\b
+\q
+\v 5 Kul©¡yin s©¡mtini,
+\q Hamil©¡ qadynyn qarnynda
+\q Sumukl©¡rin nec©¡ boyuduyunu bilm©¡diyin kimi
+\q H©¡r ©­eyi yaradan
+\q Allahyn i©­l©¡rind©¡n d©¡ x©¡b©¡rsizs©¡n.
+\q
+\v 6 Toxumunu s©¡h©¡r vaxty s©¡p,
+\q Ax©­ama q©¡d©¡r d©¡ ©¡lin bo©­ durmasyn.
+\q Cunki bilmirs©¡n ki, ©¡vv©¡lki m©¡hsuldar olacaq
+\q Yoxsa sonraky,
+\q Yaxud h©¡r ikisi birlikd©¡.
+\s Yaradany unutma
+\q
+\v 7 H©¡qiq©¡t©¡n, i©­yq goz©¡ldir,
+\q Gun©¡©­ gorm©¡k gozl©¡r©¡ xo©­dur.
+\q
+\v 8 ¨¡g©¡r insan uzun omur sururs©¡,
+\q Qoy sevincl©¡ ya©­asyn.
+\q Ancaq qaranlyq gunl©¡rinin d©¡ oldu©£unu unutmasyn,
+\q Cunki onlar daha cox olacaq.
+\q Ba©­ ver©¡c©¡k h©¡r ©­ey pucdur.
+\b
+\q
+\v 9 Ey g©¡nc, cavanly©£ynda sevin,
+\q Qoy ur©¡yin s©¡ni cavanlyq gunl©¡rind©¡ sevindirsin.
+\q Ur©¡yinin ist©¡diyi il©¡,
+\q Gozl©¡rinin gorduyu il©¡ get.
+\q Ancaq bil ki, Allah
+\q Bunlaryn hamysyna gor©¡
+\q S©¡ni muhakim©¡ ed©¡c©¡k.
+\q
+\v 10 Buna gor©¡ d©¡ t©¡©­vi©­i ur©¡yind©¡n qov,
+\q ¨¡zaby b©¡d©¡nind©¡n uzaqla©­dyr.
+\q Cunki cavanlyq da,
+\q Cavanlyqdaky guc d©¡ pucdur.
+\b
+\c 12
+\q
+\v 1 Pis gunl©¡r g©¡lm©¡zd©¡n qabaq,
+\q <Onlardan zovq almyram> dey©¡c©¡yin ill©¡r
+\q Yaxynla©­mazdan ©¡vv©¡l,
+\q Cavanlyq gunl©¡rind©¡
+\q S©¡ni Yaradany xatyrla.
+\q
+\v 2 Gun©¡©­, i©­yq, ay v©¡ ulduzlar sonm©¡zd©¡n ©¡vv©¡l,
+\q Ya©£y©­dan sonra buludlar yen©¡ qayytmazdan ©¡vv©¡l
+\q Onu xatyrla.
+\q
+\v 3 O gun g©¡l©¡nd©¡
+\q Evi qoruyanlar tir-tir ©¡s©¡c©¡k,
+\q Guclul©¡r ©¡yil©¡c©¡k,
+\q ¨¡l d©¡yirmany il©¡ i©­l©¡y©¡nl©¡r
+\q Az olduqlary ucun 
+\q D©¡n uyud©¡ bilm©¡y©¡c©¡k,
+\q P©¡nc©¡r©¡d©¡n baxanlar qaralacaq.
+\q
+\v 4 Kuc©¡y©¡ acylan qapylar ba©£lanacaq,
+\q D©¡yirmanlaryn s©¡si k©¡sil©¡c©¡k.|fn
+\q Adamlar qu©­ s©¡si il©¡ oyanacaq,
+\q N©¡©£m©¡ oxuyan butun qyzlaryn s©¡sini
+\q Z©¡if e©­id©¡c©¡kl©¡r.
+\f 12:3-4 Burada r©¡mzi izah mumkundur: <evi qoruyanlar> -- ©¡l-qol, <guclul©¡r> -- ayaqlar, <©¡l d©¡yirmany il©¡ i©­l©¡y©¡nl©¡r> -- di©­l©¡r, <p©¡nc©¡r©¡d©¡n baxanlar> -- gozl©¡r, <kuc©¡y©¡ acylan qapylar> -- qulaqlar m©¡'nasy ver©¡ bil©¡r.
+\q
+\v 5 O zaman onlar uca yerd©¡n qorxacaqlar,
+\q Yolda yerim©¡k d©¡ t©¡hluk©¡li olur.
+\q Bax badam a©£acy cic©¡k verir,
+\q C©¡yirtk©¡ ozunu gucl©¡ c©¡kir,
+\q H©¡v©¡si z©¡ifl©¡yir.
+\q Bel©¡c©¡ insan son m©¡nzil©¡ gedir,
+\q Yas tutanlar kuc©¡l©¡r©¡ du©­url©¡r.
+\b
+\q
+\v 6 Gumu©­ ipl©¡r qopmamy©­,
+\q Qyzyl kasa qyrylmamy©­,
+\q Bulaq ba©­ynda kuz©¡ tik©¡-tik©¡ olmamy©­,
+\q Quyu yanynda carx synmamy©­|fn,
+\f 12:6 Bu sozl©¡r insanyn b©¡d©¡n uzvl©¡rinin curum©¡sini t©¡svir ed©¡n r©¡mzi ifad©¡l©¡r d©¡ ola bil©¡r.
+\q
+\v 7 Torpaq g©¡ldiyi yer©¡ qayytmamy©­,
+\q H©¡yat n©¡f©¡si is©¡ onu ver©¡n Allaha donm©¡mi©­|fn
+\f 12:7 Bax: Yar. 2:7.
+\q S©¡ni Yaradany xatyrla>>.
+\b
+\q
+\v 8 Vaiz deyir:
+\q <<H©¡r ©­ey pucdur, tamam pucdur>>.
+\s Son soz
+\p
+\v 9 Vaiz hikm©¡tli adam olmaqdan ba©­qa, xalqa bilik d©¡ oyr©¡dirdi. O bir cox m©¡s©¡ll©¡ri ara©­dyryb axtardy v©¡ t©¡rtib etdi.
+\v 10 Vaiz faydaly sozl©¡r tapma©£a caly©­dy. Onun yazdyqlary duzgun v©¡ do©£rudur.
+\v 11 Hikm©¡tlil©¡rin sozl©¡ri coban cubu©£u kimi, topladyqlary sozl©¡ri b©¡rk vurulmu©­ myxlar kimidir; o sozl©¡r bir Coban t©¡r©¡find©¡n verilir.
+\b
+\q
+\v 12 Bunlardan ba©­qa, o©£lum, s©¡n buna diqq©¡t et ki,
+\q Cox kitab yazma©£yn axyry yoxdur,
+\q Cox oxumaq adamy yorur.
+\b
+\q
+\v 13 H©¡r ©­ey a©­kar oldu,
+\q N©¡tic©¡ bundan ibar©¡tdir:
+\q Allahdan qorx,
+\q Onun ©¡mrl©¡rini yerin©¡ yetir.
+\q B©¡li, insanyn ©¡sas v©¡zif©¡si budur.
+\q
+\v 14 Cunki Allah h©¡r i©­i, gizli olan h©¡r ©­eyi,
+\q Yst©¡r yax©­y olsun, ist©¡r pis,
+\q Muhakim©¡ ed©¡c©¡k.
+\z

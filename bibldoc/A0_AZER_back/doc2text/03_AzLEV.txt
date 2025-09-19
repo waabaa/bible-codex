@@ -1,0 +1,1174 @@
+\id LEV Leviticus Azerbaijani 6 draft 10.02.2003
+\mt Levilil©¡r
+\st Kitaby
+\ict Giri©­
+\ip Bu kitab Ysraillil©¡rin h©¡l©¡ d©¡ Sina da©£ynda qalmasyny t©¡svir edir. <<Levilil©¡r Kitaby>> q©¡dim Ysrailin ibad©¡t v©¡ dini m©¡rasiml©¡rind©¡n b©¡hs edir.
+\ip Burada h©¡mcinin bu ibad©¡t ucun m©¡s'uliyy©¡t da©­yyan Levi tayfasyndan olan Harun v©¡ onun o©£ullarynyn kahinlik v©¡zif©¡sin©¡ t©¡'yin olunmasyndan dany©­ylyr.
+\ip Allahyn muq©¡dd©¡sliyi v©¡ insanlaryn Onunla daima unsiyy©¡td©¡ olmaq ucun ibad©¡t etm©¡sinin yollary kitabyn ©¡sas movzusudur. Ysa M©¡sihin ikinci boyuk ©¡mr adlandyrdy©£y m©¡©­hur sozl©¡ri: "Qon©­unu ozun kimi sev" bu kitabdandyr (19:18).
+\b
+\ich Kitabyn m©¡zmunu:
+\io2 T©¡qdim v©¡ qurbanlar haqqynda qanunlar 1:1-7:38
+\io2 Harunun v©¡ onun o©£ullarynyn kahinliy©¡ t©¡'yin olunmasy 8:1-10:20
+\io2 Paklyq v©¡ murdarlyq haqqynda qanunlar 11:1-15:33 
+\io2 K©¡ffar©¡ gunu 16:1-34
+\io2 T©¡qdisolunma v©¡ ibad©¡t haqqynda qanunlar 17:1-27:34 
+\ine
+\c 1
+\s Yandyrma qurbany
+\p
+\v 1 R©¡bb Musany Huzur cadyryndan ca©£yryb bel©¡ dedi:
+\v 2 <<Ysrail ovladlaryna b©¡yan et v©¡ de: <Sizd©¡n bir n©¡f©¡r oz heyvanlaryndan R©¡bb©¡ qurban g©¡tir©¡nd©¡, qoy qurbanly©£y mal-qara yaxud qoyun-keci olsun.
+\p
+\v 3 ¨¡g©¡r qurbany bir ba©­ mal-qaradan ibar©¡t yandyrma qurbanydyrsa, bu qusursuz erk©¡k heyvan olsun. Bu qurbanyn R©¡bbin huzurunda m©¡qbul olmasy ucun onu g©¡tir©¡n adam onu Huzur cadyrynyn giri©­in©¡ g©¡tirsin.
+\v 4 O adam ©¡lini yandyrma qurbanynyn ba©­yna qoysun ki, qurban k©¡ffar©¡ kimi q©¡bul olunsun.
+\v 5 O, bu©£any R©¡bbin onund©¡ k©¡ssin. Harun n©¡slind©¡n olan kahinl©¡r qany t©¡qdim ed©¡r©¡k Huzur cadyrynyn giri©­i yanyndaky qurbangahyn h©¡r t©¡r©¡fin©¡ s©¡psinl©¡r.
+\v 6 Sonra o adam yandyrma qurbanynyn d©¡risini soyub qurbany tik©¡-tik©¡ do©£rasyn.
+\v 7 Kahin Harunun ovladlary qurbangahda od qalayyb ustun©¡ odun qoysunlar.
+\v 8 Harun n©¡slind©¡n olan kahinl©¡r bu tik©¡l©¡rl©¡ bu©£anyn ba©­yny v©¡ piyini qurbangahyn odunlary il©¡ qalanan od ustun©¡ duzsunl©¡r.
+\v 9 Qurbanyn icalaty v©¡ budlaryny is©¡ o adam su il©¡ yusun. Kahin bunlaryn hamysyny qurbangahda tustul©¡dib yandyrsyn. Bu, yandyrma qurbany, R©¡bbin xo©­una g©¡l©¡n ©¡tirli t©¡qdimdir.
+\p
+\v 10 ¨¡g©¡r kimins©¡ yandyrma qurbany qoyun-kecid©¡n ibar©¡tdirs©¡, qoy bu qusursuz erk©¡k heyvan olsun.
+\v 11 Onu qurbangahyn ©­imal t©¡r©¡find©¡, R©¡bbin onund©¡ k©¡ssin; Harun n©¡slind©¡n olan kahinl©¡r is©¡ heyvanyn qanyny qurbangahyn h©¡r t©¡r©¡fin©¡ s©¡psinl©¡r.
+\v 12 Sonra o adam heyvanyn ba©­y v©¡ piyi il©¡ birlikd©¡ tik©¡-tik©¡ do©£rasyn; xidm©¡t ed©¡n kahin d©¡ qurbany qurbangahyn odunlary il©¡ qalanan od ustun©¡ duzsun.
+\v 13 Ycalaty v©¡ budlary is©¡ o adam su il©¡ yusun. Kahin bunlaryn hamysyny t©¡qdim edib qurbangahda tustul©¡dib yandyrsyn. Bu, yandyrma qurbany, R©¡bbin xo©­una g©¡l©¡n ©¡tirli t©¡qdimdir.
+\p
+\v 14 ¨¡g©¡r kimins©¡ R©¡bb©¡ yandyrma qurbany qu©­dan ibar©¡tdirs©¡, qoy qumru qu©­laryndan, yaxud goy©¡rcinl©¡rd©¡n qurban g©¡tirsin.
+\v 15 Kahin onu qurbangaha g©¡tirsin, boynunu uzub ba©­yny qurbangahda tustul©¡dib yandyrsyn; qany is©¡ qurbangahyn yan t©¡r©¡find©¡n axydylsyn.
+\v 16 Kahin qu©­un cin©¡danyny l©¡l©¡kl©¡ri il©¡ cyxaryb qurbangahyn ©­©¡rq t©¡r©¡fin©¡, kulluy©¡ atsyn.
+\v 17 Sonra o, qanadlaryny tutaraq qu©­u yyrtsyn, amma iki yer©¡ bolm©¡sin. Bundan sonra kahin qu©­u qurbangahda odunla qalanan od ustund©¡ tustul©¡dib yandyrsyn. Bu, yandyrma qurbany, R©¡bbin xo©­una g©¡l©¡n ©¡tirli t©¡qdimdir.
+\c 2
+\s Taxyl t©¡qdimi
+\p
+\v 1 Kims©¡ R©¡bb©¡ taxyl t©¡qdimi g©¡tir©¡rs©¡, t©¡qdimi naryn un olsun, ustun©¡ d©¡ zeytun ya©£y tokub kundur|fn qoysun.
+\f 2:1 Kundur -- saqqyz a©£acynyn qaby©£yndan hazyrlanan xo©­iyli sarymtyl madd©¡.
+\v 2 Onu Harun n©¡slind©¡n olan kahinl©¡r©¡ g©¡tirsin. Sonra is©¡ kahin bir ovuc unla ya©£ v©¡ kundurun hamysyny goturub qurbangahda xatir©¡ t©¡qdimi kimi tustul©¡dib yandyrsyn. Bu, R©¡bbin xo©­una g©¡l©¡n ©¡tirli t©¡qdimdir.
+\v 3 Taxyl t©¡qdiminin qalan hiss©¡si is©¡ Harunla ovladlaryna m©¡xsus olsun. Bu hiss©¡ R©¡bb ucun olunan t©¡qdiml©¡rd©¡n ©¡n muq©¡dd©¡sidir.
+\p
+\v 4 T©¡ndird©¡ bi©­irilmi©­ taxyl t©¡qdimi g©¡tir©¡nd©¡, zeytun ya©£y il©¡ naryn undan yo©£rulmu©­ mayasyz kok©¡l©¡r v©¡ ustun©¡ zeytun ya©£y surtulmu©­ mayasyz qo©£allar t©¡qdim et.
+\p
+\v 5 ¨¡g©¡r t©¡qdimin sacda bi©­mi©­ taxyl t©¡qdimidirs©¡, onu naryn undan, zeytun ya©£y il©¡ yo©£urulmu©­ mayasyz kok©¡ kimi bi©­ir.
+\v 6 Onu ov v©¡ ustun©¡ zeytun ya©£y tok. Bu, taxyl t©¡qdimidir.
+\p
+\v 7 ¨¡g©¡r t©¡qdimin tavada bi©­©¡n taxyl t©¡qdimidirs©¡, onu naryn undan zeytun ya©£y il©¡ hazyrla.
+\p
+\v 8 Bu usullarla hazyrlanan taxyl t©¡qdimini R©¡bbin yanyna g©¡tir v©¡ kahin©¡ t©¡qdim et. O da t©¡qdimini qurbangaha aparsyn.
+\v 9 Kahin bu t©¡qdimd©¡n xatir©¡ t©¡qdimi olaraq pay goturub qurbangahda tustul©¡dib yandyrsyn. Bu, R©¡bbin xo©­una g©¡l©¡n ©¡tirli t©¡qdimdir.
+\v 10 Taxyl t©¡qdiminin qalan hiss©¡si is©¡ Harunla ovladlaryna m©¡xsus olsun. Bu hiss©¡ R©¡bb©¡ olunan t©¡qdiml©¡rd©¡n ©¡n muq©¡dd©¡sidir.
+\p
+\v 11 R©¡bb©¡ g©¡tiril©¡n hec bir taxyl t©¡qdimi mayaly x©¡mird©¡n hazyrlanmasyn. T©¡rkibind©¡ ya maya, yaxud bal olan t©¡qdim R©¡bb ucun g©¡tirilib tustul©¡dilib yandyrylmasyn.
+\v 12 Bunlary ilk m©¡hsul t©¡qdiml©¡ri kimi R©¡bbin yanyna g©¡tirin. Amma xo©­a g©¡l©¡n ©¡tir kimi qurbangahda t©¡qdim olunmasyn.
+\v 13 Taxyl t©¡qdiml©¡rinin h©¡r birini duzla; onlardan Allahynla ©¡hdinin duzunu ©¡sirg©¡m©¡; butun t©¡qdiml©¡rini duzla.
+\p
+\v 14 ¨¡g©¡r s©¡n R©¡bb©¡ nubaryndan taxyl t©¡qdimini g©¡tirs©¡n, onda t©¡z©¡ taxyly odda qovurub yarmasyny t©¡qdim et.
+\v 15 Onun ustun©¡ zeytun ya©£y v©¡ kundur qoy. Bu, taxyl t©¡qdimidir.
+\v 16 Kahin bir az yarma v©¡ zeytun ya©£y goturub kundurun hamysy il©¡ xatir©¡ t©¡qdimi kimi tustul©¡dib yandyrsyn. Bu, R©¡bb©¡ t©¡qdimdir.
+\c 3
+\s Unsiyy©¡t qurbany
+\p
+\v 1 ¨¡g©¡r kims©¡ unsiyy©¡t qurbany g©¡tirs©¡ v©¡ qurbanlyq heyvan mal-qaradandyrsa, qoy o R©¡bbin huzuruna qusursuz erk©¡k v©¡ ya di©­i heyvan g©¡tirsin.
+\v 2 Qoy adam ©¡lini qurbanly©£yn ba©­yna qoyub Huzur cadyrynyn giri©­ind©¡ k©¡ssin v©¡ Harun n©¡slind©¡n olan kahinl©¡r qany qurbangahyn h©¡r t©¡r©¡fin©¡ s©¡psinl©¡r.
+\v 3 Qoy o adam unsiyy©¡t qurbanyndan bunlary R©¡bb©¡ olunan t©¡qdim kimi g©¡tirsin: icalaty ort©¡n piyi v©¡ ustund©¡ki piyi,
+\v 4 belind©¡ki h©¡r iki boyr©¡yi, ustund©¡ki piyi v©¡ qaraciy©¡rin quyru©£a b©¡nz©¡r hiss©¡sini -- bunlary boyr©¡kl©¡ri il©¡ birg©¡ cyxartsyn.
+\v 5 Bunlary Harun ovladlary qurbangahda, odunlarla qalanan od ustund©¡ki yandyrma qurbany il©¡ tustul©¡dib yandyrsynlar. Bu, qurban R©¡bbin xo©­una g©¡l©¡n ©¡tirli t©¡qdimdir.
+\p
+\v 6 ¨¡g©¡r R©¡bb©¡ t©¡qdim olunan unsiyy©¡t qurbany qoyun-kecid©¡ndirs©¡, qoy o qusursuz erk©¡k v©¡ yaxud di©­i heyvan g©¡tirsin.
+\v 7 ¨¡g©¡r g©¡tirdiyi qurban bir qoyundursa, qoy onu R©¡bbin onund©¡ bel©¡ t©¡qdim etsin:
+\v 8 ¨¡lini qurbanyn ba©­yna qoyub onu Huzur cadyrynyn qaba©£ynda k©¡ssin, Harun ovladlary qany qurbangahyn h©¡r t©¡r©¡fin©¡ s©¡psinl©¡r.
+\v 9 Qoy o adam unsiyy©¡t qurbanyndan bunlary R©¡bb©¡ t©¡qdim kimi g©¡tirsin: onur©£ayad©¡k k©¡sdiyi quyru©£unu, icalaty ort©¡n piyi v©¡ ustund©¡ki butun piyi
+\v 10 belind©¡ki h©¡r iki boyr©¡yini ustund©¡ki piyi v©¡ qaraciy©¡rin quyru©£a b©¡nz©¡r hiss©¡sini -- bunlary boyr©¡kl©¡ri il©¡ birg©¡ cyxartsyn.
+\v 11 Bunlary kahin qurbangahda tustul©¡dib yandyrsyn. Bu, R©¡bb©¡ t©¡qdim olunan paydyr.
+\p
+\v 12 ¨¡g©¡r adamyn qurbanly©£y bir kecidirs©¡, qoy onu R©¡bbin onund©¡ bel©¡ t©¡qdim etsin:
+\v 13 ©¡lini heyvanyn ba©­yna qoyub onu Huzur cadyrynyn qaba©£ynda k©¡ssin. Harun ovladlary qanyny qurbangahyn h©¡r t©¡r©¡fin©¡ s©¡psinl©¡r.
+\v 14 Qoy o adam ondan bunlary R©¡bb©¡ t©¡qdim etdiyi qurban kimi g©¡tirsin: icalaty ort©¡n piyi v©¡ ustund©¡ki butun piyi,
+\v 15 belind©¡ki h©¡r iki boyr©¡yini v©¡ ustund©¡ki piyi, qaraciy©¡rin quyru©£a b©¡nz©¡r hiss©¡sini -- bunlary boyr©¡kl©¡ri il©¡ birg©¡ cyxartsyn.
+\v 16 Kahin bunlary qurbangah ustund©¡ tustul©¡dib yandyrsyn. Bu, xo©­a g©¡l©¡n ©¡tir t©¡qdimind©¡n olan paydyr.
+\p Butun piy R©¡bb©¡ m©¡xsusdur.
+\v 17 Bu, butun ya©­ady©£ynyz yerl©¡rd©¡ n©¡sild©¡n-n©¡sl©¡ sizin ucun ©¡b©¡di qayda olsun: n©¡ piy, n©¡ d©¡ qan yem©¡yin> >>.
+\c 4
+\s Gunah qurbany
+\p
+\v 1 R©¡bb Musaya dedi:
+\v 2 <<Ysrail ovladlaryna bel©¡ de: < Bu qanunlar ©¡mrl©¡rimin birin©¡ zidd olan bir ©­ey edib bilm©¡d©¡n gunah i©­l©¡d©¡n h©¡r k©¡s©¡ aiddir>.
+\p 
+\v 3 ¨¡g©¡r m©¡sh edilmi©­ ba©­ kahin gunah i©­l©¡dib xalqy da borclu ets©¡, o gunaha gor©¡ R©¡bb©¡ gunah qurbany olaraq qusursuz bir bu©£a t©¡qdim etsin.
+\v 4 Bu©£any Huzur cadyrynyn giri©­in©¡, R©¡bbin huzuruna g©¡tirsin v©¡ ©¡ll©¡rini heyvanyn ba©­yna qoyub onu R©¡bbin huzurunda k©¡ssin.
+\v 5 Sonra m©¡sh edilmi©­ kahin bu©£anyn qanyndan goturub Huzur cadyryna g©¡tirsin.
+\v 6 Kahin barma©£yny qana batyraraq R©¡bbin huzurunda Muq©¡dd©¡s yerin p©¡rd©¡si qaba©£ynda yeddi d©¡f©¡ cil©¡sin.
+\v 7 Sonra kahin Huzur cadyrynda, R©¡bbin onund©¡ olan ©¡tirli buxur qurbangahynyn buynuzlaryna o qandan c©¡ksin, bu©£anyn qanynyn qalan hiss©¡sini is©¡ Huzur cadyrynyn giri©­ind©¡ki yandyrma qurbanlary ucun qurulan qurbangahyn altly©£yna toksun.
+\v 8 Qoy sonra kahin gunah qurbany olan bu©£anyn piyini butovlukd©¡ gotursun. Ycalaty ort©¡n piyi v©¡ ustund©¡ki butun piyi,
+\v 9 belind©¡ki h©¡r iki boyr©¡yi v©¡ ustund©¡ki piyi, qaraciy©¡rin quyru©£a b©¡nz©¡r hiss©¡sini -- bunlary boyr©¡kl©¡ri il©¡ birg©¡ cyxartsyn.
+\v 10 Bunlaryn hamysy unsiyy©¡t qurbany olan mal-qaradan goturulduyu kimi goturulsun v©¡ h©¡min kahin onlary yandyrma qurbanlary ucun qurulan qurbangahda tustul©¡dib yandyrsyn.
+\v 11 Bu©£anyn d©¡risini, ba©­yndan budlaryna q©¡d©¡r butun ©¡tini -- icalatyny, ba©£yrsaqlaryny,
+\v 12 h©¡r qalan hiss©¡sini du©­©¡rg©¡d©¡n k©¡nara cyxaryb kul tokul©¡n pak bir yer©¡ atsyn v©¡ orada odunla yandyrsyn.
+\p
+\v 13 ¨¡g©¡r butun Ysrail icmasy s©¡hv©¡n gunah i©­l©¡ts©¡ v©¡ bu onlaryn n©¡z©¡rind©¡n qacarsa v©¡ R©¡bbin ©¡mrl©¡rin©¡ zidd olan bir ©­ey edib t©¡qsirkar olsalar,
+\v 14 i©­l©¡dikl©¡ri gunah a©­kara cyxanda icma gunah qurbany olaraq bir bu©£a goturub Huzur cadyrynyn qaba©£yna g©¡tirsin.
+\v 15 Ycmanyn a©£saqqallary R©¡bbin huzurunda ©¡ll©¡rini bu©£anyn ba©­yna qoyub onu k©¡ssinl©¡r.
+\v 16 Sonra m©¡sh edilmi©­ kahin bu©£anyn qanyndan goturub Huzur cadyryna g©¡tirsin.
+\v 17 Kahin barma©£yny qana batyryb R©¡bbin huzurunda p©¡rd©¡nin qaba©£yna yeddi d©¡f©¡ cil©¡sin.
+\v 18 Sonra kahin Huzur cadyrynda R©¡bbin onund©¡ki qurbangahyn buynuzlaryna o qany c©¡ksin v©¡ bu©£anyn qanynyn qalan hiss©¡sini is©¡ Huzur cadyrynyn giri©­ind©¡ki yandyrma qurbanlary ucun qurulan qurbangahyn altly©£yna toksun.
+\v 19 Sonra o heyvanyn butun piyini goturub qurbangahda tustul©¡dib yandyrsyn;
+\v 20 gunah qurbany olan bu©£aya n©¡ cur ets©¡, bu bu©£aya d©¡ eyni cur etsin. Bununla kahin xalq ucun k©¡ffar©¡ etsin ki, xalq ba©£y©­lansyn.
+\v 21 Sonra kahin bu©£any du©­©¡rg©¡d©¡n k©¡nara cyxaryb ©¡vv©¡lki bu©£any yandyran t©¡ki yandyrsyn. Bu, icma ucun veril©¡n gunah qurbanydyr.
+\p
+\v 22 Ba©­cylardan biri gunah i©­l©¡d©¡nd©¡ s©¡hv©¡n Allahy R©¡bbin butun ©¡mrl©¡rin©¡ zidd olan bir ©­ey edib t©¡qsirkar olsa,
+\v 23 i©­l©¡tdiyi gunah ozun©¡ a©­kar olanda qoy qurban olaraq qusursuz t©¡k©¡ g©¡tirsin;
+\v 24 ©¡lini t©¡k©¡nin ba©­yna qoyub, onu R©¡bbin huzurunda -- yandyrma qurbanlar k©¡sil©¡n yerd©¡ onu k©¡ssin. Bu, gunah qurbanydyr.
+\v 25 Sonra kahin barma©£y il©¡ gunah qurbanynyn qanyndan bir az goturub yandyrma qurbanlary ucun qurulan qurbangahyn buynuzlaryna c©¡ksin. Qanyn qalan hiss©¡sini is©¡ h©¡min qurbangahyn altly©£yna toksun.
+\v 26 Sonra o heyvanyn butun piyini unsiyy©¡t qurbanynyn piyi kimi, qurbangahda tustul©¡dib yandyrsyn. Bununla kahin o adam ucun gunahyny k©¡ffar©¡ etsin ki, o ba©£y©­lansyn.
+\p
+\v 27 ¨¡g©¡r xalqdan bir n©¡f©¡r R©¡bbin ©¡mrl©¡rin©¡ zidd olan bir ©­ey etm©¡kl©¡ s©¡hv©¡n gunah i©­l©¡dib bu gunahda t©¡qsirkar olsa,
+\v 28 i©­l©¡tdiyi gunah ozun©¡ a©­kar olanda qoy o gunahyna gor©¡ ozu ucun qurban -- qusursuz di©­i keci g©¡tirsin,
+\v 29 v©¡ ©¡lini gunah qurbanynyn ba©­yna qoyub bu qurbany yandyrma qurbanlary k©¡sil©¡n yerd©¡ k©¡ssin.
+\v 30 Sonra kahin barma©£y il©¡ qurbanyn qanyndan bir az goturub yandyrma qurbanlary ucun qurulan qurbangahyn buynuzlaryna c©¡ksin; qanyn qalan hiss©¡sini is©¡ qurbangahyn altly©£yna toksun.
+\v 31 Sonra heyvanyn butun piyini unsiyy©¡t qurbanynyn piyi cyxardy©£y kimi cyxaryb, onu R©¡bbin xo©­una g©¡l©¡n ©¡tirli t©¡qdim kimi qurbangahda tustul©¡dib yandyryn. Bununla kahin o adam ucun k©¡ffar©¡ etsin ki, o ba©£y©­lansyn.
+\p
+\v 32 ¨¡g©¡r adam gunah qurbany olaraq qoyun g©¡tirs©¡, qoy o qusursuz di©­i heyvan g©¡tirsin
+\v 33 v©¡ ©¡lini gunah qurbanynyn ba©­yna qoysun v©¡ onu yandyrma qurbanlary k©¡sil©¡n yerd©¡ k©¡ssin.
+\v 34 Sonra kahin oz barma©£y il©¡ gunah qurbanynyn qanyndan bir az goturub yandyrma qurbanlary ucun qurulan qurbangahyn buynuzlaryna c©¡ksin; qanyn qalan hiss©¡sini is©¡ qurbangahyn altly©£yna toksun.
+\v 35 Sonra o adam heyvanyn butun piyini unsiyy©¡t qurbany olan qoyunun piyini kimi cyxarsyn v©¡ kahin onu R©¡bb©¡ t©¡qdim ed©¡r©¡k qurbangahda tustul©¡dib yandyrsyn. Bununla kahin o adam ucun i©­l©¡tdiyi gunahy k©¡ffar©¡ etsin ki, o ba©£y©­lansyn.
+\b
+\c 5
+\p
+\v 1 Gunahyn i©­l©¡ndiyini gor©¡r©¡k, yaxud bil©¡r©¡k ©­ahidi olan adam and icdiril©¡nd©¡ bu haqda ©­©¡had©¡t etm©¡s©¡, c©¡zasyny c©¡k©¡r.
+\v 2 Bilm©¡d©¡n h©¡r hansy murdar bir ©¡©­yaya, col, ev ya da qayna©­an heyvanyn le©­in©¡ toxunan h©¡r k©¡s murdar v©¡ t©¡qsirkar sayylyr.
+\v 3 Bilm©¡d©¡n insan cismind©¡n ifraz olunan onu murdarlayan ©­ey©¡ toxunan adam onu d©¡rk ed©¡nd©¡ t©¡qsirkar sayylyr.
+\v 4 Du©­unm©¡d©¡n v©¡ bilm©¡d©¡n h©¡r hansy bir ehtiyatsyz andla pislik, yaxud yax©­ylyq etm©¡k ucun and ic©¡n h©¡r k©¡s bunu bil©¡nd©¡ t©¡qsirkar sayylyr.
+\v 5 Bu adam bunlardan birin©¡ gor©¡ t©¡qsirini bil©¡nd©¡ qoy gunahyny e'tiraf etsin
+\v 6 v©¡ o gunaha gor©¡ R©¡bbin qar©­ysynda t©¡qsirini yumaq ucun surud©¡n di©­i qoyun, ya da di©­i keci goturub gunah qurbany olaraq g©¡tirsin. Bununla kahin o adam ucun gunahyny k©¡ffar©¡ etsin.
+\p
+\v 7 Lakin ©¡g©¡r o adamyn qoyun-keci qurbany k©¡sm©¡y©¡ gucu catmyrsa, gunahyna gor©¡ t©¡qsirini yumaq ucun R©¡bb©¡ iki qumru qu©­u, yaxud da iki goy©¡rcin -- biri gunah qurbany, dig©¡rini yandyrma qurbany olaraq g©¡tirsin
+\v 8 v©¡ kahin©¡ versin. Kahin ©¡vv©¡l gunah qurbany olan qu©­u t©¡qdim etsin: ba©­yny b©¡d©¡nd©¡n ayyrmadan boynunu uzsun
+\v 9 v©¡ gunah qurbanynyn qanyndan qurbangahyn bir t©¡r©¡fin©¡ cil©¡sin, qanyn dig©¡r hiss©¡sini is©¡ qurbangahyn altly©£yna toksun. Bu, gunah qurbanydyr.
+\v 10 Ykinci qu©­ da qayda-qanuna uy©£un olaraq yandyrma qurbany kimi t©¡qdim olunsun. Bununla kahin o adam ucun i©­l©¡tdiyi gunahy k©¡ffar©¡ etsin ki, o ba©£y©­lansyn.
+\p
+\v 11 ¨¡g©¡r o adamyn h©¡tta iki qumru qu©­una v©¡ yaxud iki goy©¡rcin©¡ gucu catmyrsa, qoy i©­l©¡tdiyi gunah ucun naryn undan efanyn onda birini gunah qurbany kimi t©¡qdim etsin. Lakin qoy onun ustun©¡ n©¡ zeytun ya©£y, n©¡ d©¡ kundur qoymasyn, cunki bu gunah qurbanydyr.
+\v 12 Qoy bu adam onu kahinin yanyna g©¡tirsin. Kahin ondan xatir©¡ t©¡qdimi kimi bir ovuc goturub R©¡bb©¡ t©¡qdim ed©¡r©¡k qurbangahda tustul©¡tsin. Bu, gunah qurbanydyr.
+\v 13 Bununla kahin o adam ucun i©­l©¡tdiyi h©¡r hansy bir gunahy k©¡ffar©¡ etsin ki, o adam ba©£y©­lansyn. Qalan hiss©¡ taxyl t©¡qdimi kimi kahin©¡ m©¡xsus olsun> >>.
+\s T©¡qsir qurbany
+\p
+\v 14 R©¡bb Musaya dedi:
+\v 15 <<R©¡bbin muq©¡dd©¡s ©­eyl©¡rin©¡ e'tinasyz yana©­yb s©¡hv©¡n gunah ed©¡n h©¡r k©¡s t©¡qsir qurbany olaraq surud©¡n qusursuz bir qoc g©¡tirsin. Bu t©¡qsir qurbany Muq©¡dd©¡s yerd©¡ki ©­ekel©¡ munasib gumu©­ ©­ekell©¡ qiym©¡tl©¡ndirilm©¡lidir.
+\v 16 Muq©¡dd©¡s ©­eyl©¡r©¡ vurdu©£u ziyany da qoy o adam od©¡sin v©¡ ustun©¡ be©­d©¡ birini ©¡lav©¡ ed©¡r©¡k kahin©¡ versin; kahin onun ucun t©¡qsir qurbany olan qocla k©¡ffar©¡ etsin ki, o ba©£y©­lansyn.
+\p
+\v 17 ¨¡g©¡r bir n©¡f©¡r R©¡bbin butun ©¡mirl©¡rin©¡ zidd olan bir i©­ gorub gunah i©­l©¡d©¡rs©¡ v©¡ bunu bilm©¡d©¡n ed©¡rs©¡, t©¡qsirkar sayylyb c©¡zasyny c©¡km©¡lidir.
+\v 18 Qoy o, kahinin yanyna t©¡qsir qurbany olaraq surud©¡n qusursuz v©¡ d©¡y©¡rli bir qoc g©¡tirsin. Bununla kahin onu s©¡hv©¡n tor©¡tdiyi gunahy k©¡ffar©¡ etsin ki, o ba©£y©­lansyn.
+\v 19 Bu t©¡qsir qurbanydyr. H©¡min adam R©¡bbin qar©­ysynda t©¡qsirkar olmu©­dur>>.
+\b
+\c 6
+\p
+\v 1 R©¡bb Musaya dedi:
+\v 2 <<Gunah edib R©¡bb©¡ qar©­y bel©¡ hiyl©¡ i©­l©¡d©¡n: ba©­qa adamdan aldy©£y girovu, yaxud ©¡man©¡ti x©¡yan©¡tl©¡ m©¡nims©¡y©¡n, ya da onu soyan, yaxud haqsyzlyq ed©¡n,
+\v 3 v©¡ yaxud itmi©­ bir ©­ey tapyb o bar©¡d©¡ yalan satan, sonra o adamyn gunah i©­l©¡dib etdiyi h©¡r hansy bir ©­eyd©¡n otru yalandan and ic©¡n h©¡r k©¡s
+\v 4 gunah etdiyini v©¡ t©¡qsirini bil©¡nd©¡ qoy soyaraq, yaxud haqsyzlyqla goturduyu ©¡©­yany, m©¡nims©¡diyi girovu, tapdy©£y itmi©­ ©­eyi,
+\v 5 yaxud ona gor©¡ yalandan and icdiyi h©¡r ©­eyi qaytarsyn; ©¡©­yanyn ©¡sas d©¡y©¡rinin ustun©¡ be©­d©¡ birini d©¡ ©¡lav©¡ edib t©¡qsirini bil©¡n gun sahibin©¡ od©¡sin.
+\v 6 Bu adam R©¡bbin qar©­ysynda t©¡qsirini yumaq ucun kahinin yanyna t©¡qsir qurbany olaraq surud©¡n qusursuz v©¡ d©¡y©¡rli bir qoc g©¡tirsin.
+\v 7 Bununla kahin gunah ed©¡n adam ucun t©¡qsirin©¡ s©¡b©¡b oldu©£u h©¡r ©­eyi R©¡bbin onund©¡ k©¡ffar©¡ etsin ki, o ba©£y©­lansyn>>.
+\s Kahinl©¡r ucun t©¡'limat: yandyrma qurbany
+\p
+\v 8 R©¡bb Musaya dedi:
+\v 9 <<Harunla o©£ullaryna ©¡mr verib de: <Yandyrma qurbanyna aid olan t©¡'limat budur. Yandyrma qurbany butun gec©¡ s©¡h©¡r©¡ q©¡d©¡r qurbangahdaky od da qalsyn, o od is©¡ qoy sonm©¡d©¡n yansyn.
+\v 10 Qoy kahin k©¡tan paltaryny, k©¡tan alt geyimini ©¡ynin©¡ geyib qurbangahda yandyrma qurbanyny m©¡hv ed©¡n oddan cyxan kulu goturub qurbangahyn yanyna qoysun.
+\v 11 Sonra kahin geyimini cyxaryb ba©­qa paltar geyinsin v©¡ kulu du©­©¡rg©¡d©¡n k©¡nara cyxararaq pak bir yer©¡ toksun.
+\v 12 Qoy od qurbangahda yansyn v©¡ sonm©¡sin. H©¡r s©¡h©¡r kahin odunla od qalayyb ustun©¡ yandyrma qurbanyny duzsun v©¡ unsiyy©¡t qurbanlarynyn piyini tustul©¡dib yandyrsyn.
+\v 13 Qoy bu od qurbangahda daima yansyn v©¡ sonm©¡sin.
+\s Taxyl t©¡qdimi
+\p
+\v 14 Taxyl t©¡qdimin©¡ aid olan t©¡'limat budur. Harun ovladlary bunu R©¡bbin huzurunda qurbangahyn qaba©£ynda t©¡qdim etsinl©¡r.
+\v 15 Qoy kahin bir ovuc taxyl t©¡qdiminin naryn un il©¡ zeytun ya©£yny v©¡ ustund©¡ki kundurun hamysyny goturub qurbangahda tustul©¡tsin. Bu, R©¡bbin xo©­una g©¡l©¡n ©¡tirli t©¡qdim, xatir©¡ t©¡qdimidir.
+\v 16 T©¡qdimin qalan hiss©¡sini is©¡ qoy Harunla ovladlary yesinl©¡r; onu muq©¡dd©¡s bir yerd©¡ -- Huzur cadyrynyn h©¡y©¡tind©¡ mayasyz cor©¡k kimi yesinl©¡r.
+\v 17 Bu, taxyldan maya il©¡ bi©­irilm©¡sin. M©¡n onu Oz t©¡qdiml©¡rimd©¡n kahinl©¡r©¡ du©­©¡n pay kimi verir©¡m. O gunah qurbany v©¡ t©¡qsir qurbany kimi ©¡n muq©¡dd©¡sdir.
+\v 18 Bu, R©¡bb©¡ g©¡tiril©¡n t©¡qdiml©¡rd©¡n onlara veril©¡n ©¡b©¡di paydyr: Harunun h©¡r ki©­i ovlady n©¡sild©¡n-n©¡sl©¡ bunu yesin; onlara toxunan h©¡r ©­ey muq©¡dd©¡s sayylar> >>.
+\s T©¡qdis t©¡qdimi
+\p
+\v 19 R©¡bb Musaya dedi:
+\v 20 <<Harunun m©¡sh olunaca©£y gun Harunla o©£ullarynyn R©¡bb©¡ ed©¡c©¡kl©¡ri t©¡qdim budur: daimi taxyl t©¡qdimi olaraq naryn undan efanyn onda birini, yarysy s©¡h©¡r, yarysy is©¡ ax©­am,
+\v 21 zeytun ya©£y il©¡ qary©­dyrylmy©­, sacda bi©­mi©­ halda g©¡tirsin v©¡ bu taxyl t©¡qdimini parca-parca qyryb t©¡qdim etsin. Bu, R©¡bbin xo©­una g©¡l©¡n ©¡tirli t©¡qdimdir.
+\v 22 Harun n©¡slind©¡n yerin©¡ kec©¡n m©¡sh edilmi©­ kahin onu bel©¡ d©¡ hazyrlasyn; bu R©¡bbin ©¡b©¡di pay olaraq butunlukl©¡ tustul©¡dib yandyrsyn.
+\v 23 Kahinin g©¡tirdiyi h©¡r taxyl t©¡qdimi butunlukl©¡ yandyrylsyn, o yeyilm©¡zdir>>.
+\s Gunah qurbany
+\p
+\v 24 R©¡bb Musaya dedi:
+\v 25 <<Harunla o©£ullaryna bel©¡ de: <Gunah qurbanyna aid olan t©¡'limat budur. Gunah qurbany yandyrma qurban k©¡sil©¡n yerd©¡ -- R©¡bbin onund©¡ k©¡silsin. Bu qurban ©¡n muq©¡dd©¡sdir.
+\v 26 Gunah qurbanyny t©¡qdim etdiyi kahin onu muq©¡dd©¡s bir yerd©¡ -- Huzur cadyrynyn h©¡y©¡tind©¡ yesin.
+\v 27 Onun ©¡tin©¡ toxunan h©¡r bir ©­ey muq©¡dd©¡s sayylar; o qurbandan bir damla qan geyiml©¡r©¡ sycrasa, o geyim muq©¡dd©¡s bir yerd©¡ yuyulsun.
+\v 28 ¨¡tin bi©­irildiyi saxsy qab syndyrylsyn; ©¡g©¡r o tunc qabda bi©­irilibs©¡, h©¡min qab t©¡mizl©¡nib su il©¡ yaxalansyn.
+\v 29 Kahin n©¡slind©¡n h©¡r ki©­i onu yesin; o ©¡n muq©¡dd©¡sdir.
+\v 30 Lakin Muq©¡dd©¡s yerd©¡ gunahy k©¡ffar©¡ etm©¡k ucun qanyndan Huzur cadyryna g©¡tirildiyi gunah qurbanynyn hamysy yeyilm©¡zdir, qoy yandyrylsyn.
+\c 7
+\s T©¡qsir qurbany
+\p
+\v 1 T©¡qsir qurbanyna aid olan t©¡'limat budur. O, ©¡n muq©¡dd©¡sdir.
+\v 2 T©¡qsir qurbany yandyrma qurbanlar k©¡sil©¡n yerd©¡ k©¡silsin. Kahin onun qanyny qurbangahyn h©¡r t©¡r©¡fin©¡ s©¡psin.
+\v 3 Onun butun piyini t©¡qdim etsin: quyru©£unu, icalaty ort©¡n piyi,
+\v 4 belind©¡ki h©¡r iki boyr©¡yini v©¡ ustund©¡ki piyi, qaraciy©¡rin quyru©£a b©¡nz©¡r hiss©¡sini -- bunlary boyr©¡kl©¡ri il©¡ birg©¡ cyxartsyn.
+\v 5 Qoy kahin bunu R©¡bb©¡ t©¡qdim ed©¡r©¡k qurbangahda tustul©¡dib yandyrsyn. Bu, t©¡qsir qurbanydyr.
+\v 6 ¨¡tini kahin n©¡slind©¡n olan h©¡r ki©­i yesin; bu ©¡t muq©¡dd©¡s bir yerd©¡ yeyilsin, cunki o ©¡n muq©¡dd©¡sdir>>.
+\p
+\v 7 Gunah qurbanyna da, t©¡qsir qurbanyna da aid olan t©¡'limat eynidir: qurbanyn ©¡ti h©¡min qurbanla k©¡ffar©¡ ed©¡n kahin©¡ m©¡xsus olsun.
+\v 8 Bir adamyn g©¡tirdiyi yandyrma qurbanynyn d©¡risi d©¡ h©¡min qurbany t©¡qdim ed©¡n kahin©¡ m©¡xsus olsun.
+\v 9 T©¡ndird©¡ bi©­irilmi©­ h©¡r taxyl t©¡qdimi, tavada, sacda hazyrlanan h©¡r bir ©­ey, onu goturub t©¡qdim ed©¡n kahin©¡ m©¡xsus olsun.
+\v 10 Zeytun ya©£y il©¡ yo©£rulmu©­, yaxud h©¡r quru taxyl t©¡qdimi is©¡ butun Harun ovladlary arasynda b©¡rab©¡r paylara bolunsun.
+\s Unsiyy©¡t qurbany
+\p
+\v 11 R©¡bb©¡ t©¡qdim olunan unsiyy©¡t qurbanyna aid olan t©¡'limat budur.
+\v 12 ¨¡g©¡r kims©¡ onu t©¡©­©¡kkur etm©¡k ucun qurban g©¡tirs©¡, onda o, zeytun ya©£y il©¡ yo©£rulmu©­ mayasyz kok©¡l©¡r, ustun©¡ zeytun ya©£y surtulmu©­ mayasyz qo©£allar v©¡ zeytun ya©£y il©¡ naryn undan yo©£urulmu©­ kok©¡l©¡r g©¡tirsin.
+\v 13 Bundan ©¡lav©¡, o mayaly cor©¡k kok©¡l©¡rini t©¡©­©¡kkur ifad©¡ ed©¡n unsiyy©¡t qurbany il©¡ t©¡qdim olaraq g©¡tirsin.
+\v 14 Bunlaryn h©¡r novund©¡n birini R©¡bb©¡ qaldyrylan pay kimi t©¡qdim etsin. O, unsiyy©¡t qurbanynyn qanyny s©¡p©¡n kahin©¡ m©¡xsus olsun.
+\v 15 T©¡©­©¡kkur ifad©¡ ed©¡n unsiyy©¡t qurbanynyn ©¡ti qurban k©¡sil©¡n gun yeyilsin. O, s©¡h©¡r©¡ q©¡d©¡r qalmaz.
+\p
+\v 16 ¨¡g©¡r kims©¡ verdiyi ©¡hd©¡ gor©¡, yaxud konullu t©¡qdim kimi qurban g©¡tir©¡rs©¡, qurbanyn ©¡ti k©¡sildiyi gun yeyilsin, qalan hiss©¡si is©¡ sabahky gun yeyil©¡ bil©¡r,
+\v 17 lakin qurbanlyq ©¡tind©¡n qalan ucuncu gun yandyrylsyn.
+\v 18 ¨¡g©¡r unsiyy©¡t qurbanlarynyn ©¡tind©¡n ucuncu gun yeyils©¡, o qurbany g©¡tir©¡n adam q©¡bul olunmaz v©¡ qurban onun xeyrin©¡ sayylmaz, bu ©¡t iyr©¡nc sayylar v©¡ onu yey©¡n adam c©¡zasyny c©¡k©¡r.
+\p
+\v 19 Murdar sayylan h©¡r hansy bir ©­ey©¡ toxunan ©¡t yeyilm©¡m©¡li v©¡ yandyrylmalydyr. H©¡r pak adam murdar ©¡td©¡n ba©­qa h©¡r cur ©¡t yey©¡ bil©¡r;
+\v 20 murdar halda is©¡ R©¡bb©¡ k©¡sil©¡n unsiyy©¡t qurbany ©¡tini yey©¡n h©¡r k©¡s xalqy arasyndan qovulsun.
+\v 21 Bir n©¡f©¡r h©¡r hansy murdar ©¡©­yaya, insan murdarly©£yna, yaxud murdar bir heyvana, yaxud h©¡r hansy iyr©¡nc bir murdarly©£a toxunub, sonra is©¡ R©¡bbin unsiyy©¡t qurbanynyn ©¡tind©¡n yey©¡rs©¡ o, xalqy arasyndan qovulsun>>.
+\s Xalq ucun qurbanlara aid olan t©¡'limat
+\p
+\v 22 R©¡bb Musaya dedi:
+\v 23 <<Ysrail ovladlaryna bel©¡ de: <N©¡ mal-qara, n©¡ qoyun, n©¡ d©¡ keci piyini yem©¡yin.
+\v 24 T©¡bii yolla ol©¡n, yaxud parcalanyb ol©¡n heyvanyn piyini h©¡r bir ba©­qa i©­ ucun i©­l©¡d©¡ bil©¡rsiniz, lakin onu q©¡tiyy©¡n yem©¡k olmaz.
+\v 25 R©¡bb©¡ t©¡qdim olunan heyvanyn piyind©¡n yey©¡n h©¡r k©¡s xalqy arasyndan qovulsun.
+\v 26 Butun ya©­ady©£ynyz yerl©¡rd©¡ hec vaxt qu©­laryn v©¡ heyvanlaryn qanyny yem©¡yin;
+\v 27 qan yey©¡n h©¡r bir k©¡s xalqy arasyndan qovulsun> >>.
+\p
+\v 28 R©¡bb Musaya dedi:
+\v 29 <<Ysrail ovladlaryna bel©¡ de: <R©¡bb©¡ unsiyy©¡t qurbany t©¡qdim ed©¡n ©­©¡xs onun bir hiss©¡sini R©¡bbin huzuruna qurban g©¡tirsin.
+\v 30 Onu oz ©¡li il©¡ R©¡bb©¡ t©¡qdim kimi g©¡tirsin; heyvanyn piyi il©¡ do©­ ©¡tini g©¡tirib R©¡bbin huzurunda yell©¡tm©¡ t©¡qdimi versin.
+\v 31 Kahin piyi qurbangahda tustul©¡dib yandyrsyn; do©­ ©¡ti is©¡ Harunla ovladlaryna m©¡xsus olsun.
+\v 32 Unsiyy©¡t qurbanlary olan heyvanlarynyzyn sa©£ budunu qaldyrma t©¡qdimi kimi kahin©¡ verin;
+\v 33 h©¡min sa©£ bud unsiyy©¡t qurbanynyn qanyny v©¡ piyini t©¡qdim ed©¡n Harun ovladlarynyn payy olsun>.
+\v 34 Cunki M©¡n yell©¡dil©¡n do©­ ©¡tini v©¡ qaldyrylan budu Ysrail ovladlaryndan, onlaryn unsiyy©¡t qurbanlaryndan goturub kahin Harunla ovladlaryna Ysraillil©¡rd©¡n g©¡l©¡n ©¡b©¡di pay kimi vermi©­©¡m.
+\v 35 Bu, R©¡bb©¡ kahinlik etm©¡k ucun onlary t©¡qdim etdiyi gund©¡ R©¡bb©¡ veril©¡n t©¡qdiml©¡rd©¡n Harunun v©¡ ovladlarynyn payydyr;
+\v 36 Harunla ovladlary m©¡sh olundu©£u gun R©¡bb ©¡mr etmi©­dir ki, n©¡sild©¡n-n©¡sl©¡ Ysrail ovladlary bu ©¡b©¡di payy onlara versinl©¡r>>.
+\p
+\v 37 Bu, yandyrma qurbanyna, taxyl t©¡qdimin©¡, gunah qurbanyna, t©¡qsir qurbanyna, t©¡qdis t©¡qdimin©¡ v©¡ unsiyy©¡t qurbanyna aid olan
+\v 38 R©¡bbin Sina da©£ynda Musaya ©¡mr etdiyi t©¡'limatdyr. R©¡bb bu t©¡'limaty Ysrail ovladlaryna Sina s©¡hrasynda qurbanlaryny Ona t©¡qdim etm©¡kl©¡ ©¡laq©¡dar ©¡mr etdiyi gund©¡ vermi©­di.
+\c 8
+\s Harunla o©£ullarynyn kahinliy©¡ t©¡qdis olunmasy
+\r (Cyx. 29:1-37)
+\p
+\v 1 R©¡bb Musaya dedi:
+\v 2 <<Harunla o©£ullaryny, geyiml©¡rini, m©¡sh ya©£yny v©¡ gunah qurbany k©¡sm©¡k ucun bir bu©£a, iki qoc, bir s©¡b©¡t mayasyz cor©¡k gotur.
+\v 3 Sonra butun icmany Huzur cadyrynyn giri©­in©¡ topla>>.
+\p
+\v 4 Musa R©¡bbin ©¡mrin©¡ ©¡m©¡l etdi. Ycma Huzur cadyrynyn giri©­in©¡ yy©£ylanda
+\v 5 Musa onlara dedi: <<R©¡bbin ©¡mr etdiyi budur>>.
+\p
+\v 6 Sonra Musa Harunla o©£ullaryny ir©¡li g©¡tirib onlary su il©¡ yuyundurdu.
+\v 7 Harunun ©¡ynin©¡ xirq©¡sini geyindirib belin©¡ qur©­a©£yny ba©£lady v©¡ ustund©¡n cubb©¡sini geyindirdi. Sonra efodu ustun©¡ qoydu v©¡ k©¡m©¡rini belin©¡ ba©£layyb b©¡rkitdi.
+\v 8 Efodun ustund©¡n do©­luyunu, do©­luyund©¡ is©¡ Urim v©¡ Tummimi yerl©¡©­dirdi.
+\v 9 Onun ba©­yna calmany, calmanyn qabaq hiss©¡sin©¡ qyzyl lovh©¡ciyi olan muq©¡dd©¡slik tacyny qoydu. R©¡bbin Musaya ©¡mr etdiyi kimi oldu.
+\p
+\v 10 Musa m©¡sh ya©£yny goturub m©¡sk©¡ni v©¡ icind©¡ki h©¡r ©­eyi m©¡sh ed©¡r©¡k t©¡qdis etdi.
+\v 11 Sonra m©¡sh ya©£yny qurbangaha yeddi d©¡f©¡ cil©¡yib onunla butun avadanly©£yny, l©¡y©¡nl©¡ altly©£yny da t©¡qdis etm©¡k ucun m©¡sh etdi.
+\v 12 Musa bir az m©¡sh ya©£y goturub Harunun ba©­yna tok©¡r©¡k onu t©¡qdis etm©¡k ucun m©¡sh etdi.
+\v 13 Sonra Musa Harunun o©£ullaryny ir©¡li g©¡tirdi, onlara xirq©¡ geyindirdi, bell©¡rin©¡ qur©­aq ba©£lady v©¡ ba©­laryna papaq qoydu. R©¡bbin Musaya ©¡mr etdiyi kimi oldu.
+\p
+\v 14 Bundan sonra Musa gunah qurbany ucun n©¡z©¡rd©¡ tutulmu©­ bu©£any g©¡tirdi. Harunla o©£ullary h©¡min bu©£anyn ba©­yna ©¡ll©¡rini qoydular.
+\v 15 Musa bu©£any k©¡sdi, qanyny goturub barma©£y il©¡ qurbangahyn buynuzlarynyn ©¡trafyna c©¡k©¡r©¡k qurbangahy pak etdi. Sonra qanyn qalan hiss©¡sini qurbangahyn altly©£yna tokdu v©¡ murdarly©£yny k©¡ffar©¡ etm©¡k ucun onu t©¡qdis etdi.
+\v 16 Musa heyvanyn ustund©¡ki butun piyini, qaraciy©¡rin quyru©£a b©¡nz©¡r hiss©¡sini, h©¡r iki boyr©¡kl©¡ piyini goturub qurbangahda tustul©¡dib yandyrdy.
+\v 17 Bu©£any -- d©¡risini, ©¡tini v©¡ ba©£yrsaqlaryny du©­©¡rg©¡nin k©¡narynda yandyrdy. R©¡bbin Musaya ©¡mr etdiyi kimi oldu.
+\p
+\v 18 Musa yandyrma qurbany ucun n©¡z©¡rd©¡ tutulmu©­ qocu g©¡tirdi. Harunla o©£ullary ©¡ll©¡rini qocun ba©­yna qoydular.
+\v 19 Musa qocu k©¡sdi v©¡ qanyny qurbangahyn h©¡r t©¡r©¡fin©¡ s©¡pdi.
+\v 20 Qocu tik©¡-tik©¡ do©£rady; Musa qocun ba©­yny, tik©¡l©¡rini v©¡ piyini tustul©¡dib yandyrdy.
+\v 21 Sonra icalatyny v©¡ budlaryny su il©¡ yudu v©¡ butun qocu qurbangahda tustul©¡dib yandyrdy. Bu, yandyrma qurbany, R©¡bbin xo©­una g©¡l©¡n ©¡tirli t©¡qdim idi. R©¡bbin Musaya ©¡mr etdiyi kimi oldu.
+\p
+\v 22 Musa o biri qocu -- t©¡qdis qocunu g©¡tirdi; Harun v©¡ o©£ullary ©¡ll©¡rini qocun ba©­yna qoydular.
+\v 23 Musa onu k©¡sdi; qanyndan bir az goturub Harunun sa©£ qula©£ynyn m©¡rc©¡yin©¡, sa©£ ©¡linin v©¡ sa©£ aya©£ynyn ba©­ barma©£yna c©¡kdi.
+\v 24 Bundan sonra Musa Harunun o©£ullaryny g©¡tirib onlaryn sa©£ qulaq m©¡rc©¡kl©¡rin©¡, sa©£ ©¡ll©¡rinin ba©­ barmaqlaryna v©¡ sa©£ ayaqlarynyn ba©­ barmaqlaryna qan c©¡kdi. Musa heyvanyn qanyny qurbangahyn h©¡r t©¡r©¡fin©¡ s©¡pdi.
+\v 25 Sonra piyini, quyru©£u, icalatyn ustund©¡ki piyi, qaraciy©¡rin quyru©£a b©¡nz©¡r hiss©¡sini, h©¡r iki boyr©¡kl©¡ piyini v©¡ sa©£ budunu goturdu.
+\v 26 R©¡bbin onund©¡ olan mayasyz cor©¡kl©¡r s©¡b©¡tind©¡n bir mayasyz kok©¡, bir zeytun ya©£y il©¡ yo©£rulmu©­ cor©¡k kok©¡si v©¡ bir qo©£al goturub piyl©¡ sa©£ budun ustun©¡ qoydu.
+\v 27 O, hamysyny R©¡bbin huzurunda yell©¡tm©¡ t©¡qdimi ucun Harunun v©¡ o©£ullarynyn ©¡ll©¡rin©¡ verdi.
+\v 28 Sonra Musa h©¡min ©­eyl©¡ri onlaryn ©¡ll©¡rind©¡n alyb qurbangahda yandyrma qurbany il©¡ birlikd©¡ tustul©¡dib yandyrdy. Bu, t©¡qdis qurbany, R©¡bbin xo©­una g©¡l©¡n ©¡tirli t©¡qdimdir.
+\v 29 Musa do©­ ©¡tini goturdu v©¡ onu R©¡bbin huzurunda yell©¡d©¡r©¡k t©¡qdim etdi. Bu, t©¡qdis qurbany olan qocdan Musanyn payy idi. R©¡bbin Musaya ©¡mr etdiyi kimi oldu.
+\p
+\v 30 Musa m©¡sh ya©£yny v©¡ qurbangahdaky qany goturub Haruna, onun geyiml©¡rin©¡, o©£ullaryna v©¡ geyiml©¡rin©¡ cil©¡di. Bel©¡likl©¡, Harunu v©¡ onun geyiml©¡rini, o©£ullaryny v©¡ onlaryn geyiml©¡rini t©¡qdis etdi.
+\p
+\v 31 Sonra Musa Harunla o©£ullaryna dedi: <<¨¡ti Huzur cadyrynyn giri©­ind©¡ qaynadyn v©¡ <Harunla o©£ullary onu yesin> deyib ©¡mr etdiyim©¡ gor©¡ onu orada t©¡qdis t©¡qdimi ucun s©¡b©¡td©¡ki cor©¡kl©¡ yeyin.
+\v 32 Cor©¡yin v©¡ ©¡tin qalan hiss©¡l©¡rini yandyryn.
+\v 33 T©¡qdis gunl©¡ri ba©­a catana q©¡d©¡r yeddi gun Huzur cadyrynyn giri©­ind©¡n k©¡nara cyxmayyn; cunki v©¡zif©¡y©¡ kecm©¡ vaxtynyz yeddi gun davam ed©¡c©¡k.
+\v 34 Bu gun edil©¡n h©¡r ©­eyi R©¡bb k©¡ffar©¡niz ucun ©¡mr etdi.
+\v 35 Yeddi gun ©¡rzind©¡ gec©¡-gunduz Huzur cadyrynyn giri©­ind©¡ qalyn v©¡ R©¡bbin buyru©£una riay©¡t edin ki, olm©¡y©¡siniz. M©¡n©¡ bel©¡ ©¡mr verilib>>.
+\p
+\v 36 Harunla o©£ullary R©¡bbin Musa vasit©¡sil©¡ ©¡mr etdiyi h©¡r ©­ey©¡ ©¡m©¡l etdil©¡r.
+\c 9
+\s Harun qurban g©¡tirir
+\p
+\v 1 Bundan s©¡kkiz gun sonra Musa Harunla o©£ullaryny v©¡ Ysrail a©£saqqallaryny yanyna ca©£yryb
+\v 2 Haruna dedi: <<Ozun ucun gunah qurbany kimi qusursuz bir erk©¡k dana v©¡ yandyrma qurban kimi qusursuz bir qoc gotur v©¡ R©¡bbin huzurunda t©¡qdim et.
+\v 3 Sonra Ysrail ovladlaryna de: <Gunah qurbany kimi bir t©¡k©¡, yandyrma qurbany kimi birillik qusursuz bir dana v©¡ birillik qusursuz bir to©£lu,
+\v 4 R©¡bbin huzurunda k©¡sil©¡n unsiyy©¡t qurbanlary kimi bir bu©£a, bir qoc v©¡ zeytun ya©£y il©¡ yo©£urulmu©­ taxyl t©¡qdiml©¡ri goturun. Cunki bu gun R©¡bb siz©¡ gorun©¡c©¡k> >>.
+\p
+\v 5 Musanyn ©¡mr etdiyi h©¡r ©­ey Huzur cadyrynyn onun©¡ g©¡tirildi. Sonra butun icma yaxynla©­yb R©¡bbin huzurunda durdu.
+\v 6 Musa dedi: <<Budur, R©¡bb nec©¡ ©¡mr etmi©­dir, bel©¡ h©¡r©¡k©¡t edin v©¡ R©¡bbin izz©¡ti siz©¡ gorun©¡c©¡k>>.
+\v 7 Musa Haruna dedi: <<Qurbangaha yaxynla©­ v©¡ ozun ucun gunah qurbany il©¡ yandyrma qurbanyny g©¡tir. H©¡m ozunun, h©¡m d©¡ xalqynyn gunahlaryny bunlarla k©¡ffar©¡ et. Xalqyn qurbanyny da t©¡qdim ed©¡r©¡k onlaryn gunahyny bununla k©¡ffar©¡ et. R©¡bb ©¡mr etdiyi kimi olsun>>.
+\p
+\v 8 Harun qurbangaha yaxynla©­yb ozu ucun gunah qurbany olan danany k©¡sdi.
+\v 9 Onun qanyny Harunun o©£ullary atalaryna t©¡qdim etdil©¡r. Harun barma©£yny qana batyryb qurbangahyn buynuzlaryna c©¡kdi; qanyn qalan hiss©¡sini is©¡ qurbangahyn altly©£yna tokdu.
+\v 10 Sonra gunah qurbanynyn piyini, boyr©¡kl©¡rini, qaraciy©¡rini, quyru©£a b©¡nz©¡r hiss©¡sini qurbangahda tustul©¡dib yandyrdy. R©¡bbin Musaya ©¡mr etdiyi kimi oldu.
+\v 11 Qurbanyn ©¡ti il©¡ d©¡risini du©­©¡rg©¡nin k©¡narynda yandyrdy.
+\p
+\v 12 Bundan sonra Harun yandyrma qurbanyny k©¡sdi. Onun qanyny Harunun o©£ullary atasyna g©¡tirdil©¡r; o da qany qurbangahyn h©¡r t©¡r©¡fin©¡ s©¡pdi.
+\v 13 Parca-parca k©¡sil©¡n qurbany v©¡ ba©­yny Haruna g©¡tirdil©¡r; o da onlary qurbangahda tustul©¡dib yandyrdy.
+\v 14 Qurbanyn icalaty il©¡ budlaryny yuyub qurbangahda yandyrma qurbany il©¡ birg©¡ tustul©¡dib yandyrdy.
+\v 15 Bundan sonra Harun xalqyn qurbanyny t©¡qdim etdi. Xalq ucun gunah qurbany olan t©¡k©¡ni goturub k©¡sdi; onu birinci gunah qurbany kimi g©¡tirdi.
+\v 16 Yandyrma qurbany ucun heyvan g©¡tirdi v©¡ onu qayda-qanuna uy©£un olaraq t©¡qdim etdi.
+\v 17 Sonra Harun taxyl t©¡qdimini g©¡tirdi. S©¡h©¡r t©¡qdim olunan yandyrma qurbanyndan savayy ovuclaryny taxyl t©¡qdimi il©¡ doldurub qurbangahda tustul©¡d©¡r©¡k yandyrdy.
+\p
+\v 18 Harun xalq ucun unsiyy©¡t qurbany olan bu©£any v©¡ qocu k©¡sdi. Harunun o©£ullary onlaryn qanyny atasyna g©¡tirdil©¡r; o da qany qurbangahyn h©¡r t©¡r©¡fin©¡ s©¡pdi.
+\v 19 Bu©£anyn v©¡ qocun piyini, quyru©£unu, icalaty ort©¡n piyini, boyr©¡kl©¡rini, qaraciy©¡rinin quyru©£a b©¡nz©¡r hiss©¡sini goturub
+\v 20 do©­ ©¡tl©¡rini ustun©¡ qoydular. Harun da bu piyi qurbangahda tustul©¡dib yandyrdy,
+\v 21 do©­ ©¡tl©¡rini is©¡ sa©£ budlary il©¡ birlikd©¡ R©¡bbin onund©¡ yell©¡d©¡r©¡k t©¡qdim etdi. R©¡bbin Musaya ©¡mr etdiyi kimi oldu.
+\p
+\v 22 Harun gunah qurbanyny, yandyrma qurbanyny v©¡ unsiyy©¡t qurbanyny g©¡tirdikd©¡n sonra ©¡ll©¡rini xalqa do©£ru uzadyb onlara xeyir-dua verdi. Sonra o a©­a©£y du©­du.
+\p
+\v 23 Musa il©¡ Harun Huzur cadyryna girdil©¡r. Sonra onlar cyxyb birlikd©¡ xalqa xeyir-dua verdil©¡r. O vaxt R©¡bbin izz©¡ti butun xalqa gorundu
+\v 24 v©¡ R©¡bbin huzurundan od cyxyb qurbangahdaky yandyrma qurbany il©¡ piyi yandyraraq yox etdi. Butun xalq bunu gor©¡r©¡k sevincd©¡n qy©­qyryb uzust©¡ yer©¡ du©­du.
+\c 10
+\s Nadavla Avihunun m©¡hv olmasy
+\p
+\v 1 Harun o©£ullary Nadav v©¡ Avihu buxurdanlaryny goturub icin©¡ koz©¡rmi©­ komurl©¡ buxur qoydular v©¡ R©¡bbin onun©¡ haram od g©¡tirdil©¡r. Bel©¡ t©¡qdimi R©¡bb ©¡mr etm©¡mi©­di.
+\v 2 R©¡bb huzurundan od gond©¡rib onlary m©¡hv etdi. Onlar R©¡bbin huzurunda oldul©¡r.
+\v 3 Musa Haruna dedi: <<Budur, R©¡bb bel©¡ demi©­dir: <M©¡n©¡ yaxynla©­anlar M©¡ni muq©¡dd©¡s saysynlar; butun xalq m©¡ni izz©¡tl©¡ndirsin>. Harun is©¡ susurdu.
+\p
+\v 4 Musa Harunun ©¡misi Uzzielin o©£ullary Mi©­aell©¡ Elsafany ca©£yryb dedi: <<Yaxyn g©¡lin v©¡ qarda©­larynyzyn c©¡s©¡dl©¡rini Muq©¡dd©¡s yerin onund©¡n du©­©¡rg©¡nin k©¡naryna aparyb qoyun>>.
+\v 5 Musa bu sozu dey©¡n kimi onlar yaxynla©­dylar v©¡ c©¡s©¡dl©¡ri xirq©¡l©¡ri ©¡ynind©¡c©¡ du©­©¡rg©¡nin k©¡naryna aparyb qoydular.
+\v 6 Musa Haruna v©¡ onun sa©£ qalan o©£ullary Eleazar v©¡ Ytamara dedi: <<Siz yasly olaraq saclarynyzy da©£ytmayyn, geyiml©¡rinizi cyrmayyn. Yoxsa ol©¡rsiniz v©¡ R©¡bb butun icmaya q©¡z©¡bl©¡n©¡r. Ancaq butun Ysrailli soyda©­larynyz R©¡bbin yandyrdy©£y adamlaryn yasyny tutsun.
+\v 7 Huzur cadyrynyn giri©­ind©¡n k©¡nara cyxmayyn, yoxsa ol©¡rsiniz, cunki R©¡bbin m©¡sh ya©£y sizin ustunuzd©¡dir>>. Onlar da Musanyn dediyi kimi etdil©¡r.
+\s Kahinl©¡r ucun t©¡'limat
+\p
+\v 8 R©¡bb Haruna dedi:
+\v 9 <<S©¡n v©¡ ovladlaryn Huzur cadyryna n©¡ ©­©¡rab, n©¡ d©¡ kefl©¡ndirici ba©­qa icki icib girm©¡yin, yoxsa ol©¡rsiniz. Qoy bu n©¡sild©¡n-n©¡sl©¡ sizin ucun ©¡b©¡di qayda olsun.
+\v 10 Muq©¡dd©¡sl©¡ adi ©­eyl©¡ri ayyrd edin, h©¡m d©¡ pak v©¡ murdar ©­eyl©¡r arasynda f©¡rq qoyun.
+\v 11 M©¡nim Musa vasit©¡sil©¡ b©¡yan etdiyim butun qaydalary Ysrail ovladlaryna oyr©¡din>>.
+\p
+\v 12 Musa Haruna v©¡ sa©£ qalan o©£ullary Eleazarla Ytamara dedi: <<R©¡bb©¡ t©¡qdim olunandan qalan taxyl t©¡qdimini goturun v©¡ mayasyz cor©¡k bi©­irib qurbangahyn yanynda yeyin, cunki bu ©¡n muq©¡dd©¡sdir.
+\v 13 Onu muq©¡dd©¡s bir yerd©¡ yeyin, m©¡n©¡ verilmi©­ ©¡mr©¡ gor©¡ bu, R©¡bb©¡ g©¡tiril©¡n t©¡qdiml©¡rind©¡n s©¡nin v©¡ ovladlarynyn payyna du©­ur.
+\v 14 Yell©¡dil©¡n do©­ ©¡tini v©¡ qaldyrylan bud ©¡tini is©¡ s©¡n, o©£ullaryn v©¡ qyzlaryn pak bir yerd©¡ yeyin; cunki bunlar Ysrail ovladlarynyn unsiyy©¡t qurbanlaryndan s©¡nin v©¡ ovladlarynyn payy kimi ayrylyb.
+\v 15 Qaldyrylan bud ©¡ti v©¡ yell©¡dil©¡n do©­ ©¡ti R©¡bbin onund©¡ yell©¡tm©¡k ucun piy t©¡qdimi il©¡ g©¡tirin. Bu, sizin v©¡ ovladlarynyzyn ©¡b©¡di payy olacaq. R©¡bb bel©¡ ©¡mr etmi©­dir>>.
+\p
+\v 16 Musa gunah qurbany olan t©¡k©¡ni axtardy. O is©¡ yandyrylmy©­dy. Musa Harunun sa©£ qalan o©£ullaryna -- Eleazara v©¡ Ytamara q©¡z©¡bl©¡nib dedi:
+\v 17 <<Siz n©¡ ucun gunah qurbanyny muq©¡dd©¡s sayylan yerd©¡ yem©¡diniz? Cunki bu qurban ©¡n muq©¡dd©¡sdir v©¡ siz©¡ verilib ki, onunla icmanyn gunahlarynyn c©¡zasyny uz©¡rind©¡n goturub onlar ucun R©¡bbin onund©¡ k©¡ffar©¡ ed©¡siniz.
+\v 18 T©¡k©¡nin qany ic©¡ri, Muq©¡dd©¡s yer©¡ g©¡tirilm©¡di. M©¡n siz©¡ ©¡mr etdiyim kimi siz onun ©¡tini mutl©¡q Muq©¡dd©¡s yerd©¡ yem©¡li idiniz>>.
+\v 19 Harun Musaya dedi: <<Bu gun gunah qurbany v©¡ yandyrma qurbany R©¡bbin onund©¡ t©¡qdim olunmu©­dur. Ancaq ba©­yma bel©¡ i©­ g©¡ldi. ¨¡g©¡r m©¡n bu gun gunah qurbanyny yemi©­ olsaydym, o, R©¡bb©¡ m©¡qbul olardymy?>>
+\v 20 Musa bunu e©­idib razyla©­dy.
+\c 11
+\s ¨¡ti yeyil©¡n v©¡ yeyilm©¡y©¡n heyvanlar
+\r (Qan.T©¡k. 14:3-21)
+\p
+\v 1 R©¡bb Musa il©¡ Haruna bel©¡ dedi:
+\v 2 <<Ysrail ovladlaryna bel©¡ deyin: <Quruda ya©­ayan heyvanlardan bel©¡l©¡rin ©¡tini yem©¡k olar.
+\v 3 H©¡r hansy qo©­adyrnaqly gov©­©¡y©¡n heyvanyn ©¡tini yey©¡ bil©¡rsiniz.
+\v 4 Lakin gov©­©¡y©¡n, yaxud qo©­adyrnaqly heyvanlar icind©¡ bunlary yem©¡yin: d©¡v©¡, cunki o gov©­©¡s©¡ d©¡ qo©­adyrnaqly deyil, buna gor©¡ d©¡ sizin ucun haramdyr;
+\v 5 qayadov©­any, cunki o gov©­©¡s©¡ d©¡ qo©­adyrnaqly deyil, buna gor©¡ d©¡ sizin ucun haramdyr;
+\v 6 dov©­an, cunki o gov©­©¡s©¡ d©¡ qo©­adyrnaqly deyil, buna gor©¡ d©¡ sizin ucun haramdyr;
+\v 7 donuz, cunki o qo©­adyrnaqly olsa da, gov©­©¡mir, buna gor©¡ d©¡ sizin ucun haramdyr.
+\v 8 Onlaryn n©¡ ©¡tini yeyin, n©¡ d©¡ le©­in©¡ toxunun, onlar sizin ucun haramdyr.
+\p
+\v 9 Sularda, d©¡nizl©¡rd©¡, yaxud caylarda ya©­ayan heyvanlardan uzg©¡cl©¡ri v©¡ pulcuqlary olanlaryn hamysyny yey©¡ bil©¡rsiniz.
+\v 10 Amma sularda, d©¡nizl©¡rd©¡, yaxud caylarda qayna©­anlardan uzg©¡cl©¡ri v©¡ pulcuqlary olmayan h©¡r canly m©¡xluq sizin ucun iyr©¡nc olsun.
+\v 11 Onlaryn ©¡tini yem©¡yin v©¡ le©­ind©¡n iyr©¡nin; onlar sizin ucun iyr©¡nc olsun.
+\v 12 Sularda uzg©¡cl©¡ri v©¡ pulcuqlary olmayanlaryn hamysy sizin ucun iyr©¡nc olsun.
+\p
+\v 13 Qu©­lardan bunlary iyr©¡nc oldu©£una gor©¡ yem©¡yin: qartal, kec©¡l©¡k©¡rk©¡s, qaraqu©­,
+\v 14 cala©£an, butun ©­ahin cinsind©¡n olanlary,
+\v 15 butun qar©£a cinsind©¡n olanlary,
+\v 16 d©¡v©¡qu©­u, bayqu©­, qa©£ayy, butun qyr©£y cinsind©¡n olanlary,
+\v 17 yapalaq, qarabatdaq, boyuk bayqu©­,
+\v 18 a©£ bayqu©­, qutan, le©­ k©¡rk©¡si,
+\v 19 leyl©¡k, butun va©£ cinsind©¡n olanlary, ©­anapipik, yarasa.
+\p
+\v 20 Dordayaqla g©¡z©¡n, qanadly qayna©­anlaryn hamysy da sizin ucun iyr©¡nc olsun.
+\v 21 Lakin dordayaqla g©¡z©¡n, qanadly qayna©­anlardan yerd©¡ sycramaq ucun oynaqly ayaqlary olanlary yey©¡ bil©¡rsiniz;
+\v 22 onlardan butun c©¡yirtk©¡ cinsind©¡n olanlary, butun kec©¡l c©¡yirtk©¡ cinsind©¡n olanlary, butun sis©¡k cinsind©¡n olanlary, butun ©­ala cyrcyramasy cinsind©¡n olanlary yem©¡k olar.
+\v 23 Butun dig©¡r dordayaqly qanadly qayna©­anlar is©¡ sizin ucun iyr©¡nc olsun.
+\p
+\v 24 Bu heyvanlardan siz ozunuz murdar ola bil©¡rsiniz. H©¡r kim onlaryn le©­in©¡ toxunursa, ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 25 Onlaryn le©­ind©¡n bir hiss©¡sini da©­yyan h©¡r k©¡s d©¡ geyiml©¡rini yusun; ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 26 Qo©­adyrna©£y olmayan, yaxud gov©­©¡m©¡y©¡n h©¡r dyrnaqly heyvan sizin ucun murdar olsun. Onlaryn le©­in©¡ toxunan h©¡r k©¡s murdar sayylsyn.
+\v 27 P©¡nc©¡l©¡ri ustund©¡ yeriy©¡n dordayaqly h©¡r heyvan sizin ucun murdar olsun; onlaryn le©­in©¡ toxunan h©¡r k©¡s ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 28 Onlaryn le©­ini da©­yyan geyiml©¡rini yusun v©¡ ax©­ama q©¡d©¡r murdar sayylsyn. Bu heyvanlar sizin ucun murdar sayylsyn.
+\p
+\v 29 Yerd©¡ qayna©­an heyvanlar arasynda sizin ucun murdar olan bunlardyr: kor sican, sican, h©¡r nov k©¡rt©¡nk©¡l©¡,
+\v 30 gekkon, varan, k©¡rt©¡ncik, k©¡l©¡z, buq©¡l©¡mun.
+\v 31 Bunlar butun qayna©­anlar arasynda sizin ucun murdar olsun. Onlaryn le©­in©¡ toxunan h©¡r k©¡s ax©­amad©¡k murdar sayylsyn.
+\v 32 Onlardan birisinin le©­i ustun©¡ du©­©¡n h©¡r ©­ey murdar sayylsyn. H©¡r taxta, parca, d©¡ri, yaxud gi©­ ©¡©­ya n©¡ cur i©­ ucun i©­l©¡ns©¡, suya salynsyn. Ax©­ama q©¡d©¡r murdar sayylsyn, ax©­amdan sonra t©¡miz sayylsyn.
+\v 33 Onlardan biri gil qabyn icin©¡ du©­s©¡, onun icind©¡ki h©¡r ©­ey murdar sayylsyn v©¡ qab qyrylsyn.
+\v 34 Bel©¡ bir qabdan su xor©¡yin icin©¡ tokuls©¡, o xor©¡k murdarlanyr. Bu cur qabyn icind©¡ h©¡r icki murdarlanyr.
+\v 35 O heyvanlardan birinin le©­i ustun©¡ du©­©¡n h©¡r bir ©­ey murdar sayylsyn. Yst©¡r t©¡ndir, ist©¡rs©¡ d©¡ ocaq sokulsun, cunki murdarlanyb; onlar sizin ucun murdar olsun.
+\v 36 Ancaq su bula©£y, yaxud su anbary pak sayylsyn. Bu heyvanlaryn le©­in©¡ toxunan h©¡r k©¡s murdar sayylsyn.
+\v 37 Bunlardan birinin le©­i ©¡kin ucun ayrylmy©­ toxumun ustun©¡ du©­©¡rs©¡, o toxum t©¡miz sayylsyn.
+\v 38 Amma le©­ suya salynmy©­ toxumun ustun©¡ du©­©¡rs©¡ toxum sizin ucun murdar olsun.
+\p
+\v 39 ¨¡ti sizin ucun yem©¡li heyvanlardan biri ol©¡rs©¡, le©­in©¡ toxunan adam ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 40 O heyvanyn le©­ind©¡n yey©¡n adam geyimini yusun v©¡ ax©­ama q©¡d©¡r murdar sayylsyn. Le©­ini da©­yyan adam da geyiml©¡ri yusun v©¡ ax©­ama q©¡d©¡r murdar sayylsyn.
+\p
+\v 41 Yer uzund©¡ surun©¡n h©¡r qayna©­an heyvan sizin ucun iyr©¡nc olsun; onu yem©¡yin.
+\v 42 Yst©¡r qarny ustund©¡, ist©¡r dord aya©£y il©¡ surun©¡n, ya da yer uzund©¡ki coxayaqly olan qayna©­an heyvanlardan yem©¡yin, cunki onlar iyr©¡ncdir.
+\v 43 Qayna©­an heyvanlaryn hec biri il©¡ ozunuzu iyr©¡nc edib murdarlamayyn, cunki onlara gor©¡ siz murdar olarsynyz.
+\p
+\v 44 Allahynyz R©¡bb M©¡n©¡m. Ozunuzu t©¡qdis edin v©¡ muq©¡dd©¡s olun, cunki M©¡n muq©¡dd©¡s©¡m; ozunuzu yerd©¡ surun©¡n hec bir qayna©­an heyvanla murdar etm©¡yin.
+\v 45 Cunki Allahynyz olmaq ucun sizi Misir torpa©£yndan cyxaran R©¡bb M©¡n©¡m. Muq©¡dd©¡s olun, cunki M©¡n muq©¡dd©¡s©¡m> >>.
+\p
+\v 46 Heyvan, qu©­, sularda uz©¡n h©¡r cur canly m©¡xluq, yer uzund©¡ qayna©­an h©¡r cur heyvan haqqynda t©¡'limat budur.
+\v 47 Bununla pakla murdar ©­eyl©¡r arasynda, yeyil©¡n v©¡ yeyilm©¡y©¡n heyvanlar arasynda f©¡rq qoyulur.
+\c 12
+\s Zahy qadynlar ucun qaydalar
+\p
+\v 1 R©¡bb Musaya dedi:
+\v 2 <<Ysrail ovladlaryna bel©¡ de: <Hamil©¡ olub o©£lan u©­a©£y do©£an bir qadyn ayba©­y, murdarlyq dovrund©¡ oldu©£u kimi yeddi gun murdar sayylsyn.
+\v 3 S©¡kkizinci gun u©­aq sunn©¡t olunsun.
+\v 4 Qadyn qanaxmadan paklanmaq ucun daha otuz uc gun gozl©¡sin. Bu paklanma dovru bit©¡n©¡ q©¡d©¡r qadyn hec bir muq©¡dd©¡s ©­ey©¡ toxunmamaly v©¡ muq©¡dd©¡s m©¡kana yaxynla©­mamalydyr.
+\p
+\v 5 ¨¡g©¡r bir qadyn qyz u©­a©£y do©£arsa, ayba©­y vaxty kimi iki h©¡ft©¡ murdar sayylsyn; v©¡ paklanmaq ucun ©¡lav©¡ olaraq altmy©­ alty gun gozl©¡sin.
+\p
+\v 6 O©£lan yaxud qyz u©­a©£y do©£ub paklanma mudd©¡ti bit©¡nd©¡ qadyn Huzur cadyrynyn giri©­in©¡ birillik to©£lunu yandyrma qurbany kimi v©¡ goy©¡rcin, yaxud qumru qu©­unu kahinin yanyna gunah qurbany kimi g©¡tirsin.
+\v 7 Kahin bunlary R©¡bbin huzurunda qurban g©¡tirib, zahy qadyn ucun k©¡ffar©¡ etsin ki, o qan axmasyndan pak olsun. Qyz ya o©£lan do©£an zahy qadyn ucun t©¡'limat budur.
+\p
+\v 8 ¨¡g©¡r qadynyn to©£lu g©¡tirm©¡y©¡ gucu catmyrsa, onda o, birini yandyrma qurbany, o biri is©¡ gunah qurbany olaraq iki qumru qu©­u, yaxud iki goy©¡rcin g©¡tirsin> >>. Bununla kahin h©¡min zahy ucun k©¡ffar©¡ etsin ki, o pak olsun.
+\c 13
+\s Cuzam v©¡ d©¡ri x©¡st©¡likl©¡ri
+\p
+\v 1 R©¡bb Musaya v©¡ Haruna dedi:
+\v 2 <<Bir adamyn d©¡risind©¡ ©­i©­, yaxud s©¡pki, yaxud l©¡k©¡ ©¡m©¡l©¡ g©¡lib d©¡rid©¡ cuzam|fn kimi gorun©¡n bir ©¡lam©¡ti olarsa, qoy o adam kahin Harunun, yaxud onun n©¡slind©¡n olan kahinl©¡rin birinin yanyna g©¡tirilsin.
+\f 13:2 Cuzam, yaxud iyr©¡nc d©¡ri x©¡st©¡liyi.
+\v 3 Kahin d©¡rid©¡ki ©¡lam©¡t©¡ baxsyn. ¨¡lam©¡t ustund©¡ki tukl©¡ri a©£ardyb d©¡rid©¡n d©¡rin goruns©¡, bu, cuzamyn bir ©¡lam©¡tidir. Kahin baxyb o adamy murdar e'lan etsin.
+\v 4 ¨¡g©¡r d©¡risind©¡ki l©¡k©¡ a©£ olub d©¡rid©¡n d©¡rin gorunm©¡s©¡ v©¡ ustund©¡ki tukl©¡ri a©£artmasa, kahin azarlyny yeddi gun mudd©¡tin©¡ t©¡crid etsin.
+\v 5 Yeddinci gun kahin yen©¡ d©¡ ona baxsyn. ¨¡lam©¡t gozund©¡ d©¡risin©¡ yayylmy©­ deyil, yerind©¡ qalybsa, kahin onu yen©¡ d©¡ yeddi gun mudd©¡tin©¡ t©¡crid etsin.
+\v 6 Yeddinci gun kahin yen©¡ d©¡ ona baxsyn. ¨¡lam©¡t d©¡risin©¡ yayylmayyb, solubsa, kahin o adamy pak e'lan etsin. Bu azar d©¡ri s©¡pm©¡sidir. Qoy o adam geyiml©¡rini yusun, sonra pak sayylsyn.
+\v 7 Lakin kahin ona baxyb pak saydyqdan sonra s©¡pm©¡ d©¡risin©¡ yayylyrsa, o yen©¡ d©¡ ozunu kahin©¡ gost©¡rsin.
+\v 8 Kahin yen©¡ d©¡ ona baxsyn, d©¡risind©¡ki s©¡pm©¡ yayylybsa, kahin o adamy murdar e'lan etsin. Bu cuzamdyr.
+\p
+\v 9 Bir adamyn d©¡risind©¡ cuzam ©¡lam©¡ti ©¡m©¡l©¡ g©¡l©¡rs©¡, qoy o adam kahinin yanyna g©¡tirilsin.
+\v 10 Kahin ona baxsyn, d©¡rid©¡ki tukl©¡ri a©£ardan xoraly a©£ bir ©­i©­ varsa,
+\v 11 bu, kok salmy©­ cuzamdyr. Kahin o adamy murdar e'lan etsin, amma t©¡crid etm©¡sin, cunki o murdardyr.
+\v 12 ¨¡g©¡r cuzam d©¡riy©¡ yayylyb butun b©¡d©¡ni burus©¡ v©¡ ©¡lam©¡t onu t©¡p©¡d©¡n dyrna©£ad©¡k tutmasy kahin©¡ goruns©¡,
+\v 13 qoy kahin diqq©¡tl©¡ baxsyn. Cuzam, h©¡qiq©¡t©¡n, butun b©¡d©¡ni ortubs©¡, kahin azarlyny pak e'lan etsin. A©£ardy©£y ucun o adam pak sayylsyn.
+\v 14 Lakin o adamda xoralanma goruns©¡ o, murdar sayylsyn.
+\v 15 Kahin o adama baxyb xoralanma gors©¡, onu murdar e'lan etsin. Xoralanma murdardyr, o, cuzamdyr.
+\v 16 Xoralanma sa©£alyb a©£ardy©£y halda o adam kahinin yanyna getsin
+\v 17 v©¡ kahin ona baxsyn; ©¡lam©¡t a©£arybsa, o adamy pak e'lan etsin, cunki o, pakdyr.
+\p
+\v 18 Bir adamyn d©¡risind©¡ ciban ©¡m©¡l©¡ g©¡lib sa©£aldyqdan sonra
+\v 19 v©¡ yerind©¡ a©£ ©­i©­, yaxud qyrmyzymtyl-a©£ parlaq l©¡k©¡ ©¡m©¡l©¡ g©¡l©¡n halda, bu ©¡lam©¡t kahin©¡ gost©¡rilsin.
+\v 20 Kahin l©¡k©¡y©¡ baxsyn, ustund©¡ki tukl©¡ri a©£aryb d©¡rid©¡n d©¡rin goruns©¡, kahin o adamy murdar e'lan etsin. Bu cibanla ba©­lanan cuzamdyr.
+\v 21 ¨¡g©¡r kahin baxyb gors©¡ ki, l©¡k©¡nin ustund©¡ki a©£ tukl©¡r yoxdur v©¡ l©¡k©¡ d©¡rid©¡n d©¡rin deyil, sol©£undur, bu halda kahin azarlyny yeddi gun mudd©¡tin©¡ t©¡crid etsin.
+\v 22 ¨¡g©¡r d©¡rid©¡ki l©¡k©¡ yayylyrsa, kahin adamy murdar e'lan etsin. Cunki bu, ©¡lam©¡tdir.
+\v 23 ¨¡g©¡r ©¡v©¡zin©¡ l©¡k©¡ yayylmayyb yerind©¡ qalybsa, bu, cibandan qalan capyqdyr. Kahin o adamy pak e'lan etsin.
+\p
+\v 24 Bir adamyn d©¡risind©¡ki olan yanyq yerind©¡ qyrmyzymtyl-a©£, yaxud a©£ parlaq l©¡k©¡ ©¡m©¡l©¡ g©¡l©¡rs©¡,
+\v 25 kahin l©¡k©¡y©¡ baxsyn, l©¡k©¡ ustund©¡ki tukl©¡ri a©£ardyb d©¡rid©¡n d©¡rin goruns©¡, bu yanyqda ba©­lanan cuzamdyr. Kahin o adamy murdar e'lan etsin, cunki bu cuzamyn ©¡lam©¡tidir.
+\v 26 ¨¡g©¡r kahin baxyb gors©¡ ki, l©¡k©¡nin ustund©¡ a©£ tukl©¡r yoxdur v©¡ l©¡k©¡ d©¡rid©¡n d©¡rin olmayaraq sol©£un gorunur, bu halda kahin azarlyny yeddi gun mudd©¡tin©¡ t©¡crid etsin.
+\v 27 Yeddinci gun kahin yen©¡ azarlyya baxsyn. ¨¡g©¡r l©¡k©¡ d©¡riy©¡ yayylybsa, kahin o adamy murdar e'lan etsin; bu cuzamyn ©¡lam©¡tidir.
+\v 28 ¨¡g©¡r ©¡v©¡zin©¡ l©¡k©¡ d©¡risin©¡ yayylmayyb, yerind©¡ qalyb v©¡ solubsa, bu yanyqdan qalan ©­i©­dir; kahin o adamy pak e'lan etsin, cunki bu, yanyqdan qalan izdir.
+\p
+\v 29 Bir ki©­inin, ya qadynyn ba©­ynda, ya c©¡n©¡sind©¡ ©¡lam©¡t olanda
+\v 30 kahin ona baxsyn. ¨¡lam©¡t d©¡rid©¡n d©¡rin goruns©¡ v©¡ ustund©¡ki tukl©¡r sary v©¡ nazikdirs©¡, kahin onu murdar e'lan etsin. Bu ba©­da, ya da c©¡n©¡d©¡ iyr©¡nc x©¡st©¡lik -- qoturdur.
+\v 31 Kahin qotur ©¡lam©¡tin©¡ baxsyn. ¨¡lam©¡t d©¡rid©¡n d©¡rin gorunm©¡yib ustund©¡ qara tukl©¡r olmayan halda, kahin qotur adamy yeddi gun mudd©¡tin©¡ t©¡crid etsin.
+\v 32 Kahin yeddinci gun yen©¡ d©¡ ©¡lam©¡t©¡ baxsyn, qoturluq yayylmayybsa, ustund©¡ki tukl©¡r saralmayybsa, qoturluq da d©¡rid©¡n d©¡rin gorunmurs©¡,
+\v 33 qoy o adam qoturluq olan yerd©¡n ba©­qa butun b©¡d©¡nini qyrxsyn. Sonra kahin onu yen©¡ d©¡ yeddi gun mudd©¡tin©¡ t©¡crid etsin.
+\v 34 Yeddinci gun kahin yen©¡ d©¡ ©¡lam©¡t©¡ baxsyn. ¨¡g©¡r qotur d©¡riy©¡ yayylmayybsa v©¡ d©¡rid©¡n d©¡rin gorunm©¡s©¡, kahin o adamy pak e'lan etsin. Qoy o adam geyiml©¡rini yusun, sonra da pak sayylsyn.
+\v 35 Lakin ©¡g©¡r kahin x©¡st©¡ni pak saydyqdan sonra qoturluq d©¡riy©¡ yayylyrsa,
+\v 36 kahin ona t©¡krar©¡n baxsyn. Qoturluq d©¡risin©¡ yayylybsa, kahin ustund©¡ki sary tukun olub-olmamasyna baxmasyn. O adam murdar sayylsyn.
+\v 37 Lakin, qoturluq yerind©¡ qalybsa v©¡ ustund©¡ qara tuk ©¡m©¡l©¡ g©¡lirs©¡, qotur kecir v©¡ onda o adam pak sayylsyn, kahin onu pak e'lan etsin.
+\p
+\v 38 Bir ki©­inin, yaxud qadynyn d©¡risind©¡ a©£ parlaq l©¡k©¡l©¡r olarsa,
+\v 39 qoy kahin baxsyn; d©¡risind©¡ donuq a©£ l©¡k©¡l©¡r varsa, bu ba©­lanan d©¡mrovdur. O adam pak sayylsyn.
+\p
+\v 40 Ba©­ynyn t©¡p©¡sind©¡ sacy tokulmu©­ ki©­i dazdyr. O pak sayylsyn.
+\v 41 ¨¡g©¡r alnyndan sacy tokulubs©¡, o adamyn alny acylmy©­dyr v©¡ o, pak sayylsyn.
+\v 42 Lakin daz v©¡ yaxud alny acylmy©­ adamyn sacy tokul©¡n yerd©¡n qyrmyzymtyl-a©£ l©¡k©¡ cyxarsa, bu h©¡min yerd©¡ ba©­lanan cuzamdyr.
+\v 43 Kahin oraya baxsyn, sacy tokulmu©­ yerd©¡ki ©­i©­ qyrmyzymtyl-a©£dyrsa v©¡ cuzam kimi gorunurs©¡,
+\v 44 o ki©­i iyr©¡nc x©¡st©¡liy©¡ tutuldu©£u ucun murdar sayylsyn. Ba©­yndaky ©¡lam©¡t©¡ gor©¡ kahin mutl©¡q onu murdar e'lan etsin.
+\p
+\v 45 Bel©¡ iyr©¡nc x©¡st©¡liy©¡ tutulan adamyn geyiml©¡ri cyryq, sacy is©¡ da©£ynyq olmalydyr. O adam a©£zyny ortub: <Murdaram! Murdaram!> dey©¡ cy©£yrsyn.
+\v 46 D©¡risind©¡ ©¡lam©¡t oldu©£u butun mudd©¡t o murdar sayylsyn. Murdarly©£yna gor©¡ du©­©¡rg©¡d©¡n k©¡narda t©¡k ya©­asyn.
+\s Parcadaky iyr©¡nc kif
+\p
+\v 47 Ustund©¡ iyr©¡nc kif ©¡lam©¡ti olan h©¡r cur parca: yun, ya da k©¡tan geyim,
+\v 48 yaxud h©¡r cur toxunma parca, yaxud d©¡ri v©¡ h©¡r d©¡ri m©¡'mulaty haqqynda t©¡'limat budur.
+\v 49 Ya geyimd©¡, d©¡rid©¡, ya da h©¡r cur parcada, d©¡rid©¡n duz©¡lmi©­ h©¡r bir ©¡©­yada ©¡m©¡l©¡ g©¡l©¡n ©¡lam©¡t ya©­ylt©¡h©¡r v©¡ ya qyrmyzymtyl olsa, bu, iyr©¡nc kif ©¡lam©¡tidir. Qoy bu kahin©¡ gost©¡rilsin.
+\v 50 Kahin ona baxyb, ©¡©­yany yeddi gun mudd©¡tin©¡ t©¡crid etsin.
+\v 51 Yeddinci gun yen©¡ d©¡ ona baxyb gors©¡ ki, geyim©¡, parcaya, d©¡riy©¡, yaxud d©¡rid©¡n duz©¡lmi©­ m©¡'mulata ©¡lam©¡t yayylyb, bu ©¡lam©¡t t©¡hluk©¡li iyr©¡nc kifdir, murdar sayylsyn.
+\v 52 Ustund©¡ ©¡lam©¡t olan yun, ya da k©¡tan geyimi, yaxud parcany, yaxud d©¡rid©¡n olan ©¡©­yany kahin yandyrsyn. Bu iyr©¡nc t©¡hluk©¡li kifdir, yandyrylsyn.
+\p
+\v 53 Amma ©¡g©¡r kahin baxyb gors©¡ ki, geyim©¡, parcaya, yaxud d©¡rid©¡n olan ©¡©­yaya ©¡lam©¡t yayylmayyb,
+\v 54 kahin ©¡mr versin ki, ustund©¡ ©¡lam©¡t olan h©¡r ©­ey yuyulsun. Sonra onu yen©¡ d©¡ yeddi gun mudd©¡tin©¡ t©¡crid etsin.
+\v 55 ¨¡lam©¡t yuyulduqdan sonra kahin yen©¡ d©¡ ordugah ©­ey©¡ baxsyn. ¨¡lam©¡t yayylmasyna baxmayaraq, gork©¡mini d©¡yi©­m©¡yibs©¡, o ©­ey murdar sayylsyn. ¨¡lam©¡t ist©¡r on, ist©¡rs©¡ arxa t©¡r©¡find©¡n olsa, o ©­ey yayylmayybsa, qoy yandyrylsyn.
+\v 56 Lakin kahin baxyb gors©¡ ki, ©¡lam©¡t yuyulduqdan sonra r©¡ngi solub, qoy onu geyimd©¡n, d©¡rid©¡n, yaxud parcadan qopartsyn.
+\v 57 ¨¡g©¡r bundan sonra ©¡lam©¡t geyimd©¡, parcada, yaxud d©¡ri ©¡©­yada yenid©¡n ©¡m©¡l©¡ g©¡l©¡rs©¡, o ©¡©­yanyn sahibi onu yandyrsyn.
+\v 58 Yuyulduqdan sonra ©¡lam©¡t ustund©¡n yox olan paltar, parca, yaxud d©¡ri ©¡©­ya yen©¡ d©¡ yuyulub pak sayylsyn.
+\p
+\v 59 Bu yun v©¡ ya k©¡tan geyimd©¡, h©¡r toxunma parcada v©¡ d©¡rid©¡n olan h©¡r ©¡©­yada ©¡m©¡l©¡ g©¡l©¡n iyr©¡nc kif ©¡lam©¡tin©¡ ©¡sas©¡n onu pak, ya murdar saymaq ucun t©¡'limatdyr>>.
+\c 14
+\s Cuzam haqqynda
+\p
+\v 1 R©¡bb Musaya dedi:
+\v 2 <<D©¡risind©¡ cuzam olan adamyn paklanma haqqynda t©¡'limat budur. Bu adam kahinin yanyna g©¡tirildikd©¡ 
+\v 3 kahin du©­©¡rg©¡d©¡n k©¡nara cyxyb cuzama tutulan x©¡st©¡y©¡ baxsyn; onun d©¡risind©¡ki ©¡lam©¡tl©¡r sa©£alybsa,
+\v 4 onda qoy kahin paklanan adam ucun iki pak diri qu©­, sidr a©£acynyn buda©£y, al-qyrmyzy ip v©¡ zufa otu g©¡tirm©¡yi ©¡mr etsin.
+\v 5 Kahinin buyurdu©£una gor©¡ qu©­laryn biri saxsy qabda axar su uz©¡rind©¡ k©¡silsin.
+\v 6 Sonra kahin sa©£ qalan qu©­u, sidr a©£acynyn buda©£yny, al-qyrmyzy ipi v©¡ zufa otunu goturub, axar suyun uz©¡rind©¡ k©¡sil©¡n qu©­un qanyna batyrsyn.
+\v 7 Sonra qoy cuzamdan paklanan adamyn ustun©¡ yeddi d©¡f©¡ qany cil©¡yib onu pak e'lan etsin. Sa©£ qalan qu©­u col©¡ buraxsyn.
+\v 8 Paklanan adam geyiml©¡rini yusun, ozunu butunlukl©¡ qyrxsyn, su il©¡ yuyunsun; sonra pak sayylsyn v©¡ du©­©¡rg©¡y©¡ girsin. Amma o yeddi gun ©¡rzind©¡ oz cadyryndan k©¡narda ya©­asyn.
+\v 9 Yeddinci gun o adam sacyny, saqqalyny, qa©­laryny, b©¡d©¡nind©¡ki butun tukl©¡rini qyrxsyn, geyimini yusun, b©¡d©¡nini su il©¡ yusun, sonra pak sayylsyn.
+\p
+\v 10 S©¡kkizinci gun o adam qusursuz iki erk©¡k to©£lu, birillik qusursuz di©­i to©£lu, taxyl t©¡qdimi olaraq bir efanyn onda uc hiss©¡si miqdarynda zeytun ya©£il©¡ yo©£rulmu©­ un v©¡ bir loq zeytun ya©£y g©¡tirsin.
+\v 11 Paklanma m©¡rasimi il©¡ m©¡©­©£ul olan kahin paklanan adamy v©¡ g©¡tirdiyi t©¡qdiml©¡ri R©¡bbin huzuruna -- Huzur cadyrynyn giri©­in©¡ g©¡tirsin.
+\v 12 Kahin erk©¡k to©£lularyn birini goturub zeytun ya©£y il©¡ t©¡qsir qurbany kimi t©¡qdim etsin. Onlary R©¡bbin huzurunda yell©¡d©¡r©¡k t©¡qdim etsin.
+\v 13 To©£lunu gunah qurbany v©¡ yandyrma qurbany k©¡sdiyi yerd©¡ -- muq©¡dd©¡s sayylan yerd©¡ k©¡ssin; cunki gunah qurbany kimi t©¡qsir qurbany da kahin©¡ aiddir. O qurban ©¡n muq©¡dd©¡sdir.
+\v 14 Sonra kahin t©¡qsir qurbanynyn qanyndan bir az goturub paklanan adamyn sa©£ qula©£ynyn m©¡rc©¡yin©¡, sa©£ ©¡linin v©¡ sa©£ aya©£ynyn ba©­ barma©£yna c©¡ksin.
+\v 15 Kahin bir az zeytun ya©£y goturub sol ovucuna toksun v©¡
+\v 16 sa©£ ©¡linin bir barma©£yny sol ovcundaky zeytun ya©£yna batyraraq R©¡bbin huzurunda yeddi d©¡f©¡ cil©¡sin.
+\v 17 Ovcunda qalan ya©£dan kahin paklanan adamyn sa©£ qulaq m©¡rc©¡yin©¡, sa©£ ©¡lin©¡ v©¡ sa©£ aya©£ynyn ba©­ barma©£yna, y©¡'ni t©¡qsir qurbanynyn qanyndan c©¡kdiyi yerl©¡r©¡ surtsun.
+\v 18 Kahin ovcundaky ya©£yn qalan hiss©¡sini bu adamyn ba©­yna c©¡kib, bununla onun ucun R©¡bbin onund©¡ k©¡ffar©¡ etsin.
+\v 19 Bundan sonra kahin gunah qurbanyny k©¡ssin. Bununla paklanan adam ucun murdarly©£yny k©¡ffar©¡ etsin. Sonra is©¡ yandyrma qurbanyny k©¡sib
+\v 20 onunla taxyl t©¡qdimini qurbangahda t©¡qdim etsin. Bel©¡c©¡ kahin o adam ucun k©¡ffar©¡ etsin ki, o pak sayylsyn.
+\p
+\v 21 ¨¡g©¡r o adam yoxsuldur v©¡ bu t©¡qdiml©¡r©¡ gucu catmyrsa, ozunun k©¡ffar©¡si ucun yell©¡dil©¡n t©¡qsir qurbany kimi bir erk©¡k to©£lu, taxyl t©¡qdimi kimi zeytun ya©£y il©¡ yo©£urulmu©­ onda biri naryn unla bir loq zeytun ya©£y,
+\v 22 biri gunah qurbany, o biri yandyrma qurbany olaraq iki qumru qu©­u, yaxud iki goy©¡rcin gotursun. Bunlara gucu catar.
+\v 23 Paklanmasynyn s©¡kkizinci gunu bu adam bunlary kahinin yanyna, Huzur cadyrynyn giri©­in©¡ -- R©¡bbin huzuruna g©¡tirsin.
+\v 24 Kahin t©¡qsir qurbany olan to©£lunu v©¡ bir loq zeytun ya©£yny goturub yell©¡m©¡ t©¡qdimi olaraq R©¡bbin huzurunda yell©¡sin v©¡
+\v 25 t©¡qsir qurbany olan to©£lunu k©¡ssin. Sonra kahin t©¡qsir qurbanynyn qanyndan bir az goturub paklanan adamyn sa©£ qulaq m©¡rc©¡yin©¡ v©¡ sa©£ ©¡li il©¡ sa©£ aya©£ynyn ba©­ barmaqlaryna c©¡ksin.
+\v 26 Kahin zeytun ya©£yndan bir az sol ovcuna toksun
+\v 27 v©¡ sa©£ ©¡linin bir barma©£y il©¡ sol ovcundaky ya©£dan R©¡bbin huzurunda yeddi d©¡f©¡ cil©¡sin.
+\v 28 Ovcundaky ya©£dan paklanan adamyn sa©£ qulaq m©¡rc©¡yin©¡, sa©£ ©¡linin v©¡ sa©£ aya©£ynyn ba©­ barma©£yna, y©¡'ni t©¡qsir qurbanynyn qanyny c©¡kdiyi yerl©¡r©¡ c©¡ksin.
+\v 29 Kahin ovcundaky ya©£yn qalan hiss©¡sini bu adamyn ba©­yna c©¡ksin. Bununla o adam ucun R©¡bbin onund©¡ k©¡ffar©¡ etsin.
+\v 30 Sonra bu adam onlara gucu catan qumru qu©­laryndan, ya goy©¡rcinl©¡rd©¡n birini gunah qurbany,
+\v 31 o birisini is©¡ taxyl t©¡qdimi il©¡ birg©¡ yandyrma qurban kimi t©¡qdim etsin. Bel©¡c©¡ kahin paklanan adam ucun R©¡bbin onund©¡ k©¡ffar©¡ etsin.
+\v 32 Bu, d©¡risind©¡ cuzamyn ©¡lam©¡ti olub paklanmasyna gucu catmayan adam ucun t©¡'limatdyr.
+\s Evl©¡rd©¡ki iyr©¡nc kif
+\p
+\v 33 R©¡bb Musaya v©¡ Haruna dedi:
+\v 34 <<Siz©¡ mulk olaraq ver©¡c©¡yim K©¡n'an torpa©£yna gir©¡nd©¡n sonra M©¡n olk©¡nizd©¡ olan bir ev©¡ iyr©¡nc kif ©¡lam©¡ti gond©¡rs©¡m,
+\v 35 qoy ev sahibi gedib kahin©¡ <evimd©¡ kif©¡ b©¡nz©¡r bir ©­ey gorunub> dey©¡ x©¡b©¡r versin.
+\v 36 Kahin kif©¡ baxmazdan ©¡vv©¡l evi bo©­altma©£y ©¡mr etsin ki, evd©¡ h©¡r bir ©¡©­ya murdar sayylmasyn, sonra o ev©¡ baxma©£a getsin.
+\v 37 ¨¡lam©¡t©¡ baxsyn: evin divarlarynda ya©­ylt©¡h©¡r, yaxud qyrmyzymtyl, divaryn s©¡thind©¡n d©¡rin gorun©¡n l©¡k©¡l©¡r varsa,
+\v 38 kahin evd©¡n cyxsyn v©¡ onu ba©£layyb yeddi gun mudd©¡tin©¡ t©¡crid etsin.
+\v 39 Yeddinci gun kahin yen©¡ d©¡ g©¡lib baxsyn. ¨¡lam©¡t evin divaryna yayylybsa,
+\v 40 onda ©¡mr etsin ki, kifli da©­lar qoparylsyn v©¡ ©­©¡h©¡rd©¡n k©¡nara -- murdar yer©¡ atylsyn.
+\v 41 Sonra evin icinin h©¡r t©¡r©¡fini qa©­yyyb t©¡mizl©¡sinl©¡r v©¡ qa©­ydyqlary malany ©­©¡h©¡rd©¡n k©¡nara -- h©¡min murdar yer©¡ toksunl©¡r.
+\v 42 Qoparylmy©­ da©­laryn yerin©¡ ba©­qa da©­lary goturub qoysunlar, sonra t©¡z©¡ mala goturub evi malalasynlar.
+\p
+\v 43 ¨¡g©¡r da©­lary qopardyqdan v©¡ evi qa©­yyyb malalayandan sonra yen©¡ d©¡ evd©¡ kif ©¡lam©¡ti ©¡m©¡l©¡ g©¡ls©¡,
+\v 44 kahin gedib baxsyn. ¨¡lam©¡t ev©¡ yayylybsa, evd©¡ olan t©¡hluk©¡li, iyr©¡nc kif budur v©¡ o murdar sayylsyn.
+\v 45 Bel©¡ halda qoy ev sokulsun, onun da©­lary, taxtalary, butun malasy ©­©¡h©¡rd©¡n k©¡nara -- murdar yer©¡ atylsyn.
+\v 46 Ev ba©£ly oldu©£u vaxt ©¡rzind©¡ ev©¡ gir©¡n h©¡r bir adam ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 47 O evd©¡ yey©¡n yaxud yatan adam geyiml©¡rini yusun.
+\p
+\v 48 Ev malalanandan sonra kahin g©¡lib ev©¡ baxanda gors©¡ ki, ©¡lam©¡t ev©¡ yayylmayyb, o, evi pak e'lan etsin, cunki kif kecib gedib.
+\v 49 Evi pak etm©¡k ucun o iki qu©­, sidr a©£acynyn buda©£y, al-qyrmyzy ip v©¡ zufa otunu goturub,
+\v 50 qu©­laryn birini saxsy qabda axar su uz©¡rind©¡ k©¡ssin.
+\v 51 Sonra kahin sidr a©£acynyn buda©£yny, zufany, al-qyrmyzy ipi v©¡ sa©£ qalan qu©­u goturub k©¡sil©¡n qu©­un qanyna v©¡ axar suya batyrsyn, ev©¡ yeddi d©¡f©¡ cil©¡y©¡r©¡k
+\v 52 qu©­un qany, axar su, sa©£ qalan qu©­, sidr a©£acynyn buda©£y, zufa otu v©¡ al-qyrmyzy ipl©¡ o evi pak etsin.
+\v 53 Qoy kahin sa©£ qalan qu©­u ©­©¡h©¡rd©¡n k©¡nara -- col©¡ buraxsyn. Bel©¡c©¡ o evi k©¡ffar©¡ etsin ki, o, pak sayylsyn.
+\p
+\v 54 Bu, h©¡r cur cuzam, qotur,
+\v 55 geyiml©¡rd©¡ v©¡ evl©¡rd©¡ ©¡m©¡l©¡ g©¡l©¡n iyr©¡nc kif,
+\v 56 ©­i©­, s©¡pki v©¡ l©¡k©¡,
+\v 57 bel©¡ cuzamyn n©¡ vaxt murdar, n©¡ vaxt pak sayylmasyny bar©¡d©¡ mu©¡yy©¡n ed©¡n t©¡'limatdyr.
+\c 15
+\s X©¡st©¡liy©¡ gor©¡ b©¡d©¡n axyntylary
+\p
+\v 1 R©¡bb Musaya v©¡ Haruna dedi:
+\v 2 <<Ysrail ovladlaryna bel©¡ deyin: <Bir n©¡f©¡rin x©¡st©¡liy©¡ gor©¡ b©¡d©¡n axyntysy olarsa, o, murdar sayylsyn.
+\v 3 X©¡st©¡liy©¡ gor©¡ b©¡d©¡n axyntysy ist©¡r s©¡rb©¡st axsyn, ist©¡rs©¡ d©¡ qatyla©­syn, o ©­©¡xs murdar sayylyr.
+\v 4 Ustund©¡ yatdy©£y h©¡r yataq v©¡ oturdu©£u h©¡r ©­ey murdar sayylsyn.
+\v 5 Kim onun yata©£yna toxunarsa, geyimini yusun, su il©¡ yuyunsun; sonra ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 6 X©¡st©¡liy©¡ gor©¡ b©¡d©¡n axyntysy olan ©­©¡xs ustund©¡ oturdu©£u ©¡©­yanyn ustund©¡ oturan h©¡r k©¡s d©¡ geyiml©¡rini yusun, su il©¡ yuyunsun, sonra ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 7 X©¡st©¡liy©¡ gor©¡ b©¡d©¡n axyntysy olan ©­©¡xsin b©¡d©¡nin©¡ toxunan h©¡r k©¡s d©¡ geyimini yusun v©¡ ozu su il©¡ yuyunsun, sonra ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 8 X©¡st©¡liy©¡ gor©¡ b©¡d©¡n axyntysy olan ©­©¡xs pak adama tupurs©¡, o adam geyimini yusun, su il©¡ yuyunsun. O ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 9 X©¡st©¡liy©¡ gor©¡ b©¡d©¡n axyntysy olan ©­©¡xsin mindiyi h©¡r y©¡h©¡r murdar sayylsyn.
+\v 10 Onun altynda olmu©­ h©¡r ©­ey©¡ toxunan h©¡r k©¡s d©¡ geyiml©¡rini yusun, su il©¡ yuyunsun, sonra ax©­ama q©¡d©¡r murdar sayylsyn; bel©¡ ©­ey da©­yyan h©¡r k©¡s d©¡ geyimini yusun.
+\v 11 X©¡st©¡liy©¡ gor©¡ b©¡d©¡n axyntysy olan ©­©¡xs ©¡ll©¡rini yumamy©­ kim©¡ toxunarsa, o adam geyiml©¡rini yusun v©¡ su il©¡ yuyunsun, sonra ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 12 X©¡st©¡liy©¡ gor©¡ b©¡d©¡n axyntysy olan ©­©¡xsin toxundu©£u h©¡r saxsy qab syndyrylsyn, taxta qab is©¡ su il©¡ yuyulsun.
+\p
+\v 13 Bu adam oz axyntysy k©¡sildiyi halda paklanmaq ucun yeddi gun gozl©¡sin, geyimini yusun, b©¡d©¡nini axar su il©¡ yusun, sonra pak sayylsyn.
+\v 14 S©¡kkizinci gun iki qumru qu©­u, ya iki goy©¡rcin goturub R©¡bbin huzuruna -- Huzur cadyrynyn giri©­in©¡ g©¡lsin v©¡ bunlary kahin©¡ versin.
+\v 15 Kahin qu©­laryn birini gunah qurbany, o birini is©¡ yandyrma qurbany kimi t©¡qdim etsin. Bunlarla kahin o ©­©¡xs ucun axyntysyna gor©¡ R©¡bbin onund©¡ k©¡ffar©¡ etsin.
+\s Cinsi axynty
+\p
+\v 16 Toxumu tokul©¡n h©¡r ki©­i butun b©¡d©¡nini su il©¡ yusun, sonra ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 17 Ustun©¡ toxum tokulub bula©­an h©¡r geyim, ya da d©¡ri ©¡©­ya yuyulsun, sonra o ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 18 Ki©­i qadynla yaxynlyq ed©¡nd©¡ toxumu tokuls©¡, h©¡r ikisi su il©¡ yuyunsun. Sonra onlar ax©­ama q©¡d©¡r murdar sayylsyn.
+\s Qadynlaryn qanaxmasy
+\p
+\v 19 Ayba©­y vaxty qanaxmasy olan h©¡r qadyn yeddi gun murdar sayylsyn, ona toxunan h©¡r k©¡s is©¡ ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 20 Ayba©­y mudd©¡ti qadyn n©¡yin uz©¡rind©¡ uzanyb v©¡ yaxud otursa, h©¡r ©­ey murdar sayylsyn.
+\v 21 O qadynyn yata©£yna toxunan k©¡s oz geyiml©¡rini yusun, su il©¡ yuyunsun v©¡ ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 22 O qadynyn oturdu©£u h©¡r ©­ey©¡ toxunan h©¡r k©¡s d©¡ geyiml©¡rini yusun, su il©¡ yuyunsun, sonra ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 23 ¨¡g©¡r bir adam o qadynyn yata©£yna ya ustund©¡ oturdu©£u ©­ey©¡ toxunsa, o adam ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 24 ¨¡g©¡r ki©­i qadynla yaxynlyq ed©¡n zaman qadyn ayba©­y gors©¡ v©¡ ki©­i onunla bula©­sa, ki©­i d©¡ yeddi gun murdar sayylsyn; ki©­inin yatdy©£y h©¡r yataq da murdar sayylsyn.
+\p
+\v 25 Ayba©­y vaxtyndan k©¡nar, ya da sonra nec©¡ gun davam ed©¡n qanaxmasy olan qadyn, butun bu axynty mudd©¡ti ayba©­y murdarly©£y dovrund©¡ki kimi murdar sayylsyn.
+\v 26 Butun axynty vaxty ayba©­y murdarly©£y vaxty kimi ustund©¡ yatdy©£y yataq v©¡ oturdu©£u h©¡r ©­ey murdar sayylsyn.
+\v 27 Onlara toxunan h©¡r k©¡s d©¡ murdar sayylsyn. Qoy o, geyimini yusun, su il©¡ yuyunsun v©¡ ax©­ama q©¡d©¡r murdar sayylsyn.
+\v 28 ¨¡g©¡r axyntysy k©¡sils©¡, o qadyn yeddi gun gozl©¡sin, sonra pak sayylsyn.
+\v 29 S©¡kkizinci gun h©¡min o qadyn iki qumru qu©­u, yaxud iki goy©¡rcin goturub Huzur cadyrynyn giri©­in©¡, kahinin yanyna g©¡tirsin.
+\v 30 Kahin qu©­laryn birini gunah qurbany, o birisini is©¡ yandyrma qurbany kimi t©¡qdim etsin. Bunlarla kahin bu qadyn ucun axyntysynyn murdarly©£yny R©¡bbin onund©¡ k©¡ffar©¡ etsin.
+\v 31 Bel©¡c©¡ Ysrail ovladlaryny oz murdarly©£yndan ayyryn ki, aralarynda olan M©¡nim m©¡sk©¡nimi, murdarly©£y il©¡ murdar edib olm©¡sinl©¡r>.
+\p
+\v 32 Bu t©¡'limat x©¡st©¡liy©¡ gor©¡ b©¡d©¡n axyntysy olan adamlar ucun, toxumu tokulm©¡kl©¡ murdarlanan h©¡r ki©­i ucun,
+\v 33 ayba©­y olub murdarlanan h©¡r qadyn ucun, axynty novun©¡ gor©¡ olan h©¡r ki©­i v©¡ h©¡r qadyn ucun, murdar qadynla yaxynlyq ed©¡n h©¡r ki©­i ucundur.
+\c 16
+\s K©¡ffar©¡ gunu
+\p
+\v 1 Harunun iki o©£lunun R©¡bbin huzuruna yaxynla©­yb olduyund©¡n sonra R©¡bb Musaya dedi:
+\v 2 <<Qarda©­yn Haruna soyl©¡ ki, ist©¡nil©¡n vaxt p©¡rd©¡nin ic t©¡r©¡find©¡ki Muq©¡dd©¡s yer©¡, sandyq uz©¡rind©¡ki k©¡ffar©¡ qapa©£ynyn onun©¡ kecm©¡sin ki, ozu olm©¡sin, cunki k©¡ffar©¡ qapa©£yn uz©¡rind©¡ki buludda gorunur©¡m.
+\v 3 Buna gor©¡ Harun yalnyz bel©¡ Muq©¡dd©¡s yer©¡ gir©¡ bil©¡r: gunah qurbany ucun bir bu©£a v©¡ yandyrma qurbany ucun bir qoc gotursun;
+\v 4 muq©¡dd©¡s k©¡tan xirq©¡ geysin, ©¡ynind©¡ k©¡tan alt paltary da olsun, belin©¡ k©¡tan qur©­aq ba©£lasyn, ba©­yna calma qoysun. Bunlar muq©¡dd©¡s geyiml©¡rdir. Qoy Harun ©¡vv©¡l b©¡d©¡nini su il©¡ yusun, sonra onlary geysin.
+\v 5 Ysrail ovladlarynyn icmasyndan gunah qurbany iki t©¡k©¡ v©¡ yandyrma qurbany ucun bir qoc gotursun.
+\p
+\v 6 Harun ozu ucun gunah qurbany olan bu©£any t©¡qdim etsin. Bununla h©¡m ozu, h©¡m d©¡ ail©¡si ucun gunahyny k©¡ffar©¡ etsin.
+\v 7 Sonra Harun iki t©¡k©¡ni goturub R©¡bbin onund©¡ Huzur cadyrynyn giri©­ind©¡ saxlasyn.
+\v 8 Harun bu t©¡k©¡l©¡rd©¡n birini R©¡bb ucun, o birisini Azazel|fn ucun pu©­kl©¡ secsin.
+\f 16:8 Azazel - xalqyn gunahyny k©¡ffar©¡ etm©¡k ucun col©¡ qovulan t©¡k©¡. K©¡ffar©¡ gunu bu t©¡k©¡ xalqyn butun gunahyny ozund©¡ da©­yyyb col©¡ qovulub yox olurdu v©¡ bu xalqyn gunahynyn gedib yox olmasynyn r©¡mzidir. 
+\v 9 Sonra Harun pu©­kl©¡ R©¡bb©¡ aid olan t©¡k©¡ni gunah qurbany olaraq t©¡qdim etsin.
+\v 10 Pu©­kl©¡ Azazel olmaq ucun secil©¡n t©¡k©¡ni is©¡ R©¡bbin onund©¡ diri saxlasyn ki, onu sonra Azazel olaraq col©¡ gond©¡rib onunla k©¡ffar©¡ etsin.
+\p
+\v 11 Harun ozu il©¡ ail©¡si ucun k©¡ffar©¡ ed©¡n gunah qurbanyny -- bu©£any k©¡ssin.
+\v 12 R©¡bbin huzurundan, qurbangahdan g©¡tiril©¡n koz©¡rmi©­ komurl©¡ dolmu©­ bir buxurdan goturub, iki ovuc dolu naryn ©¡zil©¡n xo©­ ©¡tirli buxurla p©¡rd©¡nin ic t©¡r©¡fin©¡ kecsin.
+\v 13 R©¡bbin huzurunda buxuru oda qoysun. Bel©¡c©¡ buxur tustusu bulud il©¡ ¨­©¡had©¡t sandy©£ynyn uz©¡rind©¡ olan k©¡ffar©¡ qapa©£yny ortsun ki, ozu olm©¡sin.
+\v 14 Bu©£anyn qanyndan goturub barma©£y il©¡ qapa©£yn on t©¡r©¡fin©¡ -- qapa©£yn qar©­ysyna da yeddi d©¡f©¡ cil©¡sin.
+\v 15 Sonra xalq ucun gunah qurbany olan t©¡k©¡ni k©¡ssin v©¡ onun qanyny p©¡rd©¡nin ic t©¡r©¡fin©¡ g©¡tirib qanyny bu©£anyn qany kimi k©¡ffar©¡ qapa©£ynyn on t©¡r©¡fin©¡ v©¡ qar©­ysyna cil©¡sin.
+\v 16 Bununla Harun Ysrail ovladlarynyn murdarly©£yna, asiliyin©¡ v©¡ butun gunahlaryna gor©¡ Muq©¡dd©¡s yer ucun k©¡ffar©¡ etsin; murdar xalqyn arasynda yerl©¡©­diyin©¡ gor©¡ Huzur cadyry ucun bel©¡ etsin.
+\v 17 Muq©¡dd©¡s yerd©¡ k©¡ffar©¡ etm©¡y©¡ gir©¡nd©¡n cyxana q©¡d©¡r Huzur cadyrynda da hec kim olmasyn. Harun ozu, ail©¡si v©¡ butun Ysrail icmasy ucun k©¡ffar©¡ edib
+\v 18 cyxsyn, sonra R©¡bbin onund©¡ olan qurbangaha gedib onun ucun k©¡ffar©¡ etsin; bu©£anyn v©¡ t©¡k©¡nin qanyndan goturub qurbangahyn buynuzlarynyn ©¡trafyna c©¡ksin.
+\v 19 Harun qurbangahyn ustun©¡ barma©£y il©¡ yeddi d©¡f©¡ qan cil©¡sin. Bel©¡c©¡ onu Ysrail ovladlarynyn murdarly©£yndan pak edib t©¡qdis edin.
+\p
+\v 20 Qoy Harun Muq©¡dd©¡s yeri, Huzur cadyryny, qurbangahy k©¡ffar©¡ edib qurtarandan sonra sa©£ qalan t©¡k©¡ni g©¡tirsin
+\v 21 v©¡ iki ©¡lini o t©¡k©¡nin ba©­yna qoyub Ysraillil©¡rin butun asiliyind©¡n v©¡ gunahlaryndan otru qazandy©£y c©¡zanyn hamysyny onun uz©¡rind©¡ e'tiraf etsin v©¡ t©¡k©¡nin ba©­yna otursun. Sonra bu i©­ ucun t©¡'yin olunan bir n©¡f©¡rin vasit©¡sil©¡ cold©¡ yollar salynsyn.
+\v 22 T©¡k©¡ onlaryn butun c©¡zasyny oz uz©¡rind©¡ ayaq d©¡ym©¡mi©­ torpa©£a apararaq col©¡ gond©¡rilsin.
+\p
+\v 23 Harun Huzur cadyryna girsin v©¡ Muq©¡dd©¡s yer©¡ gir©¡n zaman geymi©­ oldu©£u k©¡tan geyimi cyxaryb orada qoysun.
+\v 24 Muq©¡dd©¡s bir yerd©¡ b©¡d©¡nini su il©¡ yusun v©¡ oz geyimini geysin. Oradan cyxyb oz yandyrma qurbanyny v©¡ xalqyn yandyrma qurbanyny t©¡qdim etsin.
+\v 25 Gunah qurbanynyn piyini d©¡ qurbangahda tustul©¡dib yandyrsyn.
+\v 26 Azazel olan t©¡k©¡ni yola salan adam da geyimini v©¡ b©¡d©¡nini su il©¡ yusun, sonra du©­©¡rg©¡y©¡ girsin.
+\v 27 Muq©¡dd©¡s yerd©¡ k©¡ffar©¡ etm©¡k ucun qany oraya g©¡tiril©¡n gunah qurbany olan bu©£a il©¡ t©¡k©¡nin d©¡ri, ©¡t v©¡ ba©£yrsaqlary du©­©¡rg©¡nin k©¡naryna aparylyb yandyrylsyn.
+\v 28 Onlary yandyran adam geyimini, b©¡d©¡nini su il©¡ yusun, ondan sonra du©­©¡rg©¡y©¡ girsin.
+\p
+\v 29 Bu sizin ucun ©¡b©¡di bir qayda olsun. Yeddinci ayyn onuncu gunund©¡ ozunuzu h©¡r ©­eyd©¡n m©¡hrum edib hec bir i©­ gorm©¡yin; h©¡m yerlil©¡riniz, h©¡m d©¡ aranyzda ya©­ayan yadellil©¡r bel©¡ etsin.
+\v 30 Cunki o gun sizi paklamaq ucun k©¡ffar©¡ olunsun ki, R©¡bbin huzurunda butun gunahlarynyzdan t©¡mizl©¡n©¡siniz.
+\v 31 O gun sizin ucun ¨­©¡nb©¡ gunun©¡ b©¡nz©¡r istirah©¡t gunudur. Ozunuzu h©¡r ©­eyd©¡n m©¡hrum edin. Bu ©¡b©¡di qayda olsun.
+\v 32 Atasynyn yerin©¡ kahinlik etm©¡k ucun m©¡sh edilmi©­ v©¡zif©¡li ba©­ kahin bel©¡ k©¡ffar©¡ etsin: o, muq©¡dd©¡s k©¡tan geyiml©¡rini geyib
+\v 33 ¨¡n Muq©¡dd©¡s yer, Huzur cadyry, qurbangah ucun k©¡ffar©¡ etsin; kahinl©¡r v©¡ butun icma ©¡hli ucun d©¡ k©¡ffar©¡ etsin.
+\v 34 Yld©¡ bir d©¡f©¡ Ysrail ovladlarynyn butun gunahlarynyn k©¡ffar©¡ edilm©¡si ucun bu, siz©¡ ©¡b©¡di qayda olsun>>. R©¡bbin Musaya ©¡mr etdiyi kimi oldu.
+\c 17
+\s H©¡yat ver©¡n qandyr
+\p
+\v 1 R©¡bb Musaya bel©¡ dedi:
+\v 2 <<Harunla o©£ullaryna v©¡ butun Ysrail ovladlaryna soyl©¡: <R©¡bbin ©¡mri budur:
+\v 3 Ysraillil©¡rd©¡n du©­©¡rg©¡d©¡, yaxud onun k©¡narynda mal-qara, qoyun, ya da keci k©¡s©¡n
+\v 4 onu R©¡bbin m©¡sk©¡nin©¡, Onun onun©¡ qurban kimi t©¡qdim ed©¡r©¡k Huzur cadyrynyn giri©­in©¡ g©¡tirm©¡y©¡n h©¡r k©¡s qan tokm©¡kd©¡ muq©¡ssir sayylsyn. Bel©¡ adam xalqy arasyndan qovulsun.
+\v 5 Ysrail ovladlaryna qurbanlaryny cold©¡ k©¡sm©¡k ©¡v©¡zin©¡ onlary R©¡bbin huzuruna, Huzur cadyrynyn giri©­in©¡, kahinin yanyna g©¡tirib, R©¡bb©¡ unsiyy©¡t qurbanlary k©¡sm©¡y©¡ ©¡mr olunur.
+\v 6 Kahin bel©¡ qurbanyn qanyny Huzur cadyry giri©­inin yanyndaky R©¡bbin qurbangahyna s©¡psin, piyini is©¡ R©¡bbin xo©­una g©¡l©¡n ©¡tirli t©¡qdim kimi tustul©¡dib yandyrsyn.
+\v 7 Ysrail ovladlary bir daha R©¡bb©¡ x©¡yan©¡t edib hec vaxt t©¡k©¡ gork©¡mind©¡ butl©¡r©¡ qurban k©¡sm©¡sinl©¡r. Bu, n©¡sild©¡n-n©¡sl©¡ onlar ucun ©¡b©¡di qayda olsun>.
+\p
+\v 8 Bir d©¡ ki onlara de: <Ysrail ovladlaryndan, yaxud aralarynda ya©­ayan yadellil©¡rd©¡n kim yandyrma qurbanyny v©¡ ya unsiyy©¡t qurbanyny k©¡s©¡nd©¡
+\v 9 R©¡bbin huzuruna t©¡qdim ed©¡r©¡k Huzur cadyrynyn giri©­in©¡ qurban g©¡tirm©¡y©¡n h©¡r adam xalqy arasyndan qovulsun.
+\p
+\v 10 Ysrail ovladlaryndan, ya da aralarynda ya©­ayan yadellil©¡rd©¡n bir az da olsa, qan yey©¡n h©¡r k©¡sd©¡n M©¡n uz dond©¡rib xalqy arasyndan qovaca©£am,
+\v 11 cunki h©¡r m©¡xluqa h©¡yat ver©¡n qandyr. M©¡n onu h©¡yatynyzyn k©¡ffar©¡si ucun qurbangahda t©¡qdim olunma©£a t©¡'yin etmi©­©¡m; cunki h©¡yat verdiyin©¡ gor©¡ k©¡ffar©¡ ed©¡n qandyr.
+\v 12 Buna gor©¡ d©¡ M©¡n Ysrail ovladlaryna demi©­©¡m: <<Sizd©¡n hec bir k©¡s, aranyzda ya©­ayan yadelli d©¡ qan yem©¡sin>>.
+\p
+\v 13 Ysrail ovladlaryndan, ya da aralarynda ya©­ayan yadellil©¡rd©¡n yeyil©¡ bil©¡n heyvan, yaxud qu©­ ovlayan insan onun qanyny yer©¡ axydyb torpaqla ortsun.
+\v 14 Cunki h©¡r m©¡xluqa h©¡yat ver©¡n onun qanydyr. Buna gor©¡ M©¡n Ysrail ovladlaryna <<hec bir m©¡xluqun qanyny yem©¡yin>> demi©­©¡m. Cunki h©¡r m©¡xluqa h©¡yat ver©¡n onun qanydyr. Onu yey©¡n h©¡r k©¡s xalqynyn arasyndan qovulsun.
+\v 15 Yerli olsun, yadelli olsun, t©¡bii yolla ol©¡n, parcalanyb ol©¡n heyvany yey©¡n adam qoy geyimini yusun, su il©¡ yuyulsun v©¡ ax©­amad©¡k murdar, sonra pak sayylsyn.
+\v 16 ¨¡g©¡r bel©¡ adam geyimini v©¡ b©¡d©¡nini yumasa, c©¡zasyny c©¡k©¡c©¡k> >>.
+\c 18
+\s Qada©£an olunmu©­ cinsi munasib©¡tl©¡r
+\p
+\v 1 R©¡bb Musaya dedi:
+\v 2 <<Ysrail ovladlaryna bel©¡ de: <Allahynyz R©¡bb M©¡n©¡m.
+\v 3 N©¡ ©¡vv©¡l ya©­ady©£ynyz Misir torpa©£ynyn ©¡n'©¡n©¡l©¡rin©¡ ©¡m©¡l edin, n©¡ d©¡ sizi aparaca©£ym K©¡n'an torpa©£yna gir©¡nd©¡n sonra ad©¡t-©¡n'©¡n©¡l©¡rin©¡ ©¡m©¡l edib uymayyn;
+\v 4 M©¡nim hokml©¡rim©¡ ©¡m©¡l edib qanunlaryma riay©¡t edin, onlara uy©£un ya©­ayyn. Allahynyz R©¡bb M©¡n©¡m.
+\v 5 Qaydalaryma v©¡ hokml©¡rim©¡ s©¡'yl©¡ ©¡m©¡l edin; bel©¡ h©¡r©¡k©¡t ed©¡n adam bunlaryn say©¡sind©¡ ya©­ayacaq. R©¡bb M©¡n©¡m.
+\p
+\v 6 Qoy hec k©¡s oz yaxyn qohumlary il©¡ cinsi munasib©¡td©¡ olmasyn. R©¡bb M©¡n©¡m.
+\v 7 Ata-ananyn namusuna toxunmamaq ucun oz ananla yaxynlyq etm©¡.
+\v 8 Atanyn namusuna toxunmamaq ucun onun hec bir arvady il©¡ yaxynlyq etm©¡.
+\v 9 Atandan yaxud anandan bir olan, s©¡ninl©¡ bir evd©¡, yaxud ba©­qa yerd©¡ boyumu©­ bacynla yaxynlyq etm©¡.
+\v 10 Oz namusuna toxunmamaq ucun o©£lunun yaxud qyzynyn qyzy il©¡ yaxynlyq etm©¡.
+\v 11 Atanyn ba©­qa arvadyndan do©£ulan qyzy il©¡ yaxynlyq etm©¡; cunki o s©¡nin atandan bir olan bacyn sayylyr.
+\v 12 Bibinl©¡ yaxynlyq etm©¡, cunki o atanyn yaxyn qohumudur.
+\v 13 Xalanla yaxynlyq etm©¡, cunki o ananyn yaxyn qohumudur.
+\v 14 ¨¡minin namusuna toxunmamaq ucun onun arvady il©¡ yaxynlyq etm©¡, cunki o s©¡nin ©¡miarvadyndyr.
+\v 15 O©£lunun arvady olan g©¡linin namusuna toxunmamaq ucun onunla yaxynlyq etm©¡.
+\v 16 Qarda©­ynyn namusuna toxunmamaq ucun qarda©­yn arvady il©¡ yaxynlyq etm©¡.
+\v 17 Bir qadynyn h©¡m ozu, h©¡m d©¡ qyzy il©¡ yaxynlyq etm©¡. O qadynyn o©£ul, ya da qyz n©¡v©¡si il©¡ yaxynlyq etm©¡, cunki bunlar qadynyn yaxyn qohumlary oldu©£u ucun bu, ©¡xlaqsyzdyr.
+\v 18 Arvadyna r©¡qib etm©¡m©¡k v©¡ onun namusuna toxunmamaq ucun sa©£ olark©¡n onun bacysyny ozun©¡ arvad alma.
+\p
+\v 19 Ayba©­y murdarly©£y zamany qadynla yaxynlyq etm©¡.
+\v 20 Ba©­qasynyn arvady il©¡ yaxynlyq edib ozunu murdarlama.
+\v 21 Ovladlarynyn hec birini Molek©¡ qurban olaraq t©¡qdim etm©¡. Bel©¡likl©¡, Allahynyn adyny l©¡k©¡l©¡m©¡. R©¡bb M©¡n©¡m.
+\v 22 Ki©­i qadynla yaxynlyq etdiyi kimi ki©­i il©¡ yaxynlyq etm©¡sin, bu, iyr©¡ncdir.
+\v 23 N©¡ ki©­i, n©¡ d©¡ qadyn hec bir heyvanla cinsi ©¡laq©¡y©¡ girib ozunu murdarlamasyn. Bu, r©¡zillikdir.
+\p
+\v 24 Bu ©­eyl©¡rin hec biri il©¡ ozunuzu murdar etm©¡yin, cunki onunuzd©¡n qovaca©£ym mill©¡tl©¡r bunlaryn hamysy il©¡ murdarlanyb,
+\v 25 torpaqlaryny da murdarlayyblar. Buna gor©¡ d©¡ M©¡n o torpa©£y c©¡zalandyryb sakinl©¡rini oradan r©¡dd edir©¡m.
+\v 26 Yst©¡r yerli, ist©¡r aranyzda ya©­ayan yadelli -- hamynyz qaydalaryma v©¡ hokml©¡rim©¡ riay©¡t ed©¡r©¡k iyr©¡nc i©­l©¡rin hec birin©¡ ©¡m©¡l etm©¡yin.
+\v 27 Onunuzd©¡ki olk©¡nin sakinl©¡ri butun bu iyr©¡nc i©­l©¡ri ed©¡r©¡k torpa©£y murdarlayyblar.
+\v 28 Siz is©¡ bu torpa©£y murdarlayyb ona onunuzd©¡ki mill©¡ti r©¡dd ed©¡c©¡yim kimi, sizi d©¡ r©¡dd etm©¡y©¡ s©¡b©¡b olmayyn.
+\v 29 Buna gor©¡ d©¡ bu iyr©¡nc i©­l©¡rin h©¡r hansy birin©¡ ©¡m©¡l ed©¡n h©¡r k©¡s xalqynyn arasyndan qovulsun.
+\v 30 Bel©¡likl©¡, onunuzd©¡ edil©¡n iyr©¡nc ad©¡tl©¡rin©¡ ©¡m©¡l edib onlarla ozunuzu murdar etm©¡m©¡k ucun M©¡nim buyru©£uma riay©¡t edin. Allahynyz R©¡bb M©¡n©¡m> >>.
+\c 19
+\s Muq©¡dd©¡slik v©¡ ©¡dal©¡t
+\p
+\v 1 R©¡bb Musaya dedi:
+\v 2 <<Butun Ysrail ovladlarynyn icmasyna b©¡yan edib de: <Muq©¡dd©¡s olun, cunki M©¡n Allahynyz R©¡bb muq©¡dd©¡s©¡m.
+\p
+\v 3 Sizd©¡n h©¡r k©¡s atasyna v©¡ anasyna horm©¡t etsin v©¡ M©¡nim ¨­©¡nb©¡ gunl©¡rim©¡ riay©¡t etsin. Allahynyz R©¡bb M©¡n©¡m.
+\v 4 Butl©¡r©¡ t©¡r©¡f donm©¡yin v©¡ ozunuz©¡ tokm©¡ allahlar duz©¡ltm©¡yin. Allahynyz R©¡bb M©¡n©¡m.
+\p
+\v 5 R©¡bb©¡ unsiyy©¡t qurbanlary g©¡tir©¡nd©¡, el©¡ g©¡tirin ki, qurbanynyz q©¡bul edilsin.
+\v 6 Qurbanynyz k©¡sil©¡n gun, yaxud ert©¡si gun yeyilsin, ucuncu gun©¡ qalan hiss©¡si yandyrylsyn.
+\v 7 ¨¡g©¡r ondan ucuncu gun yeyils©¡, o qurban q©¡bul olunmaz, iyr©¡nc sayylar.
+\v 8 O qurbany yey©¡n adam R©¡bbin muq©¡dd©¡s yem©¡yini murdar etdiyin©¡ gor©¡ c©¡zasyny c©¡k©¡r. Qoy o, xalqy arasyndan qovulsun.
+\p
+\v 9 Torpa©£ynyzda m©¡hsul bic©¡nd©¡ tarlanyn qyraq-bucaqlaryny bicm©¡yin v©¡ bicind©¡n du©­©¡n ba©­aqlary yy©£mayyn.
+\v 10 Uzum ba©£ynda da t©¡n©¡kl©¡ri busbutun t©¡mizl©¡yib yer©¡ du©­©¡n salxymlary yy©£mayyn. Qalan m©¡hsul kasyblara v©¡ q©¡ribl©¡r©¡ qalsyn. Allahynyz R©¡bb M©¡n©¡m.
+\p
+\v 11 O©£urlamayyn, bir-biriniz©¡ yalan satyb aldatmayyn.
+\v 12 Allahynyzyn adyny l©¡k©¡l©¡m©¡m©¡k ucun adyma yalandan and icm©¡yin. R©¡bb M©¡n©¡m.
+\p
+\v 13 Qon©­unuzu istismar etm©¡yin, onu soymayyn; muzdlu i©­cinin z©¡hm©¡t haqqyny ax©­amdan s©¡h©¡r©¡c©¡n ozunuzd©¡ saxlamayyn.
+\v 14 Kar adamy soym©¡yin v©¡ kor adamyn qar©­ysyna budr©¡d©¡n hec bir ©­ey qoymayyn. Allahynyzdan qorxun. R©¡bb M©¡n©¡m.
+\p
+\v 15 M©¡hk©¡m©¡d©¡ haqsyzlyq etm©¡yin. N©¡ yoxsula ustunluk verin, n©¡ d©¡ varlyya meyl salyn, amma bir-birinizi ©¡dal©¡tl©¡ muhakim©¡ edin.
+\v 16 Xalq arasynda x©¡b©¡rcilik etm©¡yin; qon©­unuzun qanynyn tokulm©¡sini ist©¡m©¡yin. R©¡bb M©¡n©¡m.
+\p
+\v 17 Soyda©­ynyza qar©­y ur©¡yinizd©¡ nifr©¡t b©¡sl©¡m©¡yin. Ba©­qa adamy mutl©¡q t©¡nbeh edin ki, siz d©¡ gunahynyzyn c©¡zasyny c©¡km©¡y©¡siz.
+\v 18 Oz xalqynyzdan hec k©¡sd©¡n qisas almayyn, hec kim©¡ qar©­y kin saxlamayyn. Ancaq qon©­unuzu ozunuz kimi sevin. R©¡bb M©¡n©¡m.
+\p
+\v 19 M©¡nim qaydalaryma riay©¡t edin. Ba©­qa novl©¡rd©¡n olan heyvanlary cutl©¡©­dirm©¡yin. Tarlanyzda iki nov toxum ©¡km©¡yin. ¨¡yniniz©¡ iki nov sapdan toxunmu©­ paltar geym©¡yin.
+\p
+\v 20 Bir ki©­i ba©­qa ki©­inin ni©­anly, h©¡l©¡ qiym©¡ti od©¡nm©¡mi©­, azad olunmamy©­ qarava©­y il©¡ yaxynlyq ed©¡rs©¡ ona c©¡za verilsin. Amma onlar oldurulm©¡sinl©¡r, cunki qarava©­ azad deyil,
+\v 21 o ki©­i is©¡ R©¡bbin onun©¡ -- Huzur cadyrynyn giri©­in©¡ t©¡qsir qurbany kimi bir qoc g©¡tirsin.
+\v 22 Kahin o ki©­i ucun i©­l©¡tdiyi gunahyny t©¡qsir qurbany olan qocla R©¡bbin onund©¡ k©¡ffar©¡ etsin ki, bu gunahy ba©£y©­lansyn.
+\p
+\v 23 K©¡n'an torpa©£yna girib yem©¡k ucun h©¡r meyv©¡ a©£acyny ©¡ks©¡niz, meyv©¡si sizin ucun uc il haramdyr, onu yem©¡yin.
+\v 24 Dorduncu ild©¡ onun butun meyv©¡si ©­ukur t©¡qdimi kimi R©¡bb ucun muq©¡dd©¡s sayylsyn.
+\v 25 Be©­inci ild©¡ is©¡ o a©£acyn meyv©¡sini yey©¡ bil©¡rsiniz. Bunu edin ki, m©¡hsul xeyriniz ucun artsyn. Allahynyz R©¡bb M©¡n©¡m.
+\p
+\v 26 Hec bir ©¡ti qanly-qanly yem©¡yin. Baxycylyq etm©¡yin v©¡ g©¡l©¡c©¡yi dem©¡yin.
+\v 27 Gicgahlarynyzy qyrxmayyn, saqqallarynyzyn k©¡narlaryny k©¡sm©¡yin.
+\v 28 Olul©¡r©¡ gor©¡ b©¡d©¡niniz©¡ yara vurmayyn, b©¡d©¡niniz©¡ hec bir ©­©¡kil doydurm©¡yin. Allahynyz R©¡bb M©¡n©¡m.
+\p
+\v 29 Qoy hec kim qyzyny fahi©­©¡lik edib l©¡k©¡l©¡nm©¡y©¡ qoymasyn. Qoy fahi©­©¡lik olk©¡y©¡ yayylmasyn ki, olk©¡ ©¡xlaqsyzlyqla dolub da©­masyn.
+\v 30 ¨­©¡nb©¡ istirah©¡t gunl©¡rim©¡ riay©¡t edin v©¡ muq©¡dd©¡s m©¡kanyma ehtiramla yana©­yn. R©¡bb M©¡n©¡m.
+\p
+\v 31 Cindarlara v©¡ ruh ca©£yranlara t©¡r©¡f donm©¡yin, onlarla dany©­mayyn, yoxsa murdarlanarsynyz. Allahynyz R©¡bb M©¡n©¡m.
+\p
+\v 32 Ya©­lylaryn qar©­ysynda aya©£a durun, a©£saqqallara horm©¡t el©¡yin. Allahynyzdan qorxun. R©¡bb M©¡n©¡m.
+\p
+\v 33 Sizinl©¡ olk©¡nizd©¡ ya©­ayan hec bir q©¡rib©¡ haqsyzlyq etm©¡yin.
+\v 34 Hamynyz onu oz adamynyz, yerli kimi q©¡bul edin, h©¡r k©¡s onu ozunu sev©¡n kimi sevsin. Cunki siz ozunuz d©¡ Misir olk©¡sind©¡ q©¡rib idiniz. Allahynyz R©¡bb M©¡n©¡m.
+\p
+\v 35 M©¡hk©¡m©¡d©¡, olcud©¡, c©¡kid©¡ v©¡ miqdarda haqsyzlyq etm©¡yin.
+\v 36 Qoy t©¡r©¡ziniz, c©¡ki da©­ynyz, taxyl v©¡ maye olcusu ucun i©­l©¡n©¡n qablarynyz duzgun olsun. Sizi Misir torpa©£yndan cyxaran Allahynyz R©¡bb M©¡n©¡m.
+\v 37 Butun m©¡nim qaydalaryma v©¡ hokml©¡rim©¡ s©¡'yl©¡ ©¡m©¡l edin. R©¡bb M©¡n©¡m> >>.
+\c 20
+\s Yta©¡tsizliy©¡ gor©¡ c©¡za
+\p
+\v 1 R©¡bb Musaya dedi:
+\v 2 <<Ysrail ovladlaryna de: <Ysraillil©¡rd©¡n v©¡ Ysraild©¡ ya©­ayan yadellil©¡rd©¡n h©¡r kim ovladyny Molek©¡ t©¡qdim ets©¡, mutl©¡q oldurulsun. Qoy xalq onu da©­lasyn.
+\v 3 Oz ovladyny Molek©¡ t©¡qdim etdiyi ucun M©¡n o adamdan uz dond©¡rib xalqy arasyndan qovaca©£am; cunki o muq©¡dd©¡s m©¡kanymy murdarlayyb, muq©¡dd©¡s adymy l©¡k©¡l©¡mi©­dir.
+\v 4 ¨¡g©¡r xalq o adamyn ovladyny Molek©¡ t©¡qdim etdiyini gorub, goz yumaraq onu oldurm©¡s©¡,
+\v 5 M©¡n Ozum h©¡min adamdan v©¡ ail©¡sind©¡n uz dond©¡rib, onu v©¡ onunla birg©¡ Molekl©¡ m©¡n©¡ x©¡yan©¡t ed©¡n h©¡r k©¡si xalqyn arasyndan qovaca©£am.
+\p
+\v 6 M©¡n©¡ x©¡yan©¡t ed©¡r©¡k cindarlara v©¡ ruh ca©£yranlara t©¡r©¡f don©¡n h©¡r k©¡sd©¡n uz dond©¡rib xalqyn arasyndan qovaca©£am.
+\p
+\v 7 Buna gor©¡ d©¡ ozunuzu t©¡qdis edin v©¡ muq©¡dd©¡s olun, cunki Allahynyz R©¡bb M©¡n©¡m.
+\v 8 Qaydalaryma s©¡'yl©¡ ©¡m©¡l edin, cunki sizi t©¡qdis ed©¡n R©¡bb M©¡n©¡m.
+\p
+\v 9 Ata-anasyna l©¡'n©¡t ed©¡n h©¡r k©¡s mutl©¡q oldurulsun. O adam oz ata-anasyna l©¡'n©¡t etdiyi ucun qanynyn tokulm©¡yin©¡ ozu baisdir.
+\p
+\v 10 Ba©­qa ki©­inin arvady il©¡ zina ed©¡nl©¡r©¡ aid: qon©­usunun arvady il©¡ zina ed©¡n ki©­i zinakar qadynla birlikd©¡ mutl©¡q oldurulsun.
+\v 11 Atasynyn arvady il©¡ yaxynlyq ed©¡n ki©­i atasynyn namusuna toxunur. H©¡r ikisi mutl©¡q oldurulsun. Bunlar qanlarynyn tokulm©¡yin©¡ ozl©¡ri baisdir.
+\v 12 G©¡lini il©¡ yaxynlyq ed©¡n ki©­i g©¡lini il©¡ birg©¡ -- h©¡r ikisi mutl©¡q oldurulsun, cunki bu r©¡zillikdir. Bunlar qanlaryn tokulm©¡yin©¡ ozl©¡ri baisdir.
+\v 13 Ki©­i qadynla yaxynlyq ed©¡n kimi, ki©­i ki©­i il©¡ yaxynlyq ed©¡nd©¡, h©¡r iyr©¡nc i©­ edirl©¡r v©¡ mutl©¡q oldurulsunl©¡r; qanlaryn tokulm©¡yin©¡ ozl©¡ri baisdir.
+\v 14 Qadynla b©¡rab©¡r anasyny arvad alan ki©­i ©¡xlaqsyzlyq ed©¡r; aranyzda bel©¡ ©¡xlaqsyzlyq olmamaq ucun o ki©­i d©¡, o qadynlar da yandyrylsyn.
+\v 15 Heyvanla cinsi ©¡laq©¡y©¡ gir©¡n ki©­i mutl©¡q oldurulsun; heyvan is©¡ k©¡silsin.
+\v 16 H©¡r hansy bir heyvanla cinsi ©¡laq©¡y©¡ gir©¡n qadyn heyvanla birg©¡ mutl©¡q oldurulsun. Bunlar qanlarynyn tokulm©¡yin©¡ ozl©¡ri baisdir.
+\p
+\v 17 Oz atasyndan yaxud anasyndan bir olan bacysyny alyb, onunla ©¡r-arvad kimi ya©­ayan ki©­i rusvaycylyq ed©¡r; qoy onlar xalqy arasyndan qovulsun. Bacysynyn namusuna toxunan ki©­i c©¡zasyny c©¡k©¡r.
+\v 18 Ayba©­y olan qadynla yaxynlyq ed©¡n ki©­i qadynyn namusuna toxunub qanaxmasyny a©­kar ed©¡r, qadyn is©¡ buna qary©­my©­ olur. H©¡r ikisi d©¡ xalqy arasyndan qovulsun.
+\v 19 Xalanla yaxud bibinl©¡ yaxynlyq etm©¡, cunki yaxyn qohumlary il©¡ yaxynlyq ed©¡nl©¡r c©¡zasyny c©¡k©¡rl©¡r.
+\v 20 ¨¡misi arvady il©¡ yaxynlyq ed©¡n ki©­i oz ©¡misinin namusuna toxunur; ikisi d©¡ gunahynyn c©¡zasyny c©¡k©¡r©¡k ovladlary olmadan ol©¡c©¡kl©¡r.
+\v 21 Qarda©­y arvadyny alan ki©­i qarda©­ynyn namusuna toxunub, murdar i©­ gorur; onlar sonsuz qalacaqlar.
+\p
+\v 22 Siz M©¡nim qaydalaryma v©¡ hokml©¡rim©¡ s©¡'yl©¡ ©¡m©¡l edin ki, ya©­amaq ucun aparaca©£ym torpaq sizi r©¡dd etm©¡sin.
+\v 23 Qar©­ynyzdan qovaca©£ym mill©¡tl©¡rin ad©¡tl©¡rin©¡ uymayyn; onlar butun bu ©­eyl©¡ri etdikl©¡rin©¡ gor©¡ M©¡nim gozumd©¡ iyr©¡ncdirl©¡r.
+\v 24 M©¡n siz©¡ dedim ki, onlaryn torpa©£yna siz sahib olacaqsynyz; M©¡n o sud v©¡ bal axan torpa©£y siz©¡ irs olaraq ver©¡c©¡y©¡m. Sizi dig©¡r xalqlardan ayyran Allahynyz R©¡bb M©¡n©¡m.
+\v 25 Bel©¡likl©¡, siz pak v©¡ murdar heyvan v©¡ qu©­lary bir-birind©¡n ayyrd edin. Sizin ucun ayyrd etdiyim murdar sayylan heyvanlar, yaxud qu©­lar, ya da yerd©¡ surun©¡n m©¡xluqlarla ozunuzu iyr©¡nc etm©¡yin.
+\v 26 Siz M©¡nim ucun muq©¡dd©¡s olun, cunki M©¡n R©¡bb muq©¡dd©¡s©¡m. M©¡n sizi dig©¡r xalqlardan ayyrdym ki, siz M©¡nim xalqym olasynyz.
+\p
+\v 27 Cindar, yaxud ruh ca©£yran ki©­il©¡r v©¡ ya qadynlar mutl©¡q oldurulsunl©¡r, onlar da©­lansynlar. Bunlar qanlarynyn tokulm©¡yin©¡ ozl©¡ri baisdir> >>.
+\c 21
+\s Kahinl©¡r©¡ aid qanunlar
+\p
+\v 1 R©¡bb Musaya dedi: <<Harun n©¡slind©¡n olan kahinl©¡r©¡ b©¡yan edib bel©¡ de: <Qoy kahinl©¡r oz xalqy arasyndan olan h©¡r hansy bir meyit©¡ gor©¡ ozl©¡rini murdar etm©¡sin;
+\v 2 ancaq kahinin yaxyn qohumu -- anasy, atasy, o©£lu, qyzy, qarda©­y,
+\v 3 yaxud da yanynda ya©­ayan subay bacysy ols©¡, kahin o oluy©¡ gor©¡ ozunu murdar etm©¡sin.
+\v 4 Qoy o, xalq arasynda ba©­cy oldu©£una gor©¡ ozunu murdar edib l©¡k©¡l©¡m©¡sin.
+\p
+\v 5 Qoy kahinl©¡r yas tutaraq ba©­ynyn hec bir hiss©¡sini qyrxmasyn, saqqalynyn k©¡naryny k©¡sm©¡sin, b©¡d©¡nl©¡rin©¡ d©¡ yara vurmasynlar,
+\v 6 oz Allahlary ucun muq©¡dd©¡s olsunlar v©¡ Onun adyny l©¡k©¡l©¡m©¡sinl©¡r, cunki Allahyna g©¡tiril©¡n payy R©¡bb©¡ t©¡qdim ed©¡n onlardyr. Buna gor©¡ d©¡ muq©¡dd©¡s olsunlar.
+\v 7 Kahin fahi©­©¡ni, yaxud l©¡k©¡l©¡nmi©­ v©¡ ya ©¡rind©¡n bo©­anmy©­ qadyny da arvad almasyn, cunki kahin Allahy ucun muq©¡dd©¡sdir.
+\v 8 Onu muq©¡dd©¡s say, cunki Allahyna g©¡tiril©¡n payy t©¡qdim ed©¡n odur; o s©¡nin ucun muq©¡dd©¡s olsun, cunki M©¡n -- sizi t©¡qdis ed©¡n R©¡bb muq©¡dd©¡s©¡m.
+\v 9 Fahi©­©¡likl©¡ l©¡k©¡l©¡n©¡n kahin qyzy atasyny da l©¡k©¡l©¡diyin©¡ gor©¡ yandyrylsyn.
+\p
+\v 10 Qohumlary uz©¡rind©¡ olan ba©­ynda m©¡sh ya©£y il©¡ m©¡sh olunan v©¡ muq©¡dd©¡s geyiml©¡ri gey©¡n v©¡zif©¡li ba©­ kahin yas tutaraq n©¡ sacyny da©£ytsyn, n©¡ d©¡ ©¡ynind©¡ki geyimini cyrsyn.
+\v 11 Bu kahin hec bir meyit©¡, h©¡tta ol©¡n ata-anasyna yaxynla©­yb ozunu murdar etm©¡sin.
+\v 12 O, muq©¡dd©¡s m©¡kany t©¡rk etm©¡sin v©¡ Allahyn muq©¡dd©¡s m©¡kanyny l©¡k©¡l©¡m©¡sin, cunki Allahyn ni©­an©¡si olan m©¡sh ya©£y uz©¡rind©¡dir. R©¡bb M©¡n©¡m.
+\v 13 Bu kahin bakir©¡ qyz alsyn;
+\v 14 dul, bo©­anmy©­, yaxud fahi©­©¡likl©¡ l©¡k©¡l©¡nmi©­ qadyn yox, yalnyz oz xalqyndan olan bakir©¡ qyz alsyn ki,
+\v 15 onun ovladlary xalqy arasynda l©¡k©¡li olmasyn. Onu t©¡qdis ed©¡n R©¡bb M©¡n©¡m> >>.
+\p
+\v 16 R©¡bb Musaya dedi:
+\v 17 <<Haruna bel©¡ soyl©¡: <N©¡sild©¡n-n©¡sl©¡ ovladlaryndan qusuru olan adam Allahyna pay t©¡qdim etm©¡k ucun yaxynla©­masyn.
+\v 18 Hec k©¡s bu xidm©¡t©¡ yaxynla©­masyn; n©¡ kor, n©¡ axsaq, n©¡ eyb©¡c©¡r, n©¡ ©¡lil,
+\v 19 n©¡ ©¡l-aya©£yndan ©­ik©¡st,
+\v 20 n©¡ qozbel, n©¡ cyrtdanboy, n©¡ gozund©¡ tit©¡ olan, n©¡ xoraly, yaxud d©¡mrovlu, n©¡ axta --
+\v 21 kahin Harunun n©¡slind©¡n olsa da bel©¡ b©¡d©¡nind©¡ h©¡r cur qusur olan hec kim R©¡bb©¡ t©¡qdim ucun yaxynla©­masyn. Onun b©¡d©¡nind©¡ qusur var. Buna gor©¡ d©¡ o Allahyna pay g©¡tirm©¡k ucun yaxynla©­masyn.
+\v 22 Bel©¡ adam Allahyna g©¡tiril©¡n paydan -- h©¡m ©¡n muq©¡dd©¡s yem©¡kd©¡n, h©¡m d©¡ muq©¡dd©¡s yem©¡kd©¡n yey©¡ bil©¡r.
+\v 23 Lakin o, b©¡d©¡nind©¡ qusuru oldu©£una gor©¡ n©¡ muq©¡dd©¡s p©¡rd©¡y©¡, n©¡ d©¡ qurbangaha yaxynla©­masyn ki, muq©¡dd©¡s m©¡kanlarymy l©¡k©¡l©¡m©¡sin, cunki onlary t©¡qdis ed©¡n R©¡bb M©¡n©¡m> >>.
+\p
+\v 24 Musa Harunla o©£ullaryna v©¡ butun Ysrail ovladlaryna bel©¡ dedi.
+\c 22
+\s T©¡qdiml©¡rin v©¡ qurbanlaryn muq©¡dd©¡sliyi
+\p
+\v 1 R©¡bb Musaya dedi:
+\v 2 <<Harunla o©£ullaryna soyl©¡ ki, Ysrail ovladlarynyn M©¡nim ucun t©¡qdis etdikl©¡ri muq©¡dd©¡s ©­eyl©¡rl©¡ ehtiyatly olsunlar v©¡ muq©¡dd©¡s adymy l©¡k©¡l©¡m©¡sinl©¡r. R©¡bb M©¡n©¡m.
+\v 3 Onlara de: <N©¡sild©¡n-n©¡sl©¡ Ysrail ovladlarynyn R©¡bb ucun t©¡qdis etdikl©¡ri muq©¡dd©¡s ©­eyl©¡r©¡ murdar halda yaxynla©­an h©¡r hansy bir ovladynyz M©¡nim huzurumdan qovulsun. R©¡bb M©¡n©¡m.
+\p
+\v 4 Harun n©¡slind©¡n iyr©¡nc d©¡ri x©¡st©¡liyi, yaxud x©¡st©¡liy©¡ gor©¡ b©¡d©¡n axyntysy olan hec k©¡s pak olana q©¡d©¡r muq©¡dd©¡s yem©¡kd©¡n yem©¡sin. Meyit©¡ gor©¡ murdar olan ©­ey©¡ toxunan h©¡r k©¡s, toxumu tokul©¡n h©¡r k©¡s,
+\v 5 onu murdarlayan qayna©­an heyvana v©¡ yaxud h©¡r cur murdarly©£y olan insana toxunan h©¡r k©¡s d©¡ --
+\v 6 bel©¡ ©­eyl©¡r©¡ toxunan h©¡r adam ax©­amad©¡k b©¡d©¡nini yumayynca murdar sayylsyn v©¡ muq©¡dd©¡s yem©¡kd©¡n yem©¡sin.
+\v 7 Gun©¡©­ batanda is©¡ o adam pak sayylsyn, sonra muq©¡dd©¡s yem©¡kd©¡n yesin, cunki bu, onun xor©¡yidir.
+\v 8 Murdanlanmamaq ucun kahin n©¡ t©¡bii yolla ol©¡n, n©¡ d©¡ parcalanyb ol©¡n heyvanyn ©¡tini yesin. R©¡bb M©¡n©¡m.
+\v 9 M©¡nim buyru©£uma riay©¡t etsinl©¡r ki, onu l©¡k©¡l©¡dikl©¡ri ucun gunahynyn c©¡zasyny c©¡k©¡r©¡k olm©¡sinl©¡r. Onlary t©¡qdis ed©¡n R©¡bb M©¡n©¡m.
+\p
+\v 10 Hec bir k©¡nar ©­©¡xs: n©¡ kahinin qona©£y, n©¡ d©¡ onun muzdlu i©­cisi muq©¡dd©¡s yem©¡kd©¡n yem©¡sin.
+\v 11 Lakin kahinin satyn aldy©£y ya da evind©¡ do©£ulan qul o yem©¡kd©¡n yey©¡ bil©¡r.
+\v 12 K©¡nar adama ©¡r©¡ ged©¡n kahin qyzy muq©¡dd©¡s t©¡qdim yem©¡yind©¡n yem©¡sin.
+\v 13 Amma dul qalmy©­ v©¡ ya bo©­anmy©­, sonsuz qalyb atasynyn evin©¡ qayydyb ail©¡ uzvu kimi ya©­ayan kahin qyzy atasynyn yem©¡yind©¡n yey©¡ bil©¡r. Lakin hec bir k©¡nar ©­©¡xs ondan yey©¡ bilm©¡z.
+\v 14 S©¡hv©¡n muq©¡dd©¡s yem©¡kd©¡n yey©¡n adam be©­d©¡ birini ©¡lav©¡ ed©¡r©¡k ©¡v©¡zini kahin©¡ qaytarsyn.
+\v 15 Qoy kahinl©¡r Ysrail ovladlarynyn R©¡bb©¡ t©¡qdim etdikl©¡ri muq©¡dd©¡s yem©¡yi l©¡k©¡l©¡m©¡sinl©¡r.
+\v 16 Onlara bu muq©¡dd©¡s yem©¡yi verib bunun t©¡qsirini v©¡ c©¡zasyny boyunlaryna qoymasynlar; cunki onlary t©¡qdis ed©¡n R©¡bb M©¡n©¡m> >>.
+\p
+\v 17 R©¡bb Musaya dedi:
+\v 18 <<Harunla o©£ullaryna v©¡ butun Ysraillil©¡r©¡ bel©¡ de: <Ysrail ovladlaryndan yaxud Ysraild©¡ ya©­ayan yadellil©¡rd©¡n kims©¡nin yandyrma qurbany olaraq R©¡bb©¡ t©¡qdim etdiyi h©¡r ©¡hd©¡ gor©¡ t©¡qdim v©¡ h©¡r konullu t©¡qdim
+\v 19 sizd©¡n q©¡bul olunsun dey©¡ ya mal-qaradan, ya da qoyun-kecid©¡n qusursuz erk©¡k olsun.
+\v 20 Qusurlu heyvany g©¡tirm©¡k olmaz, cunki bel©¡ qurban sizd©¡n q©¡bul olunmaz.
+\v 21 Kims©¡ R©¡bb©¡ ©¡hdini od©¡m©¡k ucun yaxud konullu t©¡qdim olaraq mal-qaradan, ya da qoyun-kecid©¡n unsiyy©¡t qurbany t©¡qdim ed©¡rs©¡ heyvan q©¡bul olunsun dey©¡ qusursuz olsun; onun b©¡d©¡nind©¡ hec bir qusur olmasyn.
+\v 22 R©¡bb©¡ kor, yaraly, ©­ik©¡st, qaysaqly, xoraly, d©¡mrovlu heyvanlary t©¡qdim etm©¡yin, R©¡bb©¡ t©¡qdim etm©¡k ucun onlary qurbangaha qoymayyn.
+\v 23 Mal-qaradan yaxud qoyun-kecid©¡n colaq, yaxud qysaqyc heyvany konullu t©¡qdim etm©¡k olar, lakin ©¡hdini od©¡m©¡k ucun o q©¡bul olunmaz.
+\v 24 Xayasy z©¡d©¡l©¡nmi©­, ©¡zilmi©­, burulmu©­, ya da k©¡silmi©­ heyvany R©¡bb©¡ qurban g©¡tirm©¡yin, olk©¡nizd©¡ buna yol verm©¡yin.
+\v 25 Bel©¡ bir heyvany yadellid©¡n goturub pay olaraq Allahynyza t©¡qdim etm©¡yin, cunki bu heyvan xarab v©¡ qusurlu sayylaraq sizd©¡n q©¡bul olunmaz> >>.
+\p
+\v 26 R©¡bb Musaya dedi:
+\v 27 <<Buzov, quzu, ya da o©£laq do©£ularsa, yeddi gun anasynyn yanynda qalsyn. S©¡kkizinci gund©¡n R©¡bb©¡ t©¡qdim olunan qurban kimi q©¡bul olunar.
+\v 28 N©¡ in©¡k, n©¡ qoyun, n©¡ d©¡ keci il©¡ balasyny eyni gund©¡ birlikd©¡ k©¡sm©¡yin.
+\v 29 R©¡bb©¡ t©¡©­©¡kkur qurbany g©¡tir©¡nd©¡ el©¡ g©¡tirin ki, o sizd©¡n R©¡bb©¡ m©¡qbul olsun.
+\v 30 Qurbanyn ©¡ti h©¡min gunu yeyilsin, s©¡h©¡r©¡ q©¡d©¡r saxlanylmasyn. R©¡bb M©¡n©¡m.
+\p
+\v 31 M©¡nim ©¡mrl©¡rim©¡ s©¡'yl©¡ ©¡m©¡l edin. R©¡bb M©¡n©¡m.
+\v 32 M©¡nim muq©¡dd©¡s adymy l©¡k©¡l©¡m©¡yin ki, Ysrail ovladlary arasynda muq©¡dd©¡s tanynym. Sizi t©¡qdis ed©¡n R©¡bb M©¡n©¡m.
+\v 33 Allahynyz olmaq ucun sizi Misir torpa©£yndan cyxartdym. R©¡bb M©¡n©¡m.
+\c 23
+\s R©¡bbin bayramlary
+\p
+\v 1 R©¡bb Musaya dedi:
+\v 2 <<Ysrail ovladlaryna bel©¡ de: <R©¡bbin t©¡'yin etdiyi bayramlar, M©¡nim bayramlarym bunlardyr. Bu vaxt muq©¡dd©¡s toplanty ca©£yryn:
+\s ¨­©¡nb©¡ istirah©¡t gunu
+\p
+\v 3 Alty gun i©­inizi gorun, yeddinci gun is©¡ ¨­©¡nb©¡ istirah©¡t v©¡ muq©¡dd©¡s toplanty gunudur. Qoy R©¡bbin bu ¨­©¡nb©¡ gunu ya©­ady©£ynyz butun yerl©¡rd©¡ hec bir i©­ gorulm©¡sin.
+\s Pasxa v©¡ Mayasyz Cor©¡k bayramlary
+\r (Cyx. 12:14-20; Siyahy. 28:16-25; Qan.T©¡k. 16:1-8).
+\p
+\v 4 R©¡bbin t©¡'yin etdiyi bu muq©¡dd©¡s toplanty gunl©¡rini bayramlar e'lan edin.
+\p
+\v 5 Birinci ayyn on dordu ax©­amca©£y R©¡bbin Pasxa bayramydyr.
+\v 6 H©¡min ayyn on be©­i R©¡bbin Mayasyz Cor©¡k bayramydyr. Yeddi gun mayasyz cor©¡k yeyin.
+\v 7 Birinci gun muq©¡dd©¡s toplantynyz olsun; gund©¡lik i©­l©¡rinizi gorm©¡yin.
+\v 8 Bu yeddi gun ©¡rzind©¡ R©¡bb©¡ t©¡qdiml©¡r g©¡tirin; yeddinci gun is©¡ muq©¡dd©¡s toplantynyz olsun. Gund©¡lik i©­l©¡rinizi gorm©¡yin>.
+\s Ylk d©¡rzin h©¡sr olunmasy bayramy
+\p
+\v 9 R©¡bb Musaya bel©¡ dedi:
+\v 10 <<Ysrail ovladlaryna de: <Siz©¡ ver©¡c©¡yim torpa©£a g©¡ldiyiniz zaman m©¡hsulunuzu bic©¡nd©¡ bicdiyiniz ilk d©¡rzi kahinin yanyna g©¡tirin.
+\v 11 O d©¡rzi R©¡bbin huzurunda yell©¡d©¡r©¡k t©¡qdim etsin ki, sizd©¡n q©¡bul olunsun. Kahin onu ¨­©¡nb©¡nin ert©¡si gunu yell©¡tsin.
+\v 12 D©¡rzi yell©¡tdiyiniz gunu R©¡bb©¡ birillik qusursuz erk©¡k to©£lu yandyrma qurbany kimi k©¡sin.
+\v 13 To©£lu il©¡ birlikd©¡ taxyl t©¡qdimi olaraq zeytun ya©£y il©¡ yo©£urulmu©­ bir efanyn onda ikisi olan miqdarda naryn un g©¡tirin. Bu, R©¡bbin xo©­una g©¡l©¡n ©¡tirli t©¡qdimdir. Maye t©¡qdimi olaraq da bir hin ©­©¡rabyn dordd©¡ birini g©¡tirin.
+\v 14 Bu qurbany Allahynyza t©¡qdim etdiyiniz h©¡min gun©¡ q©¡d©¡r n©¡ cor©¡k, n©¡ qovur©£a, n©¡ d©¡ t©¡z©¡ sunbul yem©¡yin. Bu butun ya©­ady©£ynyz yerl©¡rd©¡ n©¡sild©¡n-n©¡sl©¡ sizin ucun ©¡b©¡di qayda olsun.
+\s Bicin bayramy
+\r (Siyahy. 28:26-31; Qan.T©¡k. 16:9--12)
+\p
+\v 15 ¨­©¡nb©¡nin ert©¡si gunu olan yell©¡dil©¡n d©¡rzi g©¡tirdiyiniz gund©¡n tam yeddi h©¡ft©¡,
+\v 16 yeddinci ¨­©¡nb©¡ gunun ert©¡sin©¡d©¡k ©¡lli gun sayyn, sonra R©¡bb©¡ t©¡z©¡ taxyl t©¡qdimi g©¡tirin.
+\v 17 Ya©­ady©£ynyz h©¡r yerd©¡n yell©¡dib t©¡qdim etm©¡k ucun bir efanyn onda ikisi, naryn undan maya il©¡ bi©­irilmi©­ iki komb©¡ cor©¡yi R©¡bb©¡ nubar t©¡qdimi g©¡tirin.
+\v 18 Cor©¡kl©¡ birg©¡ birillik yeddi qusursuz to©£lu, bir bu©£a v©¡ iki qoc yandyrma qurbany kimi t©¡qdim edin; onunla birlikd©¡ taxyl t©¡qdiml©¡ri v©¡ maye t©¡qdiml©¡ri g©¡tirin. Bu, R©¡bbin xo©­una g©¡l©¡n ©¡tirli t©¡qdimdir.
+\v 19 Gunah qurbany ucun bir t©¡k©¡, unsiyy©¡t qurbany ucun is©¡ iki birillik to©£lu g©¡tirin.
+\v 20 Kahin bu iki to©£lunu nubar cor©¡yi il©¡ birg©¡ R©¡bbin huzurunda yell©¡d©¡r©¡k t©¡qdim etsin. Bunlar kahinin R©¡bb ucun muq©¡dd©¡s payy olsun.
+\v 21 H©¡min gun ozunuz ucun muq©¡dd©¡s toplanty e'lan edin v©¡ hec bir gund©¡lik i©­ gorm©¡yin. Bu butun ya©­ady©£ynyz yerl©¡rd©¡ n©¡sild©¡n-n©¡sl©¡ sizin ucun ©¡b©¡di qayda olsun.
+\p
+\v 22 Torpa©£ynyzda m©¡hsul bic©¡nd©¡ tarlanyn qyraqlaryny bicm©¡yin v©¡ bicind©¡n du©­©¡n ba©­aqlary yy©£mayyn. Qoy qalan m©¡hsul kasyblara v©¡ q©¡ribl©¡r©¡ qalsyn. Allahynyz R©¡bb M©¡n©¡m> >>.
+\s ¨­eypur calynma gunu
+\r (Siyahy. 29:1-6)
+\p
+\v 23 R©¡bb Musaya dedi:
+\v 24 <<Ysrail ovladlaryna bel©¡ de: <Yeddinci ayyn birinci gunu sizin ucun istirah©¡t gunu, ©­eypur calynma il©¡ qeyd olunan gun, muq©¡dd©¡s toplanty gunu olsun.
+\v 25 O gunu hec bir gund©¡lik i©­ gorm©¡yin v©¡ R©¡bb©¡ t©¡qdim g©¡tirin> >>.
+\s K©¡ffar©¡ gunu
+\r (Lev. 16:2-34; Siyahy. 29:7-11)
+\p
+\v 26 R©¡bb Musaya dedi:
+\v 27 <<Ysrail ovladlaryna de: <Yeddinci ayyn onu is©¡ K©¡ffar©¡ gunudur, muq©¡dd©¡s toplantynyz olsun; ozunuzu h©¡r ©­eyd©¡n m©¡hrum edin v©¡ R©¡bb©¡ t©¡qdim g©¡tirin.
+\v 28 H©¡min gun hec bir i©­ gorm©¡yin, cunki bu, Allahynyz R©¡bbin huzurunda sizin ucun k©¡ffar©¡ edil©¡n K©¡ffar©¡ gunudur.
+\v 29 H©¡min o gun ozunu h©¡r ©­eyd©¡n m©¡hrum etm©¡y©¡n adam xalqy arasyndan qovulsun.
+\v 30 O gun h©¡r hansy bir i©­ gor©¡n adamy M©¡n xalqy arasyndan yox ed©¡c©¡y©¡m.
+\v 31 Hec bir i©­ gorm©¡yin. Bu, butun ya©­ady©£ynyz yerl©¡rd©¡ n©¡sild©¡n-n©¡sl©¡ sizin ucun ©¡b©¡di qayda olsun.
+\v 32 O gun sizin ucun ¨­©¡nb©¡ istirah©¡t gunu kimidir. Ozunuzu h©¡r ©­eyd©¡n m©¡hrum edin. Ayyn doqquzuncu gunu ax©­amdan ert©¡si gunun ax©­amyna q©¡d©¡r ¨­©¡nb©¡ gunu kimi istirah©¡t edin> >>.
+\s Cardaqlar bayramy
+\r (Siyahy. 29:12-40; Qan.T©¡k. 16:13-17)
+\p
+\v 33 R©¡bb Musaya dedi:
+\v 34 <<Ysrail ovladlaryna soyl©¡: <H©¡min yeddinci ayyn on be©­inci gunund©¡n R©¡bb ucun yeddi gun Cardaqlar bayramyny kecirin.
+\v 35 Birinci gun muq©¡dd©¡s toplanty gunudur. Gund©¡lik i©­l©¡rinizi gorm©¡yin.
+\v 36 Bu yeddi gun ©¡rzind©¡ R©¡bb©¡ t©¡qdiml©¡r g©¡tirin. S©¡kkizinci gun is©¡ muq©¡dd©¡s toplantynyz olsun v©¡ R©¡bb©¡ t©¡qdiml©¡r g©¡tirin. Bu gun t©¡nt©¡n©¡li toplanty gunudur, gund©¡lik i©­l©¡rinizi gorm©¡yin.
+\p
+\v 37 Bunlar R©¡bbin t©¡'yin etdiyi bayramlardyr: bu zaman muq©¡dd©¡s toplanty ca©£yryb yandyrma qurbanlary, taxyl t©¡qdiml©¡ri, unsiyy©¡t qurbanlary v©¡ maye t©¡qdiml©¡ri -- h©¡r birini oz gunund©¡ R©¡bb©¡ g©¡tirin.
+\v 38 R©¡bbin ¨­©¡nb©¡l©¡rind©¡n v©¡ R©¡bb©¡ verdiyiniz butun ian©¡l©¡r, ©¡hdl©¡rin od©¡m©¡l©¡ri v©¡ konullu t©¡qdiml©¡rd©¡n ba©­qa ©¡lav©¡dir.
+\p
+\v 39 Ust©¡lik yeddinci ayyn on be©­inci gunu torpa©£yn m©¡hsullaryny yy©£andan sonra yeddi gun R©¡bb ucun bayram kecirin. Birinci gun v©¡ s©¡kkizinci gun istirah©¡t gunl©¡ri olsun.
+\v 40 Birinci gun goz©¡l a©£aclaryn meyv©¡l©¡rini, xurma a©£aclarynyn budaqlaryny, syx yarpaqly a©£aclaryn v©¡ cay k©¡narynda bit©¡n qovaq a©£aclarynyn budaqlaryny toplayyb Allahynyz R©¡bbin huzurunda yeddi gun ©­©¡nlik edin.
+\v 41 H©¡r il R©¡bb ucun bu bayramy yeddi gun kecirin. Bu n©¡sild©¡n-n©¡sl©¡ sizin ucun ©¡b©¡di qaydadyr; bu bayramy yeddinci ayda qeyd edin.
+\v 42 Yeddi gun cardaqlarda qalyn; butun yerli Ysraillil©¡r cardaqlarda ya©­asynlar.
+\v 43 Bel©¡ sizin n©¡sill©¡riniz bilsin ki, M©¡n Ysrail ovladlaryny Misir torpa©£yndan cyxarandan sonra onlary cardaqlarda yerl©¡©­dirdim. Allahynyz R©¡bb M©¡n©¡m> >>.
+\p
+\v 44 Bel©¡c©¡ Musa Ysrail ovladlaryna R©¡bbin t©¡'yin etdiyi bayramlar bar©¡sind©¡ n©¡ql etdi.
+\c 24
+\s R©¡bbin huzurunda yanan cyraq
+\r (Cyx. 27:20-21)
+\p
+\v 1 R©¡bb Musaya dedi:
+\v 2 <<Ysrail ovladlaryna ©¡mr et ki, i©­yq yandyrmaq ucun s©¡n©¡ zeytundan c©¡kilmi©­ xalis ya©£ g©¡tirsinl©¡r. Bu ya©£dan cyraqlar daima
+\v 3 Huzur cadyrynda, ©­©¡had©¡t p©¡rd©¡sinin bayyr t©¡r©¡find©¡ yansyn. Harun onu h©¡r ax©­am R©¡bbin huzurunda yandyryb s©¡h©¡r©¡ q©¡d©¡r n©¡zar©¡t etsin. Bu n©¡sild©¡n-n©¡sl©¡ sizin ucun ©¡b©¡di qayda olsun.
+\v 4 R©¡bbin huzurunda xalis qyzyldan duz©¡lmi©­ cyraqdandaky cyraqlara daima n©¡zar©¡t edilsin.
+\s T©¡qdis cor©¡kl©¡ri
+\p
+\v 5 Naryn un goturub h©¡r kok©¡ bir efanyn onda ikisi q©¡d©¡r miqdarda on iki kok©¡ bi©­ir.
+\v 6 Onlary R©¡bbin huzurunda xalis qyzyldan duz©¡lmi©­ masaya, iki syraya alty-alty qoy.
+\v 7 Cor©¡k syralarynyn ustun©¡ xalis kundur qoy. Cor©¡kl©¡rin ustund©¡ki kundur R©¡bb©¡ t©¡qdim olunan xatir©¡ t©¡qdimi olsun.
+\v 8 Qoy bu cor©¡kl©¡r h©¡r ¨­©¡nb©¡ gunu daim R©¡bbin huzurunda duzulsunl©¡r. Bu, Ysrail ovladlary ucun ©¡b©¡di ©¡hddir.
+\v 9 Bu cor©¡kl©¡r Harunla ovladlarynyn payydyr. Onlar bu cor©¡kl©¡ri muq©¡dd©¡s bir yerd©¡ yesinl©¡r. Cunki bunlar R©¡bbin t©¡qdiml©¡rind©¡n ©¡n muq©¡dd©¡s, Harun ovladlary ucun ©¡b©¡di paydyr.
+\s Allaha kufr ed©¡nin sonu
+\p
+\v 10 Bir gun anasy Ysrailli, atasy Misirli olan bir adam Ysrail ovladlarynyn arasyna cyxdy. O, du©­©¡rg©¡d©¡ bir Ysrailli il©¡ sava©­yb
+\v 11 Allahyn adyna kufr v©¡ l©¡'n©¡t etdi. O adamy Musanyn yanyna g©¡tirdil©¡r. Onun anasy Dan q©¡bil©¡sind©¡n Dibri qyzy ¨­elomit idi.
+\v 12 O adamy h©¡bs edib R©¡bbin q©¡raryny gozl©¡dil©¡r.
+\p
+\v 13 R©¡bb Musaya bel©¡ dedi:
+\v 14 <<L©¡'n©¡t ed©¡ni du©­©¡rg©¡d©¡n k©¡nara cyxar; qoy bu l©¡'n©¡ti e©­id©¡nl©¡r ©¡ll©¡rini o adamyn ba©­yna qoysunlar. Sonra qoy butun icma onu da©­qalaq etsin.
+\v 15 Ysrail ovladlaryna bel©¡ de: <Allahyna l©¡'n©¡t ed©¡n h©¡r k©¡s oz gunahynyn c©¡zasyny c©¡k©¡c©¡k;
+\v 16 R©¡bbin adyna kufr ed©¡n h©¡r k©¡s mutl©¡q oldurulsun. Butun icma onu da©­lasyn; ist©¡r yadelli, ist©¡r yerli olsun, Allahyn adyna kufr etdiyin©¡ gor©¡ oldurulsun.
+\p
+\v 17 Ba©­qa bir adamyn canyny alan h©¡r k©¡s mutl©¡q oldurulsun.
+\v 18 Heyvany oldur©¡n is©¡ can ©¡v©¡zin©¡ can olaraq z©¡r©¡ri od©¡sin.
+\v 19 Bir adam ba©­qa adamy yaralayarsa, o n©¡ cur edibs©¡, ona da bel©¡ edilsin:
+\v 20 synyq ©¡v©¡zin©¡ synyq, goz ©¡v©¡zin©¡ goz, di©­ ©¡v©¡zin©¡ di©­; o adama n©¡ cur yara vurubsa, ona da bel©¡ vurulsun.
+\v 21 Heyvan oldur©¡n z©¡r©¡rini od©¡sin. Adamy oldur©¡n is©¡ ozu oldurulsun.
+\v 22 Siz d©¡ ist©¡r q©¡rib, ist©¡r yerli ucun ©¡dal©¡t bir olsun; cunki Allahynyz R©¡bb M©¡n©¡m> >>.
+\p
+\v 23 Musa Ysrail ovladlaryna bunu dedi. L©¡'n©¡t ed©¡ni du©­©¡rg©¡d©¡n k©¡nara cyxaryb da©­qalaq etdil©¡r. R©¡bbin Musaya ©¡mr etdiyi kimi Ysrail ovladlary buna ©¡m©¡l etdil©¡r.
+\c 25
+\s Dinclik ili haqqynda
+\r (Qan.T©¡k. 15:1-11)
+\p
+\v 1 R©¡bb Sina da©£ynda Musaya bel©¡ soyl©¡di:
+\v 2 <<Ysrail ovladlaryna de: <Siz©¡ ver©¡c©¡yim torpa©£a daxil olanda butun olk©¡d©¡ ¨­©¡nb©¡ gunu kimi R©¡bb ucun dinclik vaxtlary olsun.
+\v 3 Alty il tarlany ©¡k, uzumluyun budaqlaryny k©¡s v©¡ m©¡hsulunu yy©£.
+\v 4 Yeddinci ild©¡ is©¡ torpaq ¨­©¡nb©¡ gunu kimi dinc©¡ qoyulsun. Bu, R©¡bbin dinclik ilidir. Bu il s©¡n n©¡ tarlany ©¡k, n©¡ d©¡ uzumluyunu buda,
+\v 5 bicinind©¡n du©­©¡n toxumdan bit©¡n m©¡hsulu bicm©¡ v©¡ k©¡silm©¡mi©­ t©¡n©¡kl©¡rd©¡n salxymlary yy©£ma. Bu, torpaq ucun dinclik ili olsun.
+\v 6 Bu dinclik ilind©¡ torpa©£yn verdiyi h©¡r m©¡hsul sizin ucun qida olacaq; qulunuz, qarava©­ynyz, muzdlu i©­ciniz, aranyzda ya©­ayan g©¡lm©¡nin,
+\v 7 ev heyvanynyn v©¡ olk©¡d©¡ki v©¡h©­i heyvanyn qidasy olacaq.
+\s Azadlyq ili
+\p
+\v 8 Ozun ucun yeddi dinclik ili -- yeddi d©¡f©¡ yeddi il say. Yeddi dinclik ilinin mudd©¡ti qyrx doqquz ildir.
+\v 9 Sonra yeddinci ayyn onu -- K©¡ffar©¡ gunu butun olk©¡nizd©¡ yuks©¡k s©¡sl©¡ ©­eypur caldyrmaqla
+\v 10 ©¡llinci ili t©¡qdis edin v©¡ olk©¡nin butun sakinl©¡ri ucun azadlyq e'lan edin. Bu il sizin ucun Azadlyq ili olsun; hamy oz mulkun©¡, oz ail©¡sin©¡ qayytsyn.
+\v 11 Qoy ©¡llinci il sizin ucun Azadlyq ili olsun. O il hec n©¡ ©¡km©¡yin, du©­©¡n toxumdan bit©¡n m©¡hsulu bicm©¡yin, budanmamy©­ meyn©¡l©¡rinizd©¡n yy©£mayyn,
+\v 12 cunki bu Azadlyq ili sizin ucun muq©¡dd©¡s olsun. Tarlalarynyzyn verdiyi m©¡hsulu yeyin.
+\v 13 Bu Azadlyq ilind©¡ h©¡r k©¡s oz mulkun©¡ qayytsyn.
+\v 14 Kim torpaq sah©¡sini ba©­qa adama satarsa, ondan alan soyda©­yna haqsyzlyq etm©¡sin.
+\v 15 Alan ©­©¡xs Azadlyq ilind©¡n nec©¡ il kecm©¡sin©¡ gor©¡ qiym©¡tl©¡ndirib alsyn. Satan is©¡ m©¡hsul gotur©¡c©¡yi ill©¡r©¡ munasib olaraq satsyn.
+\v 16 Yll©¡rin sayy coxdursa, qiym©¡ti qaldyr, azdyrsa, onu endir, cunki o s©¡n©¡ satylan m©¡hsullaryn miqdarydyr.
+\v 17 Bir-biriniz©¡ qar©­y haqsyzlyq etm©¡yin, amma Allahynyzdan qorxun, cunki R©¡bbiniz Allah M©¡n©¡m.
+\p
+\v 18 M©¡nim qaydalaryma ©¡m©¡l edin, hokml©¡rim©¡ s©¡'yl©¡ riay©¡t edin ki, olk©¡d©¡ arxayyn ya©­ayasynyz.
+\v 19 Torpaq da baryny ver©¡c©¡k ki, siz doyunca yeyib orada sakit ya©­ayasynyz.
+\v 20 <M©¡hsul ©¡kib-bicm©¡diyimiz yeddinci ild©¡ n©¡ yey©¡k?> soru©­anda bilin:
+\v 21 altyncy il ustunuz©¡ el©¡ b©¡r©¡k©¡t gond©¡r©¡c©¡y©¡m ki, torpaq ucillik m©¡hsul ver©¡c©¡k.
+\v 22 S©¡kkizinci il ©¡kin v©¡ kohn©¡ m©¡hsuldan yeyin; doqquzuncu il t©¡z©¡ m©¡hsul yeti©­©¡n©¡ q©¡d©¡r kohn©¡ni yeyin.
+\p
+\v 23 Torpaq ©¡b©¡di olaraq satylmaz; cunki torpaq M©¡nimdir, siz is©¡ yanymda q©¡rib v©¡ g©¡lm©¡siniz.
+\v 24 Butun mulkunuzd©¡n sah©¡ satanda onu gerialma huququnu saxlayyn.
+\p
+\v 25 Yanyndaky soyda©­yn yoxsulla©­yb mulkund©¡n bir sah©¡ satylmalydyrsa, onun yaxyn qohumu o sah©¡ni geri ala bil©¡r.
+\v 26 Geri alan qohumu yoxdursa, o soyda©­ sonra gucu catan gerialma m©¡bl©¡©£i tapsa,
+\v 27 qoy satylan vaxtdan nec©¡ ill©¡r kecdiyini hesablasyn v©¡ qiym©¡tin qaly©£yny satdy©£y adama verib yen©¡ oz mulkun©¡ malik olsun.
+\v 28 ¨¡g©¡r gucu catyb bu m©¡bl©¡©£i tapmasa, sah©¡si Azadlyq ilin©¡ q©¡d©¡r onu satyn alan adama m©¡xsus qalsyn, Azadlyq ilind©¡ is©¡ qaytarylsyn ki, satan adam yen©¡ oz mulkun©¡ malik olsun.
+\p
+\v 29 Bir adam qalaly ©­©¡h©¡rd©¡ olan ya©­ayy©­ evini satarsa onu gerialma huququ satdy©£y gund©¡n bir il mudd©¡tin©¡ quvv©¡d©¡dir; satan adam evi geri ala bil©¡r.
+\v 30 Amma ©¡g©¡r butov il tamamlananacan o adam evi geri ala bilm©¡s©¡, qalaly ©­©¡h©¡rd©¡ki ev onu alana m©¡xsus h©¡mi©­©¡lik, n©¡sild©¡n-n©¡sl©¡ qalsyn. Bu, Azadlyq ilind©¡ qaytarylmaz.
+\v 31 ¨¡traf qala divary olmayan k©¡ndl©¡rd©¡ki evl©¡r is©¡ torpaq sah©¡l©¡ri kimi sayylsyn; onlary gerialma huququ olsun v©¡ Azadlyq ilind©¡ qaytarylsyn.
+\p
+\v 32 Lakin Levilil©¡r ozl©¡rin©¡ aid ©­©¡h©¡rl©¡rd©¡ mulkl©¡rini satdyqlary evl©¡ri daima gerialma huququna malik olsunlar.
+\v 33 Levilil©¡rd©¡n birinin mulku satdy©£y v©¡ geri almady©£y ©­©¡h©¡r evi Azadlyq ilind©¡ ona qaytarylsyn. Cunki Levilil©¡rin ©­©¡h©¡rl©¡rind©¡ki evl©¡r onlaryn Ysrail ovladlary arasyndaky irsdir.
+\v 34 Onlaryn ©­©¡h©¡rl©¡rinin ©¡traf otlaqlary is©¡ hec satylmaz, cunki bunlar Levilil©¡rin ayrylmaz mulkdur.
+\p
+\v 35 Yanyndaky soyda©­yn yoxsulla©­yb v©¡ ozunu t©¡'min ed©¡ bilmirs©¡, ona yardym et. Qoy o s©¡nin yanynda yadelli, ya g©¡lm©¡ kimi ya©­asyn.
+\v 36 Ondan n©¡ s©¡l©¡m, n©¡ d©¡ m©¡nf©¡©¡t gotur. Allahyndan qorx v©¡ qoy soyda©­yn s©¡nin yanynda ya©­aya bilsin.
+\v 37 Ona n©¡ s©¡l©¡ml©¡ pul verm©¡, n©¡ d©¡ m©¡nf©¡©¡tini gudm©¡k ucun yem©¡k verm©¡.
+\v 38 K©¡n'an torpa©£yny siz©¡ verm©¡k v©¡ Allahynyz olmaq ucun sizi Misir torpa©£yndan cyxaran Allahynyz R©¡bb M©¡n©¡m.
+\p
+\v 39 Yanyndaky soyda©­yn yoxsulla©­yb s©¡n©¡ ozunu qul kimi satarsa ona qulun a©£yr i©­ini gordurm©¡.
+\v 40 Qoy o, yanynda muzdlu i©­ci, yaxud g©¡lm©¡ kimi olsun. O, Azadlyq ilin©¡d©¡k yanynda i©­l©¡sin,
+\v 41 sonra u©­aqlary il©¡ birlikd©¡ s©¡nd©¡n ayrylyb ail©¡sinin yanyna, atalarynyn mulkun©¡ qayytsyn.
+\v 42 Cunki Ysrail ovladlary M©¡nim Misird©¡n cyxartdy©£ym qullarymdyr, buna gor©¡ d©¡ onlar qul kimi satylmasynlar.
+\v 43 O soyda©­yna s©¡rt a©£alyq etm©¡. Allahyndan qorx.
+\p
+\v 44 Qullarynyz v©¡ k©¡nizl©¡riniz ©¡trafynyzdaky mill©¡tl©¡rd©¡n olsun. Siz onlardan nok©¡r v©¡ qarava©­ satyn ala bil©¡rsiniz.
+\v 45 Aranyzda ya©­ayan g©¡lm©¡l©¡rd©¡n v©¡ onlaryn olk©¡nizd©¡ do©£ulmu©­ ail©¡ uzvl©¡rind©¡n d©¡ satyn ala bil©¡rsiniz. Bunlar sizin mulkiyy©¡tiniz olacaq.
+\v 46 Siz ozunuzd©¡n sonra bunlary o©£ullarynyza ©¡mlak kimi v©¡siyy©¡t ed©¡ bil©¡rsiniz v©¡ onlar o©£ullarynyzyn mirasy olub h©¡yaty boyunca i©­ gor©¡c©¡kl©¡r. Ancaq Ysrailli soyda©­larynyz arasynda hec kim soyda©­yna s©¡rt a©£alyq etm©¡sin.
+\p
+\v 47 Yanyndaky soyda©­yn yoxsulla©­ybsa, qon©­uluqda ya©­ayan pulu olan bir yadelli, ya da g©¡lm©¡y©¡, yaxud onun ail©¡ uzvun©¡ ozunu qul olaraq satarsa,
+\v 48 satyldyqdan sonra onun gerialma huququ var. Qarda©­laryndan biri onu geri ala bil©¡r;
+\v 49 ©¡misi, ya da ©¡misi o©£lu da onu geri ala bil©¡r. Ail©¡sind©¡n h©¡r bir yaxyn qohumu da onu geri ala bil©¡r. Oz gucu catanda o adam ozunu geri ala bil©¡r.
+\v 50 Qoy bu adam a©£asy il©¡ ozunu satdy©£y ild©¡n Azadlyq ilin©¡ q©¡d©¡r muzdlu i©­cinin i©­ mudd©¡ti kimi hesabla©­syn v©¡ ill©¡rin sayyna gor©¡ qiym©¡ti qoyulsun.
+\v 51 ¨¡g©¡r ill©¡rin sayy h©¡l©¡ d©¡ coxdursa, o buna gor©¡ gerialynmanyn qiym©¡ti olaraq satyn alyndy©£y m©¡bl©¡©£in boyuk bir hiss©¡sini od©¡sin.
+\v 52 Lakin ©¡g©¡r Azadlyq ilin©¡ az qalyrsa, o mudd©¡t©¡ gor©¡ hesab ed©¡r©¡k gerialynmanyn qiym©¡ti olaraq az od©¡sin.
+\v 53 Y©¡'ni ilb©¡il muzdlu i©­ci kimi a©£asy il©¡ hesabla©­syn. Qoy a©£asy da s©¡nin gozun qar©­ysynda ona s©¡rt a©£alyq etm©¡sin.
+\v 54 ¨¡g©¡r o adam bu yolla geri alynmamy©­dyrsa, Azadlyq ilind©¡ u©­aqlary il©¡ birg©¡ azad olsun.
+\v 55 Cunki Ysrail ovladlary M©¡nim qullarym, M©¡nim Misird©¡n cyxardy©£ym qullarymdyr. Allahynyz R©¡bb M©¡n©¡m.
+\c 26
+\s Allaha ita©¡tin b©¡r©¡k©¡tl©¡ri
+\r (Qan.T©¡k. 7:12-24; 28:1-14)
+\p
+\v 1 Ozunuz©¡ but duz©¡ltm©¡yin; oyma but, yaxud sutun qoymayyn, olk©¡nizd©¡ yonulmu©­ da©­ qoyub s©¡cd©¡ etm©¡yin; cunki Allahynyz R©¡bb M©¡n©¡m.
+\v 2 ¨­©¡nb©¡ istirah©¡t gunl©¡rim©¡ riay©¡t edin, muq©¡dd©¡s m©¡kanyma ehtiramla yana©­yn. R©¡bb M©¡n©¡m.
+\p
+\v 3 ¨¡g©¡r qaydalarymla ya©­ayyb ©¡mrl©¡rim©¡ s©¡'yl©¡ ©¡m©¡l ets©¡niz,
+\v 4 siz©¡ movsumund©¡ ya©£y©­ gond©¡r©¡c©¡y©¡m ki, torpaq oz m©¡hsulunu, a©£aclar is©¡ meyv©¡l©¡rini versin.
+\v 5 Sizin xyrmanynyz o q©¡d©¡r bol olacaq ki, onun doyulm©¡si uzum yy©£ymyna q©¡d©¡r davam ed©¡c©¡k, uzumunuz o q©¡d©¡r bol olacaq ki, onun yy©£ylmasy ©¡kin vaxtyna q©¡d©¡r davam ed©¡c©¡k. Cor©¡yinizi doyunca yeyib olk©¡nizd©¡ arxayyn ya©­ayacaqsynyz.
+\p
+\v 6 Olk©¡niz©¡ sulh ver©¡c©¡y©¡m; yatanda sizi vahim©¡y©¡ salan olmayacaq. Yyrtycy heyvanlary olk©¡d©¡n qovaca©£am v©¡ muharib©¡ uzu gorm©¡y©¡c©¡ksiniz.
+\v 7 Du©­m©¡nl©¡rinizi qovacaqsynyz, onlar doyu©­ zamany qar©­ynyzda h©¡lak olacaqlar.
+\v 8 Be©­iniz yuz adamy, yuzunuz on min adamy qovacaq. Du©­m©¡nl©¡riniz doyu©­ zamany qar©­ynyzda h©¡lak olacaqlar.
+\v 9 M©¡n uzumu siz©¡ cevir©¡c©¡y©¡m, sizi artyryb coxaldaca©£am, sizinl©¡ olan Oz ©¡hdimi yerin©¡ yetir©¡c©¡y©¡m.
+\v 10 Saxlady©£ynyz m©¡hsul butun il boyu siz©¡ catacaq. Yeni m©¡hsula yer tapmaq ucun kohn©¡ni bo©­altmaly olacaqsynyz.
+\v 11 Ust©¡lik, M©¡n aranyzda m©¡skunla©­aca©£am v©¡ siz©¡ nifr©¡t etm©¡y©¡c©¡y©¡m.
+\v 12 M©¡n h©¡m d©¡ aranyzda ya©­ayyb sizin Allahynyz olaca©£am, siz is©¡ M©¡nim xalqym olacaqsynyz.
+\v 13 Sizi Misir torpa©£yndan cyxardan v©¡ onlaryn kol©¡liyind©¡n azad ed©¡n, boyunduru©£unuzu qyryb ba©­ynyzy uca ed©¡n Allahynyz R©¡bb M©¡n©¡m.
+\s Allahdan uzaqla©­manyn c©¡zasy
+\r (Qan.T©¡k. 28:15-68)
+\p
+\v 14 Amma ©¡g©¡r M©¡n©¡ qulaq asyb butun bu ©¡mrl©¡rim©¡ ©¡m©¡l etm©¡s©¡niz,
+\v 15 ©¡v©¡zind©¡ qaydalaryma xor baxyb hokml©¡rimi q©¡lbinizd©¡n r©¡dd ets©¡niz, M©¡nim butun ©¡mrl©¡rim©¡ ©¡m©¡l etm©¡yib, ©¡hdimi pozsanyz,
+\v 16 M©¡n siz©¡ bunu ed©¡c©¡y©¡m: goz cyxaran v©¡ q©¡lbi syxan f©¡lak©¡t, v©¡r©¡m, qyzdyrma gond©¡r©¡c©¡y©¡m. Toxumlarynyzy h©¡d©¡r yer©¡ ©¡k©¡c©¡ksiniz; du©­m©¡nl©¡riniz onlardan ©¡m©¡l©¡ g©¡l©¡n m©¡hsulu yey©¡c©¡k.
+\v 17 Uzumu sizd©¡n dond©¡r©¡c©¡y©¡m, du©­m©¡nl©¡rinizin qar©­ysynda m©¡©£lub olacaqsynyz, ya©£ylarynyz uz©¡rinizd©¡ hokm sur©¡c©¡k; sizi qovan olmasa da, qacacaqsynyz.
+\p
+\v 18 ¨¡g©¡r buna baxmayaraq yen©¡ d©¡ M©¡n©¡ qulaq asmasanyz, o vaxt gunahlarynyza gor©¡ sizi yeddi qat artyq t©¡nbeh ed©¡c©¡y©¡m.
+\v 19 Oyunduyunuz guclu t©¡k©¡bburunuzu qyraca©£am. Ba©­ynyz uz©¡rind©¡ olan goyl©¡ri d©¡mir v©¡ aya©£ynyz altyndaky yeri tunc kimi ed©¡c©¡y©¡m ki,
+\v 20 quvv©¡tiniz tuk©¡nsin; n©¡ torpa©£ynyz m©¡hsul, n©¡ d©¡ a©£aclarynyz meyv©¡ ver©¡c©¡k.
+\p
+\v 21 ¨¡g©¡r M©¡n©¡ qar©­y cyxyb sozl©¡rim©¡ h©¡l©¡ d©¡ qulaq asmaq ist©¡m©¡s©¡niz, M©¡n siz©¡ gunahlarynyza gor©¡ yeddiqat artyq b©¡la gond©¡r©¡c©¡y©¡m.
+\v 22 Ustunuz©¡ v©¡h©­i heyvanlar gond©¡r©¡c©¡y©¡m. Onlar ovladlarynyzy oldurub ev heyvanlarynyzy parcalayacaqlar. Buna gor©¡ sayynyz el©¡ azalacaq ki, yollarynyz viran qalacaq.
+\p
+\v 23 ¨¡g©¡r bunlardan ibr©¡t d©¡rsi almayyb M©¡n©¡ qar©­y cyxmaqda davam ets©¡niz,
+\v 24 M©¡n d©¡ siz©¡ qar©­y cyxaca©£am v©¡ gunahlarynyza gor©¡ yen©¡ d©¡ yeddiqat artyq c©¡zalandyraca©£am.
+\v 25 ¨¡hdi pozdu©£unuza gor©¡ qisas almaq ucun ustunuz©¡ muharib©¡ gond©¡r©¡c©¡y©¡m. Siz ©­©¡h©¡rl©¡rinizd©¡ sy©£ynanda aranyza v©¡ba salaca©£am ki, du©­m©¡nin ©¡lin©¡ du©­©¡siniz.
+\v 26 Cor©¡yinizin kokunu k©¡s©¡c©¡y©¡m. On qadyn bir t©¡ndird©¡ cor©¡k bi©­ir©¡c©¡k v©¡ onu siz©¡ c©¡ki il©¡ paylayacaq, siz is©¡ yeyib doymayacaqsynyz.
+\p
+\v 27 ¨¡g©¡r siz bundan sonra da M©¡n©¡ qulaq asmasanyz v©¡ M©¡n©¡ qar©­y cyxsanyz,
+\v 28 bu d©¡f©¡ M©¡n d©¡ siz©¡ qar©­y q©¡z©¡bl©¡ cyxyb gunahlarynyza gor©¡ yeddiqat artyq t©¡nbeh ed©¡c©¡y©¡m.
+\v 29 O©£ul v©¡ qyzlarynyzyn ©¡tini yem©¡y©¡ m©¡cbur olacaqsynyz.
+\v 30 S©¡cd©¡gahlarynyzy m©¡hv edib buxur qurbangahlarynyzy yox ed©¡c©¡y©¡m, butl©¡rinizi devir©¡c©¡y©¡m v©¡ meyitl©¡rinizi o butl©¡rin ustun©¡ s©¡r©¡c©¡y©¡m. Sizi r©¡dd ed©¡c©¡y©¡m;
+\v 31 ©­©¡h©¡rl©¡rinizi xaraba qoyaca©£am, muq©¡dd©¡s m©¡kanlarynyzy viran©¡liy©¡ dond©¡rib xo©­ ©¡tirl©¡rinizi q©¡bul etm©¡y©¡c©¡y©¡m.
+\v 32 Olk©¡nizi el©¡ viran©¡ qoyaca©£am ki, orany i©­©£al ed©¡n du©­m©¡nl©¡riniz baxyb d©¡h©­©¡t©¡ g©¡lsinl©¡r.
+\v 33 Sizi is©¡ mill©¡tl©¡r arasyna s©¡p©¡l©¡y©¡c©¡y©¡m v©¡ arxanyzca qylyncla du©­©¡c©¡y©¡m. Torpa©£ynyz viran©¡liy©¡, ©­©¡h©¡rl©¡riniz xarabaly©£a don©¡c©¡k.
+\p
+\v 34 O zaman olk©¡ viran qalacaq, siz is©¡ du©­m©¡n torpa©£ynda ya©­ayacaqsynyz. Butun bu vaxt ©¡rzind©¡ olk©¡ dinclik ill©¡rini qeyd ed©¡c©¡k. Yalnyz o vaxt olk©¡ dinclik ill©¡rini qeyd ed©¡r©¡k ©­adlanacaq.
+\v 35 Orada ya©­ady©£ynyz dinclik ill©¡rind©¡ gorm©¡diyi dincliyi olk©¡ viran qalan butun mudd©¡t gor©¡c©¡k.
+\v 36 Du©­m©¡n olk©¡l©¡rind©¡ sizd©¡n sa©£ qalanlaryn ur©¡kl©¡rin©¡ el©¡ c©¡sar©¡tsizlik salaca©£am ki, onlar h©¡tta kul©¡kd©¡n t©¡rp©¡n©¡n yarpa©£yn xy©­yltysyndan qorxub qacacaqlar. Onlary qovan olmasa da, muharib©¡d©¡n qacan kimi qacyb yyxylacaqlar;
+\v 37 budr©¡yib bir-birinin ustun©¡ yyxylacaqlar, amma onlary qovan olmayacaq; du©­m©¡nl©¡riniz qar©­ysynda durma©£a quvv©¡tiniz olmayacaq.
+\v 38 Mill©¡tl©¡r arasynda h©¡lak olacaqsynyz, du©­m©¡n torpa©£y sizi udacaq.
+\v 39 Sizd©¡n sa©£ qalanlar is©¡ du©­m©¡n olk©¡l©¡rind©¡ h©¡m oz gunahlarynyn c©¡zasyny, h©¡m d©¡ atalarynyn gunahlarynyn c©¡zasyny c©¡kib curuy©¡c©¡kl©¡r.
+\p
+\v 40 O zaman e'tiraf ed©¡c©¡kl©¡r ki, ozl©¡ri v©¡ atalary M©¡n©¡ xainlik edibl©¡r v©¡ M©¡n©¡ qar©­y cyxdyqlaryna gor©¡, gunahyn c©¡zasyny c©¡kdil©¡r,
+\v 41 buna gor©¡ d©¡ M©¡n onlara qar©­y cyxyb du©­m©¡n torpa©£yna aparmy©­am. Onda da©­ ur©¡kl©¡ri yum©­alyb c©¡zalaryny q©¡bul ed©¡c©¡kl©¡r.
+\v 42 O zaman M©¡n Yaqubla, Yshaqla v©¡ Ybrahiml©¡ ba©£lady©£ym ©¡hdimi v©¡ onlara v©¡'d etdiyim olk©¡ni xatyrlayaca©£am.
+\p
+\v 43 Onlar olk©¡ni t©¡rk ed©¡c©¡k, torpaq onlarsyz viran qalacaq, onda dinc©¡ qoyulub sevin©¡c©¡k. Onlar is©¡ buna gor©¡ oz c©¡zasyny c©¡k©¡c©¡kl©¡r ki, M©¡nim hokml©¡rim©¡ xor baxyb qaydalarymy q©¡lbl©¡rind©¡n r©¡dd etmi©­l©¡r.
+\v 44 Butun bunlara baxmayaraq, du©­m©¡n olk©¡sind©¡ ya©­adyqlary zaman onlara xor baxyb r©¡dd etm©¡y©¡c©¡y©¡m. Bel©¡c©¡ M©¡n onlary m©¡hv edib ba©£lady©£ym ©¡hdimi pozmayaca©£am, cunki onlaryn Allahy R©¡bb M©¡n©¡m.
+\v 45 M©¡n onlaryn ©¡cdadlaryny ba©­qa mill©¡tl©¡rin qar©­ysynda onlaryn Allahy olmaq ucun Misir torpa©£yndan cyxaran vaxt ba©£lady©£ym ©¡hdimi xatyrlayaca©£am; R©¡bb M©¡n©¡m> >>.
+\p
+\v 46 Bunlar R©¡bbin Ozu il©¡ Ysrail ovladlary arasynda Sina da©£ynda Musa vasit©¡sil©¡ verdiyi qaydalar, hokml©¡r v©¡ qanunlardyr.
+\c 27
+\s R©¡bb©¡ t©¡qdiml©¡rin g©¡tirilm©¡si
+\p
+\v 1 R©¡bb Musaya dedi:
+\v 2 <<Ysrail ovladlaryna soyl©¡: <Ynsanlary R©¡bb©¡ h©¡sr ed©¡n adam ©¡hdini bu d©¡y©¡rl©¡rin©¡ gor©¡ od©¡y©¡ bil©¡r:
+\v 3 Muq©¡dd©¡s yerd©¡ki ©­ekelin olcusun©¡ gor©¡ iyirmi ya©­yndan altmy©­ ya©­yna q©¡d©¡r ki©­inin d©¡y©¡ri ©¡lli ©­ekel gumu©­;
+\v 4 qadynyn d©¡y©¡ri otuz ©­ekeldir;
+\v 5 be©­ ya©­yndan iyirmi ya©­yna q©¡d©¡r o©£lanyn d©¡y©¡ri iyirmi ©­ekel, qyzyn is©¡ on ©­ekeldir;
+\v 6 bir aydan be©­ ya©­a q©¡d©¡r olan o©£lanyn d©¡y©¡ri be©­ ©­ekel gumu©­; qyzyn d©¡y©¡ri is©¡ uc ©­ekel gumu©­dur;
+\v 7 Altmy©­ ya©­yndan yuxary olan ki©­inin d©¡y©¡ri on be©­ ©­ekel, qadynyn is©¡ on ©­ekeldir;
+\v 8 ©¡g©¡r ©¡hdin©¡ ©¡m©¡l ed©¡n adam bel©¡ d©¡y©¡ri od©¡m©¡k ucun cox kasybdyrsa, qoy h©¡sr etdiyi adamy kahinin onun©¡ g©¡tirsin ki, kahin onu qiym©¡tl©¡ndirsin. ¨¡hdin©¡ ©¡m©¡l ed©¡nin gucu n©¡y©¡ catyrsa, kahin onun qiym©¡tini t©¡'yin etsin.
+\p
+\v 9 ¨¡g©¡r bir n©¡f©¡r R©¡bb©¡ qurban g©¡tiril©¡n heyvanlardan birini h©¡sr ets©¡, bunlardan R©¡bb©¡ veril©¡n h©¡r ba©­ muq©¡dd©¡s olaraq
+\v 10 o adam heyvany d©¡yi©­dirm©¡sin. N©¡ pisi yax©­y il©¡, n©¡ yax©­yny pisl©¡ ©¡v©¡z etm©¡sin. ¨¡g©¡r o, heyvany d©¡yi©­dirirs©¡, d©¡yi©­diril©¡n heyvanlaryn ikisi d©¡ muq©¡dd©¡s sayylsyn.
+\v 11 ¨¡g©¡r R©¡bb©¡ qurban g©¡tirm©¡y©¡ layiq olmayan h©¡r hansy murdar heyvanlardan birini h©¡sr ets©¡, qoy o heyvany kahinin yanyna g©¡tirib ona gost©¡rsin;
+\v 12 kahin onu yax©­y, ya pis oldu©£una gor©¡ qiym©¡tl©¡ndirsin v©¡ d©¡y©¡ri onun t©¡'yin etdiyin©¡ gor©¡ olsun.
+\v 13 ¨¡g©¡r heyvany h©¡sr ed©¡n onu geri almaq ist©¡s©¡, qoy o d©¡y©¡rin©¡ be©­d©¡ biri q©¡d©¡r ©¡lav©¡ ed©¡r©¡k od©¡sin.
+\p
+\v 14 Bir n©¡f©¡r oz evini muq©¡dd©¡s t©¡qdim kimi R©¡bb©¡ t©¡qdis ed©¡nd©¡ kahin evi yax©­y ya pis oldu©£una gor©¡ qiym©¡tl©¡ndirsin. Qiym©¡t kahinin t©¡'yin etdiyi kimi qalsyn.
+\v 15 ¨¡g©¡r o adam evini geri almaq ist©¡s©¡, qoy o qiym©¡t©¡ gor©¡ be©­d©¡ birini ©¡lav©¡ ed©¡r©¡k od©¡sin v©¡ ev ona qayytsyn.
+\p
+\v 16 ¨¡g©¡r bir n©¡f©¡r mulku olan tarla sah©¡sini R©¡bb©¡ t©¡qdis edirs©¡, oraya ©¡kil©¡n toxum miqdaryna gor©¡, bir xomer arpa ©¡kil©¡n tarlanyn qiym©¡ti ©¡lli ©­ekel gumu©­ olsun.
+\v 17 ¨¡g©¡r o adam tarlasyny Azadlyq ilind©¡n ba©­layaraq t©¡qdis edirs©¡, bu d©¡y©¡r tamam qalsyn.
+\v 18 ¨¡g©¡r tarlasyny Azadlyq ilind©¡n sonra t©¡qdis edirs©¡, kahin onunla qiym©¡tini sonraky Azadlyq ilin©¡ q©¡d©¡r qalan mudd©¡t©¡ gor©¡ hesabla©­syn v©¡ d©¡y©¡ri bel©¡ a©­a©£y salynsyn.
+\v 19 ¨¡g©¡r tarlany t©¡qdis ed©¡n adam onu geri almaq ist©¡s©¡, qoy o gumu©­©¡ gor©¡ d©¡y©¡rin©¡ be©­d©¡ birini ©¡lav©¡ ed©¡r©¡k od©¡sin v©¡ tarla ona qayytsyn.
+\v 20 ¨¡g©¡r tarlany geri almadan ba©­qa birin©¡ satarsa, sonra onu hec vaxt geri ala bilm©¡z.
+\v 21 O tarla Azadlyq ilind©¡ azad olanda h©¡mi©­©¡lik h©¡sr olunmu©­ bir tarla kimi R©¡bb ucun t©¡qdis edilmi©­ sayylsyn; kahinin mulku olsun.
+\p
+\v 22 ¨¡g©¡r bir n©¡f©¡r oz mulku olmayaraq, satyn aldy©£y bir tarlany R©¡bb©¡ t©¡qdis ed©¡rs©¡,
+\v 23 qoy kahin onunla Azadlyq ilin©¡ q©¡d©¡r d©¡y©¡rini hesablasyn. O adam h©¡min gun qiym©¡ti R©¡bb ucun t©¡qdis edilmi©­ bir ©­ey kimi versin.
+\v 24 Azadlyq ilind©¡ h©¡min tarla mulk olub onu satan adama qaytarylsyn.
+\v 25 Butun d©¡y©¡rl©¡r Muq©¡dd©¡s yerd©¡ki ©­ekel©¡ gor©¡ sayylsyn. Bu ©­ekel iyirmi geraya b©¡rab©¡rdir.
+\p
+\v 26 Heyvanlar arasynda ilk do©£ulanlar R©¡bb©¡ aiddir. Hec kim onu yenid©¡n t©¡qdis etm©¡sin. Yst©¡r mal-qara, ist©¡r qoyun-keci olsun, onlar R©¡bbindir.
+\v 27 ¨¡g©¡r murdar heyvanyn balasy olsa, onu g©¡tir©¡n adam umumi d©¡y©¡rin©¡ be©­d©¡ birini ©¡lav©¡ ed©¡r©¡k geri ala bil©¡r. ¨¡g©¡r o geri alynmyrsa, d©¡y©¡rin©¡ satylsyn.
+\p
+\v 28 Bir n©¡f©¡rin oz ©¡mlakyndan ist©¡r adam, ist©¡r heyvan, ist©¡r mulku olan tarla sah©¡si olsun -- R©¡bb©¡ h©¡mi©­©¡lik h©¡sr etdiyi h©¡r bir ©­ey n©¡ satylsyn, n©¡ d©¡ geri alynsyn. H©¡mi©­©¡lik h©¡sr olunmu©­ h©¡r ©­ey R©¡bb ucun ©¡n muq©¡dd©¡sdir.
+\v 29 H©¡mi©­©¡lik h©¡sr olunmu©­ hec bir insan geri alynmaz, hamysy mutl©¡q oldurulsun.
+\p
+\v 30 Torpa©£yn m©¡hsulundan -- onun verdiyi taxyldan v©¡ a©£aclaryn meyv©¡sind©¡n onda bir hiss©¡si R©¡bb©¡ m©¡xsusdur v©¡ Onun ucun t©¡qdis edilib.
+\v 31 ¨¡g©¡r bir n©¡f©¡r oz onda bir hiss©¡sini geri almaq ist©¡s©¡, qoy qiym©¡tin©¡ be©­d©¡ birini ©¡lav©¡ ed©¡r©¡k od©¡sin.
+\v 32 Butun mal-qaradan, qoyun-kecid©¡n onda biri, sayla coban d©¡y©¡n©¡yinin altyndan kec©¡n h©¡r onuncu heyvan R©¡bb ucun t©¡qdis edilmi©­ sayylsyn.
+\v 33 Qoy heyvan sahibi heyvanlara yax©­y, yaxud pis f©¡rq qoyub baxmasyn; birini o biri il©¡ d©¡yi©­dirm©¡sin. ¨¡g©¡r o bel©¡ d©¡yi©­dirs©¡, d©¡yi©­diril©¡n heyvanlaryn ikisi d©¡ muq©¡dd©¡s sayylyb geri alynmaz> >>.
+\p
+\v 34 Bu, R©¡bbin Musaya Ysrail ovladlary ucun Sina da©£ynda verdiyi ©¡mrl©¡rdir.
+\z
+41
+
+
+
+
+41
+
+
